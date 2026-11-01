@@ -2,21 +2,21 @@
 
 [Library index](library-streaming)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/51002a056fc9b033f74846f2ef6fd1f8a37b5caf/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L73)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5b01fbde1ce6b13c09d945067f71d7c548aa68f5/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L113)
 
 Callbacks run on CPU jobs and must not block. Only the creating coordinator may call shutdown/destruct; keep the job_system alive until shutdown finishes. Stop external callers before destroying the streamer.
 
 ## Public Func
 
-<a name="classatlas_1_1streaming_1_1asset__streamer_1a499e99d9cc7c6ae74f37f9371b24726d"></a>
+<a name="classatlas_1_1streaming_1_1asset__streamer_1a53751960eb60d1e54d0f62c90e30eff1"></a>
 
 ### `asset_streamer`
 
 ```cpp
-atlas::streaming::asset_streamer::asset_streamer(jobs::job_system &jobs, asset_catalog catalog, streamer_limits limits={})
+atlas::streaming::asset_streamer::asset_streamer(jobs::job_system &jobs, asset_catalog catalog, streamer_limits limits={}, std::shared_ptr< std::pmr::memory_resource > buffers={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/51002a056fc9b033f74846f2ef6fd1f8a37b5caf/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L82)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5b01fbde1ce6b13c09d945067f71d7c548aa68f5/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L124)
 
 Own an immutable catalog and persistent I/O thread while borrowing a pool that must outlive draining.
 
@@ -26,6 +26,8 @@ Own an immutable catalog and persistent I/O thread while borrowing a pool that m
 
 - **limits**: Positive per-read and in-flight request budgets.
 
+- **buffers**: Optional shared thread-safe payload allocator; retained outputs keep it alive. Null selects new/delete.
+
 <a name="classatlas_1_1streaming_1_1asset__streamer_1a2db72aeec3c9b9309b4527b01907ebec"></a>
 
 ### `~asset_streamer`
@@ -34,7 +36,7 @@ Own an immutable catalog and persistent I/O thread while borrowing a pool that m
 atlas::streaming::asset_streamer::~asset_streamer()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/51002a056fc9b033f74846f2ef6fd1f8a37b5caf/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L85)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5b01fbde1ce6b13c09d945067f71d7c548aa68f5/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L128)
 
 Drain accepted work and release persistent resources; callers must obey the enclosing coordinator/lifetime contract.
 
@@ -46,7 +48,7 @@ Drain accepted work and release persistent resources; callers must obey the encl
 atlas::streaming::asset_streamer::asset_streamer(const asset_streamer &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/51002a056fc9b033f74846f2ef6fd1f8a37b5caf/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L88)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5b01fbde1ce6b13c09d945067f71d7c548aa68f5/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L131)
 
 Own an immutable catalog and persistent I/O thread while borrowing a pool that must outlive draining.
 
@@ -58,7 +60,7 @@ Own an immutable catalog and persistent I/O thread while borrowing a pool that m
 asset_streamer & atlas::streaming::asset_streamer::operator=(const asset_streamer &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/51002a056fc9b033f74846f2ef6fd1f8a37b5caf/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L90)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5b01fbde1ce6b13c09d945067f71d7c548aa68f5/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L133)
 
 Disable copy construction/assignment to preserve unique lifecycle ownership.
 
@@ -70,7 +72,7 @@ Disable copy construction/assignment to preserve unique lifecycle ownership.
 atlas::streaming::asset_streamer::asset_streamer(asset_streamer &&)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/51002a056fc9b033f74846f2ef6fd1f8a37b5caf/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L93)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5b01fbde1ce6b13c09d945067f71d7c548aa68f5/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L136)
 
 Own an immutable catalog and persistent I/O thread while borrowing a pool that must outlive draining.
 
@@ -82,21 +84,33 @@ Own an immutable catalog and persistent I/O thread while borrowing a pool that m
 asset_streamer & atlas::streaming::asset_streamer::operator=(asset_streamer &&)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/51002a056fc9b033f74846f2ef6fd1f8a37b5caf/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L95)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5b01fbde1ce6b13c09d945067f71d7c548aa68f5/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L138)
 
 Disable move construction/assignment to preserve unique lifecycle ownership.
 
-<a name="classatlas_1_1streaming_1_1asset__streamer_1a76a2f5e6d1d273aaa1bd6fbf83d56ecc"></a>
+<a name="classatlas_1_1streaming_1_1asset__streamer_1ab958f300b5309fda521b3500b3704fd3"></a>
 
 ### `read`
 
 ```cpp
-std::future< void > atlas::streaming::asset_streamer::read(read_request request, read_completion completion)
+std::future< void > atlas::streaming::asset_streamer::read(read_request request, read_completion completion, read_options options={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/51002a056fc9b033f74846f2ef6fd1f8a37b5caf/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L99)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5b01fbde1ce6b13c09d945067f71d7c548aa68f5/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L142)
 
 The future observes callback completion/errors; wait only on coordinators. Accepted source/read failures reach the callback as exception_ptr.
+
+<a name="classatlas_1_1streaming_1_1asset__streamer_1a71bffbcd609c907a5a3e6beedf0341fa"></a>
+
+### `statistics`
+
+```cpp
+streamer_statistics atlas::streaming::asset_streamer::statistics() const
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/5b01fbde1ce6b13c09d945067f71d7c548aa68f5/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L145)
+
+Return thread-safe observational admission, allocation and scheduling counters.
 
 <a name="classatlas_1_1streaming_1_1asset__streamer_1a42d08b20262f0bf266b08c86fc06aa1f"></a>
 
@@ -106,7 +120,7 @@ The future observes callback completion/errors; wait only on coordinators. Accep
 void atlas::streaming::asset_streamer::shutdown()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/51002a056fc9b033f74846f2ef6fd1f8a37b5caf/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L102)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5b01fbde1ce6b13c09d945067f71d7c548aa68f5/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L148)
 
 On the creating coordinator, reject new reads, drain accepted callbacks and join I/O before destroying storage.
 
