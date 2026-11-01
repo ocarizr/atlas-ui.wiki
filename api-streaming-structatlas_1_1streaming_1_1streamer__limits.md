@@ -2,7 +2,7 @@
 
 [Library index](library-streaming)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5b01fbde1ce6b13c09d945067f71d7c548aa68f5/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L59)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b4789a7e91cc689ba5e599bb6c6618f99ff5bb9d/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L59)
 
 Per-read size and accepted-operation limits, including completion callbacks in flight.
 
@@ -16,7 +16,7 @@ Per-read size and accepted-operation limits, including completion callbacks in f
 std::size_t atlas::streaming::streamer_limits::max_read_bytes {std::size_t{4} * 1024 * 1024}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5b01fbde1ce6b13c09d945067f71d7c548aa68f5/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L62)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b4789a7e91cc689ba5e599bb6c6618f99ff5bb9d/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L62)
 
 Largest accepted exact read; larger assets must be requested in ranges.
 
@@ -28,7 +28,7 @@ Largest accepted exact read; larger assets must be requested in ranges.
 std::size_t atlas::streaming::streamer_limits::max_pending_requests {32}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5b01fbde1ce6b13c09d945067f71d7c548aa68f5/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L64)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b4789a7e91cc689ba5e599bb6c6618f99ff5bb9d/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L64)
 
 Accepted read-operation limit including completion callbacks in flight.
 
@@ -40,7 +40,7 @@ Accepted read-operation limit including completion callbacks in flight.
 std::size_t atlas::streaming::streamer_limits::max_resident_bytes {std::size_t{64} * 1024 * 1024}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5b01fbde1ce6b13c09d945067f71d7c548aa68f5/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L67)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b4789a7e91cc689ba5e599bb6c6618f99ff5bb9d/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L67)
 
 Maximum requested output bytes reserved or retained by consumers, excluding source data and metadata.
 
@@ -52,7 +52,7 @@ Maximum requested output bytes reserved or retained by consumers, excluding sour
 std::size_t atlas::streaming::streamer_limits::parallel_copy_threshold {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5b01fbde1ce6b13c09d945067f71d7c548aa68f5/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L70)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b4789a7e91cc689ba5e599bb6c6618f99ff5bb9d/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L70)
 
 Opt-in minimum copy size for disjoint children on an available pool; zero disables uncalibrated splitting.
 
@@ -64,7 +64,19 @@ Opt-in minimum copy size for disjoint children on an available pool; zero disabl
 std::size_t atlas::streaming::streamer_limits::copy_grain_bytes {std::size_t{256} * 1024}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5b01fbde1ce6b13c09d945067f71d7c548aa68f5/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L73)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b4789a7e91cc689ba5e599bb6c6618f99ff5bb9d/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L73)
 
 Positive cache-line-multiple target chunk size; runtime also caps chunk count by worker count.
+
+<a name="structatlas_1_1streaming_1_1streamer__limits_1a8f3797edfbd0016dcc87aad3fd9b840a"></a>
+
+### `max_io_requests`
+
+```cpp
+std::size_t atlas::streaming::streamer_limits::max_io_requests {4}
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/b4789a7e91cc689ba5e599bb6c6618f99ff5bb9d/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L75)
+
+Maximum outstanding file operations and their per-request native handles.
 
