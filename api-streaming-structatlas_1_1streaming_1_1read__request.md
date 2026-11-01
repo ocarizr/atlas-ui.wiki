@@ -1,0 +1,46 @@
+# atlas::streaming::read_request
+
+[Library index](library-streaming)
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/280fa9bb495dc9651f7b585c46d352ce3a9f592f/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L46)
+
+Exact asset-relative byte range; oversized or overflowing reads are rejected.
+
+## Public Attrib
+
+<a name="structatlas_1_1streaming_1_1read__request_1a515951ff5df1cdb69d5e76edbf39ecb7"></a>
+
+### `asset_id`
+
+```cpp
+std::string atlas::streaming::read_request::asset_id
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/280fa9bb495dc9651f7b585c46d352ce3a9f592f/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L49)
+
+Logical catalog key; consumers do not receive a physical file path.
+
+<a name="structatlas_1_1streaming_1_1read__request_1ac445c1aa1b5e5b02cbbac7385842492c"></a>
+
+### `offset`
+
+```cpp
+std::uint64_t atlas::streaming::read_request::offset
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/280fa9bb495dc9651f7b585c46d352ce3a9f592f/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L51)
+
+Asset-relative byte offset validated against source size and integer overflow.
+
+<a name="structatlas_1_1streaming_1_1read__request_1a68d0567e3073da50926f638a359e12fe"></a>
+
+### `size`
+
+```cpp
+std::size_t atlas::streaming::read_request::size
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/280fa9bb495dc9651f7b585c46d352ce3a9f592f/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L53)
+
+Exact byte count requested; partial data is not published.
+
