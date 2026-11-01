@@ -2,6 +2,6 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/280fa9bb495dc9651f7b585c46d352ce3a9f592f/libs/ipc)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/51002a056fc9b033f74846f2ef6fd1f8a37b5caf/libs/ipc)
 
 - [grpc_client.hpp](api-ipc-grpc__client_8hpp) (file)

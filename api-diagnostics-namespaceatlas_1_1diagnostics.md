@@ -2,7 +2,7 @@
 
 [Library index](library-diagnostics)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/280fa9bb495dc9651f7b585c46d352ce3a9f592f/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L17)
+[Source](https://github.com/ocarizr/atlas-ui/blob/51002a056fc9b033f74846f2ef6fd1f8a37b5caf/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L17)
 
 
 
@@ -50,7 +50,7 @@
 log_level
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/280fa9bb495dc9651f7b585c46d352ce3a9f592f/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/51002a056fc9b033f74846f2ef6fd1f8a37b5caf/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L20)
 
 Structured logging severity ordered from trace through disabled output.
 
@@ -104,7 +104,7 @@ Disable output for the matching category or logger.
 metric_kind
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/280fa9bb495dc9651f7b585c46d352ce3a9f592f/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/51002a056fc9b033f74846f2ef6fd1f8a37b5caf/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L20)
 
 Cumulative counter versus last-value gauge aggregation policy.
 
@@ -130,7 +130,7 @@ Most recently accepted finite numeric value for a metric series.
 using atlas::diagnostics::metric_attributes = std::vector<std::pair<std::string, std::string>>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/280fa9bb495dc9651f7b585c46d352ce3a9f592f/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/51002a056fc9b033f74846f2ef6fd1f8a37b5caf/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L28)
 
 Owned key/value dimensions; order is canonicalized before identifying a metric series.
 
@@ -144,7 +144,7 @@ Owned key/value dimensions; order is canonicalized before identifying a metric s
 void atlas::diagnostics::validate(const logging_options &options)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/280fa9bb495dc9651f7b585c46d352ce3a9f592f/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L134)
+[Source](https://github.com/ocarizr/atlas-ui/blob/51002a056fc9b033f74846f2ef6fd1f8a37b5caf/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L134)
 
 Reject invalid configuration, handles or descriptors before mutating execution state.
 
@@ -158,7 +158,7 @@ Reject invalid configuration, handles or descriptors before mutating execution s
 void atlas::diagnostics::validate(const metrics_options &options)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/280fa9bb495dc9651f7b585c46d352ce3a9f592f/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L100)
+[Source](https://github.com/ocarizr/atlas-ui/blob/51002a056fc9b033f74846f2ef6fd1f8a37b5caf/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L100)
 
 Reject invalid configuration, handles or descriptors before mutating execution state.
 
@@ -172,7 +172,7 @@ Reject invalid configuration, handles or descriptors before mutating execution s
 void atlas::diagnostics::validate(const profiling_options &options)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/280fa9bb495dc9651f7b585c46d352ce3a9f592f/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L69)
+[Source](https://github.com/ocarizr/atlas-ui/blob/51002a056fc9b033f74846f2ef6fd1f8a37b5caf/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L69)
 
 Reject invalid configuration, handles or descriptors before mutating execution state.
 
@@ -186,7 +186,7 @@ Reject invalid configuration, handles or descriptors before mutating execution s
 diagnostics_settings atlas::diagnostics::parse_settings(std::string_view yaml)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/280fa9bb495dc9651f7b585c46d352ce3a9f592f/libs/diagnostics/include/atlas/diagnostics/settings.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/51002a056fc9b033f74846f2ef6fd1f8a37b5caf/libs/diagnostics/include/atlas/diagnostics/settings.hpp#L29)
 
 Parse already-loaded YAML, rejecting unknown/duplicate keys and invalid options; never open files.
 

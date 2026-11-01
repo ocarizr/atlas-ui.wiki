@@ -2,7 +2,7 @@
 
 [Library index](library-diagnostics)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/280fa9bb495dc9651f7b585c46d352ce3a9f592f/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L31)
+[Source](https://github.com/ocarizr/atlas-ui/blob/51002a056fc9b033f74846f2ef6fd1f8a37b5caf/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L31)
 
 Immutable limits for retained series, attributes and UTF-8 label sizes.
 
@@ -16,7 +16,7 @@ Immutable limits for retained series, attributes and UTF-8 label sizes.
 bool atlas::diagnostics::metrics_options::enabled {true}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/280fa9bb495dc9651f7b585c46d352ce3a9f592f/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/51002a056fc9b033f74846f2ef6fd1f8a37b5caf/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L35)
 
 Whether this explicitly created registry accepts observations/reports; it starts no sampler or transport.
 
@@ -28,7 +28,7 @@ Whether this explicitly created registry accepts observations/reports; it starts
 std::size_t atlas::diagnostics::metrics_options::max_series {1024}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/280fa9bb495dc9651f7b585c46d352ce3a9f592f/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/51002a056fc9b033f74846f2ef6fd1f8a37b5caf/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L37)
 
 Maximum distinct metric name/attribute combinations retained by this registry.
 
@@ -40,7 +40,7 @@ Maximum distinct metric name/attribute combinations retained by this registry.
 std::size_t atlas::diagnostics::metrics_options::max_attributes {8}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/280fa9bb495dc9651f7b585c46d352ce3a9f592f/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/51002a056fc9b033f74846f2ef6fd1f8a37b5caf/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L39)
 
 Maximum dimension pairs per metric series; zero permits unlabelled series only.
 
@@ -52,7 +52,7 @@ Maximum dimension pairs per metric series; zero permits unlabelled series only.
 std::size_t atlas::diagnostics::metrics_options::max_text_bytes {256}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/280fa9bb495dc9651f7b585c46d352ce3a9f592f/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L41)
+[Source](https://github.com/ocarizr/atlas-ui/blob/51002a056fc9b033f74846f2ef6fd1f8a37b5caf/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L41)
 
 Maximum UTF-8 bytes in each metric name, dimension key or dimension value.
 
