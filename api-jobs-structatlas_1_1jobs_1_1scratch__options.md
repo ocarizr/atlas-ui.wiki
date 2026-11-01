@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b4789a7e91cc689ba5e599bb6c6618f99ff5bb9d/libs/jobs/include/atlas/jobs/job_memory.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3b0c6f4c3fcbdefc076012313960f55f0ffcc2d8/libs/jobs/include/atlas/jobs/job_memory.hpp#L14)
 
 Per-task monotonic block/budget policy with a caller-owned concurrent upstream allocator.
 
@@ -16,7 +16,7 @@ Per-task monotonic block/budget policy with a caller-owned concurrent upstream a
 std::size_t atlas::jobs::scratch_options::block_size {4096}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b4789a7e91cc689ba5e599bb6c6618f99ff5bb9d/libs/jobs/include/atlas/jobs/job_memory.hpp#L17)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3b0c6f4c3fcbdefc076012313960f55f0ffcc2d8/libs/jobs/include/atlas/jobs/job_memory.hpp#L17)
 
 Preferred scratch block size in bytes.
 
@@ -28,7 +28,7 @@ Preferred scratch block size in bytes.
 std::size_t atlas::jobs::scratch_options::max_reserved_bytes {std::size_t{4} * 1024 * 1024}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b4789a7e91cc689ba5e599bb6c6618f99ff5bb9d/libs/jobs/include/atlas/jobs/job_memory.hpp#L19)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3b0c6f4c3fcbdefc076012313960f55f0ffcc2d8/libs/jobs/include/atlas/jobs/job_memory.hpp#L19)
 
 Maximum reserved scratch storage per used task, excluding allocator metadata.
 
@@ -40,7 +40,7 @@ Maximum reserved scratch storage per used task, excluding allocator metadata.
 std::pmr::memory_resource* atlas::jobs::scratch_options::upstream {std::pmr::new_delete_resource()}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b4789a7e91cc689ba5e599bb6c6618f99ff5bb9d/libs/jobs/include/atlas/jobs/job_memory.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3b0c6f4c3fcbdefc076012313960f55f0ffcc2d8/libs/jobs/include/atlas/jobs/job_memory.hpp#L22)
 
 Borrowed upstream allocator; it must outlive allocations and support concurrent scopes.
 

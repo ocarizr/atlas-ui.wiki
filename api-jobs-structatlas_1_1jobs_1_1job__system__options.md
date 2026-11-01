@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b4789a7e91cc689ba5e599bb6c6618f99ff5bb9d/libs/jobs/include/atlas/jobs/job_system.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3b0c6f4c3fcbdefc076012313960f55f0ffcc2d8/libs/jobs/include/atlas/jobs/job_system.hpp#L22)
 
 Composition-root worker, scratch, access-checking and optional observation configuration.
 
@@ -16,7 +16,7 @@ Composition-root worker, scratch, access-checking and optional observation confi
 std::size_t atlas::jobs::job_system_options::worker_count {1}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b4789a7e91cc689ba5e599bb6c6618f99ff5bb9d/libs/jobs/include/atlas/jobs/job_system.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3b0c6f4c3fcbdefc076012313960f55f0ffcc2d8/libs/jobs/include/atlas/jobs/job_system.hpp#L25)
 
 Configured persistent worker count; must be positive.
 
@@ -28,7 +28,7 @@ Configured persistent worker count; must be positive.
 job_sanitizer_options atlas::jobs::job_system_options::sanitizer
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b4789a7e91cc689ba5e599bb6c6618f99ff5bb9d/libs/jobs/include/atlas/jobs/job_system.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3b0c6f4c3fcbdefc076012313960f55f0ffcc2d8/libs/jobs/include/atlas/jobs/job_system.hpp#L28)
 
 Declared-access checker configuration/state; disabled checking does not remove basic contracts.
 
@@ -40,7 +40,7 @@ Declared-access checker configuration/state; disabled checking does not remove b
 scratch_options atlas::jobs::job_system_options::scratch
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b4789a7e91cc689ba5e599bb6c6618f99ff5bb9d/libs/jobs/include/atlas/jobs/job_system.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3b0c6f4c3fcbdefc076012313960f55f0ffcc2d8/libs/jobs/include/atlas/jobs/job_system.hpp#L30)
 
 Task-owned temporary resource or its terminal allocation statistics.
 
@@ -52,7 +52,7 @@ Task-owned temporary resource or its terminal allocation statistics.
 std::size_t atlas::jobs::job_system_options::trace_capacity {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b4789a7e91cc689ba5e599bb6c6618f99ff5bb9d/libs/jobs/include/atlas/jobs/job_system.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3b0c6f4c3fcbdefc076012313960f55f0ffcc2d8/libs/jobs/include/atlas/jobs/job_system.hpp#L32)
 
 Maximum admitted direct-task records; zero disables bounded tracing.
 
@@ -64,7 +64,7 @@ Maximum admitted direct-task records; zero disables bounded tracing.
 std::shared_ptr<job_observer> atlas::jobs::job_system_options::observer
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b4789a7e91cc689ba5e599bb6c6618f99ff5bb9d/libs/jobs/include/atlas/jobs/job_system.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3b0c6f4c3fcbdefc076012313960f55f0ffcc2d8/libs/jobs/include/atlas/jobs/job_system.hpp#L35)
 
 Optional retained terminal observer; source publication precedes delivery, but idle/shutdown drains it.
 
