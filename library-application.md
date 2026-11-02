@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/1941a41f0e0ca7152fb87e20964ec8c02d7b06cb/libs/application)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/6dfcc0614d220f2c0d64b0387fd095cbe29441f4/libs/application)
 
 - [entry_point.hpp](api-application-entry__point_8hpp) (file)
 - [atlas](api-application-namespaceatlas) (namespace)

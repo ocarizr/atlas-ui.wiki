@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1941a41f0e0ca7152fb87e20964ec8c02d7b06cb/libs/jobs/include/atlas/jobs/job_graph.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6dfcc0614d220f2c0d64b0387fd095cbe29441f4/libs/jobs/include/atlas/jobs/job_graph.hpp#L1)
 
 Coordinator-built DAG snapshots, stable named failures and node ownership.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-streaming)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1941a41f0e0ca7152fb87e20964ec8c02d7b06cb/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6dfcc0614d220f2c0d64b0387fd095cbe29441f4/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L24)
 
 
 
@@ -30,7 +30,7 @@
 using atlas::streaming::asset_bytes = std::pmr::vector<std::uint8_t>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1941a41f0e0ca7152fb87e20964ec8c02d7b06cb/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6dfcc0614d220f2c0d64b0387fd095cbe29441f4/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L27)
 
 Owned contiguous bytes delivered immutably by the streamer.
 
@@ -42,7 +42,7 @@ Owned contiguous bytes delivered immutably by the streamer.
 using atlas::streaming::asset_source = std::variant<memory_asset, loose_file_asset>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1941a41f0e0ca7152fb87e20964ec8c02d7b06cb/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L44)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6dfcc0614d220f2c0d64b0387fd095cbe29441f4/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L44)
 
 Registered memory or authorized loose-file source, hidden from media consumers.
 
@@ -54,7 +54,7 @@ Registered memory or authorized loose-file source, hidden from media consumers.
 using atlas::streaming::asset_catalog = std::unordered_map<std::string, asset_source>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1941a41f0e0ca7152fb87e20964ec8c02d7b06cb/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L46)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6dfcc0614d220f2c0d64b0387fd095cbe29441f4/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L46)
 
 Immutable logical asset-ID to registered source mapping.
 
@@ -66,7 +66,7 @@ Immutable logical asset-ID to registered source mapping.
 using atlas::streaming::read_result = std::variant<std::shared_ptr<const asset_bytes>, std::exception_ptr>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1941a41f0e0ca7152fb87e20964ec8c02d7b06cb/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L121)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6dfcc0614d220f2c0d64b0387fd095cbe29441f4/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L121)
 
 Owned immutable exact bytes or the original acquisition failure.
 
@@ -78,7 +78,7 @@ Owned immutable exact bytes or the original acquisition failure.
 using atlas::streaming::read_completion = std::function<void(read_result)>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1941a41f0e0ca7152fb87e20964ec8c02d7b06cb/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L123)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6dfcc0614d220f2c0d64b0387fd095cbe29441f4/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L123)
 
 Ready-result callback executed as CPU work; it must not block on another read.
 
