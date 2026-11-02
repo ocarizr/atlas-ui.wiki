@@ -1,0 +1,86 @@
+# atlas::renderer::resource_limits
+
+[Library index](library-renderer)
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/12123acc67c58773c6581490a67b41c6cd941e25/libs/renderer/include/atlas/renderer/resources.hpp#L65)
+
+Hard admission limits include retired allocations and in-flight transfer staging.
+
+## Public Attrib
+
+<a name="structatlas_1_1renderer_1_1resource__limits_1afebfdc396e44d67e68db35b1cf5415fc"></a>
+
+### `max_resources`
+
+```cpp
+std::uint32_t atlas::renderer::resource_limits::max_resources = 256
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/12123acc67c58773c6581490a67b41c6cd941e25/libs/renderer/include/atlas/renderer/resources.hpp#L67)
+
+Shared buffer/texture slots.
+
+<a name="structatlas_1_1renderer_1_1resource__limits_1ad84145d51e64402179ad8aabaa94841d"></a>
+
+### `max_descriptors`
+
+```cpp
+std::uint32_t atlas::renderer::resource_limits::max_descriptors = 256
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/12123acc67c58773c6581490a67b41c6cd941e25/libs/renderer/include/atlas/renderer/resources.hpp#L68)
+
+Shader-visible texture SRV slots.
+
+<a name="structatlas_1_1renderer_1_1resource__limits_1a0b0dc2e8c542995ef442eee3b7505d4f"></a>
+
+### `max_transfers`
+
+```cpp
+std::uint32_t atlas::renderer::resource_limits::max_transfers = 8
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/12123acc67c58773c6581490a67b41c6cd941e25/libs/renderer/include/atlas/renderer/resources.hpp#L69)
+
+Pending copy/transition command batches.
+
+<a name="structatlas_1_1renderer_1_1resource__limits_1a2e513da2c79e972c010050c08624a770"></a>
+
+### `max_allocation_bytes`
+
+```cpp
+std::uint64_t atlas::renderer::resource_limits::max_allocation_bytes =
+256ULL * 1024 * 1024
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/12123acc67c58773c6581490a67b41c6cd941e25/libs/renderer/include/atlas/renderer/resources.hpp#L70)
+
+Sum of aligned resource allocation requirements.
+
+<a name="structatlas_1_1renderer_1_1resource__limits_1aa782c8cdf5530d76638f0abfebd2c80b"></a>
+
+### `max_staging_bytes`
+
+```cpp
+std::uint64_t atlas::renderer::resource_limits::max_staging_bytes =
+16ULL * 1024 * 1024
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/12123acc67c58773c6581490a67b41c6cd941e25/libs/renderer/include/atlas/renderer/resources.hpp#L72)
+
+Sum of in-flight upload footprint bytes.
+
+## Public Func
+
+<a name="structatlas_1_1renderer_1_1resource__limits_1acf09a24c22cbcebccdce8ce3ba100006"></a>
+
+### `validate`
+
+```cpp
+void atlas::renderer::resource_limits::validate() const
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/12123acc67c58773c6581490a67b41c6cd941e25/libs/renderer/include/atlas/renderer/resources.hpp#L74)
+
+Reject empty capacities and unrepresentable configurations.
+
