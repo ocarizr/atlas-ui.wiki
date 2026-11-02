@@ -2,14 +2,16 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/3b0c6f4c3fcbdefc076012313960f55f0ffcc2d8/libs/diagnostics)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/c557c09e4fdf210e19037e9b95061c7649c3242a/libs/diagnostics)
 
 - [atlas::diagnostics::log_output](api-diagnostics-classatlas_1_1diagnostics_1_1log__output) (class)
 - [atlas::diagnostics::logger](api-diagnostics-classatlas_1_1diagnostics_1_1logger) (class)
 - [atlas::diagnostics::metrics](api-diagnostics-classatlas_1_1diagnostics_1_1metrics) (class)
 - [atlas::diagnostics::metrics_output](api-diagnostics-classatlas_1_1diagnostics_1_1metrics__output) (class)
+- [atlas::diagnostics::operation_scope](api-diagnostics-classatlas_1_1diagnostics_1_1operation__scope) (class)
 - [atlas::diagnostics::profile_scope](api-diagnostics-classatlas_1_1diagnostics_1_1profile__scope) (class)
 - [atlas::diagnostics::profiler](api-diagnostics-classatlas_1_1diagnostics_1_1profiler) (class)
+- [instrumentation.hpp](api-diagnostics-instrumentation_8hpp) (file)
 - [logging.hpp](api-diagnostics-logging_8hpp) (file)
 - [metrics.hpp](api-diagnostics-metrics_8hpp) (file)
 - [atlas](api-diagnostics-namespaceatlas) (namespace)
@@ -25,5 +27,7 @@
 - [atlas::diagnostics::metric_snapshot](api-diagnostics-structatlas_1_1diagnostics_1_1metric__snapshot) (struct)
 - [atlas::diagnostics::metrics_options](api-diagnostics-structatlas_1_1diagnostics_1_1metrics__options) (struct)
 - [atlas::diagnostics::metrics_statistics](api-diagnostics-structatlas_1_1diagnostics_1_1metrics__statistics) (struct)
+- [atlas::diagnostics::operation_label](api-diagnostics-structatlas_1_1diagnostics_1_1operation__label) (struct)
 - [atlas::diagnostics::profile_statistics](api-diagnostics-structatlas_1_1diagnostics_1_1profile__statistics) (struct)
 - [atlas::diagnostics::profiling_options](api-diagnostics-structatlas_1_1diagnostics_1_1profiling__options) (struct)
+- [atlas::diagnostics::services](api-diagnostics-structatlas_1_1diagnostics_1_1services) (struct)
