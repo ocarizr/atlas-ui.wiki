@@ -2,7 +2,7 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/12123acc67c58773c6581490a67b41c6cd941e25/libs/renderer/include/atlas/renderer/renderer.hpp#L117)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5ba645485664e684020dda0763d04c1838bc7843/libs/renderer/include/atlas/renderer/renderer.hpp#L123)
 
 One graphics queue and fence timeline, used exclusively on its creating thread.
 
@@ -16,7 +16,7 @@ One graphics queue and fence timeline, used exclusively on its creating thread.
 friend class detail::device_access
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/12123acc67c58773c6581490a67b41c6cd941e25/libs/renderer/include/atlas/renderer/renderer.hpp#L139)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5ba645485664e684020dda0763d04c1838bc7843/libs/renderer/include/atlas/renderer/renderer.hpp#L145)
 
 
 
@@ -30,7 +30,7 @@ friend class detail::device_access
 atlas::renderer::device::device(device_options options={}, std::shared_ptr< std::pmr::memory_resource > memory={}, diagnostics::services destinations={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/12123acc67c58773c6581490a67b41c6cd941e25/libs/renderer/include/atlas/renderer/renderer.hpp#L121)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5ba645485664e684020dda0763d04c1838bc7843/libs/renderer/include/atlas/renderer/renderer.hpp#L127)
 
 Validate device options and retain the caller-selected CPU allocation resource.
 
@@ -42,7 +42,7 @@ Validate device options and retain the caller-selected CPU allocation resource.
 atlas::renderer::device::~device()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/12123acc67c58773c6581490a67b41c6cd941e25/libs/renderer/include/atlas/renderer/renderer.hpp#L124)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5ba645485664e684020dda0763d04c1838bc7843/libs/renderer/include/atlas/renderer/renderer.hpp#L130)
 
 Drain retained GPU work on the owner thread; device removal is terminal in phase one.
 
@@ -54,7 +54,7 @@ Drain retained GPU work on the owner thread; device removal is terminal in phase
 atlas::renderer::device::device(const device &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/12123acc67c58773c6581490a67b41c6cd941e25/libs/renderer/include/atlas/renderer/renderer.hpp#L127)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5ba645485664e684020dda0763d04c1838bc7843/libs/renderer/include/atlas/renderer/renderer.hpp#L133)
 
 Preserve unique, thread-affine ownership; copying is forbidden.
 
@@ -66,7 +66,7 @@ Preserve unique, thread-affine ownership; copying is forbidden.
 device & atlas::renderer::device::operator=(const device &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/12123acc67c58773c6581490a67b41c6cd941e25/libs/renderer/include/atlas/renderer/renderer.hpp#L129)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5ba645485664e684020dda0763d04c1838bc7843/libs/renderer/include/atlas/renderer/renderer.hpp#L135)
 
 Preserve unique, thread-affine ownership; copying is forbidden.
 
@@ -78,7 +78,7 @@ Preserve unique, thread-affine ownership; copying is forbidden.
 device_info atlas::renderer::device::info() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/12123acc67c58773c6581490a67b41c6cd941e25/libs/renderer/include/atlas/renderer/renderer.hpp#L130)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5ba645485664e684020dda0763d04c1838bc7843/libs/renderer/include/atlas/renderer/renderer.hpp#L136)
 
 Query adapter and validation state.
 
@@ -90,7 +90,7 @@ Query adapter and validation state.
 void atlas::renderer::device::wait_idle()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/12123acc67c58773c6581490a67b41c6cd941e25/libs/renderer/include/atlas/renderer/renderer.hpp#L131)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5ba645485664e684020dda0763d04c1838bc7843/libs/renderer/include/atlas/renderer/renderer.hpp#L137)
 
 Explicit coordinator sync point; never call from a worker job.
 
@@ -102,7 +102,7 @@ Explicit coordinator sync point; never call from a worker job.
 std::uint64_t atlas::renderer::device::debug_error_count() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/12123acc67c58773c6581490a67b41c6cd941e25/libs/renderer/include/atlas/renderer/renderer.hpp#L132)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5ba645485664e684020dda0763d04c1838bc7843/libs/renderer/include/atlas/renderer/renderer.hpp#L138)
 
 Count native error/corruption messages when validation is active.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/12123acc67c58773c6581490a67b41c6cd941e25/libs/renderer/include/atlas/renderer/resources.hpp#L65)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5ba645485664e684020dda0763d04c1838bc7843/libs/renderer/include/atlas/renderer/resources.hpp#L76)
 
 Hard admission limits include retired allocations and in-flight transfer staging.
 
@@ -16,7 +16,7 @@ Hard admission limits include retired allocations and in-flight transfer staging
 std::uint32_t atlas::renderer::resource_limits::max_resources = 256
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/12123acc67c58773c6581490a67b41c6cd941e25/libs/renderer/include/atlas/renderer/resources.hpp#L67)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5ba645485664e684020dda0763d04c1838bc7843/libs/renderer/include/atlas/renderer/resources.hpp#L78)
 
 Shared buffer/texture slots.
 
@@ -28,7 +28,7 @@ Shared buffer/texture slots.
 std::uint32_t atlas::renderer::resource_limits::max_descriptors = 256
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/12123acc67c58773c6581490a67b41c6cd941e25/libs/renderer/include/atlas/renderer/resources.hpp#L68)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5ba645485664e684020dda0763d04c1838bc7843/libs/renderer/include/atlas/renderer/resources.hpp#L79)
 
 Shader-visible texture SRV slots.
 
@@ -40,7 +40,7 @@ Shader-visible texture SRV slots.
 std::uint32_t atlas::renderer::resource_limits::max_transfers = 8
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/12123acc67c58773c6581490a67b41c6cd941e25/libs/renderer/include/atlas/renderer/resources.hpp#L69)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5ba645485664e684020dda0763d04c1838bc7843/libs/renderer/include/atlas/renderer/resources.hpp#L80)
 
 Pending copy/transition command batches.
 
@@ -53,7 +53,7 @@ std::uint64_t atlas::renderer::resource_limits::max_allocation_bytes =
 256ULL * 1024 * 1024
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/12123acc67c58773c6581490a67b41c6cd941e25/libs/renderer/include/atlas/renderer/resources.hpp#L70)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5ba645485664e684020dda0763d04c1838bc7843/libs/renderer/include/atlas/renderer/resources.hpp#L81)
 
 Sum of aligned resource allocation requirements.
 
@@ -66,7 +66,7 @@ std::uint64_t atlas::renderer::resource_limits::max_staging_bytes =
 16ULL * 1024 * 1024
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/12123acc67c58773c6581490a67b41c6cd941e25/libs/renderer/include/atlas/renderer/resources.hpp#L72)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5ba645485664e684020dda0763d04c1838bc7843/libs/renderer/include/atlas/renderer/resources.hpp#L83)
 
 Sum of in-flight upload footprint bytes.
 
@@ -80,7 +80,7 @@ Sum of in-flight upload footprint bytes.
 void atlas::renderer::resource_limits::validate() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/12123acc67c58773c6581490a67b41c6cd941e25/libs/renderer/include/atlas/renderer/resources.hpp#L74)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5ba645485664e684020dda0763d04c1838bc7843/libs/renderer/include/atlas/renderer/resources.hpp#L85)
 
 Reject empty capacities and unrepresentable configurations.
 
