@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/5ba645485664e684020dda0763d04c1838bc7843/libs/jobs)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/9b6e94ff6d7d84fd6e80e5ebb31c53e4661b88cc/libs/jobs)
 
 - [atlas::jobs::access_guard](api-jobs-classatlas_1_1jobs_1_1access__guard) (class)
 - [atlas::jobs::completion_callbacks](api-jobs-classatlas_1_1jobs_1_1completion__callbacks) (class)
@@ -24,6 +24,7 @@
 - [atlas::jobs::detail::completion_function](api-jobs-conceptatlas_1_1jobs_1_1detail_1_1completion__function) (concept)
 - [atlas::jobs::detail::empty_callable](api-jobs-conceptatlas_1_1jobs_1_1detail_1_1empty__callable) (concept)
 - [atlas::jobs::job_function](api-jobs-conceptatlas_1_1jobs_1_1job__function) (concept)
+- [execution.hpp](api-jobs-execution_8hpp) (file)
 - [job_dispatcher.hpp](api-jobs-job__dispatcher_8hpp) (file)
 - [job_graph.hpp](api-jobs-job__graph_8hpp) (file)
 - [job_memory.hpp](api-jobs-job__memory_8hpp) (file)

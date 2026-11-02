@@ -2,7 +2,7 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5ba645485664e684020dda0763d04c1838bc7843/libs/renderer/include/atlas/renderer/renderer.hpp#L60)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9b6e94ff6d7d84fd6e80e5ebb31c53e4661b88cc/libs/renderer/include/atlas/renderer/renderer.hpp#L60)
 
 Bounded buffering for one native presentation surface.
 
@@ -16,7 +16,7 @@ Bounded buffering for one native presentation surface.
 std::uint32_t atlas::renderer::surface_options::frame_count = 2
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5ba645485664e684020dda0763d04c1838bc7843/libs/renderer/include/atlas/renderer/renderer.hpp#L62)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9b6e94ff6d7d84fd6e80e5ebb31c53e4661b88cc/libs/renderer/include/atlas/renderer/renderer.hpp#L62)
 
 Two or three independently fenced frame slots.
 
@@ -28,7 +28,7 @@ Two or three independently fenced frame slots.
 bool atlas::renderer::surface_options::vsync = true
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5ba645485664e684020dda0763d04c1838bc7843/libs/renderer/include/atlas/renderer/renderer.hpp#L63)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9b6e94ff6d7d84fd6e80e5ebb31c53e4661b88cc/libs/renderer/include/atlas/renderer/renderer.hpp#L63)
 
 Synchronize presentation to display refresh.
 
@@ -42,7 +42,7 @@ Synchronize presentation to display refresh.
 void atlas::renderer::surface_options::validate() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5ba645485664e684020dda0763d04c1838bc7843/libs/renderer/include/atlas/renderer/renderer.hpp#L64)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9b6e94ff6d7d84fd6e80e5ebb31c53e4661b88cc/libs/renderer/include/atlas/renderer/renderer.hpp#L64)
 
 Reject unsupported frame counts.
 
