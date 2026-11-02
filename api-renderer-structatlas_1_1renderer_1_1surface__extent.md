@@ -2,7 +2,7 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c6a838579bc8c324c6244569709a9af35c1ca65a/libs/renderer/include/atlas/renderer/renderer.hpp#L68)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1941a41f0e0ca7152fb87e20964ec8c02d7b06cb/libs/renderer/include/atlas/renderer/renderer.hpp#L106)
 
 Physical pixel dimensions; either zero dimension suspends rendering.
 
@@ -16,7 +16,7 @@ Physical pixel dimensions; either zero dimension suspends rendering.
 std::uint32_t atlas::renderer::surface_extent::width = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c6a838579bc8c324c6244569709a9af35c1ca65a/libs/renderer/include/atlas/renderer/renderer.hpp#L70)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1941a41f0e0ca7152fb87e20964ec8c02d7b06cb/libs/renderer/include/atlas/renderer/renderer.hpp#L108)
 
 Pixel width.
 
@@ -28,7 +28,7 @@ Pixel width.
 std::uint32_t atlas::renderer::surface_extent::height = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c6a838579bc8c324c6244569709a9af35c1ca65a/libs/renderer/include/atlas/renderer/renderer.hpp#L71)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1941a41f0e0ca7152fb87e20964ec8c02d7b06cb/libs/renderer/include/atlas/renderer/renderer.hpp#L109)
 
 Pixel height.
 
@@ -42,7 +42,7 @@ Pixel height.
 void atlas::renderer::surface_extent::validate() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c6a838579bc8c324c6244569709a9af35c1ca65a/libs/renderer/include/atlas/renderer/renderer.hpp#L72)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1941a41f0e0ca7152fb87e20964ec8c02d7b06cb/libs/renderer/include/atlas/renderer/renderer.hpp#L110)
 
 Reject dimensions greater than 16384.
 

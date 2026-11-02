@@ -2,7 +2,7 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c6a838579bc8c324c6244569709a9af35c1ca65a/libs/renderer/include/atlas/renderer/renderer.hpp#L149)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1941a41f0e0ca7152fb87e20964ec8c02d7b06cb/libs/renderer/include/atlas/renderer/renderer.hpp#L188)
 
 Native swapchain whose lifetime retains both device and window implementations.
 
@@ -16,9 +16,21 @@ Native swapchain whose lifetime retains both device and window implementations.
 atlas::renderer::presentation_surface::presentation_surface(device &graphics, window::window &target, surface_options options={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c6a838579bc8c324c6244569709a9af35c1ca65a/libs/renderer/include/atlas/renderer/renderer.hpp#L153)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1941a41f0e0ca7152fb87e20964ec8c02d7b06cb/libs/renderer/include/atlas/renderer/renderer.hpp#L192)
 
 Create presentation storage while retaining both native device and window lifetimes.
+
+<a name="classatlas_1_1renderer_1_1presentation__surface_1a80f77faee29bf7d48fc9b35ecbbaa2eb"></a>
+
+### `presentation_surface`
+
+```cpp
+atlas::renderer::presentation_surface::presentation_surface(device &graphics, const window::presentation_target &target, surface_options options={})
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/1941a41f0e0ca7152fb87e20964ec8c02d7b06cb/libs/renderer/include/atlas/renderer/renderer.hpp#L193)
+
+Main keeps the leased window alive and pumping.
 
 <a name="classatlas_1_1renderer_1_1presentation__surface_1a6da233c9d6ea29b8383d10bbd2cfbaf8"></a>
 
@@ -28,7 +40,7 @@ Create presentation storage while retaining both native device and window lifeti
 atlas::renderer::presentation_surface::~presentation_surface()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c6a838579bc8c324c6244569709a9af35c1ca65a/libs/renderer/include/atlas/renderer/renderer.hpp#L154)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1941a41f0e0ca7152fb87e20964ec8c02d7b06cb/libs/renderer/include/atlas/renderer/renderer.hpp#L196)
 
 Drain before releasing backbuffers.
 
@@ -40,7 +52,7 @@ Drain before releasing backbuffers.
 atlas::renderer::presentation_surface::presentation_surface(const presentation_surface &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c6a838579bc8c324c6244569709a9af35c1ca65a/libs/renderer/include/atlas/renderer/renderer.hpp#L156)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1941a41f0e0ca7152fb87e20964ec8c02d7b06cb/libs/renderer/include/atlas/renderer/renderer.hpp#L198)
 
 Preserve unique, thread-affine ownership; copying is forbidden.
 
@@ -52,7 +64,7 @@ Preserve unique, thread-affine ownership; copying is forbidden.
 presentation_surface & atlas::renderer::presentation_surface::operator=(const presentation_surface &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c6a838579bc8c324c6244569709a9af35c1ca65a/libs/renderer/include/atlas/renderer/renderer.hpp#L158)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1941a41f0e0ca7152fb87e20964ec8c02d7b06cb/libs/renderer/include/atlas/renderer/renderer.hpp#L200)
 
 Preserve unique, thread-affine ownership; copying is forbidden.
 
@@ -64,7 +76,7 @@ Preserve unique, thread-affine ownership; copying is forbidden.
 void atlas::renderer::presentation_surface::resize(surface_extent extent)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c6a838579bc8c324c6244569709a9af35c1ca65a/libs/renderer/include/atlas/renderer/renderer.hpp#L159)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1941a41f0e0ca7152fb87e20964ec8c02d7b06cb/libs/renderer/include/atlas/renderer/renderer.hpp#L201)
 
 Drain only when changing a nonzero backing extent.
 
@@ -76,7 +88,7 @@ Drain only when changing a nonzero backing extent.
 frame_result atlas::renderer::presentation_surface::render_frame(const frame_description &frame={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c6a838579bc8c324c6244569709a9af35c1ca65a/libs/renderer/include/atlas/renderer/renderer.hpp#L160)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1941a41f0e0ca7152fb87e20964ec8c02d7b06cb/libs/renderer/include/atlas/renderer/renderer.hpp#L202)
 
 Submit on the owner thread.
 
@@ -88,7 +100,7 @@ Submit on the owner thread.
 frame_result atlas::renderer::presentation_surface::present(resource_store &resources, resource_handle< texture_tag > source)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c6a838579bc8c324c6244569709a9af35c1ca65a/libs/renderer/include/atlas/renderer/renderer.hpp#L162)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1941a41f0e0ca7152fb87e20964ec8c02d7b06cb/libs/renderer/include/atlas/renderer/renderer.hpp#L204)
 
 Copy a matching RGBA target to the swapchain.
 
@@ -100,7 +112,7 @@ Copy a matching RGBA target to the swapchain.
 frame_image atlas::renderer::presentation_surface::readback_last_frame()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c6a838579bc8c324c6244569709a9af35c1ca65a/libs/renderer/include/atlas/renderer/renderer.hpp#L165)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1941a41f0e0ca7152fb87e20964ec8c02d7b06cb/libs/renderer/include/atlas/renderer/renderer.hpp#L207)
 
 Blocking diagnostic operation, not a production frame path.
 
@@ -112,7 +124,7 @@ Blocking diagnostic operation, not a production frame path.
 std::uint64_t atlas::renderer::presentation_surface::submitted_frames() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c6a838579bc8c324c6244569709a9af35c1ca65a/libs/renderer/include/atlas/renderer/renderer.hpp#L167)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1941a41f0e0ca7152fb87e20964ec8c02d7b06cb/libs/renderer/include/atlas/renderer/renderer.hpp#L209)
 
 Count executed graphics frames, excluding readback commands.
 

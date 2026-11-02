@@ -2,7 +2,7 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c6a838579bc8c324c6244569709a9af35c1ca65a/libs/renderer/include/atlas/renderer/renderer.hpp#L49)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1941a41f0e0ca7152fb87e20964ec8c02d7b06cb/libs/renderer/include/atlas/renderer/renderer.hpp#L87)
 
 Device-wide initialization and bounded coordinator waits.
 
@@ -17,7 +17,7 @@ adapter_preference atlas::renderer::device_options::adapter =
 adapter_preference::prefer_hardware
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c6a838579bc8c324c6244569709a9af35c1ca65a/libs/renderer/include/atlas/renderer/renderer.hpp#L51)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1941a41f0e0ca7152fb87e20964ec8c02d7b06cb/libs/renderer/include/atlas/renderer/renderer.hpp#L89)
 
 Fall back to software if needed.
 
@@ -30,7 +30,7 @@ debug_validation atlas::renderer::device_options::debug =
 debug_validation::when_available
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c6a838579bc8c324c6244569709a9af35c1ca65a/libs/renderer/include/atlas/renderer/renderer.hpp#L53)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1941a41f0e0ca7152fb87e20964ec8c02d7b06cb/libs/renderer/include/atlas/renderer/renderer.hpp#L91)
 
 Report whether validation was enabled.
 
@@ -42,7 +42,7 @@ Report whether validation was enabled.
 std::uint32_t atlas::renderer::device_options::gpu_wait_timeout_ms = 5000
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c6a838579bc8c324c6244569709a9af35c1ca65a/libs/renderer/include/atlas/renderer/renderer.hpp#L55)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1941a41f0e0ca7152fb87e20964ec8c02d7b06cb/libs/renderer/include/atlas/renderer/renderer.hpp#L93)
 
 Diagnostic deadline, never a worker wait.
 
@@ -56,7 +56,7 @@ Diagnostic deadline, never a worker wait.
 void atlas::renderer::device_options::validate() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c6a838579bc8c324c6244569709a9af35c1ca65a/libs/renderer/include/atlas/renderer/renderer.hpp#L56)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1941a41f0e0ca7152fb87e20964ec8c02d7b06cb/libs/renderer/include/atlas/renderer/renderer.hpp#L94)
 
 Reject zero timeout and invalid enum values.
 

@@ -2,9 +2,10 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/c6a838579bc8c324c6244569709a9af35c1ca65a/libs/renderer)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/1941a41f0e0ca7152fb87e20964ec8c02d7b06cb/libs/renderer)
 
 - [atlas::renderer::device](api-renderer-classatlas_1_1renderer_1_1device) (class)
+- [atlas::renderer::device_lost](api-renderer-classatlas_1_1renderer_1_1device__lost) (class)
 - [atlas::renderer::frame_plan](api-renderer-classatlas_1_1renderer_1_1frame__plan) (class)
 - [atlas::renderer::pass_renderer](api-renderer-classatlas_1_1renderer_1_1pass__renderer) (class)
 - [atlas::renderer::presentation_surface](api-renderer-classatlas_1_1renderer_1_1presentation__surface) (class)
@@ -15,6 +16,7 @@
 - [atlas::renderer](api-renderer-namespaceatlas_1_1renderer) (namespace)
 - [atlas::renderer::detail](api-renderer-namespaceatlas_1_1renderer_1_1detail) (namespace)
 - [atlas::window](api-renderer-namespaceatlas_1_1window) (namespace)
+- [std](api-renderer-namespacestd) (namespace)
 - [passes.hpp](api-renderer-passes_8hpp) (file)
 - [recording.hpp](api-renderer-recording_8hpp) (file)
 - [renderer.hpp](api-renderer-renderer_8hpp) (file)
@@ -25,9 +27,11 @@
 - [atlas::renderer::depth_attachment](api-renderer-structatlas_1_1renderer_1_1depth__attachment) (struct)
 - [atlas::renderer::device_info](api-renderer-structatlas_1_1renderer_1_1device__info) (struct)
 - [atlas::renderer::device_options](api-renderer-structatlas_1_1renderer_1_1device__options) (struct)
+- [atlas::renderer::device_status](api-renderer-structatlas_1_1renderer_1_1device__status) (struct)
 - [atlas::renderer::draw_packet](api-renderer-structatlas_1_1renderer_1_1draw__packet) (struct)
 - [atlas::renderer::frame_description](api-renderer-structatlas_1_1renderer_1_1frame__description) (struct)
 - [atlas::renderer::frame_image](api-renderer-structatlas_1_1renderer_1_1frame__image) (struct)
+- [atlas::renderer::gpu_timing_statistics](api-renderer-structatlas_1_1renderer_1_1gpu__timing__statistics) (struct)
 - [atlas::renderer::pass_description](api-renderer-structatlas_1_1renderer_1_1pass__description) (struct)
 - [atlas::renderer::pass_limits](api-renderer-structatlas_1_1renderer_1_1pass__limits) (struct)
 - [atlas::renderer::pipeline_description](api-renderer-structatlas_1_1renderer_1_1pipeline__description) (struct)

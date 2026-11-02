@@ -2,9 +2,13 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c6a838579bc8c324c6244569709a9af35c1ca65a/libs/renderer/include/atlas/renderer/renderer.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1941a41f0e0ca7152fb87e20964ec8c02d7b06cb/libs/renderer/include/atlas/renderer/renderer.hpp#L1)
 
 Thread-affine graphics device and presentation surfaces, independent of UI content.
+
+- [atlas::renderer::device_status](api-renderer-structatlas_1_1renderer_1_1device__status)
+
+- [atlas::renderer::device_lost](api-renderer-classatlas_1_1renderer_1_1device__lost)
 
 - [atlas::renderer::device_options](api-renderer-structatlas_1_1renderer_1_1device__options)
 
