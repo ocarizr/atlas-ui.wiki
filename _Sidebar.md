@@ -7,6 +7,7 @@
 - [jobs_diagnostics](library-jobs_diagnostics)
 - [memory](library-memory)
 - [renderer](library-renderer)
+- [renderer_content](library-renderer_content)
 - [renderer_jobs](library-renderer_jobs)
 - [streaming](library-streaming)
 - [window](library-window)

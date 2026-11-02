@@ -2,7 +2,7 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9b6e94ff6d7d84fd6e80e5ebb31c53e4661b88cc/libs/renderer/include/atlas/renderer/renderer.hpp#L76)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c6a838579bc8c324c6244569709a9af35c1ca65a/libs/renderer/include/atlas/renderer/renderer.hpp#L76)
 
 Temporary foundation workload, replaced by draw packets in a later phase.
 
@@ -16,7 +16,7 @@ Temporary foundation workload, replaced by draw packets in a later phase.
 std::array<float, 4> atlas::renderer::frame_description::clear_color {0.04F, 0.06F, 0.1F, 1.0F}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9b6e94ff6d7d84fd6e80e5ebb31c53e4661b88cc/libs/renderer/include/atlas/renderer/renderer.hpp#L78)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c6a838579bc8c324c6244569709a9af35c1ca65a/libs/renderer/include/atlas/renderer/renderer.hpp#L78)
 
 Linear RGBA clear values.
 
@@ -28,7 +28,7 @@ Linear RGBA clear values.
 bool atlas::renderer::frame_description::draw_triangle = true
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9b6e94ff6d7d84fd6e80e5ebb31c53e4661b88cc/libs/renderer/include/atlas/renderer/renderer.hpp#L79)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c6a838579bc8c324c6244569709a9af35c1ca65a/libs/renderer/include/atlas/renderer/renderer.hpp#L79)
 
 Exercise a real graphics pipeline without UI dependencies.
 
@@ -42,7 +42,7 @@ Exercise a real graphics pipeline without UI dependencies.
 void atlas::renderer::frame_description::validate() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9b6e94ff6d7d84fd6e80e5ebb31c53e4661b88cc/libs/renderer/include/atlas/renderer/renderer.hpp#L80)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c6a838579bc8c324c6244569709a9af35c1ca65a/libs/renderer/include/atlas/renderer/renderer.hpp#L80)
 
 Reject nonfinite or out-of-range normalized color values.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9b6e94ff6d7d84fd6e80e5ebb31c53e4661b88cc/libs/jobs/include/atlas/jobs/job_trace.hpp#L48)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c6a838579bc8c324c6244569709a9af35c1ca65a/libs/jobs/include/atlas/jobs/job_trace.hpp#L48)
 
 Bounded direct-task record with runtime-local IDs and observational timing.
 
@@ -16,7 +16,7 @@ Bounded direct-task record with runtime-local IDs and observational timing.
 std::uint64_t atlas::jobs::task_trace::id {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9b6e94ff6d7d84fd6e80e5ebb31c53e4661b88cc/libs/jobs/include/atlas/jobs/job_trace.hpp#L51)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c6a838579bc8c324c6244569709a9af35c1ca65a/libs/jobs/include/atlas/jobs/job_trace.hpp#L51)
 
 Runtime-local task identity used for diagnostic correlation.
 
@@ -28,7 +28,7 @@ Runtime-local task identity used for diagnostic correlation.
 std::uint64_t atlas::jobs::task_trace::parent_id {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9b6e94ff6d7d84fd6e80e5ebb31c53e4661b88cc/libs/jobs/include/atlas/jobs/job_trace.hpp#L53)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c6a838579bc8c324c6244569709a9af35c1ca65a/libs/jobs/include/atlas/jobs/job_trace.hpp#L53)
 
 Runtime-local parent identity; zero denotes an independent root.
 
@@ -40,7 +40,7 @@ Runtime-local parent identity; zero denotes an independent root.
 std::uint64_t atlas::jobs::task_trace::dispatch_index {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9b6e94ff6d7d84fd6e80e5ebb31c53e4661b88cc/libs/jobs/include/atlas/jobs/job_trace.hpp#L55)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c6a838579bc8c324c6244569709a9af35c1ca65a/libs/jobs/include/atlas/jobs/job_trace.hpp#L55)
 
 Monotonic runtime-local dispatch order for observational scheduling diagnostics.
 
@@ -52,7 +52,7 @@ Monotonic runtime-local dispatch order for observational scheduling diagnostics.
 job_priority atlas::jobs::task_trace::priority {job_priority::normal}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9b6e94ff6d7d84fd6e80e5ebb31c53e4661b88cc/libs/jobs/include/atlas/jobs/job_trace.hpp#L57)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c6a838579bc8c324c6244569709a9af35c1ca65a/libs/jobs/include/atlas/jobs/job_trace.hpp#L57)
 
 Effective weighted dispatch class; it does not imply callback preemption.
 
@@ -64,7 +64,7 @@ Effective weighted dispatch class; it does not imply callback preemption.
 std::string atlas::jobs::task_trace::name
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9b6e94ff6d7d84fd6e80e5ebb31c53e4661b88cc/libs/jobs/include/atlas/jobs/job_trace.hpp#L60)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c6a838579bc8c324c6244569709a9af35c1ca65a/libs/jobs/include/atlas/jobs/job_trace.hpp#L60)
 
 Owned or call-scoped diagnostic name, according to the enclosing observation contract.
 
@@ -76,7 +76,7 @@ Owned or call-scoped diagnostic name, according to the enclosing observation con
 std::string atlas::jobs::task_trace::category
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9b6e94ff6d7d84fd6e80e5ebb31c53e4661b88cc/libs/jobs/include/atlas/jobs/job_trace.hpp#L63)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c6a838579bc8c324c6244569709a9af35c1ca65a/libs/jobs/include/atlas/jobs/job_trace.hpp#L63)
 
 Diagnostic category, or grouped borrowed record views; categories do not imply priority.
 
@@ -88,7 +88,7 @@ Diagnostic category, or grouped borrowed record views; categories do not imply p
 std::vector<std::uint64_t> atlas::jobs::task_trace::prerequisites
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9b6e94ff6d7d84fd6e80e5ebb31c53e4661b88cc/libs/jobs/include/atlas/jobs/job_trace.hpp#L65)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c6a838579bc8c324c6244569709a9af35c1ca65a/libs/jobs/include/atlas/jobs/job_trace.hpp#L65)
 
 IDs/handles that must complete before this work becomes eligible.
 
@@ -100,7 +100,7 @@ IDs/handles that must complete before this work becomes eligible.
 std::size_t atlas::jobs::task_trace::worker_index {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9b6e94ff6d7d84fd6e80e5ebb31c53e4661b88cc/libs/jobs/include/atlas/jobs/job_trace.hpp#L67)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c6a838579bc8c324c6244569709a9af35c1ca65a/libs/jobs/include/atlas/jobs/job_trace.hpp#L67)
 
 Original worker slot used for execution attribution.
 
@@ -112,7 +112,7 @@ Original worker slot used for execution attribution.
 bool atlas::jobs::task_trace::caller_thread {false}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9b6e94ff6d7d84fd6e80e5ebb31c53e4661b88cc/libs/jobs/include/atlas/jobs/job_trace.hpp#L69)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c6a838579bc8c324c6244569709a9af35c1ca65a/libs/jobs/include/atlas/jobs/job_trace.hpp#L69)
 
 Whether the callback executed through its caller-owned notification queue.
 
@@ -124,7 +124,7 @@ Whether the callback executed through its caller-owned notification queue.
 bool atlas::jobs::task_trace::affinity_bound {false}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9b6e94ff6d7d84fd6e80e5ebb31c53e4661b88cc/libs/jobs/include/atlas/jobs/job_trace.hpp#L71)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c6a838579bc8c324c6244569709a9af35c1ca65a/libs/jobs/include/atlas/jobs/job_trace.hpp#L71)
 
 Whether notification ownership pins delivery to its submitting thread/worker.
 
@@ -136,7 +136,7 @@ Whether notification ownership pins delivery to its submitting thread/worker.
 job_status atlas::jobs::task_trace::status {job_status::pending}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9b6e94ff6d7d84fd6e80e5ebb31c53e4661b88cc/libs/jobs/include/atlas/jobs/job_trace.hpp#L73)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c6a838579bc8c324c6244569709a9af35c1ca65a/libs/jobs/include/atlas/jobs/job_trace.hpp#L73)
 
 Observed task state; suppressed bodies did not execute user work.
 
@@ -148,7 +148,7 @@ Observed task state; suppressed bodies did not execute user work.
 std::chrono::nanoseconds atlas::jobs::task_trace::submitted {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9b6e94ff6d7d84fd6e80e5ebb31c53e4661b88cc/libs/jobs/include/atlas/jobs/job_trace.hpp#L75)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c6a838579bc8c324c6244569709a9af35c1ca65a/libs/jobs/include/atlas/jobs/job_trace.hpp#L75)
 
 Nanoseconds from runtime creation to task admission.
 
@@ -160,7 +160,7 @@ Nanoseconds from runtime creation to task admission.
 std::chrono::nanoseconds atlas::jobs::task_trace::started {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9b6e94ff6d7d84fd6e80e5ebb31c53e4661b88cc/libs/jobs/include/atlas/jobs/job_trace.hpp#L77)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c6a838579bc8c324c6244569709a9af35c1ca65a/libs/jobs/include/atlas/jobs/job_trace.hpp#L77)
 
 Nanoseconds from runtime creation to callback dispatch/start.
 
@@ -172,7 +172,7 @@ Nanoseconds from runtime creation to callback dispatch/start.
 std::chrono::nanoseconds atlas::jobs::task_trace::body_finished {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9b6e94ff6d7d84fd6e80e5ebb31c53e4661b88cc/libs/jobs/include/atlas/jobs/job_trace.hpp#L79)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c6a838579bc8c324c6244569709a9af35c1ca65a/libs/jobs/include/atlas/jobs/job_trace.hpp#L79)
 
 Nanoseconds from runtime creation to body return, before descendant joins.
 
@@ -184,7 +184,7 @@ Nanoseconds from runtime creation to body return, before descendant joins.
 std::chrono::nanoseconds atlas::jobs::task_trace::completed {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9b6e94ff6d7d84fd6e80e5ebb31c53e4661b88cc/libs/jobs/include/atlas/jobs/job_trace.hpp#L81)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c6a838579bc8c324c6244569709a9af35c1ca65a/libs/jobs/include/atlas/jobs/job_trace.hpp#L81)
 
 Nanoseconds from runtime creation to terminal scoped completion.
 
@@ -196,7 +196,7 @@ Nanoseconds from runtime creation to terminal scoped completion.
 scratch_statistics atlas::jobs::task_trace::scratch
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9b6e94ff6d7d84fd6e80e5ebb31c53e4661b88cc/libs/jobs/include/atlas/jobs/job_trace.hpp#L83)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c6a838579bc8c324c6244569709a9af35c1ca65a/libs/jobs/include/atlas/jobs/job_trace.hpp#L83)
 
 Terminal scratch statistics retained after task storage reclamation.
 
