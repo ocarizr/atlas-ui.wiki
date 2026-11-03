@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c02a746d8a62c119bb4d1b93e04ccdc02cfdfd81/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L157)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L157)
 
 Origin-thread notification registrar; source results and notification outcomes remain independent.
 
@@ -17,7 +17,7 @@ template <detail::completion_function Function>
 task_handle atlas::jobs::completion_callbacks::on(completion_event event, const task_handle &source, job_label label, Function function) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c02a746d8a62c119bb4d1b93e04ccdc02cfdfd81/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L167)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L167)
 
 Register an origin-thread notification for the selected terminal outcome filter.
 
@@ -39,7 +39,7 @@ task_handle atlas::jobs::completion_callbacks::on(completion_event event, const 
 requires detail::completion_data_function<Function, Data>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c02a746d8a62c119bb4d1b93e04ccdc02cfdfd81/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L185)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L185)
 
 Register an origin-thread notification for the selected terminal outcome filter.
 
@@ -62,7 +62,7 @@ template <detail::completion_function Function>
 task_handle atlas::jobs::completion_callbacks::on_complete(const task_handle &source, job_label label, Function function) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c02a746d8a62c119bb4d1b93e04ccdc02cfdfd81/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L201)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L201)
 
 Register a notification for every terminal source result, including failure, cancellation and skips.
 
@@ -82,7 +82,7 @@ task_handle atlas::jobs::completion_callbacks::on_complete(const task_handle &so
 requires detail::completion_data_function<Function, Data>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c02a746d8a62c119bb4d1b93e04ccdc02cfdfd81/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L216)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L216)
 
 Register a notification for every terminal source result, including failure, cancellation and skips.
 
@@ -103,7 +103,7 @@ template <detail::completion_function Function>
 task_handle atlas::jobs::completion_callbacks::on_success(const task_handle &source, job_label label, Function function) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c02a746d8a62c119bb4d1b93e04ccdc02cfdfd81/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L229)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L229)
 
 Register a notification only for successful source completion.
 
@@ -123,7 +123,7 @@ task_handle atlas::jobs::completion_callbacks::on_success(const task_handle &sou
 requires detail::completion_data_function<Function, Data>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c02a746d8a62c119bb4d1b93e04ccdc02cfdfd81/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L243)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L243)
 
 Register a notification only for successful source completion.
 
@@ -144,7 +144,7 @@ template <detail::completion_function Function>
 task_handle atlas::jobs::completion_callbacks::on_failure(const task_handle &source, job_label label, Function function) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c02a746d8a62c119bb4d1b93e04ccdc02cfdfd81/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L257)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L257)
 
 Register a notification only for a failed source; notification failures remain separate.
 
@@ -164,7 +164,7 @@ task_handle atlas::jobs::completion_callbacks::on_failure(const task_handle &sou
 requires detail::completion_data_function<Function, Data>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c02a746d8a62c119bb4d1b93e04ccdc02cfdfd81/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L272)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L272)
 
 Register a notification only for a failed source; notification failures remain separate.
 
@@ -185,7 +185,7 @@ template <detail::completion_function Function>
 task_handle atlas::jobs::completion_callbacks::on_cancelled(const task_handle &source, job_label label, Function function) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c02a746d8a62c119bb4d1b93e04ccdc02cfdfd81/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L285)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L285)
 
 Register a notification only for cooperative cancellation of the source.
 
@@ -205,7 +205,7 @@ task_handle atlas::jobs::completion_callbacks::on_cancelled(const task_handle &s
 requires detail::completion_data_function<Function, Data>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c02a746d8a62c119bb4d1b93e04ccdc02cfdfd81/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L299)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L299)
 
 Register a notification only for cooperative cancellation of the source.
 
@@ -226,7 +226,7 @@ template <detail::completion_function Function>
 task_handle atlas::jobs::completion_callbacks::on_skipped(const task_handle &source, job_label label, Function function) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c02a746d8a62c119bb4d1b93e04ccdc02cfdfd81/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L313)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L313)
 
 Register a notification only when a failed/cancelled prerequisite suppressed the source body.
 
@@ -246,7 +246,7 @@ task_handle atlas::jobs::completion_callbacks::on_skipped(const task_handle &sou
 requires detail::completion_data_function<Function, Data>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c02a746d8a62c119bb4d1b93e04ccdc02cfdfd81/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L328)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L328)
 
 Register a notification only when a failed/cancelled prerequisite suppressed the source body.
 

@@ -2,9 +2,9 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c02a746d8a62c119bb4d1b93e04ccdc02cfdfd81/libs/ui/include/atlas/ui/element_tree.hpp#L11)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/ui/include/atlas/ui/element_state.hpp#L11)
 
-Committed requested properties; no computed layout state exists in this API.
+Committed local requests; no computed layout or inherited visibility is evaluated.
 
 ## Public Attrib
 
@@ -16,9 +16,9 @@ Committed requested properties; no computed layout state exists in this API.
 float atlas::ui::requested_properties::width = 0.f
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c02a746d8a62c119bb4d1b93e04ccdc02cfdfd81/libs/ui/include/atlas/ui/element_tree.hpp#L13)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/ui/include/atlas/ui/element_state.hpp#L13)
 
-Requested width, independent of any computed arrangement.
+Finite nonnegative requested width.
 
 <a name="structatlas_1_1ui_1_1requested__properties_1a4e992acfbf6977f722cdd7a5d2f0c857"></a>
 
@@ -28,9 +28,9 @@ Requested width, independent of any computed arrangement.
 float atlas::ui::requested_properties::height = 0.f
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c02a746d8a62c119bb4d1b93e04ccdc02cfdfd81/libs/ui/include/atlas/ui/element_tree.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/ui/include/atlas/ui/element_state.hpp#L14)
 
-Requested height, independent of any computed arrangement.
+Finite nonnegative requested height.
 
 <a name="structatlas_1_1ui_1_1requested__properties_1ad1650952022dfc0fa21c1ec032179845"></a>
 
@@ -40,9 +40,9 @@ Requested height, independent of any computed arrangement.
 float atlas::ui::requested_properties::opacity = 1.f
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c02a746d8a62c119bb4d1b93e04ccdc02cfdfd81/libs/ui/include/atlas/ui/element_tree.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/ui/include/atlas/ui/element_state.hpp#L15)
 
-Local opacity; inherited/computed opacity is not evaluated.
+Local opacity in [0, 1].
 
 <a name="structatlas_1_1ui_1_1requested__properties_1acdb1c1e6937272a650a9cda81071309e"></a>
 
@@ -52,9 +52,9 @@ Local opacity; inherited/computed opacity is not evaluated.
 bool atlas::ui::requested_properties::visible = true
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c02a746d8a62c119bb4d1b93e04ccdc02cfdfd81/libs/ui/include/atlas/ui/element_tree.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/ui/include/atlas/ui/element_state.hpp#L16)
 
-Local visibility request, not a computed culling result.
+Local visibility, independent of parent visibility and culling.
 
 ## Public Func
 
@@ -66,7 +66,7 @@ Local visibility request, not a computed culling result.
 bool atlas::ui::requested_properties::operator==(const requested_properties &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c02a746d8a62c119bb4d1b93e04ccdc02cfdfd81/libs/ui/include/atlas/ui/element_tree.hpp#L17)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/ui/include/atlas/ui/element_state.hpp#L17)
 
-Compare complete state.
+Compare complete requests.
 

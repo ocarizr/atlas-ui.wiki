@@ -2,7 +2,7 @@
 
 [Library index](library-renderer_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c02a746d8a62c119bb4d1b93e04ccdc02cfdfd81/libs/renderer_content/include/atlas/renderer_content/images.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/renderer_content/include/atlas/renderer_content/images.hpp#L1)
 
 Buffer-only image decoding with explicit output limits and allocator ownership.
 

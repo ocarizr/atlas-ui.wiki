@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c02a746d8a62c119bb4d1b93e04ccdc02cfdfd81/libs/ui/include/atlas/ui/commands.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/ui/include/atlas/ui/commands.hpp#L15)
 
 
 
@@ -16,9 +16,25 @@
 
 - [atlas::ui::element_handle](api-ui-structatlas_1_1ui_1_1element__handle)
 
+- [atlas::ui::element_record](api-ui-structatlas_1_1ui_1_1element__record)
+
+- [atlas::ui::element_snapshot](api-ui-classatlas_1_1ui_1_1element__snapshot)
+
 - [atlas::ui::element_tree](api-ui-classatlas_1_1ui_1_1element__tree)
 
+- [atlas::ui::frame_executor](api-ui-classatlas_1_1ui_1_1frame__executor)
+
+- [atlas::ui::frame_limits](api-ui-structatlas_1_1ui_1_1frame__limits)
+
+- [atlas::ui::frame_statistics](api-ui-structatlas_1_1ui_1_1frame__statistics)
+
 - [atlas::ui::invalidation](api-ui-structatlas_1_1ui_1_1invalidation)
+
+- [atlas::ui::phase_identity](api-ui-structatlas_1_1ui_1_1phase__identity)
+
+- [atlas::ui::phase_range](api-ui-structatlas_1_1ui_1_1phase__range)
+
+- [atlas::ui::phase_results](api-ui-classatlas_1_1ui_1_1phase__results)
 
 - [atlas::ui::property_write](api-ui-structatlas_1_1ui_1_1property__write)
 
@@ -36,7 +52,7 @@
 property
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c02a746d8a62c119bb4d1b93e04ccdc02cfdfd81/libs/ui/include/atlas/ui/commands.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/ui/include/atlas/ui/commands.hpp#L29)
 
 Initial absolute property vocabulary; actions and relative deltas are separate contracts.
 
@@ -74,7 +90,7 @@ Boolean visibility request.
 using atlas::ui::property_value = std::variant<float, bool>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c02a746d8a62c119bb4d1b93e04ccdc02cfdfd81/libs/ui/include/atlas/ui/commands.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/ui/include/atlas/ui/commands.hpp#L37)
 
 Validated against the selected property.
 
