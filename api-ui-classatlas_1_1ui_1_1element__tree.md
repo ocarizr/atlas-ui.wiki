@@ -1,0 +1,214 @@
+# atlas::ui::element_tree
+
+[Library index](library-ui)
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/c02a746d8a62c119bb4d1b93e04ccdc02cfdfd81/libs/ui/include/atlas/ui/element_tree.hpp#L35)
+
+Owner-affine EnTT-backed state; workers consume immutable snapshots, not this tree.
+
+## Public Func
+
+<a name="classatlas_1_1ui_1_1element__tree_1ad9d4e3996519ab81f2757b2fc1cbb95b"></a>
+
+### `element_tree`
+
+```cpp
+atlas::ui::element_tree::element_tree(tree_limits limits={}, std::shared_ptr< std::pmr::memory_resource > memory={}, diagnostics::services destinations={})
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/c02a746d8a62c119bb4d1b93e04ccdc02cfdfd81/libs/ui/include/atlas/ui/element_tree.hpp#L38)
+
+Reserve structural scratch.
+
+<a name="classatlas_1_1ui_1_1element__tree_1a7e8a164df08ecbf66982ef38512dc12a"></a>
+
+### `~element_tree`
+
+```cpp
+atlas::ui::element_tree::~element_tree()
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/c02a746d8a62c119bb4d1b93e04ccdc02cfdfd81/libs/ui/include/atlas/ui/element_tree.hpp#L41)
+
+Destroy on the creating thread, after stopping all borrowers.
+
+<a name="classatlas_1_1ui_1_1element__tree_1a0b171cc6b909ecc1736bd4f0dc93ed28"></a>
+
+### `element_tree`
+
+```cpp
+atlas::ui::element_tree::element_tree(const element_tree &)=delete
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/c02a746d8a62c119bb4d1b93e04ccdc02cfdfd81/libs/ui/include/atlas/ui/element_tree.hpp#L42)
+
+A mutable session has one owner.
+
+<a name="classatlas_1_1ui_1_1element__tree_1a9b95b230ffe87bb67124d917280b7bf0"></a>
+
+### `operator=`
+
+```cpp
+element_tree & atlas::ui::element_tree::operator=(const element_tree &)=delete
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/c02a746d8a62c119bb4d1b93e04ccdc02cfdfd81/libs/ui/include/atlas/ui/element_tree.hpp#L43)
+
+Sessions cannot be aliased by copy.
+
+<a name="classatlas_1_1ui_1_1element__tree_1ada7ee5a7af11479c8e5978c1f8c8ee7e"></a>
+
+### `create`
+
+```cpp
+element_handle atlas::ui::element_tree::create(element_handle parent={})
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/c02a746d8a62c119bb4d1b93e04ccdc02cfdfd81/libs/ui/include/atlas/ui/element_tree.hpp#L44)
+
+Append a child or an independent root.
+
+<a name="classatlas_1_1ui_1_1element__tree_1a4c25769be1b4c291e898ae8e741370e9"></a>
+
+### `remove`
+
+```cpp
+void atlas::ui::element_tree::remove(element_handle target)
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/c02a746d8a62c119bb4d1b93e04ccdc02cfdfd81/libs/ui/include/atlas/ui/element_tree.hpp#L45)
+
+Remove the complete subtree; invalidate generations.
+
+<a name="classatlas_1_1ui_1_1element__tree_1afd52dae5a1fac9037bd65b09d75b832d"></a>
+
+### `reparent`
+
+```cpp
+void atlas::ui::element_tree::reparent(element_handle target, element_handle parent={})
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/c02a746d8a62c119bb4d1b93e04ccdc02cfdfd81/libs/ui/include/atlas/ui/element_tree.hpp#L46)
+
+Reject cycles atomically.
+
+<a name="classatlas_1_1ui_1_1element__tree_1aee580bead26b74dd3b264f822b1e37de"></a>
+
+### `contains`
+
+```cpp
+bool atlas::ui::element_tree::contains(element_handle target) const
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/c02a746d8a62c119bb4d1b93e04ccdc02cfdfd81/libs/ui/include/atlas/ui/element_tree.hpp#L47)
+
+Foreign/stale/invalid handles return false.
+
+<a name="classatlas_1_1ui_1_1element__tree_1a16747859c8e0bda04fee5e4749985d7c"></a>
+
+### `size`
+
+```cpp
+std::size_t atlas::ui::element_tree::size() const
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/c02a746d8a62c119bb4d1b93e04ccdc02cfdfd81/libs/ui/include/atlas/ui/element_tree.hpp#L48)
+
+Live elements across all roots.
+
+<a name="classatlas_1_1ui_1_1element__tree_1aa0c3c5baa180849f8db45810ecd61d81"></a>
+
+### `parent`
+
+```cpp
+element_handle atlas::ui::element_tree::parent(element_handle target) const
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/c02a746d8a62c119bb4d1b93e04ccdc02cfdfd81/libs/ui/include/atlas/ui/element_tree.hpp#L49)
+
+Empty handle for a root.
+
+<a name="classatlas_1_1ui_1_1element__tree_1ab0f7cb3ba2a6073d08984080783d3677"></a>
+
+### `first_child`
+
+```cpp
+element_handle atlas::ui::element_tree::first_child(element_handle target) const
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/c02a746d8a62c119bb4d1b93e04ccdc02cfdfd81/libs/ui/include/atlas/ui/element_tree.hpp#L50)
+
+Empty when no children exist.
+
+<a name="classatlas_1_1ui_1_1element__tree_1adb435bddb82c52b538c042b167852dc3"></a>
+
+### `next_sibling`
+
+```cpp
+element_handle atlas::ui::element_tree::next_sibling(element_handle target) const
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/c02a746d8a62c119bb4d1b93e04ccdc02cfdfd81/libs/ui/include/atlas/ui/element_tree.hpp#L51)
+
+Stable insertion-order traversal.
+
+<a name="classatlas_1_1ui_1_1element__tree_1a7cfba2895e597830182cae0b3bb61a8e"></a>
+
+### `requested`
+
+```cpp
+requested_properties atlas::ui::element_tree::requested(element_handle target) const
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/c02a746d8a62c119bb4d1b93e04ccdc02cfdfd81/libs/ui/include/atlas/ui/element_tree.hpp#L52)
+
+Pending writes are invisible.
+
+<a name="classatlas_1_1ui_1_1element__tree_1a2b7652ac9207ea27da75f6af04a4a2be"></a>
+
+### `dirty`
+
+```cpp
+invalidation atlas::ui::element_tree::dirty(element_handle target) const
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/c02a746d8a62c119bb4d1b93e04ccdc02cfdfd81/libs/ui/include/atlas/ui/element_tree.hpp#L53)
+
+Read local accumulated work flags.
+
+<a name="classatlas_1_1ui_1_1element__tree_1a272e80b05436498b65285a6024599571"></a>
+
+### `acknowledge`
+
+```cpp
+void atlas::ui::element_tree::acknowledge(element_handle target)
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/c02a746d8a62c119bb4d1b93e04ccdc02cfdfd81/libs/ui/include/atlas/ui/element_tree.hpp#L54)
+
+Clear only this live element's work flags.
+
+<a name="classatlas_1_1ui_1_1element__tree_1ab65f02b8a1b082c5faf241a59702c4ff"></a>
+
+### `commands`
+
+```cpp
+command_buffer & atlas::ui::element_tree::commands()
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/c02a746d8a62c119bb4d1b93e04ccdc02cfdfd81/libs/ui/include/atlas/ui/element_tree.hpp#L55)
+
+Sole session-bound stream; reference cannot outlive the tree.
+
+<a name="classatlas_1_1ui_1_1element__tree_1a053cc7a3e0ab92e3d26b317d6964222b"></a>
+
+### `apply`
+
+```cpp
+void atlas::ui::element_tree::apply(const command_batch &batch)
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/c02a746d8a62c119bb4d1b93e04ccdc02cfdfd81/libs/ui/include/atlas/ui/element_tree.hpp#L56)
+
+Ordered, all-or-nothing scalar state publication.
+

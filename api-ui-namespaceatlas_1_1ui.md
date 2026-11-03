@@ -2,21 +2,29 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/439078cf7ee38f5eef9d550efa79d24ab9235da5/libs/ui/include/atlas/ui/commands.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c02a746d8a62c119bb4d1b93e04ccdc02cfdfd81/libs/ui/include/atlas/ui/commands.hpp#L15)
 
 
 
-- [atlas::ui::element_handle](api-ui-structatlas_1_1ui_1_1element__handle)
+- [atlas::ui::command_batch](api-ui-classatlas_1_1ui_1_1command__batch)
 
-- [atlas::ui::property_write](api-ui-structatlas_1_1ui_1_1property__write)
+- [atlas::ui::command_buffer](api-ui-classatlas_1_1ui_1_1command__buffer)
 
 - [atlas::ui::command_conflict](api-ui-structatlas_1_1ui_1_1command__conflict)
 
 - [atlas::ui::command_limits](api-ui-structatlas_1_1ui_1_1command__limits)
 
-- [atlas::ui::command_batch](api-ui-classatlas_1_1ui_1_1command__batch)
+- [atlas::ui::element_handle](api-ui-structatlas_1_1ui_1_1element__handle)
 
-- [atlas::ui::command_buffer](api-ui-classatlas_1_1ui_1_1command__buffer)
+- [atlas::ui::element_tree](api-ui-classatlas_1_1ui_1_1element__tree)
+
+- [atlas::ui::invalidation](api-ui-structatlas_1_1ui_1_1invalidation)
+
+- [atlas::ui::property_write](api-ui-structatlas_1_1ui_1_1property__write)
+
+- [atlas::ui::requested_properties](api-ui-structatlas_1_1ui_1_1requested__properties)
+
+- [atlas::ui::tree_limits](api-ui-structatlas_1_1ui_1_1tree__limits)
 
 ## Enum
 
@@ -28,7 +36,7 @@
 property
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/439078cf7ee38f5eef9d550efa79d24ab9235da5/libs/ui/include/atlas/ui/commands.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c02a746d8a62c119bb4d1b93e04ccdc02cfdfd81/libs/ui/include/atlas/ui/commands.hpp#L29)
 
 Initial absolute property vocabulary; actions and relative deltas are separate contracts.
 
@@ -66,7 +74,7 @@ Boolean visibility request.
 using atlas::ui::property_value = std::variant<float, bool>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/439078cf7ee38f5eef9d550efa79d24ab9235da5/libs/ui/include/atlas/ui/commands.hpp#L34)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c02a746d8a62c119bb4d1b93e04ccdc02cfdfd81/libs/ui/include/atlas/ui/commands.hpp#L37)
 
 Validated against the selected property.
 
