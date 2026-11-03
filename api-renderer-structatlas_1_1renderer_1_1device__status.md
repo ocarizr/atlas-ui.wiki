@@ -2,7 +2,7 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/renderer/include/atlas/renderer/renderer.hpp#L50)
+[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/renderer/include/atlas/renderer/renderer.hpp#L50)
 
 Platform-neutral loss status; native_code preserves diagnostic bits without SDK types.
 
@@ -16,7 +16,7 @@ Platform-neutral loss status; native_code preserves diagnostic bits without SDK 
 device_condition atlas::renderer::device_status::condition = device_condition::healthy
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/renderer/include/atlas/renderer/renderer.hpp#L52)
+[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/renderer/include/atlas/renderer/renderer.hpp#L52)
 
 Current native health.
 
@@ -28,7 +28,7 @@ Current native health.
 std::uint32_t atlas::renderer::device_status::native_code = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/renderer/include/atlas/renderer/renderer.hpp#L53)
+[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/renderer/include/atlas/renderer/renderer.hpp#L53)
 
 Zero for healthy; HRESULT bits on Windows.
 
@@ -42,7 +42,7 @@ Zero for healthy; HRESULT bits on Windows.
 bool atlas::renderer::device_status::lost() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/renderer/include/atlas/renderer/renderer.hpp#L55)
+[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/renderer/include/atlas/renderer/renderer.hpp#L55)
 
 Terminal status.
 

@@ -1,0 +1,48 @@
+# atlas::ui::layout_geometry
+
+[Library index](library-ui)
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/layout_types.hpp#L80)
+
+Measured natural size and arranged border rectangle.
+
+## Public Attrib
+
+<a name="structatlas_1_1ui_1_1layout__geometry_1a3d15d6a666af107c38ff9e598495342b"></a>
+
+### `desired`
+
+```cpp
+layout_extent atlas::ui::layout_geometry::desired
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/layout_types.hpp#L82)
+
+Size after requested overrides and own constraints.
+
+<a name="structatlas_1_1ui_1_1layout__geometry_1a8ff8a09e61879e20afdbff4f60302b08"></a>
+
+### `bounds`
+
+```cpp
+layout_rect atlas::ui::layout_geometry::bounds
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/layout_types.hpp#L83)
+
+Final slot-constrained border rectangle.
+
+## Public Func
+
+<a name="structatlas_1_1ui_1_1layout__geometry_1a9152ec805c1a69668c8e7042c22822f2"></a>
+
+### `operator==`
+
+```cpp
+bool atlas::ui::layout_geometry::operator==(const layout_geometry &) const =default
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/layout_types.hpp#L84)
+
+Compare computed state.
+

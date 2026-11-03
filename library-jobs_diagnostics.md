@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/jobs_diagnostics)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/jobs_diagnostics)
 
 - [atlas](api-jobs_diagnostics-namespaceatlas) (namespace)
 - [atlas::jobs_diagnostics](api-jobs_diagnostics-namespaceatlas_1_1jobs__diagnostics) (namespace)

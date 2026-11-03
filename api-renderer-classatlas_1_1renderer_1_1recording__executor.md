@@ -2,7 +2,7 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/renderer/include/atlas/renderer/recording.hpp#L53)
+[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/renderer/include/atlas/renderer/recording.hpp#L53)
 
 Synchronous join boundary over an application's existing worker scheduler.
 
@@ -16,7 +16,7 @@ Synchronous join boundary over an application's existing worker scheduler.
 virtual atlas::renderer::recording_executor::~recording_executor()=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/renderer/include/atlas/renderer/recording.hpp#L56)
+[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/renderer/include/atlas/renderer/recording.hpp#L56)
 
 Owns no renderer or device.
 
@@ -28,7 +28,7 @@ Owns no renderer or device.
 virtual void atlas::renderer::recording_executor::execute(std::span< recording_task *const > tasks)=0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/renderer/include/atlas/renderer/recording.hpp#L57)
+[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/renderer/include/atlas/renderer/recording.hpp#L57)
 
 On success run each task once; always join accepted work before return or throw.
 

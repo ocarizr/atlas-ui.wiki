@@ -1,0 +1,72 @@
+# atlas::ui::layout_insets
+
+[Library index](library-ui)
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/layout_types.hpp#L30)
+
+Nonnegative finite outer margins or inside-border padding.
+
+## Public Attrib
+
+<a name="structatlas_1_1ui_1_1layout__insets_1a73ef10d07a06c8f2592af7eba9e56482"></a>
+
+### `left`
+
+```cpp
+float atlas::ui::layout_insets::left = 0
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/layout_types.hpp#L32)
+
+Leading horizontal inset.
+
+<a name="structatlas_1_1ui_1_1layout__insets_1a0f280f6b05d2c39a7c2f6b8799c82877"></a>
+
+### `top`
+
+```cpp
+float atlas::ui::layout_insets::top = 0
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/layout_types.hpp#L33)
+
+Leading vertical inset.
+
+<a name="structatlas_1_1ui_1_1layout__insets_1a41ff33a19f8b462187e6db568819cc9d"></a>
+
+### `right`
+
+```cpp
+float atlas::ui::layout_insets::right = 0
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/layout_types.hpp#L34)
+
+Trailing horizontal inset.
+
+<a name="structatlas_1_1ui_1_1layout__insets_1a41df02eaf7959e3c1f59139df0140892"></a>
+
+### `bottom`
+
+```cpp
+float atlas::ui::layout_insets::bottom = 0
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/layout_types.hpp#L35)
+
+Trailing vertical inset.
+
+## Public Func
+
+<a name="structatlas_1_1ui_1_1layout__insets_1ad8092d26f2bd9f80d2861084abdaa610"></a>
+
+### `operator==`
+
+```cpp
+bool atlas::ui::layout_insets::operator==(const layout_insets &) const =default
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/layout_types.hpp#L36)
+
+Compare every edge.
+

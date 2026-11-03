@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/ui/include/atlas/ui/element_snapshot.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/element_snapshot.hpp#L16)
 
 Safe const reads after synchronized publication; does not retain a mutable tree.
 
@@ -16,7 +16,7 @@ Safe const reads after synchronized publication; does not retain a mutable tree.
 atlas::ui::element_snapshot::element_snapshot()=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/ui/include/atlas/ui/element_snapshot.hpp#L19)
+[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/element_snapshot.hpp#L19)
 
 Empty identity-zero snapshot.
 
@@ -28,7 +28,7 @@ Empty identity-zero snapshot.
 std::uint64_t atlas::ui::element_snapshot::session() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/ui/include/atlas/ui/element_snapshot.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/element_snapshot.hpp#L20)
 
 Capture session, or zero for empty/moved-from.
 
@@ -40,7 +40,31 @@ Capture session, or zero for empty/moved-from.
 std::span< const element_record > atlas::ui::element_snapshot::elements() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/ui/include/atlas/ui/element_snapshot.hpp#L21)
+[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/element_snapshot.hpp#L21)
 
 Ascending live slot order.
+
+<a name="classatlas_1_1ui_1_1element__snapshot_1a4bc5aa4b62d2c510959705b1ff90edcd"></a>
+
+### `revision`
+
+```cpp
+std::uint64_t atlas::ui::element_snapshot::revision() const noexcept
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/element_snapshot.hpp#L22)
+
+Geometry-input revision, independent of paint.
+
+<a name="classatlas_1_1ui_1_1element__snapshot_1a2515bc2d471a54a5b70e6f0ea59533ce"></a>
+
+### `viewport`
+
+```cpp
+layout_rect atlas::ui::element_snapshot::viewport() const noexcept
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/element_snapshot.hpp#L23)
+
+Available logical root rectangle.
 

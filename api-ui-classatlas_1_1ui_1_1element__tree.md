@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/ui/include/atlas/ui/element_tree.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/element_tree.hpp#L19)
 
 Owner-affine EnTT-backed state; workers consume immutable snapshots, not this tree.
 
@@ -16,7 +16,7 @@ Owner-affine EnTT-backed state; workers consume immutable snapshots, not this tr
 atlas::ui::element_tree::element_tree(tree_limits limits={}, std::shared_ptr< std::pmr::memory_resource > memory={}, diagnostics::services destinations={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/ui/include/atlas/ui/element_tree.hpp#L21)
+[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/element_tree.hpp#L22)
 
 Reserve structural scratch.
 
@@ -28,7 +28,7 @@ Reserve structural scratch.
 atlas::ui::element_tree::~element_tree()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/ui/include/atlas/ui/element_tree.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/element_tree.hpp#L25)
 
 Destroy on the creating thread, after stopping all borrowers.
 
@@ -40,7 +40,7 @@ Destroy on the creating thread, after stopping all borrowers.
 atlas::ui::element_tree::element_tree(const element_tree &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/ui/include/atlas/ui/element_tree.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/element_tree.hpp#L26)
 
 A mutable session has one owner.
 
@@ -52,7 +52,7 @@ A mutable session has one owner.
 element_tree & atlas::ui::element_tree::operator=(const element_tree &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/ui/include/atlas/ui/element_tree.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/element_tree.hpp#L27)
 
 Sessions cannot be aliased by copy.
 
@@ -64,7 +64,7 @@ Sessions cannot be aliased by copy.
 element_handle atlas::ui::element_tree::create(element_handle parent={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/ui/include/atlas/ui/element_tree.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/element_tree.hpp#L28)
 
 Append a child or an independent root.
 
@@ -76,7 +76,7 @@ Append a child or an independent root.
 void atlas::ui::element_tree::remove(element_handle target)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/ui/include/atlas/ui/element_tree.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/element_tree.hpp#L29)
 
 Remove the complete subtree; invalidate generations.
 
@@ -88,7 +88,7 @@ Remove the complete subtree; invalidate generations.
 void atlas::ui::element_tree::reparent(element_handle target, element_handle parent={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/ui/include/atlas/ui/element_tree.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/element_tree.hpp#L30)
 
 Reject cycles atomically.
 
@@ -100,7 +100,7 @@ Reject cycles atomically.
 bool atlas::ui::element_tree::contains(element_handle target) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/ui/include/atlas/ui/element_tree.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/element_tree.hpp#L31)
 
 Foreign/stale/invalid handles return false.
 
@@ -112,7 +112,7 @@ Foreign/stale/invalid handles return false.
 std::size_t atlas::ui::element_tree::size() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/ui/include/atlas/ui/element_tree.hpp#L31)
+[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/element_tree.hpp#L32)
 
 Live elements across all roots.
 
@@ -124,7 +124,7 @@ Live elements across all roots.
 element_handle atlas::ui::element_tree::parent(element_handle target) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/ui/include/atlas/ui/element_tree.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/element_tree.hpp#L33)
 
 Empty handle for a root.
 
@@ -136,7 +136,7 @@ Empty handle for a root.
 element_handle atlas::ui::element_tree::first_child(element_handle target) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/ui/include/atlas/ui/element_tree.hpp#L33)
+[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/element_tree.hpp#L34)
 
 Empty when no children exist.
 
@@ -148,7 +148,7 @@ Empty when no children exist.
 element_handle atlas::ui::element_tree::next_sibling(element_handle target) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/ui/include/atlas/ui/element_tree.hpp#L34)
+[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/element_tree.hpp#L35)
 
 Stable insertion-order traversal.
 
@@ -160,7 +160,7 @@ Stable insertion-order traversal.
 requested_properties atlas::ui::element_tree::requested(element_handle target) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/ui/include/atlas/ui/element_tree.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/element_tree.hpp#L36)
 
 Pending writes are invisible.
 
@@ -172,7 +172,7 @@ Pending writes are invisible.
 invalidation atlas::ui::element_tree::dirty(element_handle target) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/ui/include/atlas/ui/element_tree.hpp#L36)
+[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/element_tree.hpp#L37)
 
 Read local accumulated work flags.
 
@@ -184,7 +184,7 @@ Read local accumulated work flags.
 void atlas::ui::element_tree::acknowledge(element_handle target)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/ui/include/atlas/ui/element_tree.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/element_tree.hpp#L38)
 
 Clear only this live element's work flags.
 
@@ -196,7 +196,7 @@ Clear only this live element's work flags.
 command_buffer & atlas::ui::element_tree::commands()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/ui/include/atlas/ui/element_tree.hpp#L38)
+[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/element_tree.hpp#L39)
 
 Sole session-bound stream; reference cannot outlive the tree.
 
@@ -208,7 +208,7 @@ Sole session-bound stream; reference cannot outlive the tree.
 void atlas::ui::element_tree::apply(const command_batch &batch)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/ui/include/atlas/ui/element_tree.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/element_tree.hpp#L40)
 
 Ordered, all-or-nothing scalar state publication.
 
@@ -220,7 +220,67 @@ Ordered, all-or-nothing scalar state publication.
 element_snapshot atlas::ui::element_tree::snapshot() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1f8d38323eb599afb237f18e69b43eceb04e14d6/libs/ui/include/atlas/ui/element_tree.hpp#L41)
+[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/element_tree.hpp#L42)
 
 Copy committed values and links; never clears dirty flags.
+
+<a name="classatlas_1_1ui_1_1element__tree_1adb17c94340bdb61a66ecacadb593bb49"></a>
+
+### `set_layout`
+
+```cpp
+void atlas::ui::element_tree::set_layout(element_handle target, const layout_style &style)
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/element_tree.hpp#L43)
+
+Validate before changing inputs.
+
+<a name="classatlas_1_1ui_1_1element__tree_1a3738308db25cbc49337b6b458f8bf9f8"></a>
+
+### `layout`
+
+```cpp
+layout_style atlas::ui::element_tree::layout(element_handle target) const
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/element_tree.hpp#L45)
+
+Committed parameters by value.
+
+<a name="classatlas_1_1ui_1_1element__tree_1aca7be88e938867bc8132f3a4eece3484"></a>
+
+### `set_viewport`
+
+```cpp
+void atlas::ui::element_tree::set_viewport(layout_rect viewport)
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/element_tree.hpp#L46)
+
+Changed bounds invalidate all computed geometry.
+
+<a name="classatlas_1_1ui_1_1element__tree_1adac40e02cbe5b4d9374c82c23d03e83c"></a>
+
+### `publish_layout`
+
+```cpp
+void atlas::ui::element_tree::publish_layout(const layout_snapshot &result)
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/element_tree.hpp#L47)
+
+Atomically reject old/foreign inputs.
+
+<a name="classatlas_1_1ui_1_1element__tree_1a112e07c9a312717ec8ffef91bd20803d"></a>
+
+### `computed`
+
+```cpp
+std::optional< layout_geometry > atlas::ui::element_tree::computed(element_handle target) const
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/element_tree.hpp#L49)
+
+Empty until current geometry is published.
 
