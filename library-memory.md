@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/42b7b2d7eea63916b978b006cbf055db428381bf/libs/memory)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/801c6e5833015b6fc776b0da58775568d18abeeb/libs/memory)
 
 - [atlas::memory::memory_resource](api-memory-classatlas_1_1memory_1_1memory__resource) (class)
 - [memory_resource.hpp](api-memory-memory__resource_8hpp) (file)

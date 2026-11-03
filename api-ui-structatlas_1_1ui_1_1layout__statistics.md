@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/42b7b2d7eea63916b978b006cbf055db428381bf/libs/ui/include/atlas/ui/layout_engine.hpp#L21)
+[Source](https://github.com/ocarizr/atlas-ui/blob/801c6e5833015b6fc776b0da58775568d18abeeb/libs/ui/include/atlas/ui/layout_engine.hpp#L21)
 
 Observations of the latest calculation.
 
@@ -16,7 +16,7 @@ Observations of the latest calculation.
 std::size_t atlas::ui::layout_statistics::measured_nodes = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/42b7b2d7eea63916b978b006cbf055db428381bf/libs/ui/include/atlas/ui/layout_engine.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/801c6e5833015b6fc776b0da58775568d18abeeb/libs/ui/include/atlas/ui/layout_engine.hpp#L23)
 
 Nodes measured after exact cache comparison.
 
@@ -28,7 +28,7 @@ Nodes measured after exact cache comparison.
 std::size_t atlas::ui::layout_statistics::arranged_nodes = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/42b7b2d7eea63916b978b006cbf055db428381bf/libs/ui/include/atlas/ui/layout_engine.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/801c6e5833015b6fc776b0da58775568d18abeeb/libs/ui/include/atlas/ui/layout_engine.hpp#L24)
 
 Nodes assigned rectangles.
 
@@ -40,7 +40,7 @@ Nodes assigned rectangles.
 std::size_t atlas::ui::layout_statistics::cached_roots = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/42b7b2d7eea63916b978b006cbf055db428381bf/libs/ui/include/atlas/ui/layout_engine.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/801c6e5833015b6fc776b0da58775568d18abeeb/libs/ui/include/atlas/ui/layout_engine.hpp#L25)
 
 Roots reused without numeric layout work.
 
@@ -52,7 +52,7 @@ Roots reused without numeric layout work.
 std::size_t atlas::ui::layout_statistics::admitted_jobs = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/42b7b2d7eea63916b978b006cbf055db428381bf/libs/ui/include/atlas/ui/layout_engine.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/801c6e5833015b6fc776b0da58775568d18abeeb/libs/ui/include/atlas/ui/layout_engine.hpp#L26)
 
 Accepted jobs across both joined phases.
 
@@ -64,7 +64,7 @@ Accepted jobs across both joined phases.
 bool atlas::ui::layout_statistics::failed = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/42b7b2d7eea63916b978b006cbf055db428381bf/libs/ui/include/atlas/ui/layout_engine.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/801c6e5833015b6fc776b0da58775568d18abeeb/libs/ui/include/atlas/ui/layout_engine.hpp#L27)
 
 No partial result was returned.
 

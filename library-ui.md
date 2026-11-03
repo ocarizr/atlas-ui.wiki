@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/42b7b2d7eea63916b978b006cbf055db428381bf/libs/ui)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/801c6e5833015b6fc776b0da58775568d18abeeb/libs/ui)
 
 - [atlas::ui::command_batch](api-ui-classatlas_1_1ui_1_1command__batch) (class)
 - [atlas::ui::command_buffer](api-ui-classatlas_1_1ui_1_1command__buffer) (class)
@@ -19,6 +19,7 @@
 - [element_state.hpp](api-ui-element__state_8hpp) (file)
 - [element_tree.hpp](api-ui-element__tree_8hpp) (file)
 - [frame_executor.hpp](api-ui-frame__executor_8hpp) (file)
+- [layout_boundary.hpp](api-ui-layout__boundary_8hpp) (file)
 - [layout_engine.hpp](api-ui-layout__engine_8hpp) (file)
 - [layout_slot.hpp](api-ui-layout__slot_8hpp) (file)
 - [layout_snapshot.hpp](api-ui-layout__snapshot_8hpp) (file)
@@ -30,6 +31,8 @@
 - [phase_results.hpp](api-ui-phase__results_8hpp) (file)
 - [phase_work.hpp](api-ui-phase__work_8hpp) (file)
 - [stack_layout.hpp](api-ui-stack__layout_8hpp) (file)
+- [atlas::ui::boundary_record](api-ui-structatlas_1_1ui_1_1boundary__record) (struct)
+- [atlas::ui::boundary_relation](api-ui-structatlas_1_1ui_1_1boundary__relation) (struct)
 - [atlas::ui::canvas_axis](api-ui-structatlas_1_1ui_1_1canvas__axis) (struct)
 - [atlas::ui::canvas_layout](api-ui-structatlas_1_1ui_1_1canvas__layout) (struct)
 - [atlas::ui::canvas_slot](api-ui-structatlas_1_1ui_1_1canvas__slot) (struct)
@@ -43,6 +46,7 @@
 - [atlas::ui::frame_statistics](api-ui-structatlas_1_1ui_1_1frame__statistics) (struct)
 - [atlas::ui::horizontal_layout](api-ui-structatlas_1_1ui_1_1horizontal__layout) (struct)
 - [atlas::ui::invalidation](api-ui-structatlas_1_1ui_1_1invalidation) (struct)
+- [atlas::ui::layout_boundaries](api-ui-structatlas_1_1ui_1_1layout__boundaries) (struct)
 - [atlas::ui::layout_constraints](api-ui-structatlas_1_1ui_1_1layout__constraints) (struct)
 - [atlas::ui::layout_extent](api-ui-structatlas_1_1ui_1_1layout__extent) (struct)
 - [atlas::ui::layout_geometry](api-ui-structatlas_1_1ui_1_1layout__geometry) (struct)
