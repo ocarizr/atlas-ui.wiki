@@ -2,9 +2,17 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/commands.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c3e71bfb9d8d0d43e870465ae31b90524a7b7c4/libs/ui/include/atlas/ui/commands.hpp#L15)
 
 
+
+- [atlas::ui::canvas_axis](api-ui-structatlas_1_1ui_1_1canvas__axis)
+
+- [atlas::ui::canvas_layout](api-ui-structatlas_1_1ui_1_1canvas__layout)
+
+- [atlas::ui::canvas_slot](api-ui-structatlas_1_1ui_1_1canvas__slot)
+
+- [atlas::ui::canvas_slot_record](api-ui-structatlas_1_1ui_1_1canvas__slot__record)
 
 - [atlas::ui::command_batch](api-ui-classatlas_1_1ui_1_1command__batch)
 
@@ -28,6 +36,8 @@
 
 - [atlas::ui::frame_statistics](api-ui-structatlas_1_1ui_1_1frame__statistics)
 
+- [atlas::ui::horizontal_layout](api-ui-structatlas_1_1ui_1_1horizontal__layout)
+
 - [atlas::ui::invalidation](api-ui-structatlas_1_1ui_1_1invalidation)
 
 - [atlas::ui::layout_constraints](api-ui-structatlas_1_1ui_1_1layout__constraints)
@@ -44,6 +54,8 @@
 
 - [atlas::ui::layout_limits](api-ui-structatlas_1_1ui_1_1layout__limits)
 
+- [atlas::ui::layout_point](api-ui-structatlas_1_1ui_1_1layout__point)
+
 - [atlas::ui::layout_rect](api-ui-structatlas_1_1ui_1_1layout__rect)
 
 - [atlas::ui::layout_snapshot](api-ui-classatlas_1_1ui_1_1layout__snapshot)
@@ -51,6 +63,10 @@
 - [atlas::ui::layout_statistics](api-ui-structatlas_1_1ui_1_1layout__statistics)
 
 - [atlas::ui::layout_style](api-ui-structatlas_1_1ui_1_1layout__style)
+
+- [atlas::ui::leaf_layout](api-ui-structatlas_1_1ui_1_1leaf__layout)
+
+- [atlas::ui::overlay_layout](api-ui-structatlas_1_1ui_1_1overlay__layout)
 
 - [atlas::ui::phase_identity](api-ui-structatlas_1_1ui_1_1phase__identity)
 
@@ -62,7 +78,13 @@
 
 - [atlas::ui::requested_properties](api-ui-structatlas_1_1ui_1_1requested__properties)
 
+- [atlas::ui::size_box_layout](api-ui-structatlas_1_1ui_1_1size__box__layout)
+
 - [atlas::ui::tree_limits](api-ui-structatlas_1_1ui_1_1tree__limits)
+
+- [atlas::ui::vertical_layout](api-ui-structatlas_1_1ui_1_1vertical__layout)
+
+- [atlas::ui::visual_style](api-ui-structatlas_1_1ui_1_1visual__style)
 
 ## Enum
 
@@ -74,7 +96,7 @@
 property
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/commands.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c3e71bfb9d8d0d43e870465ae31b90524a7b7c4/libs/ui/include/atlas/ui/commands.hpp#L29)
 
 Initial absolute property vocabulary; actions and relative deltas are separate contracts.
 
@@ -102,47 +124,29 @@ Finite normalized opacity in [0, 1].
 
 Boolean visibility request.
 
-<a name="layout__types_8hpp_1abdb4d99a9526f3634dd0f97642b0af22"></a>
+<a name="layout__slot_8hpp_1a093baa5927545f86cfa452738cfc8ee0"></a>
 
-### `layout_kind`
+### `canvas_sizing`
 
 ```cpp
-layout_kind
+canvas_sizing
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/layout_types.hpp#L48)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c3e71bfb9d8d0d43e870465ae31b90524a7b7c4/libs/ui/include/atlas/ui/layout_slot.hpp#L11)
 
-Basic containers without implicit flex weighting or clipping.
+Common fixed requests take precedence over a stretched canvas slot.
 
-<a name="layout__types_8hpp_1abdb4d99a9526f3634dd0f97642b0af22abab4ff04cc14af66e4d42c85f888cfe6"></a>
+<a name="layout__slot_8hpp_1a093baa5927545f86cfa452738cfc8ee0a044c671387c06b1c42654a7004f08a26"></a>
 
-#### `leaf`
+#### `desired`
 
-Intrinsic content without children.
+Use the child's measured border size, without parent-space capping.
 
-<a name="layout__types_8hpp_1abdb4d99a9526f3634dd0f97642b0af22a999cc36a58c7f32fe9484aec653fd340"></a>
+<a name="layout__slot_8hpp_1a093baa5927545f86cfa452738cfc8ee0a7e84944493e379c33782eb1c9ecb82c3"></a>
 
-#### `size_box`
+#### `stretch`
 
-At most one child.
-
-<a name="layout__types_8hpp_1abdb4d99a9526f3634dd0f97642b0af22a380e537acdaedd487ca1adb49d020f7e"></a>
-
-#### `overlay`
-
-Children share a content slot; default generic element.
-
-<a name="layout__types_8hpp_1abdb4d99a9526f3634dd0f97642b0af22a4505cad087312551a6fbbe6ebe163e0f"></a>
-
-#### `horizontal`
-
-Natural-width slots with cross-axis alignment.
-
-<a name="layout__types_8hpp_1abdb4d99a9526f3634dd0f97642b0af22ae6dec152d6a941fccb0a5e8cc2579cc3"></a>
-
-#### `vertical`
-
-Natural-height slots with cross-axis alignment.
+Fill the anchor interval unless the child axis is explicitly fixed.
 
 <a name="layout__types_8hpp_1aef972c999e2be604ce45a48f3334fc56"></a>
 
@@ -152,7 +156,7 @@ Natural-height slots with cross-axis alignment.
 layout_alignment
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/layout_types.hpp#L57)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c3e71bfb9d8d0d43e870465ae31b90524a7b7c4/libs/ui/include/atlas/ui/layout_types.hpp#L48)
 
 Own alignment inside a parent slot, after margins.
 
@@ -180,6 +184,30 @@ Natural desired size centered in the slot.
 
 Natural desired size at the trailing edge.
 
+<a name="panel__layout_8hpp_1acb3c926fce5ab3a384044841d4e4e31a"></a>
+
+### `canvas_measure`
+
+```cpp
+canvas_measure
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c3e71bfb9d8d0d43e870465ae31b90524a7b7c4/libs/ui/include/atlas/ui/panel_layout.hpp#L39)
+
+Explicitly avoid parent-relative/content-size equations.
+
+<a name="panel__layout_8hpp_1acb3c926fce5ab3a384044841d4e4e31aace668bdd53970633afdd53e88b772919"></a>
+
+#### `intrinsic`
+
+Children do not contribute to desired canvas size.
+
+<a name="panel__layout_8hpp_1acb3c926fce5ab3a384044841d4e4e31aae7dc179a80d477556dc605076ba7737e"></a>
+
+#### `absolute_children`
+
+Include only zero-anchored desired-size children; reject other slots.
+
 ## Typedef
 
 <a name="commands_8hpp_1a73fcf0bdeed4c7d20e5de46a1c63be65"></a>
@@ -191,7 +219,34 @@ using atlas::ui::property_value =
 std::variant<float, bool, std::monostate>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/commands.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c3e71bfb9d8d0d43e870465ae31b90524a7b7c4/libs/ui/include/atlas/ui/commands.hpp#L37)
 
 Monostate restores automatic width/height.
+
+<a name="panel__layout_8hpp_1a308dda09c4e2eca501c0c8582e3bcc35"></a>
+
+### `panel_layout`
+
+```cpp
+using atlas::ui::panel_layout = std::variant<overlay_layout, leaf_layout, size_box_layout, horizontal_layout,
+                                 vertical_layout, canvas_layout>
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c3e71bfb9d8d0d43e870465ae31b90524a7b7c4/libs/ui/include/atlas/ui/panel_layout.hpp#L51)
+
+Closed typed policies.
+
+## Func
+
+<a name="visual__style_8hpp_1ac11436245f2aee7141e8d4b4dc8d80d2"></a>
+
+### `resolve_transform_origin`
+
+```cpp
+layout_point atlas::ui::resolve_transform_origin(layout_rect bounds, visual_style visual={})
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c3e71bfb9d8d0d43e870465ae31b90524a7b7c4/libs/ui/include/atlas/ui/visual_style.hpp#L24)
+
+Resolve an untransformed border pivot.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/element_state.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c3e71bfb9d8d0d43e870465ae31b90524a7b7c4/libs/ui/include/atlas/ui/element_state.hpp#L32)
 
 Copied per-element input; handles identify relationships without borrowing components.
 
@@ -16,7 +16,7 @@ Copied per-element input; handles identify relationships without borrowing compo
 element_handle atlas::ui::element_record::target
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/element_state.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c3e71bfb9d8d0d43e870465ae31b90524a7b7c4/libs/ui/include/atlas/ui/element_state.hpp#L34)
 
 Session, slot and generation at capture time.
 
@@ -28,7 +28,7 @@ Session, slot and generation at capture time.
 element_handle atlas::ui::element_record::parent
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/element_state.hpp#L33)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c3e71bfb9d8d0d43e870465ae31b90524a7b7c4/libs/ui/include/atlas/ui/element_state.hpp#L35)
 
 Empty for an independent root.
 
@@ -40,7 +40,7 @@ Empty for an independent root.
 element_handle atlas::ui::element_record::first_child
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/element_state.hpp#L34)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c3e71bfb9d8d0d43e870465ae31b90524a7b7c4/libs/ui/include/atlas/ui/element_state.hpp#L36)
 
 First child in insertion order, or empty.
 
@@ -52,7 +52,7 @@ First child in insertion order, or empty.
 element_handle atlas::ui::element_record::next_sibling
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/element_state.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c3e71bfb9d8d0d43e870465ae31b90524a7b7c4/libs/ui/include/atlas/ui/element_state.hpp#L37)
 
 Next child of the same parent, or empty.
 
@@ -64,7 +64,7 @@ Next child of the same parent, or empty.
 requested_properties atlas::ui::element_record::requested
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/element_state.hpp#L36)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c3e71bfb9d8d0d43e870465ae31b90524a7b7c4/libs/ui/include/atlas/ui/element_state.hpp#L38)
 
 Committed local scalar requests at capture time.
 
@@ -76,7 +76,7 @@ Committed local scalar requests at capture time.
 invalidation atlas::ui::element_record::dirty
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/element_state.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c3e71bfb9d8d0d43e870465ae31b90524a7b7c4/libs/ui/include/atlas/ui/element_state.hpp#L39)
 
 Local work flags at capture time.
 
@@ -88,7 +88,31 @@ Local work flags at capture time.
 layout_style atlas::ui::element_record::layout {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/92946b9b79da8f9f1a6ef88c16ccee9ad8204fa2/libs/ui/include/atlas/ui/element_state.hpp#L38)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c3e71bfb9d8d0d43e870465ae31b90524a7b7c4/libs/ui/include/atlas/ui/element_state.hpp#L40)
 
 Geometry inputs independent of visual visibility.
+
+<a name="structatlas_1_1ui_1_1element__record_1aa893bbb9dcd3b2948c510258081ad506"></a>
+
+### `panel`
+
+```cpp
+panel_layout atlas::ui::element_record::panel {}
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c3e71bfb9d8d0d43e870465ae31b90524a7b7c4/libs/ui/include/atlas/ui/element_state.hpp#L41)
+
+Typed parent policy; defaults to overlay.
+
+<a name="structatlas_1_1ui_1_1element__record_1ac29a1e988604e581f68f692a2177bce7"></a>
+
+### `visual`
+
+```cpp
+visual_style atlas::ui::element_record::visual {}
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c3e71bfb9d8d0d43e870465ae31b90524a7b7c4/libs/ui/include/atlas/ui/element_state.hpp#L42)
+
+Transform origin does not affect layout measurement.
 
