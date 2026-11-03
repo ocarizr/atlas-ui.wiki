@@ -2,7 +2,7 @@
 
 [Library index](library-diagnostics)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c3e71bfb9d8d0d43e870465ae31b90524a7b7c4/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L33)
+[Source](https://github.com/ocarizr/atlas-ui/blob/42b7b2d7eea63916b978b006cbf055db428381bf/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L33)
 
 Recorded/dropped/error counts and retained event payload bytes for bounded capture.
 
@@ -16,7 +16,7 @@ Recorded/dropped/error counts and retained event payload bytes for bounded captu
 std::size_t atlas::diagnostics::profile_statistics::recorded {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c3e71bfb9d8d0d43e870465ae31b90524a7b7c4/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L36)
+[Source](https://github.com/ocarizr/atlas-ui/blob/42b7b2d7eea63916b978b006cbf055db428381bf/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L36)
 
 Events successfully retained by the bounded profiling capture.
 
@@ -28,7 +28,7 @@ Events successfully retained by the bounded profiling capture.
 std::size_t atlas::diagnostics::profile_statistics::dropped {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c3e71bfb9d8d0d43e870465ae31b90524a7b7c4/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L38)
+[Source](https://github.com/ocarizr/atlas-ui/blob/42b7b2d7eea63916b978b006cbf055db428381bf/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L38)
 
 Events rejected by event-count or retained-string capacity.
 
@@ -40,7 +40,7 @@ Events rejected by event-count or retained-string capacity.
 std::size_t atlas::diagnostics::profile_statistics::errors {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c3e71bfb9d8d0d43e870465ae31b90524a7b7c4/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L40)
+[Source](https://github.com/ocarizr/atlas-ui/blob/42b7b2d7eea63916b978b006cbf055db428381bf/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L40)
 
 Invalid event observations or contained capture failures.
 
@@ -52,7 +52,7 @@ Invalid event observations or contained capture failures.
 std::size_t atlas::diagnostics::profile_statistics::string_bytes {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c3e71bfb9d8d0d43e870465ae31b90524a7b7c4/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L42)
+[Source](https://github.com/ocarizr/atlas-ui/blob/42b7b2d7eea63916b978b006cbf055db428381bf/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L42)
 
 Retained profiling label/result payload bytes.
 

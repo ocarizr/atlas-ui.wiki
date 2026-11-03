@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c3e71bfb9d8d0d43e870465ae31b90524a7b7c4/libs/ui/include/atlas/ui/panel_layout.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/42b7b2d7eea63916b978b006cbf055db428381bf/libs/ui/include/atlas/ui/panel_layout.hpp#L36)
 
 Natural-height child slots.
 
@@ -16,9 +16,45 @@ Natural-height child slots.
 float atlas::ui::vertical_layout::spacing = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c3e71bfb9d8d0d43e870465ae31b90524a7b7c4/libs/ui/include/atlas/ui/panel_layout.hpp#L34)
+[Source](https://github.com/ocarizr/atlas-ui/blob/42b7b2d7eea63916b978b006cbf055db428381bf/libs/ui/include/atlas/ui/panel_layout.hpp#L38)
 
 Finite nonnegative gap between children.
+
+<a name="structatlas_1_1ui_1_1vertical__layout_1a3f8c3b91c46e099fbf71c0762caa7cf4"></a>
+
+### `distribution`
+
+```cpp
+stack_distribution atlas::ui::vertical_layout::distribution = stack_distribution::start
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/42b7b2d7eea63916b978b006cbf055db428381bf/libs/ui/include/atlas/ui/panel_layout.hpp#L39)
+
+Remaining-space placement.
+
+<a name="structatlas_1_1ui_1_1vertical__layout_1a24b61287a2d4ffe706dc187c0055e5b9"></a>
+
+### `fill`
+
+```cpp
+stack_fill atlas::ui::vertical_layout::fill = stack_fill::none
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/42b7b2d7eea63916b978b006cbf055db428381bf/libs/ui/include/atlas/ui/panel_layout.hpp#L40)
+
+Explicit growth policy.
+
+<a name="structatlas_1_1ui_1_1vertical__layout_1a9013ad7fd46f466b31124e0adbc8f198"></a>
+
+### `overflow`
+
+```cpp
+stack_overflow atlas::ui::vertical_layout::overflow = stack_overflow::allow
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/42b7b2d7eea63916b978b006cbf055db428381bf/libs/ui/include/atlas/ui/panel_layout.hpp#L41)
+
+Explicit deficit policy.
 
 ## Public Func
 
@@ -30,7 +66,7 @@ Finite nonnegative gap between children.
 bool atlas::ui::vertical_layout::operator==(const vertical_layout &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c3e71bfb9d8d0d43e870465ae31b90524a7b7c4/libs/ui/include/atlas/ui/panel_layout.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/42b7b2d7eea63916b978b006cbf055db428381bf/libs/ui/include/atlas/ui/panel_layout.hpp#L42)
 
 Exact policy equality.
 

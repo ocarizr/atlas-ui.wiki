@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c3e71bfb9d8d0d43e870465ae31b90524a7b7c4/libs/ui/include/atlas/ui/commands.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/42b7b2d7eea63916b978b006cbf055db428381bf/libs/ui/include/atlas/ui/commands.hpp#L15)
 
 
 
@@ -80,6 +80,10 @@
 
 - [atlas::ui::size_box_layout](api-ui-structatlas_1_1ui_1_1size__box__layout)
 
+- [atlas::ui::stack_slot](api-ui-structatlas_1_1ui_1_1stack__slot)
+
+- [atlas::ui::stack_slot_record](api-ui-structatlas_1_1ui_1_1stack__slot__record)
+
 - [atlas::ui::tree_limits](api-ui-structatlas_1_1ui_1_1tree__limits)
 
 - [atlas::ui::vertical_layout](api-ui-structatlas_1_1ui_1_1vertical__layout)
@@ -96,7 +100,7 @@
 property
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c3e71bfb9d8d0d43e870465ae31b90524a7b7c4/libs/ui/include/atlas/ui/commands.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/42b7b2d7eea63916b978b006cbf055db428381bf/libs/ui/include/atlas/ui/commands.hpp#L29)
 
 Initial absolute property vocabulary; actions and relative deltas are separate contracts.
 
@@ -132,7 +136,7 @@ Boolean visibility request.
 canvas_sizing
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c3e71bfb9d8d0d43e870465ae31b90524a7b7c4/libs/ui/include/atlas/ui/layout_slot.hpp#L11)
+[Source](https://github.com/ocarizr/atlas-ui/blob/42b7b2d7eea63916b978b006cbf055db428381bf/libs/ui/include/atlas/ui/layout_slot.hpp#L11)
 
 Common fixed requests take precedence over a stretched canvas slot.
 
@@ -156,7 +160,7 @@ Fill the anchor interval unless the child axis is explicitly fixed.
 layout_alignment
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c3e71bfb9d8d0d43e870465ae31b90524a7b7c4/libs/ui/include/atlas/ui/layout_types.hpp#L48)
+[Source](https://github.com/ocarizr/atlas-ui/blob/42b7b2d7eea63916b978b006cbf055db428381bf/libs/ui/include/atlas/ui/layout_types.hpp#L48)
 
 Own alignment inside a parent slot, after margins.
 
@@ -192,7 +196,7 @@ Natural desired size at the trailing edge.
 canvas_measure
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c3e71bfb9d8d0d43e870465ae31b90524a7b7c4/libs/ui/include/atlas/ui/panel_layout.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/42b7b2d7eea63916b978b006cbf055db428381bf/libs/ui/include/atlas/ui/panel_layout.hpp#L46)
 
 Explicitly avoid parent-relative/content-size equations.
 
@@ -208,6 +212,102 @@ Children do not contribute to desired canvas size.
 
 Include only zero-anchored desired-size children; reject other slots.
 
+<a name="stack__layout_8hpp_1a2645d40ad2cdb6bdc2c545ae9bbf2b73"></a>
+
+### `stack_distribution`
+
+```cpp
+stack_distribution
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/42b7b2d7eea63916b978b006cbf055db428381bf/libs/ui/include/atlas/ui/stack_layout.hpp#L11)
+
+Allocate only nonnegative free space after border sizes, margins and minimum gaps.
+
+<a name="stack__layout_8hpp_1a2645d40ad2cdb6bdc2c545ae9bbf2b73aea2b2676c28c0db26d39331a336c6b92"></a>
+
+#### `start`
+
+Pack against the leading content edge.
+
+<a name="stack__layout_8hpp_1a2645d40ad2cdb6bdc2c545ae9bbf2b73aadb115059e28d960fa8badfac5516667"></a>
+
+#### `center`
+
+Equal leading/trailing free space.
+
+<a name="stack__layout_8hpp_1a2645d40ad2cdb6bdc2c545ae9bbf2b73a7f021a1415b86f2d013b2618fb31ae53"></a>
+
+#### `end`
+
+Pack against the trailing content edge.
+
+<a name="stack__layout_8hpp_1a2645d40ad2cdb6bdc2c545ae9bbf2b73ac216eee7ecaa1719d5030289ab864826"></a>
+
+#### `space_between`
+
+Extra space only between children; a single child stays at start.
+
+<a name="stack__layout_8hpp_1a2645d40ad2cdb6bdc2c545ae9bbf2b73aa859ffca3c0e583c05a2bf0bd61c50db"></a>
+
+#### `space_around`
+
+Equal interior space, half that amount at each edge.
+
+<a name="stack__layout_8hpp_1a2645d40ad2cdb6bdc2c545ae9bbf2b73a7ec000ed82f3992d7c7a5d007d4253d4"></a>
+
+#### `space_evenly`
+
+Equal interior and edge free space.
+
+<a name="stack__layout_8hpp_1aead4e158194a0b0e491e43daaa683ddb"></a>
+
+### `stack_fill`
+
+```cpp
+stack_fill
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/42b7b2d7eea63916b978b006cbf055db428381bf/libs/ui/include/atlas/ui/stack_layout.hpp#L22)
+
+Common fixed child requests always retain their size.
+
+<a name="stack__layout_8hpp_1aead4e158194a0b0e491e43daaa683ddba334c4a4c42fdb79d7ebc3e73b517e6f8"></a>
+
+#### `none`
+
+Preserve measured border extents.
+
+<a name="stack__layout_8hpp_1aead4e158194a0b0e491e43daaa683ddba4faf3f7dac80284242e824e45f36be51"></a>
+
+#### `weighted`
+
+Grow automatic axes using child weights, respecting maxima.
+
+<a name="stack__layout_8hpp_1aecc5178a032ecd64e6e5ed64417c7470"></a>
+
+### `stack_overflow`
+
+```cpp
+stack_overflow
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/42b7b2d7eea63916b978b006cbf055db428381bf/libs/ui/include/atlas/ui/stack_layout.hpp#L29)
+
+Minimum gaps, margins and fixed/minimum extents can still overflow.
+
+<a name="stack__layout_8hpp_1aecc5178a032ecd64e6e5ed64417c7470ab394126a0e52e75f1e3d535d0fb0d33c"></a>
+
+#### `allow`
+
+Keep measured sizes and overflow the trailing edge.
+
+<a name="stack__layout_8hpp_1aecc5178a032ecd64e6e5ed64417c7470a91808da94826016395b10b662ed4363b"></a>
+
+#### `shrink`
+
+Shrink automatic axes using child weights, respecting minima.
+
 ## Typedef
 
 <a name="commands_8hpp_1a73fcf0bdeed4c7d20e5de46a1c63be65"></a>
@@ -219,7 +319,7 @@ using atlas::ui::property_value =
 std::variant<float, bool, std::monostate>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c3e71bfb9d8d0d43e870465ae31b90524a7b7c4/libs/ui/include/atlas/ui/commands.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/42b7b2d7eea63916b978b006cbf055db428381bf/libs/ui/include/atlas/ui/commands.hpp#L37)
 
 Monostate restores automatic width/height.
 
@@ -232,7 +332,7 @@ using atlas::ui::panel_layout = std::variant<overlay_layout, leaf_layout, size_b
                                  vertical_layout, canvas_layout>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c3e71bfb9d8d0d43e870465ae31b90524a7b7c4/libs/ui/include/atlas/ui/panel_layout.hpp#L51)
+[Source](https://github.com/ocarizr/atlas-ui/blob/42b7b2d7eea63916b978b006cbf055db428381bf/libs/ui/include/atlas/ui/panel_layout.hpp#L58)
 
 Closed typed policies.
 
@@ -246,7 +346,7 @@ Closed typed policies.
 layout_point atlas::ui::resolve_transform_origin(layout_rect bounds, visual_style visual={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c3e71bfb9d8d0d43e870465ae31b90524a7b7c4/libs/ui/include/atlas/ui/visual_style.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/42b7b2d7eea63916b978b006cbf055db428381bf/libs/ui/include/atlas/ui/visual_style.hpp#L24)
 
 Resolve an untransformed border pivot.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c3e71bfb9d8d0d43e870465ae31b90524a7b7c4/libs/ui/include/atlas/ui/layout_engine.hpp#L13)
+[Source](https://github.com/ocarizr/atlas-ui/blob/42b7b2d7eea63916b978b006cbf055db428381bf/libs/ui/include/atlas/ui/layout_engine.hpp#L13)
 
 Explicit work limits, not global memory quotas.
 
@@ -16,7 +16,7 @@ Explicit work limits, not global memory quotas.
 std::size_t atlas::ui::layout_limits::max_nodes = 65536
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c3e71bfb9d8d0d43e870465ae31b90524a7b7c4/libs/ui/include/atlas/ui/layout_engine.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/42b7b2d7eea63916b978b006cbf055db428381bf/libs/ui/include/atlas/ui/layout_engine.hpp#L15)
 
 Supported range is 1..65536.
 
@@ -28,7 +28,7 @@ Supported range is 1..65536.
 std::size_t atlas::ui::layout_limits::min_parallel_nodes = 4096
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c3e71bfb9d8d0d43e870465ae31b90524a7b7c4/libs/ui/include/atlas/ui/layout_engine.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/42b7b2d7eea63916b978b006cbf055db428381bf/libs/ui/include/atlas/ui/layout_engine.hpp#L16)
 
 Small forests stay on the coordinator.
 
@@ -40,7 +40,7 @@ Small forests stay on the coordinator.
 std::uint32_t atlas::ui::layout_limits::max_chunks = 16
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c3e71bfb9d8d0d43e870465ae31b90524a7b7c4/libs/ui/include/atlas/ui/layout_engine.hpp#L17)
+[Source](https://github.com/ocarizr/atlas-ui/blob/42b7b2d7eea63916b978b006cbf055db428381bf/libs/ui/include/atlas/ui/layout_engine.hpp#L17)
 
 Root chunk cap; one disables job admission.
 

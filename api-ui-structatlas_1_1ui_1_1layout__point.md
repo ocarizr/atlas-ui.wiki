@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c3e71bfb9d8d0d43e870465ae31b90524a7b7c4/libs/ui/include/atlas/ui/visual_style.hpp#L10)
+[Source](https://github.com/ocarizr/atlas-ui/blob/42b7b2d7eea63916b978b006cbf055db428381bf/libs/ui/include/atlas/ui/visual_style.hpp#L10)
 
 Lightweight value without native SDK types.
 
@@ -16,7 +16,7 @@ Lightweight value without native SDK types.
 float atlas::ui::layout_point::x = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c3e71bfb9d8d0d43e870465ae31b90524a7b7c4/libs/ui/include/atlas/ui/visual_style.hpp#L12)
+[Source](https://github.com/ocarizr/atlas-ui/blob/42b7b2d7eea63916b978b006cbf055db428381bf/libs/ui/include/atlas/ui/visual_style.hpp#L12)
 
 Horizontal logical or normalized coordinate, according to the contract.
 
@@ -28,7 +28,7 @@ Horizontal logical or normalized coordinate, according to the contract.
 float atlas::ui::layout_point::y = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c3e71bfb9d8d0d43e870465ae31b90524a7b7c4/libs/ui/include/atlas/ui/visual_style.hpp#L13)
+[Source](https://github.com/ocarizr/atlas-ui/blob/42b7b2d7eea63916b978b006cbf055db428381bf/libs/ui/include/atlas/ui/visual_style.hpp#L13)
 
 Vertical logical or normalized coordinate.
 
@@ -42,7 +42,7 @@ Vertical logical or normalized coordinate.
 bool atlas::ui::layout_point::operator==(const layout_point &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c3e71bfb9d8d0d43e870465ae31b90524a7b7c4/libs/ui/include/atlas/ui/visual_style.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/42b7b2d7eea63916b978b006cbf055db428381bf/libs/ui/include/atlas/ui/visual_style.hpp#L14)
 
 Compare coordinates.
 

@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/9c3e71bfb9d8d0d43e870465ae31b90524a7b7c4/libs/ui)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/42b7b2d7eea63916b978b006cbf055db428381bf/libs/ui)
 
 - [atlas::ui::command_batch](api-ui-classatlas_1_1ui_1_1command__batch) (class)
 - [atlas::ui::command_buffer](api-ui-classatlas_1_1ui_1_1command__buffer) (class)
@@ -29,6 +29,7 @@
 - [panel_layout.hpp](api-ui-panel__layout_8hpp) (file)
 - [phase_results.hpp](api-ui-phase__results_8hpp) (file)
 - [phase_work.hpp](api-ui-phase__work_8hpp) (file)
+- [stack_layout.hpp](api-ui-stack__layout_8hpp) (file)
 - [atlas::ui::canvas_axis](api-ui-structatlas_1_1ui_1_1canvas__axis) (struct)
 - [atlas::ui::canvas_layout](api-ui-structatlas_1_1ui_1_1canvas__layout) (struct)
 - [atlas::ui::canvas_slot](api-ui-structatlas_1_1ui_1_1canvas__slot) (struct)
@@ -59,6 +60,8 @@
 - [atlas::ui::property_write](api-ui-structatlas_1_1ui_1_1property__write) (struct)
 - [atlas::ui::requested_properties](api-ui-structatlas_1_1ui_1_1requested__properties) (struct)
 - [atlas::ui::size_box_layout](api-ui-structatlas_1_1ui_1_1size__box__layout) (struct)
+- [atlas::ui::stack_slot](api-ui-structatlas_1_1ui_1_1stack__slot) (struct)
+- [atlas::ui::stack_slot_record](api-ui-structatlas_1_1ui_1_1stack__slot__record) (struct)
 - [atlas::ui::tree_limits](api-ui-structatlas_1_1ui_1_1tree__limits) (struct)
 - [atlas::ui::vertical_layout](api-ui-structatlas_1_1ui_1_1vertical__layout) (struct)
 - [atlas::ui::visual_style](api-ui-structatlas_1_1ui_1_1visual__style) (struct)
