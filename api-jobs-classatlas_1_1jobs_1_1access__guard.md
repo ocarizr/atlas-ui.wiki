@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6dfcc0614d220f2c0d64b0387fd095cbe29441f4/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L127)
+[Source](https://github.com/ocarizr/atlas-ui/blob/439078cf7ee38f5eef9d550efa79d24ab9235da5/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L127)
 
 Declare every access before touching the memory. The guard belongs to this callback's scope; it neither owns the memory nor performs the user's accesses.
 
@@ -16,7 +16,7 @@ Declare every access before touching the memory. The guard belongs to this callb
 atlas::jobs::access_guard::access_guard()=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6dfcc0614d220f2c0d64b0387fd095cbe29441f4/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L132)
+[Source](https://github.com/ocarizr/atlas-ui/blob/439078cf7ee38f5eef9d550efa79d24ab9235da5/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L132)
 
 Initialize move-only declared-access registration; destroy it inside the callback before the last access ends.
 
@@ -28,7 +28,7 @@ Initialize move-only declared-access registration; destroy it inside the callbac
 atlas::jobs::access_guard::~access_guard()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6dfcc0614d220f2c0d64b0387fd095cbe29441f4/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L134)
+[Source](https://github.com/ocarizr/atlas-ui/blob/439078cf7ee38f5eef9d550efa79d24ab9235da5/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L134)
 
 Retire this live access registration without throwing.
 
@@ -40,7 +40,7 @@ Retire this live access registration without throwing.
 atlas::jobs::access_guard::access_guard(access_guard &&other) noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6dfcc0614d220f2c0d64b0387fd095cbe29441f4/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L137)
+[Source](https://github.com/ocarizr/atlas-ui/blob/439078cf7ee38f5eef9d550efa79d24ab9235da5/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L137)
 
 Initialize move-only declared-access registration; destroy it inside the callback before the last access ends.
 
@@ -52,7 +52,7 @@ Initialize move-only declared-access registration; destroy it inside the callbac
 access_guard & atlas::jobs::access_guard::operator=(access_guard &&other) noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6dfcc0614d220f2c0d64b0387fd095cbe29441f4/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L139)
+[Source](https://github.com/ocarizr/atlas-ui/blob/439078cf7ee38f5eef9d550efa79d24ab9235da5/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L139)
 
 Transfer the owned state and leave the moved-from object safely destructible.
 
@@ -64,7 +64,7 @@ Transfer the owned state and leave the moved-from object safely destructible.
 atlas::jobs::access_guard::access_guard(const access_guard &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6dfcc0614d220f2c0d64b0387fd095cbe29441f4/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L141)
+[Source](https://github.com/ocarizr/atlas-ui/blob/439078cf7ee38f5eef9d550efa79d24ab9235da5/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L141)
 
 Disable copy construction/assignment to preserve unique lifecycle ownership.
 
@@ -76,7 +76,7 @@ Disable copy construction/assignment to preserve unique lifecycle ownership.
 access_guard & atlas::jobs::access_guard::operator=(const access_guard &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6dfcc0614d220f2c0d64b0387fd095cbe29441f4/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L143)
+[Source](https://github.com/ocarizr/atlas-ui/blob/439078cf7ee38f5eef9d550efa79d24ab9235da5/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L143)
 
 Disable copy construction/assignment to preserve unique lifecycle ownership.
 

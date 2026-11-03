@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6dfcc0614d220f2c0d64b0387fd095cbe29441f4/libs/ui/include/atlas/ui/commands.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/439078cf7ee38f5eef9d550efa79d24ab9235da5/libs/ui/include/atlas/ui/commands.hpp#L18)
 
 Session-local opaque identity; the future tree validates generation/liveness.
 
@@ -16,7 +16,7 @@ Session-local opaque identity; the future tree validates generation/liveness.
 std::uint32_t atlas::ui::element_handle::index = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6dfcc0614d220f2c0d64b0387fd095cbe29441f4/libs/ui/include/atlas/ui/commands.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/439078cf7ee38f5eef9d550efa79d24ab9235da5/libs/ui/include/atlas/ui/commands.hpp#L20)
 
 Slot zero is usable; generations distinguish reuse.
 
@@ -28,7 +28,7 @@ Slot zero is usable; generations distinguish reuse.
 std::uint32_t atlas::ui::element_handle::generation = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6dfcc0614d220f2c0d64b0387fd095cbe29441f4/libs/ui/include/atlas/ui/commands.hpp#L21)
+[Source](https://github.com/ocarizr/atlas-ui/blob/439078cf7ee38f5eef9d550efa79d24ab9235da5/libs/ui/include/atlas/ui/commands.hpp#L21)
 
 Zero denotes an invalid identity.
 
@@ -42,7 +42,7 @@ Zero denotes an invalid identity.
 bool atlas::ui::element_handle::operator==(const element_handle &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6dfcc0614d220f2c0d64b0387fd095cbe29441f4/libs/ui/include/atlas/ui/commands.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/439078cf7ee38f5eef9d550efa79d24ab9235da5/libs/ui/include/atlas/ui/commands.hpp#L22)
 
 Compare complete identities.
 
