@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/801c6e5833015b6fc776b0da58775568d18abeeb/libs/ui/include/atlas/ui/commands.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/66631f82a5b18abf3f9564e20be440abb1dfa469/libs/ui/include/atlas/ui/commands.hpp#L15)
 
 
 
@@ -106,7 +106,7 @@
 property
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/801c6e5833015b6fc776b0da58775568d18abeeb/libs/ui/include/atlas/ui/commands.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/66631f82a5b18abf3f9564e20be440abb1dfa469/libs/ui/include/atlas/ui/commands.hpp#L29)
 
 Initial absolute property vocabulary; actions and relative deltas are separate contracts.
 
@@ -142,7 +142,7 @@ Boolean visibility request.
 boundary_side
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/801c6e5833015b6fc776b0da58775568d18abeeb/libs/ui/include/atlas/ui/layout_boundary.hpp#L12)
+[Source](https://github.com/ocarizr/atlas-ui/blob/66631f82a5b18abf3f9564e20be440abb1dfa469/libs/ui/include/atlas/ui/layout_boundary.hpp#L12)
 
 Direction is explicit; no mutual constraint equation is inferred.
 
@@ -166,7 +166,7 @@ Target outer end precedes the source outer start minus gap.
 boundary_sizing
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/801c6e5833015b6fc776b0da58775568d18abeeb/libs/ui/include/atlas/ui/layout_boundary.hpp#L19)
+[Source](https://github.com/ocarizr/atlas-ui/blob/66631f82a5b18abf3f9564e20be440abb1dfa469/libs/ui/include/atlas/ui/layout_boundary.hpp#L19)
 
 Allocation is independent from the direction of the sibling dependency.
 
@@ -190,7 +190,7 @@ Fill toward the parent content edge, subject to own fixed/min/max constraints.
 boundary_overflow
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/801c6e5833015b6fc776b0da58775568d18abeeb/libs/ui/include/atlas/ui/layout_boundary.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/66631f82a5b18abf3f9564e20be440abb1dfa469/libs/ui/include/atlas/ui/layout_boundary.hpp#L26)
 
 An impossible parent interval is either explicit overflow or an atomic failure.
 
@@ -214,7 +214,7 @@ Fail the entire layout when this axis's outer bounds cannot fit.
 canvas_sizing
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/801c6e5833015b6fc776b0da58775568d18abeeb/libs/ui/include/atlas/ui/layout_slot.hpp#L11)
+[Source](https://github.com/ocarizr/atlas-ui/blob/66631f82a5b18abf3f9564e20be440abb1dfa469/libs/ui/include/atlas/ui/layout_slot.hpp#L11)
 
 Common fixed requests take precedence over a stretched canvas slot.
 
@@ -238,7 +238,7 @@ Fill the anchor interval unless the child axis is explicitly fixed.
 layout_alignment
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/801c6e5833015b6fc776b0da58775568d18abeeb/libs/ui/include/atlas/ui/layout_types.hpp#L48)
+[Source](https://github.com/ocarizr/atlas-ui/blob/66631f82a5b18abf3f9564e20be440abb1dfa469/libs/ui/include/atlas/ui/layout_types.hpp#L48)
 
 Own alignment inside a parent slot, after margins.
 
@@ -274,7 +274,7 @@ Natural desired size at the trailing edge.
 canvas_measure
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/801c6e5833015b6fc776b0da58775568d18abeeb/libs/ui/include/atlas/ui/panel_layout.hpp#L46)
+[Source](https://github.com/ocarizr/atlas-ui/blob/66631f82a5b18abf3f9564e20be440abb1dfa469/libs/ui/include/atlas/ui/panel_layout.hpp#L46)
 
 Explicitly avoid parent-relative/content-size equations.
 
@@ -298,7 +298,7 @@ Include only zero-anchored desired-size children; reject other slots.
 stack_distribution
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/801c6e5833015b6fc776b0da58775568d18abeeb/libs/ui/include/atlas/ui/stack_layout.hpp#L11)
+[Source](https://github.com/ocarizr/atlas-ui/blob/66631f82a5b18abf3f9564e20be440abb1dfa469/libs/ui/include/atlas/ui/stack_layout.hpp#L11)
 
 Allocate only nonnegative free space after border sizes, margins and minimum gaps.
 
@@ -346,7 +346,7 @@ Equal interior and edge free space.
 stack_fill
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/801c6e5833015b6fc776b0da58775568d18abeeb/libs/ui/include/atlas/ui/stack_layout.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/66631f82a5b18abf3f9564e20be440abb1dfa469/libs/ui/include/atlas/ui/stack_layout.hpp#L22)
 
 Common fixed child requests always retain their size.
 
@@ -370,7 +370,7 @@ Grow automatic axes using child weights, respecting maxima.
 stack_overflow
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/801c6e5833015b6fc776b0da58775568d18abeeb/libs/ui/include/atlas/ui/stack_layout.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/66631f82a5b18abf3f9564e20be440abb1dfa469/libs/ui/include/atlas/ui/stack_layout.hpp#L29)
 
 Minimum gaps, margins and fixed/minimum extents can still overflow.
 
@@ -397,7 +397,7 @@ using atlas::ui::property_value =
 std::variant<float, bool, std::monostate>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/801c6e5833015b6fc776b0da58775568d18abeeb/libs/ui/include/atlas/ui/commands.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/66631f82a5b18abf3f9564e20be440abb1dfa469/libs/ui/include/atlas/ui/commands.hpp#L37)
 
 Monostate restores automatic width/height.
 
@@ -410,7 +410,7 @@ using atlas::ui::panel_layout = std::variant<overlay_layout, leaf_layout, size_b
                                  vertical_layout, canvas_layout>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/801c6e5833015b6fc776b0da58775568d18abeeb/libs/ui/include/atlas/ui/panel_layout.hpp#L58)
+[Source](https://github.com/ocarizr/atlas-ui/blob/66631f82a5b18abf3f9564e20be440abb1dfa469/libs/ui/include/atlas/ui/panel_layout.hpp#L58)
 
 Closed typed policies.
 
@@ -424,7 +424,7 @@ Closed typed policies.
 layout_point atlas::ui::resolve_transform_origin(layout_rect bounds, visual_style visual={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/801c6e5833015b6fc776b0da58775568d18abeeb/libs/ui/include/atlas/ui/visual_style.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/66631f82a5b18abf3f9564e20be440abb1dfa469/libs/ui/include/atlas/ui/visual_style.hpp#L24)
 
 Resolve an untransformed border pivot.
 

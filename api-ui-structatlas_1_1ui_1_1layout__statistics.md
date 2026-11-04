@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/801c6e5833015b6fc776b0da58775568d18abeeb/libs/ui/include/atlas/ui/layout_engine.hpp#L21)
+[Source](https://github.com/ocarizr/atlas-ui/blob/66631f82a5b18abf3f9564e20be440abb1dfa469/libs/ui/include/atlas/ui/layout_engine.hpp#L22)
 
 Observations of the latest calculation.
 
@@ -16,7 +16,7 @@ Observations of the latest calculation.
 std::size_t atlas::ui::layout_statistics::measured_nodes = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/801c6e5833015b6fc776b0da58775568d18abeeb/libs/ui/include/atlas/ui/layout_engine.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/66631f82a5b18abf3f9564e20be440abb1dfa469/libs/ui/include/atlas/ui/layout_engine.hpp#L24)
 
 Nodes measured after exact cache comparison.
 
@@ -28,7 +28,7 @@ Nodes measured after exact cache comparison.
 std::size_t atlas::ui::layout_statistics::arranged_nodes = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/801c6e5833015b6fc776b0da58775568d18abeeb/libs/ui/include/atlas/ui/layout_engine.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/66631f82a5b18abf3f9564e20be440abb1dfa469/libs/ui/include/atlas/ui/layout_engine.hpp#L25)
 
 Nodes assigned rectangles.
 
@@ -40,7 +40,7 @@ Nodes assigned rectangles.
 std::size_t atlas::ui::layout_statistics::cached_roots = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/801c6e5833015b6fc776b0da58775568d18abeeb/libs/ui/include/atlas/ui/layout_engine.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/66631f82a5b18abf3f9564e20be440abb1dfa469/libs/ui/include/atlas/ui/layout_engine.hpp#L26)
 
 Roots reused without numeric layout work.
 
@@ -52,7 +52,7 @@ Roots reused without numeric layout work.
 std::size_t atlas::ui::layout_statistics::admitted_jobs = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/801c6e5833015b6fc776b0da58775568d18abeeb/libs/ui/include/atlas/ui/layout_engine.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/66631f82a5b18abf3f9564e20be440abb1dfa469/libs/ui/include/atlas/ui/layout_engine.hpp#L27)
 
 Accepted jobs across both joined phases.
 
@@ -64,7 +64,43 @@ Accepted jobs across both joined phases.
 bool atlas::ui::layout_statistics::failed = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/801c6e5833015b6fc776b0da58775568d18abeeb/libs/ui/include/atlas/ui/layout_engine.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/66631f82a5b18abf3f9564e20be440abb1dfa469/libs/ui/include/atlas/ui/layout_engine.hpp#L28)
 
 No partial result was returned.
+
+<a name="structatlas_1_1ui_1_1layout__statistics_1a5abb87784c247793a2716d97893e33dd"></a>
+
+### `subtree_ranges`
+
+```cpp
+std::size_t atlas::ui::layout_statistics::subtree_ranges = 0
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/66631f82a5b18abf3f9564e20be440abb1dfa469/libs/ui/include/atlas/ui/layout_engine.hpp#L29)
+
+Disjoint measurement ranges in a single changed root.
+
+<a name="structatlas_1_1ui_1_1layout__statistics_1a2351d4e526f2e589f458cb2601639839"></a>
+
+### `subtree_nodes`
+
+```cpp
+std::size_t atlas::ui::layout_statistics::subtree_nodes = 0
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/66631f82a5b18abf3f9564e20be440abb1dfa469/libs/ui/include/atlas/ui/layout_engine.hpp#L30)
+
+Nodes measured by those ranges before ancestor reduction.
+
+<a name="structatlas_1_1ui_1_1layout__statistics_1a50e45c6d59560564bf7f4854743a8c3a"></a>
+
+### `scheduling_bytes`
+
+```cpp
+std::size_t atlas::ui::layout_statistics::scheduling_bytes = 0
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/66631f82a5b18abf3f9564e20be440abb1dfa469/libs/ui/include/atlas/ui/layout_engine.hpp#L31)
+
+Requested planner capacity; excludes scheduler/outputs.
 

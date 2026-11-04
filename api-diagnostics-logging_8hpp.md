@@ -2,7 +2,7 @@
 
 [Library index](library-diagnostics)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/801c6e5833015b6fc776b0da58775568d18abeeb/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/66631f82a5b18abf3f9564e20be440abb1dfa469/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L1)
 
 Explicit structured logging, filtering and bounded producer/backend lifecycle.
 

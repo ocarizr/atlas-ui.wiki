@@ -2,7 +2,7 @@
 
 [Library index](library-renderer_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/801c6e5833015b6fc776b0da58775568d18abeeb/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L12)
+[Source](https://github.com/ocarizr/atlas-ui/blob/66631f82a5b18abf3f9564e20be440abb1dfa469/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L12)
 
 Uploaded sampled texture and its retained descriptor; owned by [texture_upload](api-renderer_content-classatlas_1_1renderer__content_1_1texture__upload).
 
@@ -16,7 +16,7 @@ Uploaded sampled texture and its retained descriptor; owned by [texture_upload](
 renderer::texture_handle atlas::renderer_content::texture_binding::texture
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/801c6e5833015b6fc776b0da58775568d18abeeb/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/66631f82a5b18abf3f9564e20be440abb1dfa469/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L14)
 
 Valid until its upload owner is destroyed/cancelled.
 
@@ -28,7 +28,7 @@ Valid until its upload owner is destroyed/cancelled.
 renderer::descriptor_handle atlas::renderer_content::texture_binding::view
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/801c6e5833015b6fc776b0da58775568d18abeeb/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/66631f82a5b18abf3f9564e20be440abb1dfa469/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L15)
 
 Shader-readable RGBA8 view.
 

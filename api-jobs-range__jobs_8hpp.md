@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/801c6e5833015b6fc776b0da58775568d18abeeb/libs/jobs/include/atlas/jobs/detail/range_jobs.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/66631f82a5b18abf3f9564e20be440abb1dfa469/libs/jobs/include/atlas/jobs/detail/range_jobs.hpp#L1)
 
 Disjoint borrowed range chunks with explicit input lifetime and scoped joins.
 

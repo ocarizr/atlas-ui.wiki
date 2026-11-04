@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/801c6e5833015b6fc776b0da58775568d18abeeb/libs/ui/include/atlas/ui/element_state.hpp#L13)
+[Source](https://github.com/ocarizr/atlas-ui/blob/66631f82a5b18abf3f9564e20be440abb1dfa469/libs/ui/include/atlas/ui/element_state.hpp#L13)
 
 Committed local requests; no computed layout or inherited visibility is evaluated.
 
@@ -16,7 +16,7 @@ Committed local requests; no computed layout or inherited visibility is evaluate
 float atlas::ui::requested_properties::width = 0.f
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/801c6e5833015b6fc776b0da58775568d18abeeb/libs/ui/include/atlas/ui/element_state.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/66631f82a5b18abf3f9564e20be440abb1dfa469/libs/ui/include/atlas/ui/element_state.hpp#L15)
 
 Finite nonnegative requested width.
 
@@ -28,7 +28,7 @@ Finite nonnegative requested width.
 float atlas::ui::requested_properties::height = 0.f
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/801c6e5833015b6fc776b0da58775568d18abeeb/libs/ui/include/atlas/ui/element_state.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/66631f82a5b18abf3f9564e20be440abb1dfa469/libs/ui/include/atlas/ui/element_state.hpp#L16)
 
 Finite nonnegative requested height.
 
@@ -40,7 +40,7 @@ Finite nonnegative requested height.
 float atlas::ui::requested_properties::opacity = 1.f
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/801c6e5833015b6fc776b0da58775568d18abeeb/libs/ui/include/atlas/ui/element_state.hpp#L17)
+[Source](https://github.com/ocarizr/atlas-ui/blob/66631f82a5b18abf3f9564e20be440abb1dfa469/libs/ui/include/atlas/ui/element_state.hpp#L17)
 
 Local opacity in [0, 1].
 
@@ -52,7 +52,7 @@ Local opacity in [0, 1].
 bool atlas::ui::requested_properties::visible = true
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/801c6e5833015b6fc776b0da58775568d18abeeb/libs/ui/include/atlas/ui/element_state.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/66631f82a5b18abf3f9564e20be440abb1dfa469/libs/ui/include/atlas/ui/element_state.hpp#L18)
 
 Local visibility, independent of parent visibility and culling.
 
@@ -64,7 +64,7 @@ Local visibility, independent of parent visibility and culling.
 bool atlas::ui::requested_properties::width_fixed = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/801c6e5833015b6fc776b0da58775568d18abeeb/libs/ui/include/atlas/ui/element_state.hpp#L19)
+[Source](https://github.com/ocarizr/atlas-ui/blob/66631f82a5b18abf3f9564e20be440abb1dfa469/libs/ui/include/atlas/ui/element_state.hpp#L19)
 
 Explicit zero differs from automatic width.
 
@@ -76,7 +76,7 @@ Explicit zero differs from automatic width.
 bool atlas::ui::requested_properties::height_fixed = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/801c6e5833015b6fc776b0da58775568d18abeeb/libs/ui/include/atlas/ui/element_state.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/66631f82a5b18abf3f9564e20be440abb1dfa469/libs/ui/include/atlas/ui/element_state.hpp#L20)
 
 Monostate restores automatic height.
 
@@ -90,7 +90,7 @@ Monostate restores automatic height.
 bool atlas::ui::requested_properties::operator==(const requested_properties &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/801c6e5833015b6fc776b0da58775568d18abeeb/libs/ui/include/atlas/ui/element_state.hpp#L21)
+[Source](https://github.com/ocarizr/atlas-ui/blob/66631f82a5b18abf3f9564e20be440abb1dfa469/libs/ui/include/atlas/ui/element_state.hpp#L21)
 
 Compare complete requests.
 
