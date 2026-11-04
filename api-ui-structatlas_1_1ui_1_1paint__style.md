@@ -1,0 +1,108 @@
+# atlas::ui::paint_style
+
+[Library index](library-ui)
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/dece52cc12db18a52dfd6487d45204c45d55d855/libs/ui/include/atlas/ui/paint_style.hpp#L11)
+
+Sparse component; no graphics resource or platform SDK dependency.
+
+## Public Attrib
+
+<a name="structatlas_1_1ui_1_1paint__style_1ac0fa0518c6d07ebd0b893f0548bb0bf9"></a>
+
+### `fill`
+
+```cpp
+bool atlas::ui::paint_style::fill = false
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/dece52cc12db18a52dfd6487d45204c45d55d855/libs/ui/include/atlas/ui/paint_style.hpp#L13)
+
+Draw this border rectangle; containers need not have a background.
+
+<a name="structatlas_1_1ui_1_1paint__style_1a24fbffb4aaaeda3998279756073f607b"></a>
+
+### `clip`
+
+```cpp
+bool atlas::ui::paint_style::clip = false
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/dece52cc12db18a52dfd6487d45204c45d55d855/libs/ui/include/atlas/ui/paint_style.hpp#L14)
+
+Intersect this translated border with the inherited rectangular clip.
+
+<a name="structatlas_1_1ui_1_1paint__style_1ad33425331b035048c9d425a467156703"></a>
+
+### `layer`
+
+```cpp
+std::int32_t atlas::ui::paint_style::layer = 0
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/dece52cc12db18a52dfd6487d45204c45d55d855/libs/ui/include/atlas/ui/paint_style.hpp#L15)
+
+Smaller is foreground; each element isolates its descendants.
+
+<a name="structatlas_1_1ui_1_1paint__style_1a525cad4cf2f6364dd3a2b3f68a6f11a8"></a>
+
+### `color`
+
+```cpp
+std::array<float, 4> atlas::ui::paint_style::color {1, 1, 1, 1}
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/dece52cc12db18a52dfd6487d45204c45d55d855/libs/ui/include/atlas/ui/paint_style.hpp#L16)
+
+Straight-alpha linear RGBA in [0,1].
+
+<a name="structatlas_1_1ui_1_1paint__style_1af58a309e28c05bf25add7a9bb8cb3d25"></a>
+
+### `texture`
+
+```cpp
+std::uint64_t atlas::ui::paint_style::texture = 0
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/dece52cc12db18a52dfd6487d45204c45d55d855/libs/ui/include/atlas/ui/paint_style.hpp#L17)
+
+Zero means solid; nonzero is a consumer-resolved resident key.
+
+<a name="structatlas_1_1ui_1_1paint__style_1a3a233c82db65dcd7d37835fefdcab57f"></a>
+
+### `uv`
+
+```cpp
+layout_rect atlas::ui::paint_style::uv {0, 0, 1, 1}
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/dece52cc12db18a52dfd6487d45204c45d55d855/libs/ui/include/atlas/ui/paint_style.hpp#L18)
+
+Finite normalized texture region, nonnegative extent.
+
+<a name="structatlas_1_1ui_1_1paint__style_1ab32b0c2677586bb15478b23131c27102"></a>
+
+### `translation`
+
+```cpp
+layout_point atlas::ui::paint_style::translation {}
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/dece52cc12db18a52dfd6487d45204c45d55d855/libs/ui/include/atlas/ui/paint_style.hpp#L19)
+
+Finite paint-only offset inherited by descendants.
+
+## Public Func
+
+<a name="structatlas_1_1ui_1_1paint__style_1a783f79f278be70957c294617cc80d005"></a>
+
+### `operator==`
+
+```cpp
+bool atlas::ui::paint_style::operator==(const paint_style &) const =default
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/dece52cc12db18a52dfd6487d45204c45d55d855/libs/ui/include/atlas/ui/paint_style.hpp#L20)
+
+Exact appearance comparison.
+

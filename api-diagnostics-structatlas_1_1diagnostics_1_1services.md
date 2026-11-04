@@ -2,7 +2,7 @@
 
 [Library index](library-diagnostics)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/66631f82a5b18abf3f9564e20be440abb1dfa469/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/dece52cc12db18a52dfd6487d45204c45d55d855/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L26)
 
 Immutable optional destinations retained by their owning library instance.
 
@@ -16,7 +16,7 @@ Immutable optional destinations retained by their owning library instance.
 std::shared_ptr<logger> atlas::diagnostics::services::log
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/66631f82a5b18abf3f9564e20be440abb1dfa469/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/dece52cc12db18a52dfd6487d45204c45d55d855/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L28)
 
 Optional structured logger; no implicit backend is created.
 
@@ -28,7 +28,7 @@ Optional structured logger; no implicit backend is created.
 std::shared_ptr<profiler> atlas::diagnostics::services::profile
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/66631f82a5b18abf3f9564e20be440abb1dfa469/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/dece52cc12db18a52dfd6487d45204c45d55d855/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L29)
 
 Optional bounded CPU capture, shared across subsystems.
 

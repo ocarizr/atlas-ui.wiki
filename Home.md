@@ -2,7 +2,7 @@
 
 Generated from public C++ headers by Doxygen. Edit source comments to change these pages.
 
-[Source revision `66631f82a5b1`](https://github.com/ocarizr/atlas-ui/tree/66631f82a5b18abf3f9564e20be440abb1dfa469)
+[Source revision `dece52cc12db`](https://github.com/ocarizr/atlas-ui/tree/dece52cc12db18a52dfd6487d45204c45d55d855)
 
 ## Libraries
 
@@ -18,4 +18,5 @@ Generated from public C++ headers by Doxygen. Edit source comments to change the
 - [renderer_jobs](library-renderer_jobs)
 - [streaming](library-streaming)
 - [ui](library-ui)
+- [ui_renderer](library-ui_renderer)
 - [window](library-window)

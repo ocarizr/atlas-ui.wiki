@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/66631f82a5b18abf3f9564e20be440abb1dfa469/libs/ui)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/dece52cc12db18a52dfd6487d45204c45d55d855/libs/ui)
 
 - [atlas::ui::command_batch](api-ui-classatlas_1_1ui_1_1command__batch) (class)
 - [atlas::ui::command_buffer](api-ui-classatlas_1_1ui_1_1command__buffer) (class)
@@ -13,6 +13,8 @@
 - [atlas::ui::frame_executor](api-ui-classatlas_1_1ui_1_1frame__executor) (class)
 - [atlas::ui::layout_engine](api-ui-classatlas_1_1ui_1_1layout__engine) (class)
 - [atlas::ui::layout_snapshot](api-ui-classatlas_1_1ui_1_1layout__snapshot) (class)
+- [atlas::ui::paint_engine](api-ui-classatlas_1_1ui_1_1paint__engine) (class)
+- [atlas::ui::paint_snapshot](api-ui-classatlas_1_1ui_1_1paint__snapshot) (class)
 - [atlas::ui::phase_results](api-ui-classatlas_1_1ui_1_1phase__results) (class)
 - [commands.hpp](api-ui-commands_8hpp) (file)
 - [element_snapshot.hpp](api-ui-element__snapshot_8hpp) (file)
@@ -27,6 +29,8 @@
 - [atlas](api-ui-namespaceatlas) (namespace)
 - [atlas::ui](api-ui-namespaceatlas_1_1ui) (namespace)
 - [atlas::ui::detail](api-ui-namespaceatlas_1_1ui_1_1detail) (namespace)
+- [paint_engine.hpp](api-ui-paint__engine_8hpp) (file)
+- [paint_style.hpp](api-ui-paint__style_8hpp) (file)
 - [panel_layout.hpp](api-ui-panel__layout_8hpp) (file)
 - [phase_results.hpp](api-ui-phase__results_8hpp) (file)
 - [phase_work.hpp](api-ui-phase__work_8hpp) (file)
@@ -59,6 +63,11 @@
 - [atlas::ui::layout_style](api-ui-structatlas_1_1ui_1_1layout__style) (struct)
 - [atlas::ui::leaf_layout](api-ui-structatlas_1_1ui_1_1leaf__layout) (struct)
 - [atlas::ui::overlay_layout](api-ui-structatlas_1_1ui_1_1overlay__layout) (struct)
+- [atlas::ui::paint_limits](api-ui-structatlas_1_1ui_1_1paint__limits) (struct)
+- [atlas::ui::paint_quad](api-ui-structatlas_1_1ui_1_1paint__quad) (struct)
+- [atlas::ui::paint_statistics](api-ui-structatlas_1_1ui_1_1paint__statistics) (struct)
+- [atlas::ui::paint_style](api-ui-structatlas_1_1ui_1_1paint__style) (struct)
+- [atlas::ui::paint_vertex](api-ui-structatlas_1_1ui_1_1paint__vertex) (struct)
 - [atlas::ui::phase_identity](api-ui-structatlas_1_1ui_1_1phase__identity) (struct)
 - [atlas::ui::phase_range](api-ui-structatlas_1_1ui_1_1phase__range) (struct)
 - [atlas::ui::property_write](api-ui-structatlas_1_1ui_1_1property__write) (struct)
