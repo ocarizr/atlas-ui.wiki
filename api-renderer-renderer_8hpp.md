@@ -2,7 +2,7 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/705d0ff18f8ed5ff99fb770d507510fe9c8ee683/libs/renderer/include/atlas/renderer/renderer.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/45f22a86b625458f8e464f73ae55a3c286e5540b/libs/renderer/include/atlas/renderer/renderer.hpp#L1)
 
 Thread-affine graphics device and presentation surfaces, independent of UI content.
 

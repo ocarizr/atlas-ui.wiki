@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/705d0ff18f8ed5ff99fb770d507510fe9c8ee683/libs/ui/include/atlas/ui/commands.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/45f22a86b625458f8e464f73ae55a3c286e5540b/libs/ui/include/atlas/ui/commands.hpp#L15)
 
 
 
@@ -34,6 +34,8 @@
 
 - [atlas::ui::element_tree](api-ui-classatlas_1_1ui_1_1element__tree)
 
+- [atlas::ui::event_response](api-ui-structatlas_1_1ui_1_1event__response)
+
 - [atlas::ui::frame_executor](api-ui-classatlas_1_1ui_1_1frame__executor)
 
 - [atlas::ui::frame_limits](api-ui-structatlas_1_1ui_1_1frame__limits)
@@ -45,6 +47,18 @@
 - [atlas::ui::image_placement](api-ui-structatlas_1_1ui_1_1image__placement)
 
 - [atlas::ui::image_sampling](api-ui-structatlas_1_1ui_1_1image__sampling)
+
+- [atlas::ui::input_event](api-ui-structatlas_1_1ui_1_1input__event)
+
+- [atlas::ui::input_handler](api-ui-classatlas_1_1ui_1_1input__handler)
+
+- [atlas::ui::input_limits](api-ui-structatlas_1_1ui_1_1input__limits)
+
+- [atlas::ui::input_session](api-ui-classatlas_1_1ui_1_1input__session)
+
+- [atlas::ui::input_statistics](api-ui-structatlas_1_1ui_1_1input__statistics)
+
+- [atlas::ui::interaction_options](api-ui-structatlas_1_1ui_1_1interaction__options)
 
 - [atlas::ui::invalidation](api-ui-structatlas_1_1ui_1_1invalidation)
 
@@ -102,6 +116,8 @@
 
 - [atlas::ui::requested_properties](api-ui-structatlas_1_1ui_1_1requested__properties)
 
+- [atlas::ui::routed_event](api-ui-structatlas_1_1ui_1_1routed__event)
+
 - [atlas::ui::size_box_layout](api-ui-structatlas_1_1ui_1_1size__box__layout)
 
 - [atlas::ui::stack_slot](api-ui-structatlas_1_1ui_1_1stack__slot)
@@ -124,7 +140,7 @@
 property
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/705d0ff18f8ed5ff99fb770d507510fe9c8ee683/libs/ui/include/atlas/ui/commands.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/45f22a86b625458f8e464f73ae55a3c286e5540b/libs/ui/include/atlas/ui/commands.hpp#L29)
 
 Initial absolute property vocabulary; actions and relative deltas are separate contracts.
 
@@ -160,7 +176,7 @@ Boolean visibility request.
 image_fit
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/705d0ff18f8ed5ff99fb770d507510fe9c8ee683/libs/ui/include/atlas/ui/image_fit.hpp#L11)
+[Source](https://github.com/ocarizr/atlas-ui/blob/45f22a86b625458f8e464f73ae55a3c286e5540b/libs/ui/include/atlas/ui/image_fit.hpp#L11)
 
 Explicit aspect policy independent from source loading.
 
@@ -182,6 +198,246 @@ Center a fully visible source inside the border.
 
 Fill the border and crop normalized UVs symmetrically.
 
+<a name="input__session_8hpp_1a8c27dcb76d9e1cde52052b06c936596d"></a>
+
+### `input_kind`
+
+```cpp
+input_kind
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/45f22a86b625458f8e464f73ae55a3c286e5540b/libs/ui/include/atlas/ui/input_session.hpp#L12)
+
+Platform adapters and replay supply logical viewport coordinates and semantic key IDs.
+
+<a name="input__session_8hpp_1a8c27dcb76d9e1cde52052b06c936596daf96d2d71fc1d024a3994363c7c0cb466"></a>
+
+#### `pointer_move`
+
+Primary-pointer movement.
+
+<a name="input__session_8hpp_1a8c27dcb76d9e1cde52052b06c936596da3a8749ae28212d7e02f2dbda9362bf26"></a>
+
+#### `pointer_down`
+
+Primary-button press.
+
+<a name="input__session_8hpp_1a8c27dcb76d9e1cde52052b06c936596da5e99f92840cae153677279289dcea91f"></a>
+
+#### `pointer_up`
+
+Primary-button release; capture ends after routing.
+
+<a name="input__session_8hpp_1a8c27dcb76d9e1cde52052b06c936596da362f47b3d511ef5c82287edc24498bbe"></a>
+
+#### `pointer_cancel`
+
+Cancel capture without clearing keyboard focus.
+
+<a name="input__session_8hpp_1a8c27dcb76d9e1cde52052b06c936596da2bc87a68a988b97dc980bc1424aac13d"></a>
+
+#### `pointer_leave`
+
+Pointer left the viewport; capture can continue.
+
+<a name="input__session_8hpp_1a8c27dcb76d9e1cde52052b06c936596da88aee4617a01e1e5da7f11f3b5fb7ac0"></a>
+
+#### `key_down`
+
+Semantic key press, routed to focus.
+
+<a name="input__session_8hpp_1a8c27dcb76d9e1cde52052b06c936596da2d19def4e5861d6d2e62450fcc84cb97"></a>
+
+#### `key_up`
+
+Semantic key release, routed to focus.
+
+<a name="input__session_8hpp_1a8c27dcb76d9e1cde52052b06c936596da418c5509e2171d55b0aee5c2ea4442b5"></a>
+
+#### `action`
+
+Semantic action routed to focus.
+
+<a name="input__session_8hpp_1a8c27dcb76d9e1cde52052b06c936596da6e354e3726efac08a3b8ae8758d74a4d"></a>
+
+#### `window_blur`
+
+Release capture, hover and focus after activation/input loss.
+
+<a name="input__session_8hpp_1aad06cb6a64fdf7c67b0cf302b2f73eb3"></a>
+
+### `event_kind`
+
+```cpp
+event_kind
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/45f22a86b625458f8e464f73ae55a3c286e5540b/libs/ui/include/atlas/ui/input_session.hpp#L34)
+
+Direct lifecycle events and routed input share one serial handler interface.
+
+<a name="input__session_8hpp_1aad06cb6a64fdf7c67b0cf302b2f73eb3aea2b2676c28c0db26d39331a336c6b92"></a>
+
+#### `start`
+
+First active participation, attempted once.
+
+<a name="input__session_8hpp_1aad06cb6a64fdf7c67b0cf302b2f73eb3a208f156d4a803025c284bb595a7576b4"></a>
+
+#### `enable`
+
+Transition to effective enabled state.
+
+<a name="input__session_8hpp_1aad06cb6a64fdf7c67b0cf302b2f73eb3a0aaa87422396fdd678498793b6d5250e"></a>
+
+#### `disable`
+
+Transition away from effective enabled state.
+
+<a name="input__session_8hpp_1aad06cb6a64fdf7c67b0cf302b2f73eb3a7f021a1415b86f2d013b2618fb31ae53"></a>
+
+#### `end`
+
+Start once, enable/disable transitions, end once.
+
+<a name="input__session_8hpp_1aad06cb6a64fdf7c67b0cf302b2f73eb3a80908fa568c88df4b9f1b5765f3ee2c7"></a>
+
+#### `process_input`
+
+Before raw packets in the input stage.
+
+<a name="input__session_8hpp_1aad06cb6a64fdf7c67b0cf302b2f73eb3ae5e5c0754f1e26bf915455e21cf2eba5"></a>
+
+#### `tick`
+
+Normal serial update production.
+
+<a name="input__session_8hpp_1aad06cb6a64fdf7c67b0cf302b2f73eb3a1c2ee8e73f10d26bc11703341de30bd5"></a>
+
+#### `late_tick`
+
+Serial production after the tick work boundary.
+
+<a name="input__session_8hpp_1aad06cb6a64fdf7c67b0cf302b2f73eb3a7d911c479ddfb53201da49f35e3eef30"></a>
+
+#### `end_frame`
+
+Ordered system stages.
+
+<a name="input__session_8hpp_1aad06cb6a64fdf7c67b0cf302b2f73eb3af96d2d71fc1d024a3994363c7c0cb466"></a>
+
+#### `pointer_move`
+
+Primary-pointer motion routed through hierarchy.
+
+<a name="input__session_8hpp_1aad06cb6a64fdf7c67b0cf302b2f73eb3a3a8749ae28212d7e02f2dbda9362bf26"></a>
+
+#### `pointer_down`
+
+Primary-button press routed through hierarchy.
+
+<a name="input__session_8hpp_1aad06cb6a64fdf7c67b0cf302b2f73eb3a5e99f92840cae153677279289dcea91f"></a>
+
+#### `pointer_up`
+
+Primary-button release routed through hierarchy.
+
+<a name="input__session_8hpp_1aad06cb6a64fdf7c67b0cf302b2f73eb3a362f47b3d511ef5c82287edc24498bbe"></a>
+
+#### `pointer_cancel`
+
+Primary-pointer routing.
+
+<a name="input__session_8hpp_1aad06cb6a64fdf7c67b0cf302b2f73eb3a1a2304103f13f5f42a4acb941c9c6740"></a>
+
+#### `pointer_enter`
+
+Direct geometric hover entry.
+
+<a name="input__session_8hpp_1aad06cb6a64fdf7c67b0cf302b2f73eb3a2bc87a68a988b97dc980bc1424aac13d"></a>
+
+#### `pointer_leave`
+
+Direct geometric hover exit.
+
+<a name="input__session_8hpp_1aad06cb6a64fdf7c67b0cf302b2f73eb3a80ffbc6b028ffee5569cd9735c94b889"></a>
+
+#### `capture_lost`
+
+Direct state notifications.
+
+<a name="input__session_8hpp_1aad06cb6a64fdf7c67b0cf302b2f73eb3a88aee4617a01e1e5da7f11f3b5fb7ac0"></a>
+
+#### `key_down`
+
+Press routed to current focus.
+
+<a name="input__session_8hpp_1aad06cb6a64fdf7c67b0cf302b2f73eb3a2d19def4e5861d6d2e62450fcc84cb97"></a>
+
+#### `key_up`
+
+Release routed to current focus.
+
+<a name="input__session_8hpp_1aad06cb6a64fdf7c67b0cf302b2f73eb3a997fd16718f56c14540112ea6d4bc903"></a>
+
+#### `focus_gained`
+
+Direct focus acquisition.
+
+<a name="input__session_8hpp_1aad06cb6a64fdf7c67b0cf302b2f73eb3a9789339724945449f229414fb73846f6"></a>
+
+#### `focus_lost`
+
+Keyboard routing and focus transitions.
+
+<a name="input__session_8hpp_1aad06cb6a64fdf7c67b0cf302b2f73eb3a418c5509e2171d55b0aee5c2ea4442b5"></a>
+
+#### `action`
+
+Semantic action received from the reusable input library.
+
+<a name="input__session_8hpp_1aad06cb6a64fdf7c67b0cf302b2f73eb3ae6012bb57686e699173c58200c130a82"></a>
+
+#### `ensure_visible`
+
+Bubble a focus-reveal request; scrolling policy belongs to the container.
+
+<a name="input__session_8hpp_1a630ca4425c7d87debd7523df60ed9a1c"></a>
+
+### `route_phase`
+
+```cpp
+route_phase
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/45f22a86b625458f8e464f73ae55a3c286e5540b/libs/ui/include/atlas/ui/input_session.hpp#L60)
+
+Direct notifications and the three ordered hierarchy routing phases.
+
+<a name="input__session_8hpp_1a630ca4425c7d87debd7523df60ed9a1ca7caa701b2bd5a182b80c72b9bdf88e2d"></a>
+
+#### `direct`
+
+Lifecycle and state notifications.
+
+<a name="input__session_8hpp_1a630ca4425c7d87debd7523df60ed9a1cad7ba9bbfda42b9657f14ee37ef76150b"></a>
+
+#### `capture`
+
+Root toward target's parent.
+
+<a name="input__session_8hpp_1a630ca4425c7d87debd7523df60ed9a1ca42aefbae01d2dfd981f7da7d823d689e"></a>
+
+#### `target`
+
+Original destination.
+
+<a name="input__session_8hpp_1a630ca4425c7d87debd7523df60ed9a1caa3fa9e0b6b24b1cada4b756c0d240444"></a>
+
+#### `bubble`
+
+Parent toward root, or an ancestor focus-reveal request.
+
 <a name="layout__boundary_8hpp_1ac17cd4ba47bfa4112f2d008965abac81"></a>
 
 ### `boundary_side`
@@ -190,7 +446,7 @@ Fill the border and crop normalized UVs symmetrically.
 boundary_side
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/705d0ff18f8ed5ff99fb770d507510fe9c8ee683/libs/ui/include/atlas/ui/layout_boundary.hpp#L12)
+[Source](https://github.com/ocarizr/atlas-ui/blob/45f22a86b625458f8e464f73ae55a3c286e5540b/libs/ui/include/atlas/ui/layout_boundary.hpp#L12)
 
 Direction is explicit; no mutual constraint equation is inferred.
 
@@ -214,7 +470,7 @@ Target outer end precedes the source outer start minus gap.
 boundary_sizing
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/705d0ff18f8ed5ff99fb770d507510fe9c8ee683/libs/ui/include/atlas/ui/layout_boundary.hpp#L19)
+[Source](https://github.com/ocarizr/atlas-ui/blob/45f22a86b625458f8e464f73ae55a3c286e5540b/libs/ui/include/atlas/ui/layout_boundary.hpp#L19)
 
 Allocation is independent from the direction of the sibling dependency.
 
@@ -238,7 +494,7 @@ Fill toward the parent content edge, subject to own fixed/min/max constraints.
 boundary_overflow
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/705d0ff18f8ed5ff99fb770d507510fe9c8ee683/libs/ui/include/atlas/ui/layout_boundary.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/45f22a86b625458f8e464f73ae55a3c286e5540b/libs/ui/include/atlas/ui/layout_boundary.hpp#L26)
 
 An impossible parent interval is either explicit overflow or an atomic failure.
 
@@ -262,7 +518,7 @@ Fail the entire layout when this axis's outer bounds cannot fit.
 canvas_sizing
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/705d0ff18f8ed5ff99fb770d507510fe9c8ee683/libs/ui/include/atlas/ui/layout_slot.hpp#L11)
+[Source](https://github.com/ocarizr/atlas-ui/blob/45f22a86b625458f8e464f73ae55a3c286e5540b/libs/ui/include/atlas/ui/layout_slot.hpp#L11)
 
 Common fixed requests take precedence over a stretched canvas slot.
 
@@ -286,7 +542,7 @@ Fill the anchor interval unless the child axis is explicitly fixed.
 layout_alignment
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/705d0ff18f8ed5ff99fb770d507510fe9c8ee683/libs/ui/include/atlas/ui/layout_types.hpp#L48)
+[Source](https://github.com/ocarizr/atlas-ui/blob/45f22a86b625458f8e464f73ae55a3c286e5540b/libs/ui/include/atlas/ui/layout_types.hpp#L48)
 
 Own alignment inside a parent slot, after margins.
 
@@ -322,7 +578,7 @@ Natural desired size at the trailing edge.
 paint_execution
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/705d0ff18f8ed5ff99fb770d507510fe9c8ee683/libs/ui/include/atlas/ui/paint_engine.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/45f22a86b625458f8e464f73ae55a3c286e5540b/libs/ui/include/atlas/ui/paint_engine.hpp#L29)
 
 Runtime scheduling policy fixed for one paint coordinator instance.
 
@@ -352,7 +608,7 @@ Tessellate bounded contiguous painter ranges after dependency resolution.
 canvas_measure
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/705d0ff18f8ed5ff99fb770d507510fe9c8ee683/libs/ui/include/atlas/ui/panel_layout.hpp#L46)
+[Source](https://github.com/ocarizr/atlas-ui/blob/45f22a86b625458f8e464f73ae55a3c286e5540b/libs/ui/include/atlas/ui/panel_layout.hpp#L46)
 
 Explicitly avoid parent-relative/content-size equations.
 
@@ -376,7 +632,7 @@ Include only zero-anchored desired-size children; reject other slots.
 stack_distribution
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/705d0ff18f8ed5ff99fb770d507510fe9c8ee683/libs/ui/include/atlas/ui/stack_layout.hpp#L11)
+[Source](https://github.com/ocarizr/atlas-ui/blob/45f22a86b625458f8e464f73ae55a3c286e5540b/libs/ui/include/atlas/ui/stack_layout.hpp#L11)
 
 Allocate only nonnegative free space after border sizes, margins and minimum gaps.
 
@@ -424,7 +680,7 @@ Equal interior and edge free space.
 stack_fill
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/705d0ff18f8ed5ff99fb770d507510fe9c8ee683/libs/ui/include/atlas/ui/stack_layout.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/45f22a86b625458f8e464f73ae55a3c286e5540b/libs/ui/include/atlas/ui/stack_layout.hpp#L22)
 
 Common fixed child requests always retain their size.
 
@@ -448,7 +704,7 @@ Grow automatic axes using child weights, respecting maxima.
 stack_overflow
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/705d0ff18f8ed5ff99fb770d507510fe9c8ee683/libs/ui/include/atlas/ui/stack_layout.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/45f22a86b625458f8e464f73ae55a3c286e5540b/libs/ui/include/atlas/ui/stack_layout.hpp#L29)
 
 Minimum gaps, margins and fixed/minimum extents can still overflow.
 
@@ -475,7 +731,7 @@ using atlas::ui::property_value =
 std::variant<float, bool, std::monostate>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/705d0ff18f8ed5ff99fb770d507510fe9c8ee683/libs/ui/include/atlas/ui/commands.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/45f22a86b625458f8e464f73ae55a3c286e5540b/libs/ui/include/atlas/ui/commands.hpp#L37)
 
 Monostate restores automatic width/height.
 
@@ -488,7 +744,7 @@ using atlas::ui::panel_layout = std::variant<overlay_layout, leaf_layout, size_b
                                  vertical_layout, canvas_layout>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/705d0ff18f8ed5ff99fb770d507510fe9c8ee683/libs/ui/include/atlas/ui/panel_layout.hpp#L58)
+[Source](https://github.com/ocarizr/atlas-ui/blob/45f22a86b625458f8e464f73ae55a3c286e5540b/libs/ui/include/atlas/ui/panel_layout.hpp#L58)
 
 Closed typed policies.
 
@@ -502,7 +758,7 @@ Closed typed policies.
 image_placement atlas::ui::fit_image(layout_rect bounds, image_sampling sampling, layout_rect uv={0, 0, 1, 1})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/705d0ff18f8ed5ff99fb770d507510fe9c8ee683/libs/ui/include/atlas/ui/image_fit.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/45f22a86b625458f8e464f73ae55a3c286e5540b/libs/ui/include/atlas/ui/image_fit.hpp#L32)
 
 Validate and resolve a centered image into logical bounds and source UVs.
 
@@ -516,7 +772,7 @@ Validate inputs and resolve centered aspect fitting, including zero destination 
 layout_rect atlas::ui::intersect_clip(layout_rect a, layout_rect b)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/705d0ff18f8ed5ff99fb770d507510fe9c8ee683/libs/ui/include/atlas/ui/paint_engine.hpp#L87)
+[Source](https://github.com/ocarizr/atlas-ui/blob/45f22a86b625458f8e464f73ae55a3c286e5540b/libs/ui/include/atlas/ui/paint_engine.hpp#L87)
 
 Checked rectangular intersection.
 
@@ -528,7 +784,7 @@ Checked rectangular intersection.
 layout_point atlas::ui::resolve_transform_origin(layout_rect bounds, visual_style visual={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/705d0ff18f8ed5ff99fb770d507510fe9c8ee683/libs/ui/include/atlas/ui/visual_style.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/45f22a86b625458f8e464f73ae55a3c286e5540b/libs/ui/include/atlas/ui/visual_style.hpp#L24)
 
 Resolve an untransformed border pivot.
 

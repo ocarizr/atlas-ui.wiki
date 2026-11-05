@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/705d0ff18f8ed5ff99fb770d507510fe9c8ee683/libs/renderer_content)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/45f22a86b625458f8e464f73ae55a3c286e5540b/libs/renderer_content)
 
 - [atlas::renderer_content::content_loader](api-renderer_content-classatlas_1_1renderer__content_1_1content__loader) (class)
 - [atlas::renderer_content::content_request](api-renderer_content-classatlas_1_1renderer__content_1_1content__request) (class)

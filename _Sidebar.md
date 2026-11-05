@@ -2,6 +2,7 @@
 
 - [application](library-application)
 - [diagnostics](library-diagnostics)
+- [input](library-input)
 - [ipc](library-ipc)
 - [jobs](library-jobs)
 - [jobs_diagnostics](library-jobs_diagnostics)
