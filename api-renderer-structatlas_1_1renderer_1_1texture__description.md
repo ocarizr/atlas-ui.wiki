@@ -2,7 +2,7 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d9f5876abfd632cefede1b05eaeefa169258383e/libs/renderer/include/atlas/renderer/resources.hpp#L67)
+[Source](https://github.com/ocarizr/atlas-ui/blob/705d0ff18f8ed5ff99fb770d507510fe9c8ee683/libs/renderer/include/atlas/renderer/resources.hpp#L67)
 
 Single-mip 2D allocation: RGBA8 color/sample data or D32 depth data.
 
@@ -16,7 +16,7 @@ Single-mip 2D allocation: RGBA8 color/sample data or D32 depth data.
 std::uint32_t atlas::renderer::texture_description::width = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d9f5876abfd632cefede1b05eaeefa169258383e/libs/renderer/include/atlas/renderer/resources.hpp#L69)
+[Source](https://github.com/ocarizr/atlas-ui/blob/705d0ff18f8ed5ff99fb770d507510fe9c8ee683/libs/renderer/include/atlas/renderer/resources.hpp#L69)
 
 Pixel width in [1, 16384].
 
@@ -28,7 +28,7 @@ Pixel width in [1, 16384].
 std::uint32_t atlas::renderer::texture_description::height = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d9f5876abfd632cefede1b05eaeefa169258383e/libs/renderer/include/atlas/renderer/resources.hpp#L70)
+[Source](https://github.com/ocarizr/atlas-ui/blob/705d0ff18f8ed5ff99fb770d507510fe9c8ee683/libs/renderer/include/atlas/renderer/resources.hpp#L70)
 
 Pixel height in [1, 16384].
 
@@ -40,7 +40,7 @@ Pixel height in [1, 16384].
 texture_role atlas::renderer::texture_description::role = texture_role::sampled
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d9f5876abfd632cefede1b05eaeefa169258383e/libs/renderer/include/atlas/renderer/resources.hpp#L71)
+[Source](https://github.com/ocarizr/atlas-ui/blob/705d0ff18f8ed5ff99fb770d507510fe9c8ee683/libs/renderer/include/atlas/renderer/resources.hpp#L71)
 
 Immutable attachment capability.
 
@@ -54,7 +54,7 @@ Immutable attachment capability.
 void atlas::renderer::texture_description::validate() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d9f5876abfd632cefede1b05eaeefa169258383e/libs/renderer/include/atlas/renderer/resources.hpp#L72)
+[Source](https://github.com/ocarizr/atlas-ui/blob/705d0ff18f8ed5ff99fb770d507510fe9c8ee683/libs/renderer/include/atlas/renderer/resources.hpp#L72)
 
 Reject empty/oversized extents.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-diagnostics)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d9f5876abfd632cefede1b05eaeefa169258383e/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/705d0ff18f8ed5ff99fb770d507510fe9c8ee683/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L1)
 
 Optional injected library diagnostics with compile-time CPU profiling policy.
 
@@ -22,7 +22,7 @@ Optional injected library diagnostics with compile-time CPU profiling policy.
 ATLAS_PROFILING_ENABLED 1
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d9f5876abfd632cefede1b05eaeefa169258383e/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/705d0ff18f8ed5ff99fb770d507510fe9c8ee683/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L16)
 
 Header-only consumers default to instrumentation in debug builds.
 

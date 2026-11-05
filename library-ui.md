@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/d9f5876abfd632cefede1b05eaeefa169258383e/libs/ui)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/705d0ff18f8ed5ff99fb770d507510fe9c8ee683/libs/ui)
 
 - [atlas::ui::command_batch](api-ui-classatlas_1_1ui_1_1command__batch) (class)
 - [atlas::ui::command_buffer](api-ui-classatlas_1_1ui_1_1command__buffer) (class)

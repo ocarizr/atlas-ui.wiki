@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d9f5876abfd632cefede1b05eaeefa169258383e/libs/ui/include/atlas/ui/paint_style.hpp#L13)
+[Source](https://github.com/ocarizr/atlas-ui/blob/705d0ff18f8ed5ff99fb770d507510fe9c8ee683/libs/ui/include/atlas/ui/paint_style.hpp#L13)
 
 Sparse component; no graphics resource or platform SDK dependency.
 
@@ -16,7 +16,7 @@ Sparse component; no graphics resource or platform SDK dependency.
 bool atlas::ui::paint_style::fill = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d9f5876abfd632cefede1b05eaeefa169258383e/libs/ui/include/atlas/ui/paint_style.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/705d0ff18f8ed5ff99fb770d507510fe9c8ee683/libs/ui/include/atlas/ui/paint_style.hpp#L15)
 
 Draw this border rectangle; containers need not have a background.
 
@@ -28,7 +28,7 @@ Draw this border rectangle; containers need not have a background.
 bool atlas::ui::paint_style::clip = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d9f5876abfd632cefede1b05eaeefa169258383e/libs/ui/include/atlas/ui/paint_style.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/705d0ff18f8ed5ff99fb770d507510fe9c8ee683/libs/ui/include/atlas/ui/paint_style.hpp#L16)
 
 Intersect this translated border with the inherited rectangular clip.
 
@@ -40,7 +40,7 @@ Intersect this translated border with the inherited rectangular clip.
 std::int32_t atlas::ui::paint_style::layer = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d9f5876abfd632cefede1b05eaeefa169258383e/libs/ui/include/atlas/ui/paint_style.hpp#L17)
+[Source](https://github.com/ocarizr/atlas-ui/blob/705d0ff18f8ed5ff99fb770d507510fe9c8ee683/libs/ui/include/atlas/ui/paint_style.hpp#L17)
 
 Smaller is foreground; each element isolates its descendants.
 
@@ -52,7 +52,7 @@ Smaller is foreground; each element isolates its descendants.
 std::array<float, 4> atlas::ui::paint_style::color {1, 1, 1, 1}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d9f5876abfd632cefede1b05eaeefa169258383e/libs/ui/include/atlas/ui/paint_style.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/705d0ff18f8ed5ff99fb770d507510fe9c8ee683/libs/ui/include/atlas/ui/paint_style.hpp#L18)
 
 Straight-alpha linear RGBA in [0,1].
 
@@ -64,7 +64,7 @@ Straight-alpha linear RGBA in [0,1].
 std::uint64_t atlas::ui::paint_style::texture = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d9f5876abfd632cefede1b05eaeefa169258383e/libs/ui/include/atlas/ui/paint_style.hpp#L19)
+[Source](https://github.com/ocarizr/atlas-ui/blob/705d0ff18f8ed5ff99fb770d507510fe9c8ee683/libs/ui/include/atlas/ui/paint_style.hpp#L19)
 
 Zero means solid; nonzero is a consumer-resolved resident key.
 
@@ -76,7 +76,7 @@ Zero means solid; nonzero is a consumer-resolved resident key.
 layout_rect atlas::ui::paint_style::uv {0, 0, 1, 1}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d9f5876abfd632cefede1b05eaeefa169258383e/libs/ui/include/atlas/ui/paint_style.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/705d0ff18f8ed5ff99fb770d507510fe9c8ee683/libs/ui/include/atlas/ui/paint_style.hpp#L20)
 
 Finite normalized texture region, nonnegative extent.
 
@@ -88,7 +88,7 @@ Finite normalized texture region, nonnegative extent.
 layout_point atlas::ui::paint_style::translation {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d9f5876abfd632cefede1b05eaeefa169258383e/libs/ui/include/atlas/ui/paint_style.hpp#L21)
+[Source](https://github.com/ocarizr/atlas-ui/blob/705d0ff18f8ed5ff99fb770d507510fe9c8ee683/libs/ui/include/atlas/ui/paint_style.hpp#L21)
 
 Finite paint-only offset inherited by descendants.
 
@@ -100,7 +100,7 @@ Finite paint-only offset inherited by descendants.
 std::optional<image_sampling> atlas::ui::paint_style::image
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d9f5876abfd632cefede1b05eaeefa169258383e/libs/ui/include/atlas/ui/paint_style.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/705d0ff18f8ed5ff99fb770d507510fe9c8ee683/libs/ui/include/atlas/ui/paint_style.hpp#L22)
 
 Aspect fitting uses metadata without reading pixels.
 
@@ -114,7 +114,7 @@ Aspect fitting uses metadata without reading pixels.
 bool atlas::ui::paint_style::operator==(const paint_style &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d9f5876abfd632cefede1b05eaeefa169258383e/libs/ui/include/atlas/ui/paint_style.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/705d0ff18f8ed5ff99fb770d507510fe9c8ee683/libs/ui/include/atlas/ui/paint_style.hpp#L23)
 
 Exact appearance comparison.
 

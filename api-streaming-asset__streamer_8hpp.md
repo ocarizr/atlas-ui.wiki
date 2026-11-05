@@ -2,7 +2,7 @@
 
 [Library index](library-streaming)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d9f5876abfd632cefede1b05eaeefa169258383e/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/705d0ff18f8ed5ff99fb770d507510fe9c8ee683/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L1)
 
 Exclusive storage acquisition with persistent I/O and job-based ready delivery.
 
