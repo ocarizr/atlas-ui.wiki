@@ -12,5 +12,6 @@
 - [renderer_jobs](library-renderer_jobs)
 - [streaming](library-streaming)
 - [ui](library-ui)
+- [ui_images](library-ui_images)
 - [ui_renderer](library-ui_renderer)
 - [window](library-window)

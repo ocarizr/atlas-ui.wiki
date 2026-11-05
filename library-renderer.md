@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/dece52cc12db18a52dfd6487d45204c45d55d855/libs/renderer)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/d9f5876abfd632cefede1b05eaeefa169258383e/libs/renderer)
 
 - [atlas::renderer::device](api-renderer-classatlas_1_1renderer_1_1device) (class)
 - [atlas::renderer::device_lost](api-renderer-classatlas_1_1renderer_1_1device__lost) (class)

@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/dece52cc12db18a52dfd6487d45204c45d55d855/libs/ui/include/atlas/ui/layout_boundary.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/d9f5876abfd632cefede1b05eaeefa169258383e/libs/ui/include/atlas/ui/layout_boundary.hpp#L1)
 
 Bounded directional sibling relationships in an intrinsic canvas domain.
 

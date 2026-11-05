@@ -2,7 +2,7 @@
 
 [Library index](library-renderer_jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/dece52cc12db18a52dfd6487d45204c45d55d855/libs/renderer_jobs/include/atlas/renderer_jobs/executor.hpp#L9)
+[Source](https://github.com/ocarizr/atlas-ui/blob/d9f5876abfd632cefede1b05eaeefa169258383e/libs/renderer_jobs/include/atlas/renderer_jobs/executor.hpp#L9)
 
 
 

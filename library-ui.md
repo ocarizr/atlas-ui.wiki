@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/dece52cc12db18a52dfd6487d45204c45d55d855/libs/ui)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/d9f5876abfd632cefede1b05eaeefa169258383e/libs/ui)
 
 - [atlas::ui::command_batch](api-ui-classatlas_1_1ui_1_1command__batch) (class)
 - [atlas::ui::command_buffer](api-ui-classatlas_1_1ui_1_1command__buffer) (class)
@@ -21,6 +21,7 @@
 - [element_state.hpp](api-ui-element__state_8hpp) (file)
 - [element_tree.hpp](api-ui-element__tree_8hpp) (file)
 - [frame_executor.hpp](api-ui-frame__executor_8hpp) (file)
+- [image_fit.hpp](api-ui-image__fit_8hpp) (file)
 - [layout_boundary.hpp](api-ui-layout__boundary_8hpp) (file)
 - [layout_engine.hpp](api-ui-layout__engine_8hpp) (file)
 - [layout_slot.hpp](api-ui-layout__slot_8hpp) (file)
@@ -49,6 +50,8 @@
 - [atlas::ui::frame_limits](api-ui-structatlas_1_1ui_1_1frame__limits) (struct)
 - [atlas::ui::frame_statistics](api-ui-structatlas_1_1ui_1_1frame__statistics) (struct)
 - [atlas::ui::horizontal_layout](api-ui-structatlas_1_1ui_1_1horizontal__layout) (struct)
+- [atlas::ui::image_placement](api-ui-structatlas_1_1ui_1_1image__placement) (struct)
+- [atlas::ui::image_sampling](api-ui-structatlas_1_1ui_1_1image__sampling) (struct)
 - [atlas::ui::invalidation](api-ui-structatlas_1_1ui_1_1invalidation) (struct)
 - [atlas::ui::layout_boundaries](api-ui-structatlas_1_1ui_1_1layout__boundaries) (struct)
 - [atlas::ui::layout_constraints](api-ui-structatlas_1_1ui_1_1layout__constraints) (struct)
