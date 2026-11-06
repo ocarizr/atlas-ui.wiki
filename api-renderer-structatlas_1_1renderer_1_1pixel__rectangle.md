@@ -2,7 +2,7 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/45f22a86b625458f8e464f73ae55a3c286e5540b/libs/renderer/include/atlas/renderer/passes.hpp#L59)
+[Source](https://github.com/ocarizr/atlas-ui/blob/488765b5bb0ba2bbb5c7caa49f67e5300267b56e/libs/renderer/include/atlas/renderer/passes.hpp#L59)
 
 Integer pixel rectangle for a draw's optional scissor.
 
@@ -16,7 +16,7 @@ Integer pixel rectangle for a draw's optional scissor.
 std::uint32_t atlas::renderer::pixel_rectangle::left = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/45f22a86b625458f8e464f73ae55a3c286e5540b/libs/renderer/include/atlas/renderer/passes.hpp#L61)
+[Source](https://github.com/ocarizr/atlas-ui/blob/488765b5bb0ba2bbb5c7caa49f67e5300267b56e/libs/renderer/include/atlas/renderer/passes.hpp#L61)
 
 Inclusive left edge.
 
@@ -28,7 +28,7 @@ Inclusive left edge.
 std::uint32_t atlas::renderer::pixel_rectangle::top = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/45f22a86b625458f8e464f73ae55a3c286e5540b/libs/renderer/include/atlas/renderer/passes.hpp#L62)
+[Source](https://github.com/ocarizr/atlas-ui/blob/488765b5bb0ba2bbb5c7caa49f67e5300267b56e/libs/renderer/include/atlas/renderer/passes.hpp#L62)
 
 Inclusive top edge.
 
@@ -40,7 +40,7 @@ Inclusive top edge.
 std::uint32_t atlas::renderer::pixel_rectangle::right = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/45f22a86b625458f8e464f73ae55a3c286e5540b/libs/renderer/include/atlas/renderer/passes.hpp#L63)
+[Source](https://github.com/ocarizr/atlas-ui/blob/488765b5bb0ba2bbb5c7caa49f67e5300267b56e/libs/renderer/include/atlas/renderer/passes.hpp#L63)
 
 Exclusive right edge.
 
@@ -52,7 +52,7 @@ Exclusive right edge.
 std::uint32_t atlas::renderer::pixel_rectangle::bottom = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/45f22a86b625458f8e464f73ae55a3c286e5540b/libs/renderer/include/atlas/renderer/passes.hpp#L64)
+[Source](https://github.com/ocarizr/atlas-ui/blob/488765b5bb0ba2bbb5c7caa49f67e5300267b56e/libs/renderer/include/atlas/renderer/passes.hpp#L64)
 
 Exclusive bottom edge.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-application)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/45f22a86b625458f8e464f73ae55a3c286e5540b/libs/application/include/atlas/application/entry_point.hpp#L10)
+[Source](https://github.com/ocarizr/atlas-ui/blob/488765b5bb0ba2bbb5c7caa49f67e5300267b56e/libs/application/include/atlas/application/entry_point.hpp#L10)
 
 
 
@@ -16,7 +16,7 @@
 application_kind
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/45f22a86b625458f8e464f73ae55a3c286e5540b/libs/application/include/atlas/application/entry_point.hpp#L13)
+[Source](https://github.com/ocarizr/atlas-ui/blob/488765b5bb0ba2bbb5c7caa49f67e5300267b56e/libs/application/include/atlas/application/entry_point.hpp#L13)
 
 Application composition root selected by the executable entry point.
 
@@ -40,7 +40,7 @@ Editor application composition root sharing runtime libraries.
 tool_kind
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/45f22a86b625458f8e464f73ae55a3c286e5540b/libs/application/include/atlas/application/entry_point.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/488765b5bb0ba2bbb5c7caa49f67e5300267b56e/libs/application/include/atlas/application/entry_point.hpp#L23)
 
 Content-tool bootstrap selected by its executable entry point.
 
@@ -66,7 +66,7 @@ Content packaging command bootstrap.
 int atlas::application::run_application(application_kind kind, int argc, char **argv)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/45f22a86b625458f8e464f73ae55a3c286e5540b/libs/application/include/atlas/application/entry_point.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/488765b5bb0ba2bbb5c7caa49f67e5300267b56e/libs/application/include/atlas/application/entry_point.hpp#L37)
 
 Compose the selected executable's services and return its bootstrap/smoke-test exit status.
 
@@ -84,7 +84,7 @@ Compose the selected executable's services and return its bootstrap/smoke-test e
 int atlas::application::run_tool(tool_kind kind, int argc, char **argv)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/45f22a86b625458f8e464f73ae55a3c286e5540b/libs/application/include/atlas/application/entry_point.hpp#L44)
+[Source](https://github.com/ocarizr/atlas-ui/blob/488765b5bb0ba2bbb5c7caa49f67e5300267b56e/libs/application/include/atlas/application/entry_point.hpp#L44)
 
 Validate tool arguments and report commands not implemented by the content-tool bootstrap.
 

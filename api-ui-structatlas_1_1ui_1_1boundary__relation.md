@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/45f22a86b625458f8e464f73ae55a3c286e5540b/libs/ui/include/atlas/ui/layout_boundary.hpp#L33)
+[Source](https://github.com/ocarizr/atlas-ui/blob/488765b5bb0ba2bbb5c7caa49f67e5300267b56e/libs/ui/include/atlas/ui/layout_boundary.hpp#L33)
 
 One directed outer-edge relation, authored on the dependent element.
 
@@ -16,7 +16,7 @@ One directed outer-edge relation, authored on the dependent element.
 element_handle atlas::ui::boundary_relation::source
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/45f22a86b625458f8e464f73ae55a3c286e5540b/libs/ui/include/atlas/ui/layout_boundary.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/488765b5bb0ba2bbb5c7caa49f67e5300267b56e/libs/ui/include/atlas/ui/layout_boundary.hpp#L35)
 
 Exact live sibling identity, never an unvalidated index.
 
@@ -28,7 +28,7 @@ Exact live sibling identity, never an unvalidated index.
 boundary_side atlas::ui::boundary_relation::side = boundary_side::after
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/45f22a86b625458f8e464f73ae55a3c286e5540b/libs/ui/include/atlas/ui/layout_boundary.hpp#L36)
+[Source](https://github.com/ocarizr/atlas-ui/blob/488765b5bb0ba2bbb5c7caa49f67e5300267b56e/libs/ui/include/atlas/ui/layout_boundary.hpp#L36)
 
 Source edge and target edge pairing.
 
@@ -40,7 +40,7 @@ Source edge and target edge pairing.
 float atlas::ui::boundary_relation::gap = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/45f22a86b625458f8e464f73ae55a3c286e5540b/libs/ui/include/atlas/ui/layout_boundary.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/488765b5bb0ba2bbb5c7caa49f67e5300267b56e/libs/ui/include/atlas/ui/layout_boundary.hpp#L37)
 
 Finite nonnegative separation between outer margin edges.
 
@@ -52,7 +52,7 @@ Finite nonnegative separation between outer margin edges.
 boundary_sizing atlas::ui::boundary_relation::sizing = boundary_sizing::desired
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/45f22a86b625458f8e464f73ae55a3c286e5540b/libs/ui/include/atlas/ui/layout_boundary.hpp#L38)
+[Source](https://github.com/ocarizr/atlas-ui/blob/488765b5bb0ba2bbb5c7caa49f67e5300267b56e/libs/ui/include/atlas/ui/layout_boundary.hpp#L38)
 
 Explicit allocation policy.
 
@@ -64,7 +64,7 @@ Explicit allocation policy.
 boundary_overflow atlas::ui::boundary_relation::overflow = boundary_overflow::allow
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/45f22a86b625458f8e464f73ae55a3c286e5540b/libs/ui/include/atlas/ui/layout_boundary.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/488765b5bb0ba2bbb5c7caa49f67e5300267b56e/libs/ui/include/atlas/ui/layout_boundary.hpp#L39)
 
 Incompatible bounds policy.
 
@@ -78,7 +78,7 @@ Incompatible bounds policy.
 bool atlas::ui::boundary_relation::operator==(const boundary_relation &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/45f22a86b625458f8e464f73ae55a3c286e5540b/libs/ui/include/atlas/ui/layout_boundary.hpp#L40)
+[Source](https://github.com/ocarizr/atlas-ui/blob/488765b5bb0ba2bbb5c7caa49f67e5300267b56e/libs/ui/include/atlas/ui/layout_boundary.hpp#L40)
 
 Full dependency identity.
 
