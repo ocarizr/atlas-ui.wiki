@@ -2,7 +2,7 @@
 
 [Library index](library-diagnostics)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/488765b5bb0ba2bbb5c7caa49f67e5300267b56e/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L43)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L43)
 
 Stable borrowed operation identity, separate from its optional capture destination.
 
@@ -16,7 +16,7 @@ Stable borrowed operation identity, separate from its optional capture destinati
 std::string_view atlas::diagnostics::operation_label::name
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/488765b5bb0ba2bbb5c7caa49f67e5300267b56e/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L45)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L45)
 
 Operation name; its storage must outlive the scope.
 
@@ -28,7 +28,7 @@ Operation name; its storage must outlive the scope.
 std::string_view atlas::diagnostics::operation_label::category
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/488765b5bb0ba2bbb5c7caa49f67e5300267b56e/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L46)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L46)
 
 CPU grouping; its storage must outlive the scope.
 

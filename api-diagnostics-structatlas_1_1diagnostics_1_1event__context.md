@@ -2,7 +2,7 @@
 
 [Library index](library-diagnostics)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/488765b5bb0ba2bbb5c7caa49f67e5300267b56e/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L46)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L46)
 
 Optional task correlation and timing metadata copied into recorded events.
 
@@ -16,7 +16,7 @@ Optional task correlation and timing metadata copied into recorded events.
 std::uint64_t atlas::diagnostics::event_context::id {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/488765b5bb0ba2bbb5c7caa49f67e5300267b56e/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L49)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L49)
 
 Optional runtime-local task identity copied into the event.
 
@@ -28,7 +28,7 @@ Optional runtime-local task identity copied into the event.
 std::uint64_t atlas::diagnostics::event_context::parent_id {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/488765b5bb0ba2bbb5c7caa49f67e5300267b56e/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L51)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L51)
 
 Optional parent identity; zero denotes an independent or uncorrelated event.
 
@@ -40,7 +40,7 @@ Optional parent identity; zero denotes an independent or uncorrelated event.
 std::string_view atlas::diagnostics::event_context::result
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/488765b5bb0ba2bbb5c7caa49f67e5300267b56e/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L53)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L53)
 
 Borrowed outcome text copied during event capture.
 
@@ -52,7 +52,7 @@ Borrowed outcome text copied during event capture.
 std::uint32_t atlas::diagnostics::event_context::priority {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/488765b5bb0ba2bbb5c7caa49f67e5300267b56e/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L55)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L55)
 
 Numeric scheduling class exported as event metadata.
 
@@ -64,7 +64,7 @@ Numeric scheduling class exported as event metadata.
 std::chrono::nanoseconds atlas::diagnostics::event_context::dependency_wait {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/488765b5bb0ba2bbb5c7caa49f67e5300267b56e/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L57)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L57)
 
 Time spent waiting for dependencies.
 
@@ -76,7 +76,7 @@ Time spent waiting for dependencies.
 std::chrono::nanoseconds atlas::diagnostics::event_context::queue_wait {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/488765b5bb0ba2bbb5c7caa49f67e5300267b56e/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L59)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L59)
 
 Time spent in the ready queue.
 
@@ -88,7 +88,7 @@ Time spent in the ready queue.
 std::chrono::nanoseconds atlas::diagnostics::event_context::join {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/488765b5bb0ba2bbb5c7caa49f67e5300267b56e/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L61)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L61)
 
 Time spent joining child work.
 
@@ -100,7 +100,7 @@ Time spent joining child work.
 std::chrono::nanoseconds atlas::diagnostics::event_context::total {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/488765b5bb0ba2bbb5c7caa49f67e5300267b56e/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L63)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L63)
 
 Total elapsed task lifetime.
 

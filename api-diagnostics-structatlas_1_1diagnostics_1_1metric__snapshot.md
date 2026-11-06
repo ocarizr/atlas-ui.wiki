@@ -2,7 +2,7 @@
 
 [Library index](library-diagnostics)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/488765b5bb0ba2bbb5c7caa49f67e5300267b56e/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L59)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L59)
 
 Owning cumulative series view with wall-clock start/capture timestamps, not a replay record.
 
@@ -16,7 +16,7 @@ Owning cumulative series view with wall-clock start/capture timestamps, not a re
 std::chrono::system_clock::time_point atlas::diagnostics::metric_snapshot::started {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/488765b5bb0ba2bbb5c7caa49f67e5300267b56e/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L62)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L62)
 
 Wall-clock registry creation time; clock adjustments may move it backward.
 
@@ -28,7 +28,7 @@ Wall-clock registry creation time; clock adjustments may move it backward.
 std::chrono::system_clock::time_point atlas::diagnostics::metric_snapshot::captured {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/488765b5bb0ba2bbb5c7caa49f67e5300267b56e/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L64)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L64)
 
 Wall-clock snapshot capture time; clock adjustments may move it backward.
 
@@ -40,7 +40,7 @@ Wall-clock snapshot capture time; clock adjustments may move it backward.
 std::vector<metric_point> atlas::diagnostics::metric_snapshot::points
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/488765b5bb0ba2bbb5c7caa49f67e5300267b56e/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L66)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L66)
 
 Owned cumulative counter/gauge observations sorted by name and dimensions.
 

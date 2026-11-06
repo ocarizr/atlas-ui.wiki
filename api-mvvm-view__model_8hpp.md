@@ -2,11 +2,13 @@
 
 [Library index](library-mvvm)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/488765b5bb0ba2bbb5c7caa49f67e5300267b56e/libs/mvvm/include/atlas/mvvm/view_model.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/mvvm/include/atlas/mvvm/view_model.hpp#L1)
 
 Owner-affine typed state, bounded queued actions/events and observable changes.
 
 - [atlas::mvvm::notification](api-mvvm-structatlas_1_1mvvm_1_1notification)
+
+- [atlas::mvvm::command](api-mvvm-structatlas_1_1mvvm_1_1command)
 
 - [atlas::mvvm::observer](api-mvvm-classatlas_1_1mvvm_1_1observer)
 

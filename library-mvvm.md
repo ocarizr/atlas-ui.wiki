@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/488765b5bb0ba2bbb5c7caa49f67e5300267b56e/libs/mvvm)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/mvvm)
 
 - [atlas::mvvm::observer](api-mvvm-classatlas_1_1mvvm_1_1observer) (class)
 - [atlas::mvvm::schema](api-mvvm-classatlas_1_1mvvm_1_1schema) (class)
@@ -12,6 +12,7 @@
 - [atlas::mvvm::detail](api-mvvm-namespaceatlas_1_1mvvm_1_1detail) (namespace)
 - [schema.hpp](api-mvvm-schema_8hpp) (file)
 - [atlas::mvvm::action_handle](api-mvvm-structatlas_1_1mvvm_1_1action__handle) (struct)
+- [atlas::mvvm::command](api-mvvm-structatlas_1_1mvvm_1_1command) (struct)
 - [atlas::mvvm::definition](api-mvvm-structatlas_1_1mvvm_1_1definition) (struct)
 - [atlas::mvvm::event_handle](api-mvvm-structatlas_1_1mvvm_1_1event__handle) (struct)
 - [atlas::mvvm::field_definition](api-mvvm-structatlas_1_1mvvm_1_1field__definition) (struct)

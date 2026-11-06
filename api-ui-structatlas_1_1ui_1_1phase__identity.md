@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/488765b5bb0ba2bbb5c7caa49f67e5300267b56e/libs/ui/include/atlas/ui/phase_results.hpp#L17)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/ui/include/atlas/ui/phase_results.hpp#L17)
 
 Owner-thread coordinator publishing joined results.
 
@@ -18,7 +18,7 @@ Explicit publication identity; zero denotes an empty or moved-from result.
 std::uint64_t atlas::ui::phase_identity::frame = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/488765b5bb0ba2bbb5c7caa49f67e5300267b56e/libs/ui/include/atlas/ui/phase_results.hpp#L19)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/ui/include/atlas/ui/phase_results.hpp#L19)
 
 Application-chosen increasing frame identity.
 
@@ -30,7 +30,7 @@ Application-chosen increasing frame identity.
 std::uint32_t atlas::ui::phase_identity::ordinal = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/488765b5bb0ba2bbb5c7caa49f67e5300267b56e/libs/ui/include/atlas/ui/phase_results.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/ui/include/atlas/ui/phase_results.hpp#L20)
 
 One-based attempted phase within that frame.
 
@@ -44,7 +44,7 @@ One-based attempted phase within that frame.
 bool atlas::ui::phase_identity::operator==(const phase_identity &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/488765b5bb0ba2bbb5c7caa49f67e5300267b56e/libs/ui/include/atlas/ui/phase_results.hpp#L21)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/ui/include/atlas/ui/phase_results.hpp#L21)
 
 Compare the complete identity.
 

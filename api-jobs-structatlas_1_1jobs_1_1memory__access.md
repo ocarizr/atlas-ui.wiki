@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/488765b5bb0ba2bbb5c7caa49f67e5300267b56e/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L36)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L36)
 
 Borrowed contiguous byte-region declaration; it neither pins memory nor performs accesses.
 
@@ -16,7 +16,7 @@ Borrowed contiguous byte-region declaration; it neither pins memory nor performs
 const void* atlas::jobs::memory_access::data
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/488765b5bb0ba2bbb5c7caa49f67e5300267b56e/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L39)
 
 Borrowed start address; acquiring a guard does not own or pin the pointed-to memory.
 
@@ -28,7 +28,7 @@ Borrowed start address; acquiring a guard does not own or pin the pointed-to mem
 std::size_t atlas::jobs::memory_access::bytes
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/488765b5bb0ba2bbb5c7caa49f67e5300267b56e/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L41)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L41)
 
 Extent in bytes of this declared contiguous memory region.
 
@@ -40,7 +40,7 @@ Extent in bytes of this declared contiguous memory region.
 access_mode atlas::jobs::memory_access::mode
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/488765b5bb0ba2bbb5c7caa49f67e5300267b56e/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L43)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L43)
 
 Declared read/write access intent for a byte range.
 
