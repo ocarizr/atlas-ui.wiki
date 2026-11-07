@@ -2,7 +2,7 @@
 
 [Library index](library-window)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/window/include/atlas/window/window.hpp#L42)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2f82e8c27cfb02e58275ac6eb75dd462436e682e/libs/window/include/atlas/window/window.hpp#L42)
 
 Cross-thread presentation lease; keep its window alive and pumping until render shutdown.
 
@@ -16,7 +16,7 @@ Cross-thread presentation lease; keep its window alive and pumping until render 
 friend class detail::window_access
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/window/include/atlas/window/window.hpp#L53)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2f82e8c27cfb02e58275ac6eb75dd462436e682e/libs/window/include/atlas/window/window.hpp#L53)
 
 Native bridge without public SDK handles.
 
@@ -30,7 +30,7 @@ Native bridge without public SDK handles.
 window_state atlas::window::presentation_target::state() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/window/include/atlas/window/window.hpp#L46)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2f82e8c27cfb02e58275ac6eb75dd462436e682e/libs/window/include/atlas/window/window.hpp#L46)
 
 Read a synchronized snapshot without dispatching native messages.
 

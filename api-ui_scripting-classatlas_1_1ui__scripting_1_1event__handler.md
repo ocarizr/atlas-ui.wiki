@@ -2,7 +2,7 @@
 
 [Library index](library-ui_scripting)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/ui_scripting/include/atlas/ui_scripting/event_handler.hpp#L13)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2f82e8c27cfb02e58275ac6eb75dd462436e682e/libs/ui_scripting/include/atlas/ui_scripting/event_handler.hpp#L13)
 
 Forward UI events to named handlers; model demands remain deferred until sync points.
 
@@ -16,7 +16,7 @@ Forward UI events to named handlers; model demands remain deferred until sync po
 atlas::ui_scripting::event_handler::event_handler(std::shared_ptr< scripting::session > behavior, diagnostics::services destinations={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/ui_scripting/include/atlas/ui_scripting/event_handler.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2f82e8c27cfb02e58275ac6eb75dd462436e682e/libs/ui_scripting/include/atlas/ui_scripting/event_handler.hpp#L16)
 
 Retain behavior owner.
 
@@ -28,7 +28,7 @@ Retain behavior owner.
 atlas::ui_scripting::event_handler::~event_handler() override
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/ui_scripting/include/atlas/ui_scripting/event_handler.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2f82e8c27cfb02e58275ac6eb75dd462436e682e/libs/ui_scripting/include/atlas/ui_scripting/event_handler.hpp#L18)
 
 Release on the VM owner outside event dispatch.
 
@@ -40,7 +40,7 @@ Release on the VM owner outside event dispatch.
 ui::event_response atlas::ui_scripting::event_handler::on_event(const ui::routed_event &event, ui::command_buffer &commands) override
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/ui_scripting/include/atlas/ui_scripting/event_handler.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2f82e8c27cfb02e58275ac6eb75dd462436e682e/libs/ui_scripting/include/atlas/ui_scripting/event_handler.hpp#L20)
 
 Forward the event vocabulary and scalar metadata on the owning thread.
 

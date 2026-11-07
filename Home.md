@@ -2,7 +2,7 @@
 
 Generated from public C++ headers by Doxygen. Edit source comments to change these pages.
 
-[Source revision `8569668d2abe`](https://github.com/ocarizr/atlas-ui/tree/8569668d2abee73d6dfff77995c0e15bac4d23a1)
+[Source revision `2f82e8c27cfb`](https://github.com/ocarizr/atlas-ui/tree/2f82e8c27cfb02e58275ac6eb75dd462436e682e)
 
 ## Libraries
 

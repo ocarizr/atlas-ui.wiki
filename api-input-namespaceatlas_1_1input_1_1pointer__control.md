@@ -2,7 +2,7 @@
 
 [Library index](library-input)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/input/include/atlas/input/events.hpp#L48)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2f82e8c27cfb02e58275ac6eb75dd462436e682e/libs/input/include/atlas/input/events.hpp#L48)
 
 
 
@@ -16,7 +16,7 @@
 std::uint32_t atlas::input::pointer_control::primary = 1
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/input/include/atlas/input/events.hpp#L50)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2f82e8c27cfb02e58275ac6eb75dd462436e682e/libs/input/include/atlas/input/events.hpp#L50)
 
 Primary button control.
 
@@ -28,7 +28,7 @@ Primary button control.
 std::uint32_t atlas::input::pointer_control::position = 2
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/input/include/atlas/input/events.hpp#L51)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2f82e8c27cfb02e58275ac6eb75dd462436e682e/libs/input/include/atlas/input/events.hpp#L51)
 
 Absolute position vector.
 

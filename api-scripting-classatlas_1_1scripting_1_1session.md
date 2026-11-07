@@ -2,7 +2,7 @@
 
 [Library index](library-scripting)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/scripting/include/atlas/scripting/session.hpp#L58)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2f82e8c27cfb02e58275ac6eb75dd462436e682e/libs/scripting/include/atlas/scripting/session.hpp#L59)
 
 One Lua interpreter and model, reusable independently of UI, renderer and storage.
 
@@ -16,7 +16,7 @@ One Lua interpreter and model, reusable independently of UI, renderer and storag
 atlas::scripting::session::session(std::shared_ptr< mvvm::view_model > model, session_limits limits={}, std::shared_ptr< std::pmr::memory_resource > memory={}, diagnostics::services destinations={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/scripting/include/atlas/scripting/session.hpp#L61)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2f82e8c27cfb02e58275ac6eb75dd462436e682e/libs/scripting/include/atlas/scripting/session.hpp#L62)
 
 Retain shared infrastructure.
 
@@ -28,7 +28,7 @@ Retain shared infrastructure.
 atlas::scripting::session::~session()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/scripting/include/atlas/scripting/session.hpp#L64)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2f82e8c27cfb02e58275ac6eb75dd462436e682e/libs/scripting/include/atlas/scripting/session.hpp#L65)
 
 Cancel transport and release observers/VM on the owner, outside callbacks.
 
@@ -40,7 +40,7 @@ Cancel transport and release observers/VM on the owner, outside callbacks.
 atlas::scripting::session::session(const session &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/scripting/include/atlas/scripting/session.hpp#L65)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2f82e8c27cfb02e58275ac6eb75dd462436e682e/libs/scripting/include/atlas/scripting/session.hpp#L66)
 
 A Lua stack has one execution owner.
 
@@ -52,21 +52,45 @@ A Lua stack has one execution owner.
 session & atlas::scripting::session::operator=(const session &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/scripting/include/atlas/scripting/session.hpp#L66)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2f82e8c27cfb02e58275ac6eb75dd462436e682e/libs/scripting/include/atlas/scripting/session.hpp#L67)
 
 No mutable VM aliases.
 
-<a name="classatlas_1_1scripting_1_1session_1ace2d60a29a7ef9524d14e01ea5d68e12"></a>
+<a name="classatlas_1_1scripting_1_1session_1aece818a8968414bab36cb8b213086265"></a>
 
 ### `load`
 
 ```cpp
-void atlas::scripting::session::load(std::string_view source)
+void atlas::scripting::session::load(std::string_view source, std::string_view source_name="behavior")
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/scripting/include/atlas/scripting/session.hpp#L67)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2f82e8c27cfb02e58275ac6eb75dd462436e682e/libs/scripting/include/atlas/scripting/session.hpp#L68)
 
-Transactional text reload returning a handler table.
+Named text load.
+
+<a name="classatlas_1_1scripting_1_1session_1a08803b358e70a536d544f69050ab1926"></a>
+
+### `attach_debugger`
+
+```cpp
+void atlas::scripting::session::attach_debugger(debugger_options options)
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/2f82e8c27cfb02e58275ac6eb75dd462436e682e/libs/scripting/include/atlas/scripting/session.hpp#L72)
+
+Attach after load, outside frame callbacks.
+
+<a name="classatlas_1_1scripting_1_1session_1abbb5ac2d6e32b6a104b4080e663c2372"></a>
+
+### `detach_debugger`
+
+```cpp
+void atlas::scripting::session::detach_debugger()
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/2f82e8c27cfb02e58275ac6eb75dd462436e682e/libs/scripting/include/atlas/scripting/session.hpp#L73)
+
+Disconnect without exposing debug APIs to application scripts.
 
 <a name="classatlas_1_1scripting_1_1session_1ac742b95acd0aca8438ba17e711a3a782"></a>
 
@@ -76,7 +100,7 @@ Transactional text reload returning a handler table.
 void atlas::scripting::session::begin_frame(std::uint64_t frame)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/scripting/include/atlas/scripting/session.hpp#L68)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2f82e8c27cfb02e58275ac6eb75dd462436e682e/libs/scripting/include/atlas/scripting/session.hpp#L74)
 
 Require the matching healthy model frame.
 
@@ -88,7 +112,7 @@ Require the matching healthy model frame.
 std::vector< mvvm::value > atlas::scripting::session::call(std::string_view handler, std::span< const mvvm::value > arguments={}, std::span< const mvvm::value_type > result_types={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/scripting/include/atlas/scripting/session.hpp#L70)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2f82e8c27cfb02e58275ac6eb75dd462436e682e/libs/scripting/include/atlas/scripting/session.hpp#L76)
 
 Run an optional named handler and admit its demands only after successful return.
 
@@ -102,7 +126,7 @@ Missing handlers are optional; successful calls atomically admit model demands.
 std::uint64_t atlas::scripting::session::watch(mvvm::field_handle field, std::string_view handler)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/scripting/include/atlas/scripting/session.hpp#L74)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2f82e8c27cfb02e58275ac6eb75dd462436e682e/libs/scripting/include/atlas/scripting/session.hpp#L80)
 
 Compile observer.
 
@@ -114,7 +138,7 @@ Compile observer.
 std::uint64_t atlas::scripting::session::watch(mvvm::action_handle action, std::string_view handler)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/scripting/include/atlas/scripting/session.hpp#L75)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2f82e8c27cfb02e58275ac6eb75dd462436e682e/libs/scripting/include/atlas/scripting/session.hpp#L81)
 
 Compile observer.
 
@@ -126,7 +150,7 @@ Compile observer.
 std::uint64_t atlas::scripting::session::watch(mvvm::event_handle event, std::string_view handler)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/scripting/include/atlas/scripting/session.hpp#L77)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2f82e8c27cfb02e58275ac6eb75dd462436e682e/libs/scripting/include/atlas/scripting/session.hpp#L83)
 
 Compile observer.
 
@@ -138,7 +162,7 @@ Compile observer.
 void atlas::scripting::session::unwatch(std::uint64_t token)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/scripting/include/atlas/scripting/session.hpp#L78)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2f82e8c27cfb02e58275ac6eb75dd462436e682e/libs/scripting/include/atlas/scripting/session.hpp#L84)
 
 Idempotent owner cleanup, including during callbacks.
 
@@ -150,7 +174,7 @@ Idempotent owner cleanup, including during callbacks.
 std::vector< work_request > atlas::scripting::session::take_requests()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/scripting/include/atlas/scripting/session.hpp#L79)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2f82e8c27cfb02e58275ac6eb75dd462436e682e/libs/scripting/include/atlas/scripting/session.hpp#L85)
 
 Transfer unissued native work at owner boundary.
 
@@ -162,7 +186,7 @@ Transfer unissued native work at owner boundary.
 void atlas::scripting::session::deliver_results()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/scripting/include/atlas/scripting/session.hpp#L80)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2f82e8c27cfb02e58275ac6eb75dd462436e682e/libs/scripting/include/atlas/scripting/session.hpp#L86)
 
 Deliver ready submission-order prefix to optional on_result.
 
@@ -174,7 +198,7 @@ Deliver ready submission-order prefix to optional on_result.
 void atlas::scripting::session::shutdown()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/scripting/include/atlas/scripting/session.hpp#L81)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2f82e8c27cfb02e58275ac6eb75dd462436e682e/libs/scripting/include/atlas/scripting/session.hpp#L87)
 
 Idempotent cancellation; no script execution or worker join.
 
@@ -186,7 +210,21 @@ Idempotent cancellation; no script execution or worker join.
 statistics atlas::scripting::session::inspect() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8569668d2abee73d6dfff77995c0e15bac4d23a1/libs/scripting/include/atlas/scripting/session.hpp#L82)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2f82e8c27cfb02e58275ac6eb75dd462436e682e/libs/scripting/include/atlas/scripting/session.hpp#L88)
 
 Owner-only observations.
+
+## Public Static Func
+
+<a name="classatlas_1_1scripting_1_1session_1aff46ed45e0e39eb0e1999da4fc5477d5"></a>
+
+### `debugger_available`
+
+```cpp
+static bool atlas::scripting::session::debugger_available() noexcept
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/2f82e8c27cfb02e58275ac6eb75dd462436e682e/libs/scripting/include/atlas/scripting/session.hpp#L71)
+
+Compiled development capability; false in shipping.
 
