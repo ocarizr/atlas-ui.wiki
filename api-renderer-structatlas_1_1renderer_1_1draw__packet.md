@@ -2,7 +2,7 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2f82e8c27cfb02e58275ac6eb75dd462436e682e/libs/renderer/include/atlas/renderer/passes.hpp#L77)
+[Source](https://github.com/ocarizr/atlas-ui/blob/33a2874c1aac573795139727063a7b3e19b54667/libs/renderer/include/atlas/renderer/passes.hpp#L77)
 
 Value-only triangle-list command; handles resolve only on the coordinator.
 
@@ -16,7 +16,7 @@ Value-only triangle-list command; handles resolve only on the coordinator.
 pipeline_handle atlas::renderer::draw_packet::pipeline
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2f82e8c27cfb02e58275ac6eb75dd462436e682e/libs/renderer/include/atlas/renderer/passes.hpp#L79)
+[Source](https://github.com/ocarizr/atlas-ui/blob/33a2874c1aac573795139727063a7b3e19b54667/libs/renderer/include/atlas/renderer/passes.hpp#L79)
 
 Pipeline owner and generation.
 
@@ -28,7 +28,7 @@ Pipeline owner and generation.
 buffer_handle atlas::renderer::draw_packet::vertices
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2f82e8c27cfb02e58275ac6eb75dd462436e682e/libs/renderer/include/atlas/renderer/passes.hpp#L80)
+[Source](https://github.com/ocarizr/atlas-ui/blob/33a2874c1aac573795139727063a7b3e19b54667/libs/renderer/include/atlas/renderer/passes.hpp#L80)
 
 Fully initialized interleaved vertex buffer.
 
@@ -40,7 +40,7 @@ Fully initialized interleaved vertex buffer.
 descriptor_handle atlas::renderer::draw_packet::texture
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2f82e8c27cfb02e58275ac6eb75dd462436e682e/libs/renderer/include/atlas/renderer/passes.hpp#L81)
+[Source](https://github.com/ocarizr/atlas-ui/blob/33a2874c1aac573795139727063a7b3e19b54667/libs/renderer/include/atlas/renderer/passes.hpp#L81)
 
 Required only when the shader reads t0.
 
@@ -52,7 +52,7 @@ Required only when the shader reads t0.
 std::uint32_t atlas::renderer::draw_packet::first_vertex = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2f82e8c27cfb02e58275ac6eb75dd462436e682e/libs/renderer/include/atlas/renderer/passes.hpp#L82)
+[Source](https://github.com/ocarizr/atlas-ui/blob/33a2874c1aac573795139727063a7b3e19b54667/libs/renderer/include/atlas/renderer/passes.hpp#L82)
 
 Starting vertex in the buffer.
 
@@ -64,7 +64,7 @@ Starting vertex in the buffer.
 std::uint32_t atlas::renderer::draw_packet::vertex_count = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2f82e8c27cfb02e58275ac6eb75dd462436e682e/libs/renderer/include/atlas/renderer/passes.hpp#L83)
+[Source](https://github.com/ocarizr/atlas-ui/blob/33a2874c1aac573795139727063a7b3e19b54667/libs/renderer/include/atlas/renderer/passes.hpp#L83)
 
 Positive multiple of three.
 
@@ -77,7 +77,7 @@ std::array<float, 16> atlas::renderer::draw_packet::transform {1, 0, 0, 0, 0, 1,
                                     0, 0, 1, 0, 0, 0, 0, 1}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2f82e8c27cfb02e58275ac6eb75dd462436e682e/libs/renderer/include/atlas/renderer/passes.hpp#L84)
+[Source](https://github.com/ocarizr/atlas-ui/blob/33a2874c1aac573795139727063a7b3e19b54667/libs/renderer/include/atlas/renderer/passes.hpp#L84)
 
 Row-major b0 matrix.
 
@@ -89,7 +89,7 @@ Row-major b0 matrix.
 std::array<float, 4> atlas::renderer::draw_packet::tint {1, 1, 1, 1}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2f82e8c27cfb02e58275ac6eb75dd462436e682e/libs/renderer/include/atlas/renderer/passes.hpp#L86)
+[Source](https://github.com/ocarizr/atlas-ui/blob/33a2874c1aac573795139727063a7b3e19b54667/libs/renderer/include/atlas/renderer/passes.hpp#L86)
 
 b0 color multiplier.
 
@@ -101,7 +101,7 @@ b0 color multiplier.
 std::optional<pixel_rectangle> atlas::renderer::draw_packet::scissor
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2f82e8c27cfb02e58275ac6eb75dd462436e682e/libs/renderer/include/atlas/renderer/passes.hpp#L87)
+[Source](https://github.com/ocarizr/atlas-ui/blob/33a2874c1aac573795139727063a7b3e19b54667/libs/renderer/include/atlas/renderer/passes.hpp#L87)
 
 Defaults to the full attachment.
 
@@ -113,7 +113,7 @@ Defaults to the full attachment.
 std::optional<pixel_viewport> atlas::renderer::draw_packet::viewport
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2f82e8c27cfb02e58275ac6eb75dd462436e682e/libs/renderer/include/atlas/renderer/passes.hpp#L88)
+[Source](https://github.com/ocarizr/atlas-ui/blob/33a2874c1aac573795139727063a7b3e19b54667/libs/renderer/include/atlas/renderer/passes.hpp#L88)
 
 Defaults to the full attachment.
 

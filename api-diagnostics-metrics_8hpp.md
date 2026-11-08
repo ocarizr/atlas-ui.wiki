@@ -2,7 +2,7 @@
 
 [Library index](library-diagnostics)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2f82e8c27cfb02e58275ac6eb75dd462436e682e/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/33a2874c1aac573795139727063a7b3e19b54667/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L1)
 
 Bounded numeric counter/gauge aggregation and explicit transport-neutral snapshots.
 
