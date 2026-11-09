@@ -7,7 +7,7 @@ template <typename Input, typename Output>
 struct atlas::ui::phase_range
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e4b2ed206073306378dbd17dd5e5b0fdb80d351f/libs/ui/include/atlas/ui/detail/phase_work.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c421606d7e0399209a2a6d62659a60ff631a101/libs/ui/include/atlas/ui/detail/phase_work.hpp#L16)
 
 Borrowed for one invocation only; outputs cover the same exclusive index interval as inputs.
 
@@ -21,7 +21,7 @@ Borrowed for one invocation only; outputs cover the same exclusive index interva
 std::span<const Input> atlas::ui::phase_range< Input, Output >::inputs
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e4b2ed206073306378dbd17dd5e5b0fdb80d351f/libs/ui/include/atlas/ui/detail/phase_work.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c421606d7e0399209a2a6d62659a60ff631a101/libs/ui/include/atlas/ui/detail/phase_work.hpp#L18)
 
 Stable input slice; no live tree pointers are supplied.
 
@@ -33,7 +33,7 @@ Stable input slice; no live tree pointers are supplied.
 std::span<Output> atlas::ui::phase_range< Input, Output >::outputs
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e4b2ed206073306378dbd17dd5e5b0fdb80d351f/libs/ui/include/atlas/ui/detail/phase_work.hpp#L19)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c421606d7e0399209a2a6d62659a60ff631a101/libs/ui/include/atlas/ui/detail/phase_work.hpp#L19)
 
 Equal-length disjoint output slice, unpublished until join.
 
@@ -45,7 +45,7 @@ Equal-length disjoint output slice, unpublished until join.
 std::size_t atlas::ui::phase_range< Input, Output >::first
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e4b2ed206073306378dbd17dd5e5b0fdb80d351f/libs/ui/include/atlas/ui/detail/phase_work.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c421606d7e0399209a2a6d62659a60ff631a101/libs/ui/include/atlas/ui/detail/phase_work.hpp#L20)
 
 Original stable offset for deterministic indexing.
 
@@ -57,7 +57,7 @@ Original stable offset for deterministic indexing.
 std::stop_token atlas::ui::phase_range< Input, Output >::cancellation
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e4b2ed206073306378dbd17dd5e5b0fdb80d351f/libs/ui/include/atlas/ui/detail/phase_work.hpp#L21)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c421606d7e0399209a2a6d62659a60ff631a101/libs/ui/include/atlas/ui/detail/phase_work.hpp#L21)
 
 Cooperative frame token; expensive kernels should poll it.
 
@@ -71,7 +71,7 @@ Cooperative frame token; expensive kernels should poll it.
 void atlas::ui::phase_range< Input, Output >::throw_if_cancelled() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e4b2ed206073306378dbd17dd5e5b0fdb80d351f/libs/ui/include/atlas/ui/detail/phase_work.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c421606d7e0399209a2a6d62659a60ff631a101/libs/ui/include/atlas/ui/detail/phase_work.hpp#L23)
 
 Checkpoints do not roll back external side effects from arbitrary consumer code.
 

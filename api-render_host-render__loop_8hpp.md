@@ -2,7 +2,7 @@
 
 [Library index](library-render_host)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e4b2ed206073306378dbd17dd5e5b0fdb80d351f/libs/render_host/include/atlas/render_host/render_loop.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c421606d7e0399209a2a6d62659a60ff631a101/libs/render_host/include/atlas/render_host/render_loop.hpp#L1)
 
 Application-owned render coordination with bounded immutable frame handoff.
 

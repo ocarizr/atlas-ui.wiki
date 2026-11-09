@@ -2,7 +2,7 @@
 
 [Library index](library-renderer_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e4b2ed206073306378dbd17dd5e5b0fdb80d351f/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c421606d7e0399209a2a6d62659a60ff631a101/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L1)
 
 Streamer-fed ready-job decoding without worker waits or direct storage access.
 
