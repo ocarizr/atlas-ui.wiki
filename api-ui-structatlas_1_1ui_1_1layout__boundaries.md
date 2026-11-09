@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/33a2874c1aac573795139727063a7b3e19b54667/libs/ui/include/atlas/ui/layout_boundary.hpp#L44)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e4b2ed206073306378dbd17dd5e5b0fdb80d351f/libs/ui/include/atlas/ui/layout_boundary.hpp#L44)
 
 At most one incoming relationship per axis; both axes share an acyclic graph.
 
@@ -16,7 +16,7 @@ At most one incoming relationship per axis; both axes share an acyclic graph.
 std::optional<boundary_relation> atlas::ui::layout_boundaries::horizontal
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/33a2874c1aac573795139727063a7b3e19b54667/libs/ui/include/atlas/ui/layout_boundary.hpp#L46)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e4b2ed206073306378dbd17dd5e5b0fdb80d351f/libs/ui/include/atlas/ui/layout_boundary.hpp#L46)
 
 Replaces horizontal canvas-axis placement.
 
@@ -28,7 +28,7 @@ Replaces horizontal canvas-axis placement.
 std::optional<boundary_relation> atlas::ui::layout_boundaries::vertical
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/33a2874c1aac573795139727063a7b3e19b54667/libs/ui/include/atlas/ui/layout_boundary.hpp#L47)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e4b2ed206073306378dbd17dd5e5b0fdb80d351f/libs/ui/include/atlas/ui/layout_boundary.hpp#L47)
 
 Replaces vertical canvas-axis placement.
 
@@ -42,7 +42,7 @@ Replaces vertical canvas-axis placement.
 bool atlas::ui::layout_boundaries::operator==(const layout_boundaries &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/33a2874c1aac573795139727063a7b3e19b54667/libs/ui/include/atlas/ui/layout_boundary.hpp#L48)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e4b2ed206073306378dbd17dd5e5b0fdb80d351f/libs/ui/include/atlas/ui/layout_boundary.hpp#L48)
 
 Empty restores canvas policy.
 

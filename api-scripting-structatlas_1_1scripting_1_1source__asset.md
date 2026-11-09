@@ -2,7 +2,7 @@
 
 [Library index](library-scripting)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/33a2874c1aac573795139727063a7b3e19b54667/libs/scripting/include/atlas/scripting/domain.hpp#L11)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e4b2ed206073306378dbd17dd5e5b0fdb80d351f/libs/scripting/include/atlas/scripting/domain.hpp#L11)
 
 Immutable revision supplied by an external catalog/streamer; no file access is implied.
 
@@ -16,7 +16,7 @@ Immutable revision supplied by an external catalog/streamer; no file access is i
 std::string atlas::scripting::source_asset::identity
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/33a2874c1aac573795139727063a7b3e19b54667/libs/scripting/include/atlas/scripting/domain.hpp#L13)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e4b2ed206073306378dbd17dd5e5b0fdb80d351f/libs/scripting/include/atlas/scripting/domain.hpp#L13)
 
 Stable catalog identity within the domain.
 
@@ -28,7 +28,7 @@ Stable catalog identity within the domain.
 std::uint64_t atlas::scripting::source_asset::revision = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/33a2874c1aac573795139727063a7b3e19b54667/libs/scripting/include/atlas/scripting/domain.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e4b2ed206073306378dbd17dd5e5b0fdb80d351f/libs/scripting/include/atlas/scripting/domain.hpp#L14)
 
 Strictly increasing nonzero revision per identity.
 
@@ -40,7 +40,7 @@ Strictly increasing nonzero revision per identity.
 std::string atlas::scripting::source_asset::source_name
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/33a2874c1aac573795139727063a7b3e19b54667/libs/scripting/include/atlas/scripting/domain.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e4b2ed206073306378dbd17dd5e5b0fdb80d351f/libs/scripting/include/atlas/scripting/domain.hpp#L15)
 
 Stable authoring path prefixed with Lua's file marker.
 
@@ -52,7 +52,7 @@ Stable authoring path prefixed with Lua's file marker.
 std::string atlas::scripting::source_asset::text
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/33a2874c1aac573795139727063a7b3e19b54667/libs/scripting/include/atlas/scripting/domain.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e4b2ed206073306378dbd17dd5e5b0fdb80d351f/libs/scripting/include/atlas/scripting/domain.hpp#L16)
 
 Owned text bytes supplied by the storage boundary.
 
