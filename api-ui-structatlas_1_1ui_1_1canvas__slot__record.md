@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c421606d7e0399209a2a6d62659a60ff631a101/libs/ui/include/atlas/ui/layout_slot.hpp#L36)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e8aeac22e22124d808ff9cfc1e166896bb43f507/libs/ui/include/atlas/ui/layout_slot.hpp#L36)
 
 Immutable snapshot entry in ascending live-slot order.
 
@@ -16,7 +16,7 @@ Immutable snapshot entry in ascending live-slot order.
 element_handle atlas::ui::canvas_slot_record::target
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c421606d7e0399209a2a6d62659a60ff631a101/libs/ui/include/atlas/ui/layout_slot.hpp#L38)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e8aeac22e22124d808ff9cfc1e166896bb43f507/libs/ui/include/atlas/ui/layout_slot.hpp#L38)
 
 Exact child identity at capture.
 
@@ -28,7 +28,7 @@ Exact child identity at capture.
 canvas_slot atlas::ui::canvas_slot_record::slot
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c421606d7e0399209a2a6d62659a60ff631a101/libs/ui/include/atlas/ui/layout_slot.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e8aeac22e22124d808ff9cfc1e166896bb43f507/libs/ui/include/atlas/ui/layout_slot.hpp#L39)
 
 Explicit override; default slots need no sparse record.
 

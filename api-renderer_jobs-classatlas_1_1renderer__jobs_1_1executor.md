@@ -2,7 +2,7 @@
 
 [Library index](library-renderer_jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c421606d7e0399209a2a6d62659a60ff631a101/libs/renderer_jobs/include/atlas/renderer_jobs/executor.hpp#L12)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e8aeac22e22124d808ff9cfc1e166896bb43f507/libs/renderer_jobs/include/atlas/renderer_jobs/executor.hpp#L12)
 
 Borrow an existing pool; never create workers or submit graphics queues here.
 
@@ -16,7 +16,7 @@ Borrow an existing pool; never create workers or submit graphics queues here.
 atlas::renderer_jobs::executor::executor(jobs::job_dispatcher dispatcher)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c421606d7e0399209a2a6d62659a60ff631a101/libs/renderer_jobs/include/atlas/renderer_jobs/executor.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e8aeac22e22124d808ff9cfc1e166896bb43f507/libs/renderer_jobs/include/atlas/renderer_jobs/executor.hpp#L15)
 
 Retain a non-owning dispatcher view and its options.
 
@@ -28,7 +28,7 @@ Retain a non-owning dispatcher view and its options.
 void atlas::renderer_jobs::executor::execute(std::span< renderer::recording_task *const > tasks) override
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c421606d7e0399209a2a6d62659a60ff631a101/libs/renderer_jobs/include/atlas/renderer_jobs/executor.hpp#L17)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e8aeac22e22124d808ff9cfc1e166896bb43f507/libs/renderer_jobs/include/atlas/renderer_jobs/executor.hpp#L17)
 
 Join every accepted child even on recording failure/cancellation.
 

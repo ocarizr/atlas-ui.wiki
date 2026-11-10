@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c421606d7e0399209a2a6d62659a60ff631a101/libs/jobs/include/atlas/jobs/job_system.hpp#L48)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e8aeac22e22124d808ff9cfc1e166896bb43f507/libs/jobs/include/atlas/jobs/job_system.hpp#L48)
 
 Legacy independent-job completion with weak runtime identity for foreign-handle rejection.
 
@@ -16,7 +16,7 @@ Legacy independent-job completion with weak runtime identity for foreign-handle 
 atlas::jobs::job_handle::job_handle()=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c421606d7e0399209a2a6d62659a60ff631a101/libs/jobs/include/atlas/jobs/job_system.hpp#L53)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e8aeac22e22124d808ff9cfc1e166896bb43f507/libs/jobs/include/atlas/jobs/job_system.hpp#L53)
 
 Create an empty legacy handle or retain its shared completion and weak runtime identity.
 

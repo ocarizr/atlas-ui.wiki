@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/9c421606d7e0399209a2a6d62659a60ff631a101/libs/scripting)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/e8aeac22e22124d808ff9cfc1e166896bb43f507/libs/scripting)
 
 - [atlas::scripting::debug_transport](api-scripting-classatlas_1_1scripting_1_1debug__transport) (class)
 - [atlas::scripting::domain](api-scripting-classatlas_1_1scripting_1_1domain) (class)
@@ -10,6 +10,7 @@
 - [atlas::scripting::synchronous_service](api-scripting-classatlas_1_1scripting_1_1synchronous__service) (class)
 - [atlas::scripting::work_request](api-scripting-classatlas_1_1scripting_1_1work__request) (class)
 - [debugger.hpp](api-scripting-debugger_8hpp) (file)
+- [diagnostics.hpp](api-scripting-diagnostics_8hpp) (file)
 - [domain.hpp](api-scripting-domain_8hpp) (file)
 - [atlas](api-scripting-namespaceatlas) (namespace)
 - [atlas::scripting](api-scripting-namespaceatlas_1_1scripting) (namespace)
@@ -22,6 +23,7 @@
 - [atlas::scripting::domain_statistics](api-scripting-structatlas_1_1scripting_1_1domain__statistics) (struct)
 - [atlas::scripting::instance_handle](api-scripting-structatlas_1_1scripting_1_1instance__handle) (struct)
 - [atlas::scripting::instance_work](api-scripting-structatlas_1_1scripting_1_1instance__work) (struct)
+- [atlas::scripting::script_diagnostics_options](api-scripting-structatlas_1_1scripting_1_1script__diagnostics__options) (struct)
 - [atlas::scripting::service_definition](api-scripting-structatlas_1_1scripting_1_1service__definition) (struct)
 - [atlas::scripting::session_limits](api-scripting-structatlas_1_1scripting_1_1session__limits) (struct)
 - [atlas::scripting::source_asset](api-scripting-structatlas_1_1scripting_1_1source__asset) (struct)

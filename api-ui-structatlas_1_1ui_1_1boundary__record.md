@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c421606d7e0399209a2a6d62659a60ff631a101/libs/ui/include/atlas/ui/layout_boundary.hpp#L52)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e8aeac22e22124d808ff9cfc1e166896bb43f507/libs/ui/include/atlas/ui/layout_boundary.hpp#L52)
 
 Snapshot entry in ascending dependent live-slot order.
 
@@ -16,7 +16,7 @@ Snapshot entry in ascending dependent live-slot order.
 element_handle atlas::ui::boundary_record::target
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c421606d7e0399209a2a6d62659a60ff631a101/libs/ui/include/atlas/ui/layout_boundary.hpp#L54)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e8aeac22e22124d808ff9cfc1e166896bb43f507/libs/ui/include/atlas/ui/layout_boundary.hpp#L54)
 
 Dependent identity at capture.
 
@@ -28,7 +28,7 @@ Dependent identity at capture.
 layout_boundaries atlas::ui::boundary_record::boundaries
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c421606d7e0399209a2a6d62659a60ff631a101/libs/ui/include/atlas/ui/layout_boundary.hpp#L55)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e8aeac22e22124d808ff9cfc1e166896bb43f507/libs/ui/include/atlas/ui/layout_boundary.hpp#L55)
 
 Sparse immutable relationship values.
 
