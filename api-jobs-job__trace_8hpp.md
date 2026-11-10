@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e8aeac22e22124d808ff9cfc1e166896bb43f507/libs/jobs/include/atlas/jobs/job_trace.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e109a2c57046dbf797c640ba4b3b32a15e8e192e/libs/jobs/include/atlas/jobs/job_trace.hpp#L1)
 
 Owned diagnostic labels and bounded incremental-task trace snapshots.
 

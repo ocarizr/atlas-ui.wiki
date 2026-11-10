@@ -2,7 +2,7 @@
 
 [Library index](library-mvvm)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e8aeac22e22124d808ff9cfc1e166896bb43f507/libs/mvvm/include/atlas/mvvm/schema.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e109a2c57046dbf797c640ba4b3b32a15e8e192e/libs/mvvm/include/atlas/mvvm/schema.hpp#L1)
 
 Editable ViewModel definitions and immutable validated runtime schemas.
 

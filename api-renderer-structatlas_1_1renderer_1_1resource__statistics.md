@@ -2,7 +2,7 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e8aeac22e22124d808ff9cfc1e166896bb43f507/libs/renderer/include/atlas/renderer/resources.hpp#L90)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e109a2c57046dbf797c640ba4b3b32a15e8e192e/libs/renderer/include/atlas/renderer/resources.hpp#L90)
 
 Snapshot separates logical payload, charged allocation ranges and allocator-reserved heaps.
 
@@ -16,7 +16,7 @@ Snapshot separates logical payload, charged allocation ranges and allocator-rese
 std::size_t atlas::renderer::resource_statistics::live_resources = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e8aeac22e22124d808ff9cfc1e166896bb43f507/libs/renderer/include/atlas/renderer/resources.hpp#L92)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e109a2c57046dbf797c640ba4b3b32a15e8e192e/libs/renderer/include/atlas/renderer/resources.hpp#L92)
 
 Live buffer/texture handles.
 
@@ -28,7 +28,7 @@ Live buffer/texture handles.
 std::size_t atlas::renderer::resource_statistics::retired_resources = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e8aeac22e22124d808ff9cfc1e166896bb43f507/libs/renderer/include/atlas/renderer/resources.hpp#L93)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e109a2c57046dbf797c640ba4b3b32a15e8e192e/libs/renderer/include/atlas/renderer/resources.hpp#L93)
 
 Invalidated handles still retaining allocations.
 
@@ -40,7 +40,7 @@ Invalidated handles still retaining allocations.
 std::size_t atlas::renderer::resource_statistics::live_descriptors = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e8aeac22e22124d808ff9cfc1e166896bb43f507/libs/renderer/include/atlas/renderer/resources.hpp#L94)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e109a2c57046dbf797c640ba4b3b32a15e8e192e/libs/renderer/include/atlas/renderer/resources.hpp#L94)
 
 Live SRV handles.
 
@@ -52,7 +52,7 @@ Live SRV handles.
 std::size_t atlas::renderer::resource_statistics::retired_descriptors = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e8aeac22e22124d808ff9cfc1e166896bb43f507/libs/renderer/include/atlas/renderer/resources.hpp#L95)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e109a2c57046dbf797c640ba4b3b32a15e8e192e/libs/renderer/include/atlas/renderer/resources.hpp#L95)
 
 SRV slots waiting for GPU completion.
 
@@ -65,7 +65,7 @@ std::uint64_t atlas::renderer::resource_statistics::allocation_bytes =
 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e8aeac22e22124d808ff9cfc1e166896bb43f507/libs/renderer/include/atlas/renderer/resources.hpp#L96)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e109a2c57046dbf797c640ba4b3b32a15e8e192e/libs/renderer/include/atlas/renderer/resources.hpp#L96)
 
 Charged aligned allocation ranges, including retired resources.
 
@@ -77,7 +77,7 @@ Charged aligned allocation ranges, including retired resources.
 std::uint64_t atlas::renderer::resource_statistics::staging_bytes = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e8aeac22e22124d808ff9cfc1e166896bb43f507/libs/renderer/include/atlas/renderer/resources.hpp#L98)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e109a2c57046dbf797c640ba4b3b32a15e8e192e/libs/renderer/include/atlas/renderer/resources.hpp#L98)
 
 Pending upload footprints.
 
@@ -89,7 +89,7 @@ Pending upload footprints.
 std::size_t atlas::renderer::resource_statistics::pending_transfers = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e8aeac22e22124d808ff9cfc1e166896bb43f507/libs/renderer/include/atlas/renderer/resources.hpp#L99)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e109a2c57046dbf797c640ba4b3b32a15e8e192e/libs/renderer/include/atlas/renderer/resources.hpp#L99)
 
 Retained command allocators/lists and optional staging.
 
@@ -102,7 +102,7 @@ std::uint64_t atlas::renderer::resource_statistics::reserved_heap_bytes =
 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e8aeac22e22124d808ff9cfc1e166896bb43f507/libs/renderer/include/atlas/renderer/resources.hpp#L100)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e109a2c57046dbf797c640ba4b3b32a15e8e192e/libs/renderer/include/atlas/renderer/resources.hpp#L100)
 
 Device-wide D3D12MA heap reservation; not the admission quota.
 

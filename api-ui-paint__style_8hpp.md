@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e8aeac22e22124d808ff9cfc1e166896bb43f507/libs/ui/include/atlas/ui/paint_style.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e109a2c57046dbf797c640ba4b3b32a15e8e192e/libs/ui/include/atlas/ui/paint_style.hpp#L1)
 
 Optional platform-neutral rectangle appearance and parent-local stacking.
 

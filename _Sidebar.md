@@ -1,6 +1,7 @@
 [API reference](Home)
 
 - [application](library-application)
+- [asset_catalog](library-asset_catalog)
 - [diagnostics](library-diagnostics)
 - [input](library-input)
 - [ipc](library-ipc)
