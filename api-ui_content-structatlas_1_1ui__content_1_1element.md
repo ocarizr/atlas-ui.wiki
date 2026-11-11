@@ -1,0 +1,202 @@
+# atlas::ui_content::element
+
+[Library index](library-ui_content)
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/1b7011df0ad2ff137ef1b194b4108bcd2998ec91/libs/ui_content/include/atlas/ui_content/document.hpp#L51)
+
+Serializable element data without any live handles or registry identities.
+
+## Public Attrib
+
+<a name="structatlas_1_1ui__content_1_1element_1a4d93e1b0bea24515cbf31929a4c46000"></a>
+
+### `id`
+
+```cpp
+std::string atlas::ui_content::element::id
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/1b7011df0ad2ff137ef1b194b4108bcd2998ec91/libs/ui_content/include/atlas/ui_content/document.hpp#L53)
+
+Unique stable ID in this document.
+
+<a name="structatlas_1_1ui__content_1_1element_1a85363e4b2dbaaa6705ed4a1f87651390"></a>
+
+### `parent`
+
+```cpp
+std::string atlas::ui_content::element::parent
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/1b7011df0ad2ff137ef1b194b4108bcd2998ec91/libs/ui_content/include/atlas/ui_content/document.hpp#L54)
+
+Empty for the single root; otherwise an earlier element.
+
+<a name="structatlas_1_1ui__content_1_1element_1ab80f4a7e677a69ea4d6f21820305d1f4"></a>
+
+### `requested`
+
+```cpp
+ui::requested_properties atlas::ui_content::element::requested {}
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/1b7011df0ad2ff137ef1b194b4108bcd2998ec91/libs/ui_content/include/atlas/ui_content/document.hpp#L55)
+
+Initial scalar properties.
+
+<a name="structatlas_1_1ui__content_1_1element_1aa27fc7504fa396bae19f6b05c4447781"></a>
+
+### `layout`
+
+```cpp
+ui::layout_style atlas::ui_content::element::layout {}
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/1b7011df0ad2ff137ef1b194b4108bcd2998ec91/libs/ui_content/include/atlas/ui_content/document.hpp#L56)
+
+Geometry and alignment.
+
+<a name="structatlas_1_1ui__content_1_1element_1a4f9432a228d8f4ac066ba24caca034c5"></a>
+
+### `panel`
+
+```cpp
+ui::panel_layout atlas::ui_content::element::panel {}
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/1b7011df0ad2ff137ef1b194b4108bcd2998ec91/libs/ui_content/include/atlas/ui_content/document.hpp#L57)
+
+Container policy.
+
+<a name="structatlas_1_1ui__content_1_1element_1a2cf26ad6a3bbaf4434c5e609bdb20b20"></a>
+
+### `visual`
+
+```cpp
+ui::visual_style atlas::ui_content::element::visual {}
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/1b7011df0ad2ff137ef1b194b4108bcd2998ec91/libs/ui_content/include/atlas/ui_content/document.hpp#L58)
+
+General transform origin.
+
+<a name="structatlas_1_1ui__content_1_1element_1aec5d7eaa8b19e53f30031e03ab172968"></a>
+
+### `paint`
+
+```cpp
+ui::paint_style atlas::ui_content::element::paint {}
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/1b7011df0ad2ff137ef1b194b4108bcd2998ec91/libs/ui_content/include/atlas/ui_content/document.hpp#L59)
+
+Appearance; transient texture key and sampling must be default.
+
+<a name="structatlas_1_1ui__content_1_1element_1a741962f88abc5e2b7acf999f72bf5b35"></a>
+
+### `texture`
+
+```cpp
+std::optional<assets::asset_ref> atlas::ui_content::element::texture
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/1b7011df0ad2ff137ef1b194b4108bcd2998ec91/libs/ui_content/include/atlas/ui_content/document.hpp#L60)
+
+Persistent image identity.
+
+<a name="structatlas_1_1ui__content_1_1element_1aa4626db666bce757a81b5f85bc1923bb"></a>
+
+### `canvas`
+
+```cpp
+std::optional<ui::canvas_slot> atlas::ui_content::element::canvas
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/1b7011df0ad2ff137ef1b194b4108bcd2998ec91/libs/ui_content/include/atlas/ui_content/document.hpp#L61)
+
+Canvas-owned child metadata.
+
+<a name="structatlas_1_1ui__content_1_1element_1aa04ab337dbb0b1419835c8802b635d4f"></a>
+
+### `stack`
+
+```cpp
+std::optional<ui::stack_slot> atlas::ui_content::element::stack
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/1b7011df0ad2ff137ef1b194b4108bcd2998ec91/libs/ui_content/include/atlas/ui_content/document.hpp#L62)
+
+Stack-owned child metadata.
+
+<a name="structatlas_1_1ui__content_1_1element_1a38808c284759492ec26669e10828eafa"></a>
+
+### `horizontal`
+
+```cpp
+std::optional<sibling_boundary> atlas::ui_content::element::horizontal
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/1b7011df0ad2ff137ef1b194b4108bcd2998ec91/libs/ui_content/include/atlas/ui_content/document.hpp#L63)
+
+Horizontal sibling constraint.
+
+<a name="structatlas_1_1ui__content_1_1element_1a0a2ece3de4496df792e177d9c9afe796"></a>
+
+### `vertical`
+
+```cpp
+std::optional<sibling_boundary> atlas::ui_content::element::vertical
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/1b7011df0ad2ff137ef1b194b4108bcd2998ec91/libs/ui_content/include/atlas/ui_content/document.hpp#L64)
+
+Vertical sibling constraint.
+
+<a name="structatlas_1_1ui__content_1_1element_1ab8562416429db49848fe0dc9d467dd77"></a>
+
+### `interaction`
+
+```cpp
+std::optional<ui::interaction_options> atlas::ui_content::element::interaction
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/1b7011df0ad2ff137ef1b194b4108bcd2998ec91/libs/ui_content/include/atlas/ui_content/document.hpp#L65)
+
+Explicit routing policy.
+
+<a name="structatlas_1_1ui__content_1_1element_1af99b7b0cc2d07a0a4eaf33cafec523dc"></a>
+
+### `properties`
+
+```cpp
+std::vector<property_binding> atlas::ui_content::element::properties
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/1b7011df0ad2ff137ef1b194b4108bcd2998ec91/libs/ui_content/include/atlas/ui_content/document.hpp#L66)
+
+Ordered declarations.
+
+<a name="structatlas_1_1ui__content_1_1element_1a98b74b518cd4a6b1edc9dabe1890d2ce"></a>
+
+### `actions`
+
+```cpp
+std::vector<action_binding> atlas::ui_content::element::actions
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/1b7011df0ad2ff137ef1b194b4108bcd2998ec91/libs/ui_content/include/atlas/ui_content/document.hpp#L67)
+
+Ordered action routes.
+
+<a name="structatlas_1_1ui__content_1_1element_1a98938eb0924e089eecf63c2742863aff"></a>
+
+### `script`
+
+```cpp
+std::optional<behavior> atlas::ui_content::element::script
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/1b7011df0ad2ff137ef1b194b4108bcd2998ec91/libs/ui_content/include/atlas/ui_content/document.hpp#L68)
+
+At most one behavior instance per element.
+

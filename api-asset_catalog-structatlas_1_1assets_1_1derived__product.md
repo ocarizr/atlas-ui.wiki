@@ -2,7 +2,7 @@
 
 [Library index](library-asset_catalog)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e109a2c57046dbf797c640ba4b3b32a15e8e192e/libs/asset_catalog/include/atlas/assets/catalog.hpp#L78)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1b7011df0ad2ff137ef1b194b4108bcd2998ec91/libs/asset_catalog/include/atlas/assets/catalog.hpp#L78)
 
 Derived product binding is a named link to another typed record.
 
@@ -16,7 +16,7 @@ Derived product binding is a named link to another typed record.
 std::string atlas::assets::derived_product::role
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e109a2c57046dbf797c640ba4b3b32a15e8e192e/libs/asset_catalog/include/atlas/assets/catalog.hpp#L80)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1b7011df0ad2ff137ef1b194b4108bcd2998ec91/libs/asset_catalog/include/atlas/assets/catalog.hpp#L80)
 
 Unique product role for this source record.
 
@@ -28,7 +28,7 @@ Unique product role for this source record.
 asset_ref atlas::assets::derived_product::target
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e109a2c57046dbf797c640ba4b3b32a15e8e192e/libs/asset_catalog/include/atlas/assets/catalog.hpp#L81)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1b7011df0ad2ff137ef1b194b4108bcd2998ec91/libs/asset_catalog/include/atlas/assets/catalog.hpp#L81)
 
 Persistent product identity.
 
@@ -42,7 +42,7 @@ Persistent product identity.
 bool atlas::assets::derived_product::operator==(const derived_product &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e109a2c57046dbf797c640ba4b3b32a15e8e192e/libs/asset_catalog/include/atlas/assets/catalog.hpp#L82)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1b7011df0ad2ff137ef1b194b4108bcd2998ec91/libs/asset_catalog/include/atlas/assets/catalog.hpp#L82)
 
 Exact authored mapping.
 

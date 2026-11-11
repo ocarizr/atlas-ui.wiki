@@ -2,7 +2,7 @@
 
 [Library index](library-window)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e109a2c57046dbf797c640ba4b3b32a15e8e192e/libs/window/include/atlas/window/window.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/1b7011df0ad2ff137ef1b194b4108bcd2998ec91/libs/window/include/atlas/window/window.hpp#L1)
 
 Platform-neutral native-window lifetime and physical client extents.
 
