@@ -2,7 +2,7 @@
 
 [Library index](library-input)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1b7011df0ad2ff137ef1b194b4108bcd2998ec91/libs/input/include/atlas/input/processors.hpp#L41)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3a6fad612004ba7d61c4d8ed71319990957bb25/libs/input/include/atlas/input/processors.hpp#L41)
 
 Radial analog deadzone with normalized remainder.
 
@@ -18,7 +18,7 @@ Radial analog deadzone with normalized remainder.
 atlas::input::deadzone_modifier::deadzone_modifier(float radius)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1b7011df0ad2ff137ef1b194b4108bcd2998ec91/libs/input/include/atlas/input/processors.hpp#L44)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3a6fad612004ba7d61c4d8ed71319990957bb25/libs/input/include/atlas/input/processors.hpp#L44)
 
 Finite radius in [0, 1).
 
@@ -30,7 +30,7 @@ Finite radius in [0, 1).
 input_value atlas::input::deadzone_modifier::apply(input_value value) const override
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1b7011df0ad2ff137ef1b194b4108bcd2998ec91/libs/input/include/atlas/input/processors.hpp#L45)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3a6fad612004ba7d61c4d8ed71319990957bb25/libs/input/include/atlas/input/processors.hpp#L45)
 
 Radial zero/remap into the unit range.
 

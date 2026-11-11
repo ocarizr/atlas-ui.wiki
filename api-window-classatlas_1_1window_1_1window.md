@@ -2,7 +2,7 @@
 
 [Library index](library-window)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1b7011df0ad2ff137ef1b194b4108bcd2998ec91/libs/window/include/atlas/window/window.hpp#L59)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3a6fad612004ba7d61c4d8ed71319990957bb25/libs/window/include/atlas/window/window.hpp#L59)
 
 Thread-affine window; presentation surfaces can retain its native lifetime.
 
@@ -16,7 +16,7 @@ Thread-affine window; presentation surfaces can retain its native lifetime.
 friend class detail::window_access
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1b7011df0ad2ff137ef1b194b4108bcd2998ec91/libs/window/include/atlas/window/window.hpp#L81)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3a6fad612004ba7d61c4d8ed71319990957bb25/libs/window/include/atlas/window/window.hpp#L81)
 
 
 
@@ -30,7 +30,7 @@ friend class detail::window_access
 atlas::window::window::window(const window_options &options={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1b7011df0ad2ff137ef1b194b4108bcd2998ec91/libs/window/include/atlas/window/window.hpp#L62)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3a6fad612004ba7d61c4d8ed71319990957bb25/libs/window/include/atlas/window/window.hpp#L62)
 
 Create on the calling thread.
 
@@ -42,7 +42,7 @@ Create on the calling thread.
 atlas::window::window::~window()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1b7011df0ad2ff137ef1b194b4108bcd2998ec91/libs/window/include/atlas/window/window.hpp#L63)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3a6fad612004ba7d61c4d8ed71319990957bb25/libs/window/include/atlas/window/window.hpp#L63)
 
 Release on the creating thread after presentation surfaces.
 
@@ -54,7 +54,7 @@ Release on the creating thread after presentation surfaces.
 atlas::window::window::window(const window &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1b7011df0ad2ff137ef1b194b4108bcd2998ec91/libs/window/include/atlas/window/window.hpp#L65)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3a6fad612004ba7d61c4d8ed71319990957bb25/libs/window/include/atlas/window/window.hpp#L65)
 
 Preserve unique, thread-affine ownership; copying is forbidden.
 
@@ -66,7 +66,7 @@ Preserve unique, thread-affine ownership; copying is forbidden.
 window & atlas::window::window::operator=(const window &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1b7011df0ad2ff137ef1b194b4108bcd2998ec91/libs/window/include/atlas/window/window.hpp#L67)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3a6fad612004ba7d61c4d8ed71319990957bb25/libs/window/include/atlas/window/window.hpp#L67)
 
 Preserve unique, thread-affine ownership; copying is forbidden.
 
@@ -78,7 +78,7 @@ Preserve unique, thread-affine ownership; copying is forbidden.
 window_state atlas::window::window::poll_events()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1b7011df0ad2ff137ef1b194b4108bcd2998ec91/libs/window/include/atlas/window/window.hpp#L68)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3a6fad612004ba7d61c4d8ed71319990957bb25/libs/window/include/atlas/window/window.hpp#L68)
 
 Dispatch pending messages on the owner thread.
 
@@ -90,7 +90,7 @@ Dispatch pending messages on the owner thread.
 input::event_batch atlas::window::window::take_input()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1b7011df0ad2ff137ef1b194b4108bcd2998ec91/libs/window/include/atlas/window/window.hpp#L70)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3a6fad612004ba7d61c4d8ed71319990957bb25/libs/window/include/atlas/window/window.hpp#L70)
 
 Drain already-dispatched portable packets on the owner thread.
 
@@ -102,7 +102,7 @@ Drain already-dispatched portable packets on the owner thread.
 window_state atlas::window::window::state() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1b7011df0ad2ff137ef1b194b4108bcd2998ec91/libs/window/include/atlas/window/window.hpp#L71)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3a6fad612004ba7d61c4d8ed71319990957bb25/libs/window/include/atlas/window/window.hpp#L71)
 
 Read the current native state on the owner thread.
 
@@ -114,7 +114,7 @@ Read the current native state on the owner thread.
 presentation_target atlas::window::window::share_presentation()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1b7011df0ad2ff137ef1b194b4108bcd2998ec91/libs/window/include/atlas/window/window.hpp#L73)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3a6fad612004ba7d61c4d8ed71319990957bb25/libs/window/include/atlas/window/window.hpp#L73)
 
 Publish a lease for a dedicated graphics coordinator.
 
@@ -126,7 +126,7 @@ Publish a lease for a dedicated graphics coordinator.
 void atlas::window::window::resize(std::uint32_t width, std::uint32_t height)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1b7011df0ad2ff137ef1b194b4108bcd2998ec91/libs/window/include/atlas/window/window.hpp#L74)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3a6fad612004ba7d61c4d8ed71319990957bb25/libs/window/include/atlas/window/window.hpp#L74)
 
 Set a nonzero client extent.
 
@@ -138,7 +138,7 @@ Set a nonzero client extent.
 void atlas::window::window::request_close()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1b7011df0ad2ff137ef1b194b4108bcd2998ec91/libs/window/include/atlas/window/window.hpp#L75)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3a6fad612004ba7d61c4d8ed71319990957bb25/libs/window/include/atlas/window/window.hpp#L75)
 
 Mark closed and hide without invalidating retained surfaces.
 
@@ -150,7 +150,7 @@ Mark closed and hide without invalidating retained surfaces.
 void atlas::window::window::wait_for_events(std::uint32_t timeout_ms=100)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1b7011df0ad2ff137ef1b194b4108bcd2998ec91/libs/window/include/atlas/window/window.hpp#L77)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3a6fad612004ba7d61c4d8ed71319990957bb25/libs/window/include/atlas/window/window.hpp#L77)
 
 Sleep the coordinator, never a job worker.
 

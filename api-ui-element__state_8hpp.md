@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1b7011df0ad2ff137ef1b194b4108bcd2998ec91/libs/ui/include/atlas/ui/element_state.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3a6fad612004ba7d61c4d8ed71319990957bb25/libs/ui/include/atlas/ui/element_state.hpp#L1)
 
 Local requested state and copied hierarchy records, independent of live registry storage.
 

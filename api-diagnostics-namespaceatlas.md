@@ -2,7 +2,7 @@
 
 [Library index](library-diagnostics)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1b7011df0ad2ff137ef1b194b4108bcd2998ec91/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3a6fad612004ba7d61c4d8ed71319990957bb25/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L20)
 
 
 

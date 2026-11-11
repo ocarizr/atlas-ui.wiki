@@ -22,4 +22,5 @@
 - [ui_mvvm](library-ui_mvvm)
 - [ui_renderer](library-ui_renderer)
 - [ui_scripting](library-ui_scripting)
+- [ui_text](library-ui_text)
 - [window](library-window)

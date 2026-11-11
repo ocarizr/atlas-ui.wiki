@@ -2,7 +2,7 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1b7011df0ad2ff137ef1b194b4108bcd2998ec91/libs/renderer/include/atlas/renderer/passes.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3a6fad612004ba7d61c4d8ed71319990957bb25/libs/renderer/include/atlas/renderer/passes.hpp#L1)
 
 Immutable generic draw packets, fixed shader ABI and ordered offscreen passes.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-diagnostics)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1b7011df0ad2ff137ef1b194b4108bcd2998ec91/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L45)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3a6fad612004ba7d61c4d8ed71319990957bb25/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L45)
 
 One owned numeric series identified by name and canonical key/value dimensions.
 
@@ -16,7 +16,7 @@ One owned numeric series identified by name and canonical key/value dimensions.
 std::string atlas::diagnostics::metric_point::name
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1b7011df0ad2ff137ef1b194b4108bcd2998ec91/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L48)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3a6fad612004ba7d61c4d8ed71319990957bb25/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L48)
 
 Owned case-sensitive instrument name identifying this metric family.
 
@@ -28,7 +28,7 @@ Owned case-sensitive instrument name identifying this metric family.
 metric_attributes atlas::diagnostics::metric_point::attributes
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1b7011df0ad2ff137ef1b194b4108bcd2998ec91/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L50)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3a6fad612004ba7d61c4d8ed71319990957bb25/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L50)
 
 Owned key/value metric dimensions sorted canonically in snapshots.
 
@@ -40,7 +40,7 @@ Owned key/value metric dimensions sorted canonically in snapshots.
 metric_kind atlas::diagnostics::metric_point::kind {metric_kind::counter}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1b7011df0ad2ff137ef1b194b4108bcd2998ec91/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L52)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3a6fad612004ba7d61c4d8ed71319990957bb25/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L52)
 
 Counter or gauge aggregation policy, fixed per name within one registry.
 
@@ -52,7 +52,7 @@ Counter or gauge aggregation policy, fixed per name within one registry.
 double atlas::diagnostics::metric_point::value {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/1b7011df0ad2ff137ef1b194b4108bcd2998ec91/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L54)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3a6fad612004ba7d61c4d8ed71319990957bb25/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L54)
 
 Cumulative counter total or last accepted finite gauge observation.
 
