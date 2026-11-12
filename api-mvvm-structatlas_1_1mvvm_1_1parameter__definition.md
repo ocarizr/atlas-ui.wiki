@@ -2,7 +2,7 @@
 
 [Library index](library-mvvm)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3a6fad612004ba7d61c4d8ed71319990957bb25/libs/mvvm/include/atlas/mvvm/schema.hpp#L36)
+[Source](https://github.com/ocarizr/atlas-ui/blob/122daf2893822ef647d503b7cd788f3e9399b112/libs/mvvm/include/atlas/mvvm/schema.hpp#L36)
 
 Named typed message argument.
 
@@ -16,7 +16,7 @@ Named typed message argument.
 std::string atlas::mvvm::parameter_definition::name
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3a6fad612004ba7d61c4d8ed71319990957bb25/libs/mvvm/include/atlas/mvvm/schema.hpp#L38)
+[Source](https://github.com/ocarizr/atlas-ui/blob/122daf2893822ef647d503b7cd788f3e9399b112/libs/mvvm/include/atlas/mvvm/schema.hpp#L38)
 
 Unique within this message.
 
@@ -28,7 +28,7 @@ Unique within this message.
 value_type atlas::mvvm::parameter_definition::type
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3a6fad612004ba7d61c4d8ed71319990957bb25/libs/mvvm/include/atlas/mvvm/schema.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/122daf2893822ef647d503b7cd788f3e9399b112/libs/mvvm/include/atlas/mvvm/schema.hpp#L39)
 
 Required argument type; no implicit conversions.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3a6fad612004ba7d61c4d8ed71319990957bb25/libs/ui/include/atlas/ui/layout_types.hpp#L77)
+[Source](https://github.com/ocarizr/atlas-ui/blob/122daf2893822ef647d503b7cd788f3e9399b112/libs/ui/include/atlas/ui/layout_types.hpp#L77)
 
 Immutable numeric value associated with a generation-bearing identity.
 
@@ -16,7 +16,7 @@ Immutable numeric value associated with a generation-bearing identity.
 element_handle atlas::ui::layout_item::target
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3a6fad612004ba7d61c4d8ed71319990957bb25/libs/ui/include/atlas/ui/layout_types.hpp#L79)
+[Source](https://github.com/ocarizr/atlas-ui/blob/122daf2893822ef647d503b7cd788f3e9399b112/libs/ui/include/atlas/ui/layout_types.hpp#L79)
 
 Exact captured identity.
 
@@ -28,7 +28,7 @@ Exact captured identity.
 layout_geometry atlas::ui::layout_item::geometry
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3a6fad612004ba7d61c4d8ed71319990957bb25/libs/ui/include/atlas/ui/layout_types.hpp#L80)
+[Source](https://github.com/ocarizr/atlas-ui/blob/122daf2893822ef647d503b7cd788f3e9399b112/libs/ui/include/atlas/ui/layout_types.hpp#L80)
 
 Owned numeric output without registry pointers.
 
@@ -42,7 +42,7 @@ Owned numeric output without registry pointers.
 bool atlas::ui::layout_item::operator==(const layout_item &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3a6fad612004ba7d61c4d8ed71319990957bb25/libs/ui/include/atlas/ui/layout_types.hpp#L81)
+[Source](https://github.com/ocarizr/atlas-ui/blob/122daf2893822ef647d503b7cd788f3e9399b112/libs/ui/include/atlas/ui/layout_types.hpp#L81)
 
 Compare identity and geometry.
 

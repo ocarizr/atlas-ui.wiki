@@ -2,7 +2,7 @@
 
 [Library index](library-diagnostics)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3a6fad612004ba7d61c4d8ed71319990957bb25/libs/diagnostics/include/atlas/diagnostics/settings.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/122daf2893822ef647d503b7cd788f3e9399b112/libs/diagnostics/include/atlas/diagnostics/settings.hpp#L1)
 
 Strict already-loaded YAML options without constructing collectors or opening files.
 

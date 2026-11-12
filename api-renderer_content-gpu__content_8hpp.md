@@ -2,7 +2,7 @@
 
 [Library index](library-renderer_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3a6fad612004ba7d61c4d8ed71319990957bb25/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/122daf2893822ef647d503b7cd788f3e9399b112/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L1)
 
 Coordinator-owned texture uploads and device-local exact-input pipeline caching.
 
