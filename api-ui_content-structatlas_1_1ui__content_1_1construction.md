@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/122daf2893822ef647d503b7cd788f3e9399b112/libs/ui_content/include/atlas/ui_content/instance.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/ui_content/include/atlas/ui_content/instance.hpp#L25)
 
 Explicit startup services borrowed or retained by a composed UI instance.
 
@@ -16,7 +16,7 @@ Explicit startup services borrowed or retained by a composed UI instance.
 streaming::catalog_streamer& atlas::ui_content::construction::storage
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/122daf2893822ef647d503b7cd788f3e9399b112/libs/ui_content/include/atlas/ui_content/instance.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/ui_content/include/atlas/ui_content/instance.hpp#L27)
 
 Owner-only bootstrap reads; never call from a job.
 
@@ -28,7 +28,7 @@ Owner-only bootstrap reads; never call from a job.
 std::span<const prepared_model> atlas::ui_content::construction::factories {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/122daf2893822ef647d503b7cd788f3e9399b112/libs/ui_content/include/atlas/ui_content/instance.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/ui_content/include/atlas/ui_content/instance.hpp#L28)
 
 Optional prepared native models.
 
@@ -40,7 +40,7 @@ Optional prepared native models.
 std::shared_ptr<std::pmr::memory_resource> atlas::ui_content::construction::memory {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/122daf2893822ef647d503b7cd788f3e9399b112/libs/ui_content/include/atlas/ui_content/instance.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/ui_content/include/atlas/ui_content/instance.hpp#L29)
 
 Retained host memory resource.
 
@@ -52,7 +52,7 @@ Retained host memory resource.
 diagnostics::services atlas::ui_content::construction::diagnostics {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/122daf2893822ef647d503b7cd788f3e9399b112/libs/ui_content/include/atlas/ui_content/instance.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/ui_content/include/atlas/ui_content/instance.hpp#L30)
 
 Optional logs and CPU profiling.
 
@@ -64,7 +64,7 @@ Optional logs and CPU profiling.
 streaming::read_options atlas::ui_content::construction::reads {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/122daf2893822ef647d503b7cd788f3e9399b112/libs/ui_content/include/atlas/ui_content/instance.hpp#L31)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/ui_content/include/atlas/ui_content/instance.hpp#L31)
 
 Shared priority and cancellation for bootstrap.
 
@@ -76,7 +76,19 @@ Shared priority and cancellation for bootstrap.
 scripting::script_diagnostics_options atlas::ui_content::construction::script_diagnostics {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/122daf2893822ef647d503b7cd788f3e9399b112/libs/ui_content/include/atlas/ui_content/instance.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/ui_content/include/atlas/ui_content/instance.hpp#L32)
 
 Explicit Lua opt-in.
+
+<a name="structatlas_1_1ui__content_1_1construction_1adf9c2f0d70a4e9a221112ce48a807080"></a>
+
+### `services`
+
+```cpp
+std::span<const scripting::service_definition> atlas::ui_content::construction::services {}
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/ui_content/include/atlas/ui_content/instance.hpp#L33)
+
+Host capabilities at startup.
 

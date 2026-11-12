@@ -2,7 +2,7 @@
 
 [Library index](library-input)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/122daf2893822ef647d503b7cd788f3e9399b112/libs/input/include/atlas/input/events.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/input/include/atlas/input/events.hpp#L28)
 
 Finite values; normalization is an explicit modifier policy.
 
@@ -16,7 +16,7 @@ Finite values; normalization is an explicit modifier policy.
 float atlas::input::input_value::x = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/122daf2893822ef647d503b7cd788f3e9399b112/libs/input/include/atlas/input/events.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/input/include/atlas/input/events.hpp#L30)
 
 Scalar or first vector component.
 
@@ -28,7 +28,7 @@ Scalar or first vector component.
 float atlas::input::input_value::y = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/122daf2893822ef647d503b7cd788f3e9399b112/libs/input/include/atlas/input/events.hpp#L31)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/input/include/atlas/input/events.hpp#L31)
 
 Second vector component.
 
@@ -42,7 +42,7 @@ Second vector component.
 bool atlas::input::input_value::operator==(const input_value &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/122daf2893822ef647d503b7cd788f3e9399b112/libs/input/include/atlas/input/events.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/input/include/atlas/input/events.hpp#L32)
 
 Exact deterministic values.
 
