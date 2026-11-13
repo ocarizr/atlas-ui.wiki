@@ -2,7 +2,7 @@
 
 [Library index](library-mvvm)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/mvvm/include/atlas/mvvm/schema.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/mvvm/include/atlas/mvvm/schema.hpp#L14)
 
 
 
@@ -48,7 +48,7 @@
 value_type
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/mvvm/include/atlas/mvvm/schema.hpp#L17)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/mvvm/include/atlas/mvvm/schema.hpp#L17)
 
 Closed scalar vocabulary with explicit serialization and binding conversions.
 
@@ -84,7 +84,7 @@ Owned UTF-8 text.
 notification_kind
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/mvvm/include/atlas/mvvm/view_model.hpp#L10)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/mvvm/include/atlas/mvvm/view_model.hpp#L10)
 
 Notifications use independent action/event namespaces.
 
@@ -114,7 +114,7 @@ Explicit emitted event, including repeated identical emissions.
 update_kind
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/mvvm/include/atlas/mvvm/view_model.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/mvvm/include/atlas/mvvm/view_model.hpp#L28)
 
 Unique serial mutation owner.
 
@@ -148,7 +148,7 @@ Checked finite numeric delta.
 using atlas::mvvm::value = std::variant<bool, std::int64_t, double, std::string>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/mvvm/include/atlas/mvvm/schema.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/mvvm/include/atlas/mvvm/schema.hpp#L24)
 
 Owned boundary value.
 
@@ -162,7 +162,7 @@ Owned boundary value.
 void atlas::mvvm::validate_text(std::string_view text, std::size_t max_bytes)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/mvvm/include/atlas/mvvm/schema.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/mvvm/include/atlas/mvvm/schema.hpp#L25)
 
 Checked UTF-8/XML text.
 
@@ -174,7 +174,7 @@ Checked UTF-8/XML text.
 value_type atlas::mvvm::type_of(const value &data) noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/mvvm/include/atlas/mvvm/schema.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/mvvm/include/atlas/mvvm/schema.hpp#L26)
 
 Stable variant-to-schema type mapping.
 
@@ -186,7 +186,7 @@ Stable variant-to-schema type mapping.
 schema atlas::mvvm::compile(const definition &source, schema_limits limits={}, const diagnostics::services &destinations={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/mvvm/include/atlas/mvvm/schema.hpp#L123)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/mvvm/include/atlas/mvvm/schema.hpp#L123)
 
 Copy and validate authored/generated definitions into immutable metadata.
 

@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/asset_catalog)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/asset_catalog)
 
 - [catalog.hpp](api-asset_catalog-catalog_8hpp) (file)
 - [atlas::assets::catalog](api-asset_catalog-classatlas_1_1assets_1_1catalog) (class)

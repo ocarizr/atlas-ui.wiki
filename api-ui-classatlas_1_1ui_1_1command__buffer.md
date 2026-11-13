@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/ui/include/atlas/ui/commands.hpp#L89)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui/include/atlas/ui/commands.hpp#L89)
 
 Owner-thread command producer; no tree mutation, worker submission or implicit scheduler.
 
@@ -16,7 +16,7 @@ Owner-thread command producer; no tree mutation, worker submission or implicit s
 atlas::ui::command_buffer::command_buffer(command_limits limits={}, std::shared_ptr< std::pmr::memory_resource > memory={}, diagnostics::services destinations={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/ui/include/atlas/ui/commands.hpp#L92)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui/include/atlas/ui/commands.hpp#L92)
 
 Reserve bounded storage.
 
@@ -28,7 +28,7 @@ Reserve bounded storage.
 atlas::ui::command_buffer::~command_buffer()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/ui/include/atlas/ui/commands.hpp#L95)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui/include/atlas/ui/commands.hpp#L95)
 
 Stop all callers before destruction; destroy on its owner thread.
 
@@ -40,7 +40,7 @@ Stop all callers before destruction; destroy on its owner thread.
 atlas::ui::command_buffer::command_buffer(const command_buffer &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/ui/include/atlas/ui/commands.hpp#L96)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui/include/atlas/ui/commands.hpp#L96)
 
 One serial producer owns admission.
 
@@ -52,7 +52,7 @@ One serial producer owns admission.
 command_buffer & atlas::ui::command_buffer::operator=(const command_buffer &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/ui/include/atlas/ui/commands.hpp#L97)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui/include/atlas/ui/commands.hpp#L97)
 
 Ownership cannot be copied.
 
@@ -64,7 +64,7 @@ Ownership cannot be copied.
 void atlas::ui::command_buffer::begin_frame(std::uint64_t frame)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/ui/include/atlas/ui/commands.hpp#L98)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui/include/atlas/ui/commands.hpp#L98)
 
 Require increasing identity and no pending writes.
 
@@ -76,9 +76,21 @@ Require increasing identity and no pending writes.
 void atlas::ui::command_buffer::set(element_handle target, property field, property_value value, std::uint64_t producer)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/ui/include/atlas/ui/commands.hpp#L99)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui/include/atlas/ui/commands.hpp#L99)
 
 Validate before appending; never mutate live UI state.
+
+<a name="classatlas_1_1ui_1_1command__buffer_1a01d4ec2f0bbc806039776119a70111e2"></a>
+
+### `require_capacity`
+
+```cpp
+void atlas::ui::command_buffer::require_capacity(std::size_t writes) const
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui/include/atlas/ui/commands.hpp#L101)
+
+Preflight a group of validated writes.
 
 <a name="classatlas_1_1ui_1_1command__buffer_1a6d7fc193668c7d62eb423b41365454a1"></a>
 
@@ -88,7 +100,7 @@ Validate before appending; never mutate live UI state.
 command_batch atlas::ui::command_buffer::seal()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/ui/include/atlas/ui/commands.hpp#L102)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui/include/atlas/ui/commands.hpp#L103)
 
 Strong exception guarantee; publish winners/conflicts, retain history.
 
@@ -100,7 +112,7 @@ Strong exception guarantee; publish winners/conflicts, retain history.
 void atlas::ui::command_buffer::discard_pending()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/ui/include/atlas/ui/commands.hpp#L103)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui/include/atlas/ui/commands.hpp#L104)
 
 Roll back only unsealed writes after a dispatch failure.
 
@@ -112,7 +124,7 @@ Roll back only unsealed writes after a dispatch failure.
 std::size_t atlas::ui::command_buffer::pending() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/ui/include/atlas/ui/commands.hpp#L104)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui/include/atlas/ui/commands.hpp#L105)
 
 Owner-thread observation; no synchronization guarantee.
 

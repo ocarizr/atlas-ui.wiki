@@ -7,7 +7,7 @@ template <typename T, typename Function>
 struct atlas::jobs::detail::range_payload
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/jobs/include/atlas/jobs/detail/range_jobs.hpp#L42)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/jobs/include/atlas/jobs/detail/range_jobs.hpp#L42)
 
 Owned range-dispatch metadata retained until all chunks join.
 
@@ -21,7 +21,7 @@ Owned range-dispatch metadata retained until all chunks join.
 job_label atlas::jobs::detail::range_payload< T, Function >::label
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/jobs/include/atlas/jobs/detail/range_jobs.hpp#L45)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/jobs/include/atlas/jobs/detail/range_jobs.hpp#L45)
 
 Owned diagnostic label used when publishing the task.
 
@@ -33,7 +33,7 @@ Owned diagnostic label used when publishing the task.
 std::span<T> atlas::jobs::detail::range_payload< T, Function >::values
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/jobs/include/atlas/jobs/detail/range_jobs.hpp#L47)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/jobs/include/atlas/jobs/detail/range_jobs.hpp#L47)
 
 Metric/workload storage owned by this scope or borrowed span input where specified.
 
@@ -45,7 +45,7 @@ Metric/workload storage owned by this scope or borrowed span input where specifi
 std::size_t atlas::jobs::detail::range_payload< T, Function >::grain
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/jobs/include/atlas/jobs/detail/range_jobs.hpp#L49)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/jobs/include/atlas/jobs/detail/range_jobs.hpp#L49)
 
 Caller-selected number of elements per dispatched range chunk.
 
@@ -57,7 +57,7 @@ Caller-selected number of elements per dispatched range chunk.
 Function atlas::jobs::detail::range_payload< T, Function >::function
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/jobs/include/atlas/jobs/detail/range_jobs.hpp#L51)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/jobs/include/atlas/jobs/detail/range_jobs.hpp#L51)
 
 Capture-free callable retained with its explicit payload.
 

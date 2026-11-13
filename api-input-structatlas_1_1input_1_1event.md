@@ -2,7 +2,7 @@
 
 [Library index](library-input)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/input/include/atlas/input/events.hpp#L54)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/input/include/atlas/input/events.hpp#L54)
 
 Value-only event suitable for deterministic replay.
 
@@ -16,7 +16,7 @@ Value-only event suitable for deterministic replay.
 event_kind atlas::input::event::kind = event_kind::control_changed
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/input/include/atlas/input/events.hpp#L56)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/input/include/atlas/input/events.hpp#L56)
 
 Event category.
 
@@ -28,7 +28,7 @@ Event category.
 device_identity atlas::input::event::device {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/input/include/atlas/input/events.hpp#L57)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/input/include/atlas/input/events.hpp#L57)
 
 Valid nonzero identity for device events.
 
@@ -40,7 +40,7 @@ Valid nonzero identity for device events.
 std::uint32_t atlas::input::event::control = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/input/include/atlas/input/events.hpp#L58)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/input/include/atlas/input/events.hpp#L58)
 
 Semantic control code; key enum values for keyboard.
 
@@ -52,7 +52,7 @@ Semantic control code; key enum values for keyboard.
 input_value atlas::input::event::value {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/input/include/atlas/input/events.hpp#L59)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/input/include/atlas/input/events.hpp#L59)
 
 New value or pointer position.
 
@@ -64,7 +64,7 @@ New value or pointer position.
 std::uint64_t atlas::input::event::source = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/input/include/atlas/input/events.hpp#L60)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/input/include/atlas/input/events.hpp#L60)
 
 Zero is global/synthetic; queues assign a unique source.
 
@@ -76,7 +76,7 @@ Zero is global/synthetic; queues assign a unique source.
 input_value atlas::input::event::position {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/input/include/atlas/input/events.hpp#L61)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/input/include/atlas/input/events.hpp#L61)
 
 Optional physical pointer location accompanying a button sample.
 

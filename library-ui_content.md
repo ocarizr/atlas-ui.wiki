@@ -2,14 +2,18 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/ui_content)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui_content)
 
+- [animation.hpp](api-ui_content-animation_8hpp) (file)
 - [atlas::ui_content::instance](api-ui_content-classatlas_1_1ui__content_1_1instance) (class)
 - [document.hpp](api-ui_content-document_8hpp) (file)
 - [instance.hpp](api-ui_content-instance_8hpp) (file)
 - [atlas](api-ui_content-namespaceatlas) (namespace)
 - [atlas::ui_content](api-ui_content-namespaceatlas_1_1ui__content) (namespace)
 - [atlas::ui_content::action_binding](api-ui_content-structatlas_1_1ui__content_1_1action__binding) (struct)
+- [atlas::ui_content::animation_clip](api-ui_content-structatlas_1_1ui__content_1_1animation__clip) (struct)
+- [atlas::ui_content::animation_key](api-ui_content-structatlas_1_1ui__content_1_1animation__key) (struct)
+- [atlas::ui_content::animation_track](api-ui_content-structatlas_1_1ui__content_1_1animation__track) (struct)
 - [atlas::ui_content::behavior](api-ui_content-structatlas_1_1ui__content_1_1behavior) (struct)
 - [atlas::ui_content::construction](api-ui_content-structatlas_1_1ui__content_1_1construction) (struct)
 - [atlas::ui_content::document](api-ui_content-structatlas_1_1ui__content_1_1document) (struct)

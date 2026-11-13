@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/ui/include/atlas/ui/input_session.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui/include/atlas/ui/input_session.hpp#L25)
 
 Value-only, replayable primary-pointer/key packet; no platform or device ownership.
 
@@ -16,7 +16,7 @@ Value-only, replayable primary-pointer/key packet; no platform or device ownersh
 input_kind atlas::ui::input_event::kind = input_kind::pointer_move
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/ui/include/atlas/ui/input_session.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui/include/atlas/ui/input_session.hpp#L27)
 
 Validated before any batch callbacks.
 
@@ -28,7 +28,7 @@ Validated before any batch callbacks.
 layout_point atlas::ui::input_event::position {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/ui/include/atlas/ui/input_session.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui/include/atlas/ui/input_session.hpp#L28)
 
 Logical viewport coordinates; may lie outside the viewport.
 
@@ -40,7 +40,7 @@ Logical viewport coordinates; may lie outside the viewport.
 std::uint32_t atlas::ui::input_event::key = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/ui/include/atlas/ui/input_session.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui/include/atlas/ui/input_session.hpp#L29)
 
 Host-defined semantic identifier, not a native SDK type.
 
@@ -52,7 +52,7 @@ Host-defined semantic identifier, not a native SDK type.
 std::optional<input::action_event> atlas::ui::input_event::action {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/ui/include/atlas/ui/input_session.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui/include/atlas/ui/input_session.hpp#L30)
 
 Present only for semantic action packets.
 

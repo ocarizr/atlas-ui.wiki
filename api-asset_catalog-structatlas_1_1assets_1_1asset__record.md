@@ -2,7 +2,7 @@
 
 [Library index](library-asset_catalog)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/asset_catalog/include/atlas/assets/catalog.hpp#L86)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/asset_catalog/include/atlas/assets/catalog.hpp#L86)
 
 Central authoring metadata for one asset generation.
 
@@ -16,7 +16,7 @@ Central authoring metadata for one asset generation.
 asset_ref atlas::assets::asset_record::reference
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/asset_catalog/include/atlas/assets/catalog.hpp#L88)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/asset_catalog/include/atlas/assets/catalog.hpp#L88)
 
 Persistent typed reference.
 
@@ -28,7 +28,7 @@ Persistent typed reference.
 source_locator atlas::assets::asset_record::source
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/asset_catalog/include/atlas/assets/catalog.hpp#L89)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/asset_catalog/include/atlas/assets/catalog.hpp#L89)
 
 Project-relative source locator.
 
@@ -40,7 +40,7 @@ Project-relative source locator.
 std::uint64_t atlas::assets::asset_record::revision {1}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/asset_catalog/include/atlas/assets/catalog.hpp#L90)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/asset_catalog/include/atlas/assets/catalog.hpp#L90)
 
 Advance on changed content or import settings.
 
@@ -52,7 +52,7 @@ Advance on changed content or import settings.
 std::uint64_t atlas::assets::asset_record::byte_size {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/asset_catalog/include/atlas/assets/catalog.hpp#L91)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/asset_catalog/include/atlas/assets/catalog.hpp#L91)
 
 Exact logical extent of this source revision.
 
@@ -64,7 +64,7 @@ Exact logical extent of this source revision.
 std::string atlas::assets::asset_record::importer {"raw"}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/asset_catalog/include/atlas/assets/catalog.hpp#L92)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/asset_catalog/include/atlas/assets/catalog.hpp#L92)
 
 Stable importer vocabulary key.
 
@@ -76,7 +76,7 @@ Stable importer vocabulary key.
 std::uint32_t atlas::assets::asset_record::importer_version {1}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/asset_catalog/include/atlas/assets/catalog.hpp#L93)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/asset_catalog/include/atlas/assets/catalog.hpp#L93)
 
 Importer implementation version.
 
@@ -88,7 +88,7 @@ Importer implementation version.
 std::uint32_t atlas::assets::asset_record::settings_version {1}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/asset_catalog/include/atlas/assets/catalog.hpp#L94)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/asset_catalog/include/atlas/assets/catalog.hpp#L94)
 
 Version of the importer settings contract.
 
@@ -100,7 +100,7 @@ Version of the importer settings contract.
 std::vector<asset_ref> atlas::assets::asset_record::dependencies {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/asset_catalog/include/atlas/assets/catalog.hpp#L95)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/asset_catalog/include/atlas/assets/catalog.hpp#L95)
 
 Required, typed dependency edges.
 
@@ -112,7 +112,7 @@ Required, typed dependency edges.
 std::vector<derived_product> atlas::assets::asset_record::products {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/asset_catalog/include/atlas/assets/catalog.hpp#L96)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/asset_catalog/include/atlas/assets/catalog.hpp#L96)
 
 Named derived asset links.
 
@@ -126,7 +126,7 @@ Named derived asset links.
 bool atlas::assets::asset_record::operator==(const asset_record &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/asset_catalog/include/atlas/assets/catalog.hpp#L97)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/asset_catalog/include/atlas/assets/catalog.hpp#L97)
 
 Exact metadata comparison.
 

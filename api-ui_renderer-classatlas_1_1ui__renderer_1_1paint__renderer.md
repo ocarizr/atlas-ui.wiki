@@ -2,7 +2,7 @@
 
 [Library index](library-ui_renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L35)
 
 Rectangular masks use outward-rounded physical scissor boundaries.
 
@@ -16,7 +16,7 @@ Rectangular masks use outward-rounded physical scissor boundaries.
 atlas::ui_renderer::paint_renderer::paint_renderer(renderer::resource_store &resources, renderer::pass_renderer &passes, std::shared_ptr< std::pmr::memory_resource > memory={}, diagnostics::services destinations={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L38)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L38)
 
 Create two reusable pipelines.
 
@@ -28,7 +28,7 @@ Create two reusable pipelines.
 atlas::ui_renderer::paint_renderer::~paint_renderer()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L41)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L41)
 
 Release pipeline handles on the creating GPU coordinator.
 
@@ -40,7 +40,7 @@ Release pipeline handles on the creating GPU coordinator.
 atlas::ui_renderer::paint_renderer::paint_renderer(const paint_renderer &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L42)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L42)
 
 Unique pipeline ownership.
 
@@ -52,7 +52,7 @@ Unique pipeline ownership.
 paint_renderer & atlas::ui_renderer::paint_renderer::operator=(const paint_renderer &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L43)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L43)
 
 Never duplicate release.
 
@@ -64,7 +64,7 @@ Never duplicate release.
 renderer::completion_token atlas::ui_renderer::paint_renderer::submit(const ui::paint_snapshot &snapshot, renderer::texture_handle target, renderer::surface_extent extent, std::span< const texture_binding > textures={}, renderer::recording_executor *recorder=nullptr)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L45)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L45)
 
 Validate resident keys, batch adjacent compatible draws, upload and submit.
 
@@ -76,7 +76,7 @@ Validate resident keys, batch adjacent compatible draws, upload and submit.
 renderer::completion_token atlas::ui_renderer::paint_renderer::submit_quads(paint_list list, renderer::texture_handle target, renderer::surface_extent extent, std::span< const texture_binding > textures={}, renderer::recording_executor *recorder=nullptr)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L51)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L51)
 
 Submit custom geometry through the same ordered quad and fence path.
 
@@ -88,7 +88,7 @@ Submit custom geometry through the same ordered quad and fence path.
 std::size_t atlas::ui_renderer::paint_renderer::last_draws() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e9e0b061dfc7f6aeaa5fd657c567db3bd9eeafe9/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L55)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L55)
 
 Successful submitted batches, not source quad count.
 
