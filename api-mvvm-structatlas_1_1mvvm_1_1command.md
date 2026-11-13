@@ -2,7 +2,7 @@
 
 [Library index](library-mvvm)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/mvvm/include/atlas/mvvm/view_model.hpp#L36)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/mvvm/include/atlas/mvvm/view_model.hpp#L36)
 
 Owned typed command for transactional producer admission, never immediate publication.
 
@@ -16,7 +16,7 @@ Owned typed command for transactional producer admission, never immediate public
 std::variant<field_handle, action_handle, event_handle> atlas::mvvm::command::target
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/mvvm/include/atlas/mvvm/view_model.hpp#L38)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/mvvm/include/atlas/mvvm/view_model.hpp#L38)
 
 Validated schema slot.
 
@@ -28,7 +28,7 @@ Validated schema slot.
 update_kind atlas::mvvm::command::update = update_kind::assign
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/mvvm/include/atlas/mvvm/view_model.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/mvvm/include/atlas/mvvm/view_model.hpp#L39)
 
 Relative updates require a numeric field.
 
@@ -40,7 +40,7 @@ Relative updates require a numeric field.
 std::vector<value> atlas::mvvm::command::arguments
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/mvvm/include/atlas/mvvm/view_model.hpp#L40)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/mvvm/include/atlas/mvvm/view_model.hpp#L40)
 
 One field value or exact signal protocol.
 

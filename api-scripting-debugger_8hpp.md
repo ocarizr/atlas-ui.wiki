@@ -2,7 +2,7 @@
 
 [Library index](library-scripting)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/scripting/include/atlas/scripting/debugger.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/scripting/include/atlas/scripting/debugger.hpp#L1)
 
 Optional owner-thread development transport; no Lua or native socket types escape.
 

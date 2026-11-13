@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui_content/include/atlas/ui_content/instance.hpp#L41)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/ui_content/include/atlas/ui_content/instance.hpp#L41)
 
 Own a tree, input routes, property subscriptions and one shared Lua domain.
 
@@ -16,7 +16,7 @@ Own a tree, input routes, property subscriptions and one shared Lua domain.
 static std::unique_ptr< instance > atlas::ui_content::instance::build(const document &source, const construction &options)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui_content/include/atlas/ui_content/instance.hpp#L45)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/ui_content/include/atlas/ui_content/instance.hpp#L45)
 
 Construct a private candidate; failure leaves any previous instance intact.
 
@@ -30,7 +30,7 @@ Construct a private candidate; failure leaves any previous instance intact.
 atlas::ui_content::instance::~instance()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui_content/include/atlas/ui_content/instance.hpp#L47)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/ui_content/include/atlas/ui_content/instance.hpp#L47)
 
 Retire all registrations on the owner without invoking callbacks.
 
@@ -42,7 +42,7 @@ Retire all registrations on the owner without invoking callbacks.
 atlas::ui_content::instance::instance(const instance &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui_content/include/atlas/ui_content/instance.hpp#L48)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/ui_content/include/atlas/ui_content/instance.hpp#L48)
 
 A mutable composition has one owner.
 
@@ -54,7 +54,7 @@ A mutable composition has one owner.
 instance & atlas::ui_content::instance::operator=(const instance &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui_content/include/atlas/ui_content/instance.hpp#L49)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/ui_content/include/atlas/ui_content/instance.hpp#L49)
 
 A mutable composition has one owner.
 
@@ -66,7 +66,7 @@ A mutable composition has one owner.
 ui::element_handle atlas::ui_content::instance::find(std::string_view id) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui_content/include/atlas/ui_content/instance.hpp#L52)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/ui_content/include/atlas/ui_content/instance.hpp#L52)
 
 Resolve a live authored ID.
 
@@ -78,7 +78,7 @@ Resolve a live authored ID.
 std::optional< assets::asset_ref > atlas::ui_content::instance::texture(std::string_view id) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui_content/include/atlas/ui_content/instance.hpp#L54)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/ui_content/include/atlas/ui_content/instance.hpp#L54)
 
 Image ref.
 
@@ -90,7 +90,7 @@ Image ref.
 mvvm::view_model & atlas::ui_content::instance::model(std::string_view context)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui_content/include/atlas/ui_content/instance.hpp#L55)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/ui_content/include/atlas/ui_content/instance.hpp#L55)
 
 Borrow a live model.
 
@@ -102,7 +102,7 @@ Borrow a live model.
 ui::element_tree & atlas::ui_content::instance::tree()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui_content/include/atlas/ui_content/instance.hpp#L56)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/ui_content/include/atlas/ui_content/instance.hpp#L56)
 
 Borrow owner-affine UI state.
 
@@ -114,7 +114,7 @@ Borrow owner-affine UI state.
 ui::input_session & atlas::ui_content::instance::input()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui_content/include/atlas/ui_content/instance.hpp#L57)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/ui_content/include/atlas/ui_content/instance.hpp#L57)
 
 Borrow owner-affine routing.
 
@@ -126,7 +126,7 @@ Borrow owner-affine routing.
 scripting::domain & atlas::ui_content::instance::scripts()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui_content/include/atlas/ui_content/instance.hpp#L58)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/ui_content/include/atlas/ui_content/instance.hpp#L58)
 
 Borrow the single UI domain.
 
@@ -138,7 +138,7 @@ Borrow the single UI domain.
 void atlas::ui_content::instance::begin_models(std::uint64_t frame)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui_content/include/atlas/ui_content/instance.hpp#L59)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/ui_content/include/atlas/ui_content/instance.hpp#L59)
 
 Begin matching model and Lua frames before input.
 
@@ -150,7 +150,7 @@ Begin matching model and Lua frames before input.
 void atlas::ui_content::instance::synchronize()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui_content/include/atlas/ui_content/instance.hpp#L60)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/ui_content/include/atlas/ui_content/instance.hpp#L60)
 
 Flush models, apply Lua subscription edits and queue property writes.
 
@@ -162,7 +162,7 @@ Flush models, apply Lua subscription edits and queue property writes.
 void atlas::ui_content::instance::play_animation(animation_clip clip, animation_repeat repeat=animation_repeat::once)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui_content/include/atlas/ui_content/instance.hpp#L62)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/ui_content/include/atlas/ui_content/instance.hpp#L62)
 
 Replace playback after validating a clip against live targets and binding ownership.
 
@@ -174,7 +174,7 @@ Replace playback after validating a clip against live targets and binding owners
 void atlas::ui_content::instance::stop_animation()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui_content/include/atlas/ui_content/instance.hpp#L63)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/ui_content/include/atlas/ui_content/instance.hpp#L63)
 
 Retire playback and completion, holding already applied values.
 
@@ -186,7 +186,7 @@ Retire playback and completion, holding already applied values.
 void atlas::ui_content::instance::advance_animation(animation_time elapsed)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui_content/include/atlas/ui_content/instance.hpp#L64)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/ui_content/include/atlas/ui_content/instance.hpp#L64)
 
 Advance time without opening a UI frame.
 
@@ -198,7 +198,7 @@ Advance time without opening a UI frame.
 void atlas::ui_content::instance::seek_animation(animation_time position)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui_content/include/atlas/ui_content/instance.hpp#L66)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/ui_content/include/atlas/ui_content/instance.hpp#L66)
 
 Position the clock without signaling completion.
 
@@ -210,7 +210,7 @@ Position the clock without signaling completion.
 std::optional< animation_time > atlas::ui_content::instance::animation_position() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui_content/include/atlas/ui_content/instance.hpp#L67)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/ui_content/include/atlas/ui_content/instance.hpp#L67)
 
 Current clip time.
 
@@ -222,7 +222,7 @@ Current clip time.
 bool atlas::ui_content::instance::take_animation_completion()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui_content/include/atlas/ui_content/instance.hpp#L68)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/ui_content/include/atlas/ui_content/instance.hpp#L68)
 
 Consume the pending one-shot completion.
 
@@ -234,7 +234,7 @@ Consume the pending one-shot completion.
 void atlas::ui_content::instance::publish_animation()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui_content/include/atlas/ui_content/instance.hpp#L70)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/ui_content/include/atlas/ui_content/instance.hpp#L70)
 
 Queue a dirty sample after other frame producers and before sealing UI commands.
 
@@ -246,7 +246,7 @@ Queue a dirty sample after other frame producers and before sealing UI commands.
 void atlas::ui_content::instance::write_back(std::string_view id, ui::property property, ui::property_value value)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui_content/include/atlas/ui_content/instance.hpp#L72)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/ui_content/include/atlas/ui_content/instance.hpp#L72)
 
 Queue the explicit reverse write for an authored two-way binding.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui_content/include/atlas/ui_content/animation.hpp#L11)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/ui_content/include/atlas/ui_content/animation.hpp#L11)
 
 
 
@@ -44,7 +44,7 @@
 animation_curve
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui_content/include/atlas/ui_content/animation.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/ui_content/include/atlas/ui_content/animation.hpp#L16)
 
 Interpolation from a key to the following key in the same track.
 
@@ -74,7 +74,7 @@ Apply cubic easing with zero slope at each endpoint.
 animation_repeat
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui_content/include/atlas/ui_content/animation.hpp#L47)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/ui_content/include/atlas/ui_content/animation.hpp#L47)
 
 Treatment of the terminal clip time.
 
@@ -100,7 +100,7 @@ Wrap into the half-open interval [0, duration).
 using atlas::ui_content::animation_time = std::chrono::nanoseconds
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui_content/include/atlas/ui_content/animation.hpp#L13)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/ui_content/include/atlas/ui_content/animation.hpp#L13)
 
 Integral elapsed time supplied by the host.
 
@@ -113,7 +113,7 @@ using atlas::ui_content::model_factory = std::unique_ptr<mvvm::view_model> (*)(
    mvvm::runtime_limits, std::shared_ptr<std::pmr::memory_resource>, const diagnostics::services&)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui_content/include/atlas/ui_content/instance.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/ui_content/include/atlas/ui_content/instance.hpp#L14)
 
 Exact signature emitted by the existing ViewModel factory generator.
 
@@ -127,7 +127,7 @@ Exact signature emitted by the existing ViewModel factory generator.
 document atlas::ui_content::parse_xml(xml_source source, const diagnostics::services &sinks={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui_content/include/atlas/ui_content/document.hpp#L87)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/ui_content/include/atlas/ui_content/document.hpp#L87)
 
 Parse bounded, strict XML and validate document-local names and relationships.
 
@@ -139,7 +139,7 @@ Parse bounded, strict XML and validate document-local names and relationships.
 std::string atlas::ui_content::write_xml(const document &source, const diagnostics::services &sinks={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui_content/include/atlas/ui_content/document.hpp#L89)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/ui_content/include/atlas/ui_content/document.hpp#L89)
 
 Write canonical XML to bytes for the host's persistence boundary.
 
@@ -151,7 +151,7 @@ Write canonical XML to bytes for the host's persistence boundary.
 document atlas::ui_content::load(assets::asset_ref source, const construction &options)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui_content/include/atlas/ui_content/instance.hpp#L38)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/ui_content/include/atlas/ui_content/instance.hpp#L38)
 
 Acquire an authored UI document through a typed catalog mount.
 

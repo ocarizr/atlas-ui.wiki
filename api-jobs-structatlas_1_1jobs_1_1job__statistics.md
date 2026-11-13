@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/jobs/include/atlas/jobs/job_system.hpp#L72)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/jobs/include/atlas/jobs/job_system.hpp#L72)
 
 Observational pool counts; queued/running/waiting and terminal totals describe different states.
 
@@ -16,7 +16,7 @@ Observational pool counts; queued/running/waiting and terminal totals describe d
 std::size_t atlas::jobs::job_statistics::workers
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/jobs/include/atlas/jobs/job_system.hpp#L75)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/jobs/include/atlas/jobs/job_system.hpp#L75)
 
 Number of persistent workers owned by this pool.
 
@@ -28,7 +28,7 @@ Number of persistent workers owned by this pool.
 std::size_t atlas::jobs::job_statistics::queued
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/jobs/include/atlas/jobs/job_system.hpp#L77)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/jobs/include/atlas/jobs/job_system.hpp#L77)
 
 Work ready for dispatch, excluding currently executing callbacks.
 
@@ -40,7 +40,7 @@ Work ready for dispatch, excluding currently executing callbacks.
 std::size_t atlas::jobs::job_statistics::running
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/jobs/include/atlas/jobs/job_system.hpp#L79)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/jobs/include/atlas/jobs/job_system.hpp#L79)
 
 Callbacks currently executing on CPU workers.
 
@@ -52,7 +52,7 @@ Callbacks currently executing on CPU workers.
 std::size_t atlas::jobs::job_statistics::submitted
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/jobs/include/atlas/jobs/job_system.hpp#L81)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/jobs/include/atlas/jobs/job_system.hpp#L81)
 
 Lifetime count of admitted callbacks/tasks.
 
@@ -64,7 +64,7 @@ Lifetime count of admitted callbacks/tasks.
 std::size_t atlas::jobs::job_statistics::completed
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/jobs/include/atlas/jobs/job_system.hpp#L83)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/jobs/include/atlas/jobs/job_system.hpp#L83)
 
 Lifetime terminal count, including failed, skipped and cancelled tasks.
 
@@ -76,7 +76,7 @@ Lifetime terminal count, including failed, skipped and cancelled tasks.
 std::size_t atlas::jobs::job_statistics::waiting
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/jobs/include/atlas/jobs/job_system.hpp#L85)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/jobs/include/atlas/jobs/job_system.hpp#L85)
 
 Accepted tasks awaiting prerequisites, descendants or cleanup.
 
@@ -90,7 +90,7 @@ Terminal jobs, including failed and skipped jobs.
 std::size_t atlas::jobs::job_statistics::failed
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/jobs/include/atlas/jobs/job_system.hpp#L87)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/jobs/include/atlas/jobs/job_system.hpp#L87)
 
 Lifetime real-failure outcomes, including parents inheriting descendant failures.
 
@@ -104,7 +104,7 @@ Jobs awaiting prerequisites, children, or cleanup.
 std::size_t atlas::jobs::job_statistics::skipped
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/jobs/include/atlas/jobs/job_system.hpp#L89)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/jobs/include/atlas/jobs/job_system.hpp#L89)
 
 Bodies suppressed by unsuccessful prerequisites.
 
@@ -118,7 +118,7 @@ Failed outcomes, including parents with failed children.
 std::array<std::size_t, 3> atlas::jobs::job_statistics::callbacks_dispatched_by_priority
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/jobs/include/atlas/jobs/job_system.hpp#L91)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/jobs/include/atlas/jobs/job_system.hpp#L91)
 
 Origin-affine callback dispatch totals indexed by priority class.
 
@@ -132,7 +132,7 @@ Callbacks suppressed by failed/cancelled prerequisites.
 std::size_t atlas::jobs::job_statistics::caller_dispatched
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/jobs/include/atlas/jobs/job_system.hpp#L93)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/jobs/include/atlas/jobs/job_system.hpp#L93)
 
 Notifications executed by coordinator threads rather than workers.
 
@@ -144,7 +144,7 @@ Notifications executed by coordinator threads rather than workers.
 std::size_t atlas::jobs::job_statistics::cancelled
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/jobs/include/atlas/jobs/job_system.hpp#L95)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/jobs/include/atlas/jobs/job_system.hpp#L95)
 
 Lifetime cooperative cancellation outcomes, including joined cancelled children.
 
@@ -158,7 +158,7 @@ Notification tasks executed by caller threads.
 std::array<std::size_t, 3> atlas::jobs::job_statistics::queued_by_priority
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/jobs/include/atlas/jobs/job_system.hpp#L97)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/jobs/include/atlas/jobs/job_system.hpp#L97)
 
 Ready task counts indexed by high/normal/background priority.
 
@@ -172,7 +172,7 @@ Cancelled outcomes, including parents joining cancelled children.
 std::array<std::size_t, 3> atlas::jobs::job_statistics::dispatched_by_priority
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/jobs/include/atlas/jobs/job_system.hpp#L99)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/jobs/include/atlas/jobs/job_system.hpp#L99)
 
 Observed dispatch totals indexed by high/normal/background priority.
 

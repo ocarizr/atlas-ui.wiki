@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui_content/include/atlas/ui_content/animation.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/ui_content/include/atlas/ui_content/animation.hpp#L24)
 
 An absolute scalar sample with outgoing interpolation.
 
@@ -16,7 +16,7 @@ An absolute scalar sample with outgoing interpolation.
 animation_time atlas::ui_content::animation_key::time
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui_content/include/atlas/ui_content/animation.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/ui_content/include/atlas/ui_content/animation.hpp#L26)
 
 Time relative to the clip start.
 
@@ -28,9 +28,9 @@ Time relative to the clip start.
 float atlas::ui_content::animation_key::value
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui_content/include/atlas/ui_content/animation.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/ui_content/include/atlas/ui_content/animation.hpp#L27)
 
-Width, height or normalized opacity.
+Value in the target property's units.
 
 <a name="structatlas_1_1ui__content_1_1animation__key_1ab1cfb8dbd705f955ca84fc2d7c02970c"></a>
 
@@ -40,7 +40,7 @@ Width, height or normalized opacity.
 animation_curve atlas::ui_content::animation_key::curve = animation_curve::linear
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9325f2c0898d14a87f821e8d4812d736b5bb3118/libs/ui_content/include/atlas/ui_content/animation.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/ui_content/include/atlas/ui_content/animation.hpp#L28)
 
 Segment rule after this key.
 
