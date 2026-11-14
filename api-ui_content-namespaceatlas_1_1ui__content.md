@@ -2,13 +2,15 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9d1df00a2960dd64e57c4bbf74933ecb7db0883e/libs/ui_content/include/atlas/ui_content/animation.hpp#L12)
+[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/animation.hpp#L12)
 
 
 
 - [atlas::ui_content::action_binding](api-ui_content-structatlas_1_1ui__content_1_1action__binding)
 
 - [atlas::ui_content::animation_action_route](api-ui_content-structatlas_1_1ui__content_1_1animation__action__route)
+
+- [atlas::ui_content::animation_channel](api-ui_content-structatlas_1_1ui__content_1_1animation__channel)
 
 - [atlas::ui_content::animation_clip](api-ui_content-structatlas_1_1ui__content_1_1animation__clip)
 
@@ -24,7 +26,13 @@
 
 - [atlas::ui_content::animation_options](api-ui_content-structatlas_1_1ui__content_1_1animation__options)
 
+- [atlas::ui_content::animation_pose](api-ui_content-structatlas_1_1ui__content_1_1animation__pose)
+
+- [atlas::ui_content::animation_state_target](api-ui_content-structatlas_1_1ui__content_1_1animation__state__target)
+
 - [atlas::ui_content::animation_track](api-ui_content-structatlas_1_1ui__content_1_1animation__track)
+
+- [atlas::ui_content::animation_transition](api-ui_content-structatlas_1_1ui__content_1_1animation__transition)
 
 - [atlas::ui_content::behavior](api-ui_content-structatlas_1_1ui__content_1_1behavior)
 
@@ -56,7 +64,7 @@
 animation_curve
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9d1df00a2960dd64e57c4bbf74933ecb7db0883e/libs/ui_content/include/atlas/ui_content/animation.hpp#L17)
+[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/animation.hpp#L17)
 
 Interpolation from a key to the following key in the same track.
 
@@ -84,6 +92,12 @@ Apply cubic easing with zero slope at each endpoint.
 
 Bézier easing with fixed horizontal controls.
 
+<a name="animation_8hpp_1a48ba78766f9a4f86d524adf2ab18ed39a2a2d595e6ed9a0b24f027f2b63b134d6"></a>
+
+#### `spring`
+
+Endpoint-normalized, critically damped response.
+
 <a name="animation_8hpp_1ada164f19770c2cd8113371dcbec9183b"></a>
 
 ### `animation_repeat`
@@ -92,7 +106,7 @@ Bézier easing with fixed horizontal controls.
 animation_repeat
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9d1df00a2960dd64e57c4bbf74933ecb7db0883e/libs/ui_content/include/atlas/ui_content/animation.hpp#L58)
+[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/animation.hpp#L59)
 
 Treatment of the terminal clip time.
 
@@ -122,7 +136,7 @@ Alternate traversal directions.
 animation_group_order
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9d1df00a2960dd64e57c4bbf74933ecb7db0883e/libs/ui_content/include/atlas/ui_content/animation.hpp#L104)
+[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/animation.hpp#L134)
 
 Interpret delays from the group origin or the previous entry's end.
 
@@ -146,7 +160,7 @@ Each entry follows the previous one.
 animation_event_kind
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9d1df00a2960dd64e57c4bbf74933ecb7db0883e/libs/ui_content/include/atlas/ui_content/animation.hpp#L111)
+[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/animation.hpp#L141)
 
 Owner notifications delivered by draining the bounded event queue.
 
@@ -178,7 +192,7 @@ Explicitly retired before its terminal sample.
 using atlas::ui_content::animation_time = std::chrono::nanoseconds
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9d1df00a2960dd64e57c4bbf74933ecb7db0883e/libs/ui_content/include/atlas/ui_content/animation.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/animation.hpp#L14)
 
 Integral elapsed time supplied by the host.
 
@@ -191,7 +205,7 @@ using atlas::ui_content::model_factory = std::unique_ptr<mvvm::view_model> (*)(
    mvvm::runtime_limits, std::shared_ptr<std::pmr::memory_resource>, const diagnostics::services&)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9d1df00a2960dd64e57c4bbf74933ecb7db0883e/libs/ui_content/include/atlas/ui_content/instance.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/instance.hpp#L14)
 
 Exact signature emitted by the existing ViewModel factory generator.
 
@@ -205,7 +219,7 @@ Exact signature emitted by the existing ViewModel factory generator.
 document atlas::ui_content::parse_xml(xml_source source, const diagnostics::services &sinks={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9d1df00a2960dd64e57c4bbf74933ecb7db0883e/libs/ui_content/include/atlas/ui_content/document.hpp#L87)
+[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/document.hpp#L87)
 
 Parse bounded, strict XML and validate document-local names and relationships.
 
@@ -217,7 +231,7 @@ Parse bounded, strict XML and validate document-local names and relationships.
 std::string atlas::ui_content::write_xml(const document &source, const diagnostics::services &sinks={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9d1df00a2960dd64e57c4bbf74933ecb7db0883e/libs/ui_content/include/atlas/ui_content/document.hpp#L89)
+[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/document.hpp#L89)
 
 Write canonical XML to bytes for the host's persistence boundary.
 
@@ -229,7 +243,7 @@ Write canonical XML to bytes for the host's persistence boundary.
 document atlas::ui_content::load(assets::asset_ref source, const construction &options)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9d1df00a2960dd64e57c4bbf74933ecb7db0883e/libs/ui_content/include/atlas/ui_content/instance.hpp#L38)
+[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/instance.hpp#L38)
 
 Acquire an authored UI document through a typed catalog mount.
 

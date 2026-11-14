@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/9d1df00a2960dd64e57c4bbf74933ecb7db0883e/libs/ui_scripting)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_scripting)
 
 - [atlas::ui_scripting::event_handler](api-ui_scripting-classatlas_1_1ui__scripting_1_1event__handler) (class)
 - [event_handler.hpp](api-ui_scripting-event__handler_8hpp) (file)

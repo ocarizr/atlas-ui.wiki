@@ -2,7 +2,7 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9d1df00a2960dd64e57c4bbf74933ecb7db0883e/libs/renderer/include/atlas/renderer/passes.hpp#L42)
+[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/renderer/include/atlas/renderer/passes.hpp#L42)
 
 Immutable pipeline creation input; no shader file access is performed.
 
@@ -16,7 +16,7 @@ Immutable pipeline creation input; no shader file access is performed.
 shader_program atlas::renderer::pipeline_description::program = shader_program::colored
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9d1df00a2960dd64e57c4bbf74933ecb7db0883e/libs/renderer/include/atlas/renderer/passes.hpp#L44)
+[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/renderer/include/atlas/renderer/passes.hpp#L44)
 
 Builtin default.
 
@@ -28,7 +28,7 @@ Builtin default.
 blend_mode atlas::renderer::pipeline_description::blend = blend_mode::opaque
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9d1df00a2960dd64e57c4bbf74933ecb7db0883e/libs/renderer/include/atlas/renderer/passes.hpp#L45)
+[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/renderer/include/atlas/renderer/passes.hpp#L45)
 
 Color blend equation.
 
@@ -40,7 +40,7 @@ Color blend equation.
 depth_mode atlas::renderer::pipeline_description::depth = depth_mode::disabled
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9d1df00a2960dd64e57c4bbf74933ecb7db0883e/libs/renderer/include/atlas/renderer/passes.hpp#L46)
+[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/renderer/include/atlas/renderer/passes.hpp#L46)
 
 Depth attachment compatibility.
 
@@ -52,7 +52,7 @@ Depth attachment compatibility.
 bool atlas::renderer::pipeline_description::linear_sampling = true
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9d1df00a2960dd64e57c4bbf74933ecb7db0883e/libs/renderer/include/atlas/renderer/passes.hpp#L47)
+[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/renderer/include/atlas/renderer/passes.hpp#L47)
 
 Clamp sampler uses linear or nearest filtering.
 
@@ -64,7 +64,7 @@ Clamp sampler uses linear or nearest filtering.
 std::string atlas::renderer::pipeline_description::source
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9d1df00a2960dd64e57c4bbf74933ecb7db0883e/libs/renderer/include/atlas/renderer/passes.hpp#L48)
+[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/renderer/include/atlas/renderer/passes.hpp#L48)
 
 Custom shader source, bounded to 1 MiB.
 
@@ -76,7 +76,7 @@ Custom shader source, bounded to 1 MiB.
 std::string atlas::renderer::pipeline_description::vertex_entry = "vertex_main"
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9d1df00a2960dd64e57c4bbf74933ecb7db0883e/libs/renderer/include/atlas/renderer/passes.hpp#L49)
+[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/renderer/include/atlas/renderer/passes.hpp#L49)
 
 Custom vertex entry identifier.
 
@@ -88,7 +88,7 @@ Custom vertex entry identifier.
 std::string atlas::renderer::pipeline_description::pixel_entry = "pixel_main"
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9d1df00a2960dd64e57c4bbf74933ecb7db0883e/libs/renderer/include/atlas/renderer/passes.hpp#L50)
+[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/renderer/include/atlas/renderer/passes.hpp#L50)
 
 Custom pixel entry identifier.
 
@@ -102,7 +102,7 @@ Custom pixel entry identifier.
 void atlas::renderer::pipeline_description::validate() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9d1df00a2960dd64e57c4bbf74933ecb7db0883e/libs/renderer/include/atlas/renderer/passes.hpp#L51)
+[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/renderer/include/atlas/renderer/passes.hpp#L51)
 
 Reject unsupported enums and malformed shader inputs.
 

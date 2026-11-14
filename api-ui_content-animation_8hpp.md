@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9d1df00a2960dd64e57c4bbf74933ecb7db0883e/libs/ui_content/include/atlas/ui_content/animation.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/animation.hpp#L1)
 
 Value definitions for viewport UI animation playback.
 
@@ -21,6 +21,14 @@ Value definitions for viewport UI animation playback.
 - [atlas::ui_content::animation_group_entry](api-ui_content-structatlas_1_1ui__content_1_1animation__group__entry)
 
 - [atlas::ui_content::animation_action_route](api-ui_content-structatlas_1_1ui__content_1_1animation__action__route)
+
+- [atlas::ui_content::animation_channel](api-ui_content-structatlas_1_1ui__content_1_1animation__channel)
+
+- [atlas::ui_content::animation_pose](api-ui_content-structatlas_1_1ui__content_1_1animation__pose)
+
+- [atlas::ui_content::animation_transition](api-ui_content-structatlas_1_1ui__content_1_1animation__transition)
+
+- [atlas::ui_content::animation_state_target](api-ui_content-structatlas_1_1ui__content_1_1animation__state__target)
 
 - [atlas::ui_content::animation_event](api-ui_content-structatlas_1_1ui__content_1_1animation__event)
 
