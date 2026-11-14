@@ -2,7 +2,7 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/renderer/include/atlas/renderer/recording.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9d1df00a2960dd64e57c4bbf74933ecb7db0883e/libs/renderer/include/atlas/renderer/recording.hpp#L24)
 
 Observational result for the last successfully submitted frame.
 
@@ -16,7 +16,7 @@ Observational result for the last successfully submitted frame.
 std::uint32_t atlas::renderer::recording_statistics::command_lists = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/renderer/include/atlas/renderer/recording.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9d1df00a2960dd64e57c4bbf74933ecb7db0883e/libs/renderer/include/atlas/renderer/recording.hpp#L26)
 
 Lists submitted in stable frame order.
 
@@ -28,7 +28,7 @@ Lists submitted in stable frame order.
 std::uint32_t atlas::renderer::recording_statistics::worker_batches = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/renderer/include/atlas/renderer/recording.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9d1df00a2960dd64e57c4bbf74933ecb7db0883e/libs/renderer/include/atlas/renderer/recording.hpp#L27)
 
 Batches handed to the borrowed executor.
 
@@ -40,7 +40,7 @@ Batches handed to the borrowed executor.
 std::uint64_t atlas::renderer::recording_statistics::draws = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/renderer/include/atlas/renderer/recording.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9d1df00a2960dd64e57c4bbf74933ecb7db0883e/libs/renderer/include/atlas/renderer/recording.hpp#L28)
 
 Total validated draw packets.
 

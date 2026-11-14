@@ -7,7 +7,7 @@ template <class T>
 struct atlas::renderer_content::content_result
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L12)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9d1df00a2960dd64e57c4bbf74933ecb7db0883e/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L12)
 
 Callback-owned result survives loader/request destruction while accepted work drains.
 
@@ -21,7 +21,7 @@ Callback-owned result survives loader/request destruction while accepted work dr
 std::stop_source atlas::renderer_content::content_result< T >::cancellation
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9d1df00a2960dd64e57c4bbf74933ecb7db0883e/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L14)
 
 Shared cooperative cancellation signal.
 
@@ -33,7 +33,7 @@ Shared cooperative cancellation signal.
 T atlas::renderer_content::content_result< T >::value {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9d1df00a2960dd64e57c4bbf74933ecb7db0883e/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L15)
 
 Published before the streamer's completion future becomes ready.
 

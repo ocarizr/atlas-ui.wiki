@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/ui/include/atlas/ui/commands.hpp#L70)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9d1df00a2960dd64e57c4bbf74933ecb7db0883e/libs/ui/include/atlas/ui/commands.hpp#L70)
 
 One admitted absolute write; ordering follows serial production, never worker arrival.
 
@@ -16,7 +16,7 @@ One admitted absolute write; ordering follows serial production, never worker ar
 element_handle atlas::ui::property_write::target
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/ui/include/atlas/ui/commands.hpp#L72)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9d1df00a2960dd64e57c4bbf74933ecb7db0883e/libs/ui/include/atlas/ui/commands.hpp#L72)
 
 Full identity, not an ECS pointer.
 
@@ -28,7 +28,7 @@ Full identity, not an ECS pointer.
 property atlas::ui::property_write::field
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/ui/include/atlas/ui/commands.hpp#L73)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9d1df00a2960dd64e57c4bbf74933ecb7db0883e/libs/ui/include/atlas/ui/commands.hpp#L73)
 
 Addressed built-in property.
 
@@ -40,7 +40,7 @@ Addressed built-in property.
 property_value atlas::ui::property_write::value
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/ui/include/atlas/ui/commands.hpp#L74)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9d1df00a2960dd64e57c4bbf74933ecb7db0883e/libs/ui/include/atlas/ui/commands.hpp#L74)
 
 Owned scalar value.
 
@@ -52,7 +52,7 @@ Owned scalar value.
 std::uint64_t atlas::ui::property_write::producer = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/ui/include/atlas/ui/commands.hpp#L75)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9d1df00a2960dd64e57c4bbf74933ecb7db0883e/libs/ui/include/atlas/ui/commands.hpp#L75)
 
 Nonzero stable identity assigned by the session.
 
@@ -64,7 +64,7 @@ Nonzero stable identity assigned by the session.
 std::uint64_t atlas::ui::property_write::sequence = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/ui/include/atlas/ui/commands.hpp#L76)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9d1df00a2960dd64e57c4bbf74933ecb7db0883e/libs/ui/include/atlas/ui/commands.hpp#L76)
 
 One-based admission order within this frame.
 

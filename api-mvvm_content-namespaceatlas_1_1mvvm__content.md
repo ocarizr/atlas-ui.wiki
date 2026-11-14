@@ -2,7 +2,7 @@
 
 [Library index](library-mvvm_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/mvvm_content/include/atlas/mvvm_content/document.hpp#L7)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9d1df00a2960dd64e57c4bbf74933ecb7db0883e/libs/mvvm_content/include/atlas/mvvm_content/document.hpp#L7)
 
 
 
@@ -18,7 +18,7 @@
 mvvm::definition atlas::mvvm_content::parse_xml(std::string_view bytes, content_limits limits={}, const diagnostics::services &destinations={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/mvvm_content/include/atlas/mvvm_content/document.hpp#L17)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9d1df00a2960dd64e57c4bbf74933ecb7db0883e/libs/mvvm_content/include/atlas/mvvm_content/document.hpp#L17)
 
 Parse borrowed UTF-8 bytes supplied by the caller/streamer; never open a path.
 
@@ -30,7 +30,7 @@ Parse borrowed UTF-8 bytes supplied by the caller/streamer; never open a path.
 std::string atlas::mvvm_content::write_xml(const mvvm::definition &source, content_limits limits={}, const diagnostics::services &destinations={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/mvvm_content/include/atlas/mvvm_content/document.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9d1df00a2960dd64e57c4bbf74933ecb7db0883e/libs/mvvm_content/include/atlas/mvvm_content/document.hpp#L20)
 
 Return canonical authored XML for the editor persistence boundary.
 
@@ -42,7 +42,7 @@ Return canonical authored XML for the editor persistence boundary.
 std::string atlas::mvvm_content::generate_factory_cpp(const mvvm::definition &source, std::string_view function_name, content_limits limits={}, const diagnostics::services &destinations={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/mvvm_content/include/atlas/mvvm_content/document.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9d1df00a2960dd64e57c4bbf74933ecb7db0883e/libs/mvvm_content/include/atlas/mvvm_content/document.hpp#L23)
 
 Generate a C++20 factory in atlas::generated; function name must start with make_.
 

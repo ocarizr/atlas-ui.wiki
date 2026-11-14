@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/ui/include/atlas/ui/paint_engine.hpp#L57)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9d1df00a2960dd64e57c4bbf74933ecb7db0883e/libs/ui/include/atlas/ui/paint_engine.hpp#L57)
 
 Safe const reads after synchronized publication; no live tree or GPU ownership.
 
@@ -16,7 +16,7 @@ Safe const reads after synchronized publication; no live tree or GPU ownership.
 atlas::ui::paint_snapshot::paint_snapshot()=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/ui/include/atlas/ui/paint_engine.hpp#L60)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9d1df00a2960dd64e57c4bbf74933ecb7db0883e/libs/ui/include/atlas/ui/paint_engine.hpp#L60)
 
 Empty packet with no source identity.
 
@@ -28,7 +28,7 @@ Empty packet with no source identity.
 std::uint64_t atlas::ui::paint_snapshot::session() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/ui/include/atlas/ui/paint_engine.hpp#L61)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9d1df00a2960dd64e57c4bbf74933ecb7db0883e/libs/ui/include/atlas/ui/paint_engine.hpp#L61)
 
 Source session or zero.
 
@@ -40,7 +40,7 @@ Source session or zero.
 std::uint64_t atlas::ui::paint_snapshot::revision() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/ui/include/atlas/ui/paint_engine.hpp#L62)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9d1df00a2960dd64e57c4bbf74933ecb7db0883e/libs/ui/include/atlas/ui/paint_engine.hpp#L62)
 
 Geometry revision; not an appearance revision.
 
@@ -52,7 +52,7 @@ Geometry revision; not an appearance revision.
 layout_rect atlas::ui::paint_snapshot::viewport() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/ui/include/atlas/ui/paint_engine.hpp#L63)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9d1df00a2960dd64e57c4bbf74933ecb7db0883e/libs/ui/include/atlas/ui/paint_engine.hpp#L63)
 
 Logical viewport used for clipping and projection.
 
@@ -64,7 +64,7 @@ Logical viewport used for clipping and projection.
 std::span< const paint_quad > atlas::ui::paint_snapshot::quads() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2243c4173e59aa1598e50dea2fe660efa8147ddc/libs/ui/include/atlas/ui/paint_engine.hpp#L64)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9d1df00a2960dd64e57c4bbf74933ecb7db0883e/libs/ui/include/atlas/ui/paint_engine.hpp#L64)
 
 Stable immutable painter-order values.
 
