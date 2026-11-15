@@ -2,7 +2,7 @@
 
 [Library index](library-window)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/window/include/atlas/window/window.hpp#L12)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/window/include/atlas/window/window.hpp#L12)
 
 
 
@@ -24,7 +24,7 @@
 bool atlas::window::backend_available() noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/window/include/atlas/window/window.hpp#L56)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/window/include/atlas/window/window.hpp#L56)
 
 Whether a native backend was compiled.
 

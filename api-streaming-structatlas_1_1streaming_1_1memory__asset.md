@@ -2,7 +2,7 @@
 
 [Library index](library-streaming)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L30)
 
 Pinned immutable backing bytes; external aliases must not mutate the same storage.
 
@@ -16,7 +16,7 @@ Pinned immutable backing bytes; external aliases must not mutate the same storag
 std::shared_ptr<const asset_bytes> atlas::streaming::memory_asset::bytes
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L33)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L33)
 
 Shared immutable source bytes; external aliases must not mutate them.
 

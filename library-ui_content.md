@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_content)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/ui_content)
 
 - [animation.hpp](api-ui_content-animation_8hpp) (file)
 - [atlas::ui_content::instance](api-ui_content-classatlas_1_1ui__content_1_1instance) (class)
@@ -11,6 +11,7 @@
 - [material.hpp](api-ui_content-material_8hpp) (file)
 - [atlas](api-ui_content-namespaceatlas) (namespace)
 - [atlas::ui_content](api-ui_content-namespaceatlas_1_1ui__content) (namespace)
+- [prepared.hpp](api-ui_content-prepared_8hpp) (file)
 - [atlas::ui_content::action_binding](api-ui_content-structatlas_1_1ui__content_1_1action__binding) (struct)
 - [atlas::ui_content::animation_action_route](api-ui_content-structatlas_1_1ui__content_1_1animation__action__route) (struct)
 - [atlas::ui_content::animation_channel](api-ui_content-structatlas_1_1ui__content_1_1animation__channel) (struct)
@@ -33,8 +34,13 @@
 - [atlas::ui_content::material_shader_source](api-ui_content-structatlas_1_1ui__content_1_1material__shader__source) (struct)
 - [atlas::ui_content::material_template](api-ui_content-structatlas_1_1ui__content_1_1material__template) (struct)
 - [atlas::ui_content::model_context](api-ui_content-structatlas_1_1ui__content_1_1model__context) (struct)
+- [atlas::ui_content::prepared_dependency](api-ui_content-structatlas_1_1ui__content_1_1prepared__dependency) (struct)
 - [atlas::ui_content::prepared_material](api-ui_content-structatlas_1_1ui__content_1_1prepared__material) (struct)
+- [atlas::ui_content::prepared_material_record](api-ui_content-structatlas_1_1ui__content_1_1prepared__material__record) (struct)
 - [atlas::ui_content::prepared_model](api-ui_content-structatlas_1_1ui__content_1_1prepared__model) (struct)
+- [atlas::ui_content::prepared_model_record](api-ui_content-structatlas_1_1ui__content_1_1prepared__model__record) (struct)
+- [atlas::ui_content::prepared_model_schema](api-ui_content-structatlas_1_1ui__content_1_1prepared__model__schema) (struct)
+- [atlas::ui_content::prepared_view](api-ui_content-structatlas_1_1ui__content_1_1prepared__view) (struct)
 - [atlas::ui_content::property_binding](api-ui_content-structatlas_1_1ui__content_1_1property__binding) (struct)
 - [atlas::ui_content::sibling_boundary](api-ui_content-structatlas_1_1ui__content_1_1sibling__boundary) (struct)
 - [atlas::ui_content::xml_source](api-ui_content-structatlas_1_1ui__content_1_1xml__source) (struct)

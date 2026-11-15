@@ -2,7 +2,7 @@
 
 [Library index](library-ui_renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L44)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L44)
 
 Rectangular masks use outward-rounded physical scissor boundaries.
 
@@ -16,7 +16,7 @@ Rectangular masks use outward-rounded physical scissor boundaries.
 atlas::ui_renderer::paint_renderer::paint_renderer(renderer::resource_store &resources, renderer::pass_renderer &passes, std::shared_ptr< std::pmr::memory_resource > memory={}, diagnostics::services destinations={}, renderer::texture_format color_format=renderer::texture_format::rgba8_unorm)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L48)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L48)
 
 Create reusable pipelines for the selected attachment format.
 
@@ -28,7 +28,7 @@ Create reusable pipelines for the selected attachment format.
 atlas::ui_renderer::paint_renderer::~paint_renderer()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L52)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L52)
 
 Release pipeline handles on the creating GPU coordinator.
 
@@ -40,7 +40,7 @@ Release pipeline handles on the creating GPU coordinator.
 atlas::ui_renderer::paint_renderer::paint_renderer(const paint_renderer &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L53)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L53)
 
 Unique pipeline ownership.
 
@@ -52,7 +52,7 @@ Unique pipeline ownership.
 paint_renderer & atlas::ui_renderer::paint_renderer::operator=(const paint_renderer &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L54)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L54)
 
 Never duplicate release.
 
@@ -64,7 +64,7 @@ Never duplicate release.
 void atlas::ui_renderer::paint_renderer::register_shader(material_shader source)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L55)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L55)
 
 Validate and publish a fresh immutable key.
 
@@ -76,7 +76,7 @@ Validate and publish a fresh immutable key.
 void atlas::ui_renderer::paint_renderer::release_shader(std::uint64_t key)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L56)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L56)
 
 Invalidate the key and fence-retire its pipeline.
 
@@ -88,7 +88,7 @@ Invalidate the key and fence-retire its pipeline.
 renderer::completion_token atlas::ui_renderer::paint_renderer::submit(const ui::paint_snapshot &snapshot, renderer::texture_handle target, renderer::surface_extent extent, std::span< const texture_binding > textures={}, renderer::recording_executor *recorder=nullptr)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L58)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L58)
 
 Validate resident keys, batch adjacent compatible draws, upload and submit.
 
@@ -100,7 +100,7 @@ Validate resident keys, batch adjacent compatible draws, upload and submit.
 renderer::completion_token atlas::ui_renderer::paint_renderer::submit_quads(paint_list list, renderer::texture_handle target, renderer::surface_extent extent, std::span< const texture_binding > textures={}, renderer::recording_executor *recorder=nullptr)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L64)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L64)
 
 Submit custom geometry through the same ordered quad and fence path.
 
@@ -112,7 +112,7 @@ Submit custom geometry through the same ordered quad and fence path.
 std::size_t atlas::ui_renderer::paint_renderer::last_draws() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L68)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L68)
 
 Successful submitted batches, not source quad count.
 
@@ -124,7 +124,7 @@ Successful submitted batches, not source quad count.
 std::size_t atlas::ui_renderer::paint_renderer::last_vertex_bytes() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L69)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L69)
 
 Vertex bytes uploaded by the last successful submit.
 
