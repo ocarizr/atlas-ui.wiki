@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/document.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_content/include/atlas/ui_content/document.hpp#L27)
 
 Named model action connection to the owning element.
 
@@ -16,7 +16,7 @@ Named model action connection to the owning element.
 std::string atlas::ui_content::action_binding::model
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/document.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_content/include/atlas/ui_content/document.hpp#L29)
 
 Document-local context.
 
@@ -28,7 +28,7 @@ Document-local context.
 ui_mvvm::action_binding_definition atlas::ui_content::action_binding::binding
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/document.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_content/include/atlas/ui_content/document.hpp#L30)
 
 Trigger and typed constants.
 

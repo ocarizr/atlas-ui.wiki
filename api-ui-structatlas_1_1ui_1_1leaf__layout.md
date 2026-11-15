@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui/include/atlas/ui/panel_layout.hpp#L12)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui/include/atlas/ui/panel_layout.hpp#L12)
 
 No child slots.
 
@@ -16,7 +16,7 @@ No child slots.
 bool atlas::ui::leaf_layout::operator==(const leaf_layout &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui/include/atlas/ui/panel_layout.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui/include/atlas/ui/panel_layout.hpp#L14)
 
 Intrinsic content without children.
 

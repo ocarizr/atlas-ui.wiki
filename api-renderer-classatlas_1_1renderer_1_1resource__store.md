@@ -2,7 +2,7 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/renderer/include/atlas/renderer/resources.hpp#L105)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/renderer/include/atlas/renderer/resources.hpp#L119)
 
 SDK-free resource registry; all calls/destruction belong to the device coordinator.
 
@@ -16,7 +16,7 @@ SDK-free resource registry; all calls/destruction belong to the device coordinat
 atlas::renderer::resource_store::resource_store(device &graphics, resource_limits limits={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/renderer/include/atlas/renderer/resources.hpp#L108)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/renderer/include/atlas/renderer/resources.hpp#L122)
 
 Inherit PMR and diagnostics; retain native device lifetime.
 
@@ -28,7 +28,7 @@ Inherit PMR and diagnostics; retain native device lifetime.
 atlas::renderer::resource_store::~resource_store()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/renderer/include/atlas/renderer/resources.hpp#L111)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/renderer/include/atlas/renderer/resources.hpp#L125)
 
 Drain before releasing any live or retired allocations/descriptors.
 
@@ -40,7 +40,7 @@ Drain before releasing any live or retired allocations/descriptors.
 atlas::renderer::resource_store::resource_store(const resource_store &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/renderer/include/atlas/renderer/resources.hpp#L112)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/renderer/include/atlas/renderer/resources.hpp#L126)
 
 One coordinator owns each registry.
 
@@ -52,7 +52,7 @@ One coordinator owns each registry.
 resource_store & atlas::renderer::resource_store::operator=(const resource_store &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/renderer/include/atlas/renderer/resources.hpp#L113)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/renderer/include/atlas/renderer/resources.hpp#L127)
 
 Registry identity is unique.
 
@@ -64,7 +64,7 @@ Registry identity is unique.
 buffer_handle atlas::renderer::resource_store::create_buffer(buffer_description description)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/renderer/include/atlas/renderer/resources.hpp#L115)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/renderer/include/atlas/renderer/resources.hpp#L129)
 
 Allocate a fresh uninitialized buffer.
 
@@ -76,7 +76,7 @@ Allocate a fresh uninitialized buffer.
 texture_handle atlas::renderer::resource_store::create_texture(texture_description description)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/renderer/include/atlas/renderer/resources.hpp#L117)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/renderer/include/atlas/renderer/resources.hpp#L131)
 
 Allocate an uninitialized texture with the selected role.
 
@@ -88,7 +88,7 @@ Allocate an uninitialized texture with the selected role.
 descriptor_handle atlas::renderer::resource_store::create_view(texture_handle texture)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/renderer/include/atlas/renderer/resources.hpp#L120)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/renderer/include/atlas/renderer/resources.hpp#L134)
 
 Allocate a texture SRV retaining its resource.
 
@@ -100,21 +100,21 @@ Allocate a texture SRV retaining its resource.
 completion_token atlas::renderer::resource_store::upload(buffer_handle buffer, std::span< const std::byte > bytes)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/renderer/include/atlas/renderer/resources.hpp#L121)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/renderer/include/atlas/renderer/resources.hpp#L135)
 
 Snapshot an exact payload into retained GPU staging.
 
-<a name="classatlas_1_1renderer_1_1resource__store_1a65b9c5e5aac477561a91984dcc288e0e"></a>
+<a name="classatlas_1_1renderer_1_1resource__store_1ad1ac8d2cf0db3118bc4e09d3fe0db833"></a>
 
 ### `upload`
 
 ```cpp
-completion_token atlas::renderer::resource_store::upload(texture_handle texture, std::span< const std::byte > rgba)
+completion_token atlas::renderer::resource_store::upload(texture_handle texture, std::span< const std::byte > bytes)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/renderer/include/atlas/renderer/resources.hpp#L124)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/renderer/include/atlas/renderer/resources.hpp#L138)
 
-Pack exact tight RGBA rows using native copy footprints.
+Upload all mips in level order.
 
 <a name="classatlas_1_1renderer_1_1resource__store_1a4aff88fb0107b5d8e9df782bf818f1ed"></a>
 
@@ -124,7 +124,7 @@ Pack exact tight RGBA rows using native copy footprints.
 completion_token atlas::renderer::resource_store::transition(buffer_handle buffer, resource_state target)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/renderer/include/atlas/renderer/resources.hpp#L128)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/renderer/include/atlas/renderer/resources.hpp#L141)
 
 Schedule an explicit resource-state transition.
 
@@ -136,7 +136,7 @@ Schedule an explicit resource-state transition.
 completion_token atlas::renderer::resource_store::transition(texture_handle texture, resource_state target)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/renderer/include/atlas/renderer/resources.hpp#L131)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/renderer/include/atlas/renderer/resources.hpp#L144)
 
 Schedule an explicit resource-state transition.
 
@@ -148,7 +148,7 @@ Schedule an explicit resource-state transition.
 void atlas::renderer::resource_store::mark_used(buffer_handle buffer, completion_token after)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/renderer/include/atlas/renderer/resources.hpp#L133)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/renderer/include/atlas/renderer/resources.hpp#L146)
 
 Extend lifetime through a known device submission.
 
@@ -160,7 +160,7 @@ Extend lifetime through a known device submission.
 void atlas::renderer::resource_store::mark_used(texture_handle texture, completion_token after)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/renderer/include/atlas/renderer/resources.hpp#L135)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/renderer/include/atlas/renderer/resources.hpp#L148)
 
 Extend lifetime through a known device submission.
 
@@ -172,7 +172,7 @@ Extend lifetime through a known device submission.
 void atlas::renderer::resource_store::mark_used(descriptor_handle descriptor, completion_token after)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/renderer/include/atlas/renderer/resources.hpp#L137)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/renderer/include/atlas/renderer/resources.hpp#L150)
 
 Extend both view and underlying texture lifetime.
 
@@ -184,7 +184,7 @@ Extend both view and underlying texture lifetime.
 void atlas::renderer::resource_store::release(buffer_handle buffer, completion_token after={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/renderer/include/atlas/renderer/resources.hpp#L139)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/renderer/include/atlas/renderer/resources.hpp#L152)
 
 Invalidate immediately; reclaim only after GPU completion.
 
@@ -196,7 +196,7 @@ Invalidate immediately; reclaim only after GPU completion.
 void atlas::renderer::resource_store::release(texture_handle texture, completion_token after={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/renderer/include/atlas/renderer/resources.hpp#L143)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/renderer/include/atlas/renderer/resources.hpp#L156)
 
 Views keep retired texture slots/allocations alive.
 
@@ -208,7 +208,7 @@ Views keep retired texture slots/allocations alive.
 void atlas::renderer::resource_store::release(descriptor_handle descriptor, completion_token after={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/renderer/include/atlas/renderer/resources.hpp#L145)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/renderer/include/atlas/renderer/resources.hpp#L158)
 
 Invalidate immediately; defer descriptor reuse.
 
@@ -220,7 +220,7 @@ Invalidate immediately; defer descriptor reuse.
 bool atlas::renderer::resource_store::ready(buffer_handle buffer) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/renderer/include/atlas/renderer/resources.hpp#L147)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/renderer/include/atlas/renderer/resources.hpp#L160)
 
 Whether a full initialization upload has completed.
 
@@ -232,7 +232,7 @@ Whether a full initialization upload has completed.
 bool atlas::renderer::resource_store::ready(texture_handle texture) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/renderer/include/atlas/renderer/resources.hpp#L148)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/renderer/include/atlas/renderer/resources.hpp#L161)
 
 Whether an initialization upload or stored pass has completed.
 
@@ -244,7 +244,7 @@ Whether an initialization upload or stored pass has completed.
 resource_state atlas::renderer::resource_store::state(buffer_handle buffer) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/renderer/include/atlas/renderer/resources.hpp#L151)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/renderer/include/atlas/renderer/resources.hpp#L164)
 
 Query scheduled state, not GPU completion.
 
@@ -256,7 +256,7 @@ Query scheduled state, not GPU completion.
 resource_state atlas::renderer::resource_store::state(texture_handle texture) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/renderer/include/atlas/renderer/resources.hpp#L153)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/renderer/include/atlas/renderer/resources.hpp#L166)
 
 Query scheduled state, not GPU completion.
 
@@ -268,7 +268,7 @@ Query scheduled state, not GPU completion.
 bool atlas::renderer::resource_store::completed(completion_token token) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/renderer/include/atlas/renderer/resources.hpp#L154)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/renderer/include/atlas/renderer/resources.hpp#L167)
 
 Nonblocking fence observation.
 
@@ -280,7 +280,7 @@ Nonblocking fence observation.
 void atlas::renderer::resource_store::wait(completion_token token)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/renderer/include/atlas/renderer/resources.hpp#L156)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/renderer/include/atlas/renderer/resources.hpp#L169)
 
 Bounded coordinator-only wait, then reclaim completed work.
 
@@ -292,7 +292,7 @@ Bounded coordinator-only wait, then reclaim completed work.
 void atlas::renderer::resource_store::collect()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/renderer/include/atlas/renderer/resources.hpp#L157)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/renderer/include/atlas/renderer/resources.hpp#L170)
 
 Reclaim completed staging, retired views and unreferenced retired resources without waiting.
 
@@ -304,21 +304,21 @@ Reclaim completed staging, retired views and unreferenced retired resources with
 std::vector< std::byte > atlas::renderer::resource_store::readback(buffer_handle buffer)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/renderer/include/atlas/renderer/resources.hpp#L159)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/renderer/include/atlas/renderer/resources.hpp#L172)
 
 Blocking diagnostic exact-byte readback of initialized data.
 
-<a name="classatlas_1_1renderer_1_1resource__store_1a8b3b0f8f109b1d53fd035f8722984c9f"></a>
+<a name="classatlas_1_1renderer_1_1resource__store_1ada87e11238b06c056435a41d22380262"></a>
 
 ### `readback`
 
 ```cpp
-std::vector< std::byte > atlas::renderer::resource_store::readback(texture_handle texture)
+std::vector< std::byte > atlas::renderer::resource_store::readback(texture_handle texture, std::uint16_t mip=0)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/renderer/include/atlas/renderer/resources.hpp#L162)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/renderer/include/atlas/renderer/resources.hpp#L174)
 
-Blocking diagnostic tight RGBA8 or D32 byte readback.
+Tight stored bytes of one mip.
 
 <a name="classatlas_1_1renderer_1_1resource__store_1ae2087a1acbba8734aba06b9ecfd89eea"></a>
 
@@ -328,7 +328,7 @@ Blocking diagnostic tight RGBA8 or D32 byte readback.
 resource_statistics atlas::renderer::resource_store::statistics() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/renderer/include/atlas/renderer/resources.hpp#L164)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/renderer/include/atlas/renderer/resources.hpp#L177)
 
 Observe bounded occupancy and native heap reservation.
 

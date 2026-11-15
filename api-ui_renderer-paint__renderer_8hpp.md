@@ -2,7 +2,7 @@
 
 [Library index](library-ui_renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L1)
 
 Ordered UI packets adapted to the generic renderer on its coordinator thread.
 
@@ -11,6 +11,8 @@ Ordered UI packets adapted to the generic renderer on its coordinator thread.
 - [atlas::ui_renderer::texture_binding](api-ui_renderer-structatlas_1_1ui__renderer_1_1texture__binding)
 
 - [atlas::ui_renderer::paint_list](api-ui_renderer-structatlas_1_1ui__renderer_1_1paint__list)
+
+- [atlas::ui_renderer::material_shader](api-ui_renderer-structatlas_1_1ui__renderer_1_1material__shader)
 
 - [atlas::ui_renderer::paint_renderer](api-ui_renderer-classatlas_1_1ui__renderer_1_1paint__renderer)
 

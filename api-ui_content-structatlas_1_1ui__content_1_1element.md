@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/document.hpp#L51)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_content/include/atlas/ui_content/document.hpp#L51)
 
 Serializable element data without any live handles or registry identities.
 
@@ -16,7 +16,7 @@ Serializable element data without any live handles or registry identities.
 std::string atlas::ui_content::element::id
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/document.hpp#L53)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_content/include/atlas/ui_content/document.hpp#L53)
 
 Unique stable ID in this document.
 
@@ -28,7 +28,7 @@ Unique stable ID in this document.
 std::string atlas::ui_content::element::parent
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/document.hpp#L54)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_content/include/atlas/ui_content/document.hpp#L54)
 
 Empty for the single root; otherwise an earlier element.
 
@@ -40,7 +40,7 @@ Empty for the single root; otherwise an earlier element.
 ui::requested_properties atlas::ui_content::element::requested {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/document.hpp#L55)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_content/include/atlas/ui_content/document.hpp#L55)
 
 Initial scalar properties.
 
@@ -52,7 +52,7 @@ Initial scalar properties.
 ui::layout_style atlas::ui_content::element::layout {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/document.hpp#L56)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_content/include/atlas/ui_content/document.hpp#L56)
 
 Geometry and alignment.
 
@@ -64,7 +64,7 @@ Geometry and alignment.
 ui::panel_layout atlas::ui_content::element::panel {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/document.hpp#L57)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_content/include/atlas/ui_content/document.hpp#L57)
 
 Container policy.
 
@@ -76,7 +76,7 @@ Container policy.
 ui::visual_style atlas::ui_content::element::visual {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/document.hpp#L58)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_content/include/atlas/ui_content/document.hpp#L58)
 
 General transform origin.
 
@@ -88,7 +88,7 @@ General transform origin.
 ui::paint_style atlas::ui_content::element::paint {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/document.hpp#L59)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_content/include/atlas/ui_content/document.hpp#L59)
 
 Appearance; transient texture key and sampling must be default.
 
@@ -100,7 +100,7 @@ Appearance; transient texture key and sampling must be default.
 std::optional<assets::asset_ref> atlas::ui_content::element::texture
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/document.hpp#L60)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_content/include/atlas/ui_content/document.hpp#L60)
 
 Persistent image identity.
 
@@ -112,7 +112,7 @@ Persistent image identity.
 std::optional<ui::canvas_slot> atlas::ui_content::element::canvas
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/document.hpp#L61)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_content/include/atlas/ui_content/document.hpp#L61)
 
 Canvas-owned child metadata.
 
@@ -124,7 +124,7 @@ Canvas-owned child metadata.
 std::optional<ui::stack_slot> atlas::ui_content::element::stack
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/document.hpp#L62)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_content/include/atlas/ui_content/document.hpp#L62)
 
 Stack-owned child metadata.
 
@@ -136,7 +136,7 @@ Stack-owned child metadata.
 std::optional<sibling_boundary> atlas::ui_content::element::horizontal
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/document.hpp#L63)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_content/include/atlas/ui_content/document.hpp#L63)
 
 Horizontal sibling constraint.
 
@@ -148,7 +148,7 @@ Horizontal sibling constraint.
 std::optional<sibling_boundary> atlas::ui_content::element::vertical
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/document.hpp#L64)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_content/include/atlas/ui_content/document.hpp#L64)
 
 Vertical sibling constraint.
 
@@ -160,7 +160,7 @@ Vertical sibling constraint.
 std::optional<ui::interaction_options> atlas::ui_content::element::interaction
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/document.hpp#L65)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_content/include/atlas/ui_content/document.hpp#L65)
 
 Explicit routing policy.
 
@@ -172,7 +172,7 @@ Explicit routing policy.
 std::vector<property_binding> atlas::ui_content::element::properties
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/document.hpp#L66)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_content/include/atlas/ui_content/document.hpp#L66)
 
 Ordered declarations.
 
@@ -184,7 +184,7 @@ Ordered declarations.
 std::vector<action_binding> atlas::ui_content::element::actions
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/document.hpp#L67)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_content/include/atlas/ui_content/document.hpp#L67)
 
 Ordered action routes.
 
@@ -196,7 +196,7 @@ Ordered action routes.
 std::optional<behavior> atlas::ui_content::element::script
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/document.hpp#L68)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_content/include/atlas/ui_content/document.hpp#L68)
 
 At most one behavior instance per element.
 
@@ -208,7 +208,19 @@ At most one behavior instance per element.
 std::string atlas::ui_content::element::caption {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/document.hpp#L69)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_content/include/atlas/ui_content/document.hpp#L69)
 
 Optional authored text for a host's label presentation.
+
+<a name="structatlas_1_1ui__content_1_1element_1a90d06b3f6d2efa98cfd9446d2a22ce91"></a>
+
+### `material`
+
+```cpp
+std::optional<assets::asset_ref> atlas::ui_content::element::material {}
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_content/include/atlas/ui_content/document.hpp#L70)
+
+Persistent material template or override.
 

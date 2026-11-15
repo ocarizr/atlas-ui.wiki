@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L86)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L86)
 
 One bounded declared-access finding with both participating task labels.
 
@@ -16,7 +16,7 @@ One bounded declared-access finding with both participating task labels.
 diagnostic_kind atlas::jobs::job_diagnostic::kind
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L89)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L89)
 
 Conflict, escaped guard or advisory false-sharing classification.
 
@@ -28,7 +28,7 @@ Conflict, escaped guard or advisory false-sharing classification.
 diagnostic_severity atlas::jobs::job_diagnostic::severity
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L91)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L91)
 
 Whether the finding is a contract error or an advisory warning.
 
@@ -40,7 +40,7 @@ Whether the finding is a contract error or an advisory warning.
 std::string atlas::jobs::job_diagnostic::job_name
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L93)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L93)
 
 Owned diagnostic label of the task reporting this finding.
 
@@ -52,7 +52,7 @@ Owned diagnostic label of the task reporting this finding.
 std::string atlas::jobs::job_diagnostic::other_job_name
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L95)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L95)
 
 Diagnostic label of the other task participating in the access finding.
 

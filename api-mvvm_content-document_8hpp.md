@@ -2,7 +2,7 @@
 
 [Library index](library-mvvm_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/mvvm_content/include/atlas/mvvm_content/document.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/mvvm_content/include/atlas/mvvm_content/document.hpp#L1)
 
 Streamer-buffer XML authoring and equivalent generated runtime factories.
 

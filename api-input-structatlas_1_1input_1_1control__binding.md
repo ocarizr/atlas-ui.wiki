@@ -2,7 +2,7 @@
 
 [Library index](library-input)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/input/include/atlas/input/input_system.hpp#L52)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/input/include/atlas/input/input_system.hpp#L52)
 
 Portable device-family and physical-control selector.
 
@@ -16,7 +16,7 @@ Portable device-family and physical-control selector.
 device_kind atlas::input::control_binding::device = device_kind::keyboard
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/input/include/atlas/input/input_system.hpp#L54)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/input/include/atlas/input/input_system.hpp#L54)
 
 Device family selector.
 
@@ -28,7 +28,7 @@ Device family selector.
 std::uint32_t atlas::input::control_binding::code = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/input/include/atlas/input/input_system.hpp#L55)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/input/include/atlas/input/input_system.hpp#L55)
 
 Portable physical control identifier.
 

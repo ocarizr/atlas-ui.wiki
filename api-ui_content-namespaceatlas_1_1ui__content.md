@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/animation.hpp#L12)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_content/include/atlas/ui_content/animation.hpp#L12)
 
 
 
@@ -44,7 +44,15 @@
 
 - [atlas::ui_content::instance](api-ui_content-classatlas_1_1ui__content_1_1instance)
 
+- [atlas::ui_content::material_instance](api-ui_content-structatlas_1_1ui__content_1_1material__instance)
+
+- [atlas::ui_content::material_shader_source](api-ui_content-structatlas_1_1ui__content_1_1material__shader__source)
+
+- [atlas::ui_content::material_template](api-ui_content-structatlas_1_1ui__content_1_1material__template)
+
 - [atlas::ui_content::model_context](api-ui_content-structatlas_1_1ui__content_1_1model__context)
+
+- [atlas::ui_content::prepared_material](api-ui_content-structatlas_1_1ui__content_1_1prepared__material)
 
 - [atlas::ui_content::prepared_model](api-ui_content-structatlas_1_1ui__content_1_1prepared__model)
 
@@ -64,7 +72,7 @@
 animation_curve
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/animation.hpp#L17)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_content/include/atlas/ui_content/animation.hpp#L17)
 
 Interpolation from a key to the following key in the same track.
 
@@ -106,7 +114,7 @@ Endpoint-normalized, critically damped response.
 animation_repeat
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/animation.hpp#L59)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_content/include/atlas/ui_content/animation.hpp#L59)
 
 Treatment of the terminal clip time.
 
@@ -136,7 +144,7 @@ Alternate traversal directions.
 animation_group_order
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/animation.hpp#L134)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_content/include/atlas/ui_content/animation.hpp#L134)
 
 Interpret delays from the group origin or the previous entry's end.
 
@@ -160,7 +168,7 @@ Each entry follows the previous one.
 animation_event_kind
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/animation.hpp#L141)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_content/include/atlas/ui_content/animation.hpp#L141)
 
 Owner notifications delivered by draining the bounded event queue.
 
@@ -192,7 +200,7 @@ Explicitly retired before its terminal sample.
 using atlas::ui_content::animation_time = std::chrono::nanoseconds
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/animation.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_content/include/atlas/ui_content/animation.hpp#L14)
 
 Integral elapsed time supplied by the host.
 
@@ -205,9 +213,21 @@ using atlas::ui_content::model_factory = std::unique_ptr<mvvm::view_model> (*)(
    mvvm::runtime_limits, std::shared_ptr<std::pmr::memory_resource>, const diagnostics::services&)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/instance.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_content/include/atlas/ui_content/instance.hpp#L15)
 
 Exact signature emitted by the existing ViewModel factory generator.
+
+<a name="material_8hpp_1ace4d8f63a6fc9407d1a39c17aa105e33"></a>
+
+### `material_document`
+
+```cpp
+using atlas::ui_content::material_document = std::variant<material_template, material_instance>
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_content/include/atlas/ui_content/material.hpp#L28)
+
+XML v1 values.
 
 ## Func
 
@@ -219,7 +239,7 @@ Exact signature emitted by the existing ViewModel factory generator.
 document atlas::ui_content::parse_xml(xml_source source, const diagnostics::services &sinks={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/document.hpp#L87)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_content/include/atlas/ui_content/document.hpp#L88)
 
 Parse bounded, strict XML and validate document-local names and relationships.
 
@@ -231,7 +251,7 @@ Parse bounded, strict XML and validate document-local names and relationships.
 std::string atlas::ui_content::write_xml(const document &source, const diagnostics::services &sinks={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/document.hpp#L89)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_content/include/atlas/ui_content/document.hpp#L90)
 
 Write canonical XML to bytes for the host's persistence boundary.
 
@@ -243,7 +263,31 @@ Write canonical XML to bytes for the host's persistence boundary.
 document atlas::ui_content::load(assets::asset_ref source, const construction &options)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/instance.hpp#L38)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_content/include/atlas/ui_content/instance.hpp#L40)
 
 Acquire an authored UI document through a typed catalog mount.
+
+<a name="material_8hpp_1a712edb7eb5f07c714ef1923323e114ff"></a>
+
+### `parse_material_xml`
+
+```cpp
+material_document atlas::ui_content::parse_material_xml(xml_source source, const diagnostics::services &sinks={})
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_content/include/atlas/ui_content/material.hpp#L31)
+
+Parse a strict, versioned material template or override without storage access.
+
+<a name="material_8hpp_1a2963abdd241c522a798b8bc6deb2fca4"></a>
+
+### `write_material_xml`
+
+```cpp
+std::string atlas::ui_content::write_material_xml(const material_document &source, const diagnostics::services &sinks={})
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_content/include/atlas/ui_content/material.hpp#L34)
+
+Produce canonical XML while retaining explicitly authored override values.
 

@@ -2,12 +2,13 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_content)
 
 - [animation.hpp](api-ui_content-animation_8hpp) (file)
 - [atlas::ui_content::instance](api-ui_content-classatlas_1_1ui__content_1_1instance) (class)
 - [document.hpp](api-ui_content-document_8hpp) (file)
 - [instance.hpp](api-ui_content-instance_8hpp) (file)
+- [material.hpp](api-ui_content-material_8hpp) (file)
 - [atlas](api-ui_content-namespaceatlas) (namespace)
 - [atlas::ui_content](api-ui_content-namespaceatlas_1_1ui__content) (namespace)
 - [atlas::ui_content::action_binding](api-ui_content-structatlas_1_1ui__content_1_1action__binding) (struct)
@@ -28,7 +29,11 @@
 - [atlas::ui_content::construction](api-ui_content-structatlas_1_1ui__content_1_1construction) (struct)
 - [atlas::ui_content::document](api-ui_content-structatlas_1_1ui__content_1_1document) (struct)
 - [atlas::ui_content::element](api-ui_content-structatlas_1_1ui__content_1_1element) (struct)
+- [atlas::ui_content::material_instance](api-ui_content-structatlas_1_1ui__content_1_1material__instance) (struct)
+- [atlas::ui_content::material_shader_source](api-ui_content-structatlas_1_1ui__content_1_1material__shader__source) (struct)
+- [atlas::ui_content::material_template](api-ui_content-structatlas_1_1ui__content_1_1material__template) (struct)
 - [atlas::ui_content::model_context](api-ui_content-structatlas_1_1ui__content_1_1model__context) (struct)
+- [atlas::ui_content::prepared_material](api-ui_content-structatlas_1_1ui__content_1_1prepared__material) (struct)
 - [atlas::ui_content::prepared_model](api-ui_content-structatlas_1_1ui__content_1_1prepared__model) (struct)
 - [atlas::ui_content::property_binding](api-ui_content-structatlas_1_1ui__content_1_1property__binding) (struct)
 - [atlas::ui_content::sibling_boundary](api-ui_content-structatlas_1_1ui__content_1_1sibling__boundary) (struct)

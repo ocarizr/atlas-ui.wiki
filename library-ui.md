@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui)
 
 - [atlas::ui::command_batch](api-ui-classatlas_1_1ui_1_1command__batch) (class)
 - [atlas::ui::command_buffer](api-ui-classatlas_1_1ui_1_1command__buffer) (class)
@@ -30,6 +30,7 @@
 - [layout_slot.hpp](api-ui-layout__slot_8hpp) (file)
 - [layout_snapshot.hpp](api-ui-layout__snapshot_8hpp) (file)
 - [layout_types.hpp](api-ui-layout__types_8hpp) (file)
+- [material.hpp](api-ui-material_8hpp) (file)
 - [atlas](api-ui-namespaceatlas) (namespace)
 - [atlas::ui](api-ui-namespaceatlas_1_1ui) (namespace)
 - [atlas::ui::detail](api-ui-namespaceatlas_1_1ui_1_1detail) (namespace)
@@ -73,6 +74,8 @@
 - [atlas::ui::layout_statistics](api-ui-structatlas_1_1ui_1_1layout__statistics) (struct)
 - [atlas::ui::layout_style](api-ui-structatlas_1_1ui_1_1layout__style) (struct)
 - [atlas::ui::leaf_layout](api-ui-structatlas_1_1ui_1_1leaf__layout) (struct)
+- [atlas::ui::material_override](api-ui-structatlas_1_1ui_1_1material__override) (struct)
+- [atlas::ui::material_style](api-ui-structatlas_1_1ui_1_1material__style) (struct)
 - [atlas::ui::overlay_layout](api-ui-structatlas_1_1ui_1_1overlay__layout) (struct)
 - [atlas::ui::paint_limits](api-ui-structatlas_1_1ui_1_1paint__limits) (struct)
 - [atlas::ui::paint_quad](api-ui-structatlas_1_1ui_1_1paint__quad) (struct)

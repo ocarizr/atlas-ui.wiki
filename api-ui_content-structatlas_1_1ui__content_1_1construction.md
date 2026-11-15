@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/instance.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_content/include/atlas/ui_content/instance.hpp#L27)
 
 Explicit startup services borrowed or retained by a composed UI instance.
 
@@ -16,7 +16,7 @@ Explicit startup services borrowed or retained by a composed UI instance.
 streaming::catalog_streamer& atlas::ui_content::construction::storage
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/instance.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_content/include/atlas/ui_content/instance.hpp#L29)
 
 Owner-only bootstrap reads; never call from a job.
 
@@ -28,7 +28,7 @@ Owner-only bootstrap reads; never call from a job.
 std::span<const prepared_model> atlas::ui_content::construction::factories {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/instance.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_content/include/atlas/ui_content/instance.hpp#L30)
 
 Optional prepared native models.
 
@@ -40,7 +40,7 @@ Optional prepared native models.
 std::shared_ptr<std::pmr::memory_resource> atlas::ui_content::construction::memory {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/instance.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_content/include/atlas/ui_content/instance.hpp#L31)
 
 Retained host memory resource.
 
@@ -52,7 +52,7 @@ Retained host memory resource.
 diagnostics::services atlas::ui_content::construction::diagnostics {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/instance.hpp#L31)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_content/include/atlas/ui_content/instance.hpp#L32)
 
 Optional logs and CPU profiling.
 
@@ -64,7 +64,7 @@ Optional logs and CPU profiling.
 streaming::read_options atlas::ui_content::construction::reads {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/instance.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_content/include/atlas/ui_content/instance.hpp#L33)
 
 Shared priority and cancellation for bootstrap.
 
@@ -76,7 +76,7 @@ Shared priority and cancellation for bootstrap.
 scripting::script_diagnostics_options atlas::ui_content::construction::script_diagnostics {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/instance.hpp#L33)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_content/include/atlas/ui_content/instance.hpp#L34)
 
 Explicit Lua opt-in.
 
@@ -88,7 +88,19 @@ Explicit Lua opt-in.
 std::span<const scripting::service_definition> atlas::ui_content::construction::services {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/310f09f6c0123609eb45395db8af72ad50ff838e/libs/ui_content/include/atlas/ui_content/instance.hpp#L34)
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_content/include/atlas/ui_content/instance.hpp#L35)
 
 Host capabilities at startup.
+
+<a name="structatlas_1_1ui__content_1_1construction_1abeec63d339f186f00c3e5e1f1a96f84d"></a>
+
+### `materials`
+
+```cpp
+std::span<const prepared_material> atlas::ui_content::construction::materials {}
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/999ae63f1dbdffc390cff4a43c7377a561aac7bf/libs/ui_content/include/atlas/ui_content/instance.hpp#L36)
+
+Optional prepared authored materials.
 
