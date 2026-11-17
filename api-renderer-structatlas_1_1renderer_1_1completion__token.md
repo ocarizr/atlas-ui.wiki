@@ -2,7 +2,7 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/renderer/include/atlas/renderer/resources.hpp#L33)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/renderer/include/atlas/renderer/resources.hpp#L33)
 
 Device-wide queue completion value; unrelated to CPU job completion.
 
@@ -16,7 +16,7 @@ Device-wide queue completion value; unrelated to CPU job completion.
 std::uint64_t atlas::renderer::completion_token::owner = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/renderer/include/atlas/renderer/resources.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/renderer/include/atlas/renderer/resources.hpp#L35)
 
 Creating graphics-device identity.
 
@@ -28,7 +28,7 @@ Creating graphics-device identity.
 std::uint64_t atlas::renderer::completion_token::value = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/renderer/include/atlas/renderer/resources.hpp#L36)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/renderer/include/atlas/renderer/resources.hpp#L36)
 
 Monotonic direct-queue fence value.
 

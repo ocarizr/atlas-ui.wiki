@@ -2,7 +2,7 @@
 
 [Library index](library-scripting)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/scripting/include/atlas/scripting/session.hpp#L49)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/scripting/include/atlas/scripting/session.hpp#L49)
 
 Owner observations; byte accounting excludes host command payloads and vendor heaps.
 
@@ -16,7 +16,7 @@ Owner observations; byte accounting excludes host command payloads and vendor he
 std::uint64_t atlas::scripting::statistics::frame = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/scripting/include/atlas/scripting/session.hpp#L51)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/scripting/include/atlas/scripting/session.hpp#L51)
 
 Current frame selected by the composition root.
 
@@ -28,7 +28,7 @@ Current frame selected by the composition root.
 std::uint32_t atlas::scripting::statistics::calls = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/scripting/include/atlas/scripting/session.hpp#L52)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/scripting/include/atlas/scripting/session.hpp#L52)
 
 Attempted calls in the current frame.
 
@@ -40,7 +40,7 @@ Attempted calls in the current frame.
 std::size_t atlas::scripting::statistics::lua_bytes = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/scripting/include/atlas/scripting/session.hpp#L53)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/scripting/include/atlas/scripting/session.hpp#L53)
 
 Current requested Lua allocation bytes.
 
@@ -52,7 +52,7 @@ Current requested Lua allocation bytes.
 std::size_t atlas::scripting::statistics::lua_peak_bytes = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/scripting/include/atlas/scripting/session.hpp#L54)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/scripting/include/atlas/scripting/session.hpp#L54)
 
 Peak live Lua bytes for the current generation.
 
@@ -64,7 +64,7 @@ Peak live Lua bytes for the current generation.
 std::size_t atlas::scripting::statistics::pending_work = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/scripting/include/atlas/scripting/session.hpp#L55)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/scripting/include/atlas/scripting/session.hpp#L55)
 
 Includes issued/completed work awaiting owner acceptance.
 
@@ -76,7 +76,7 @@ Includes issued/completed work awaiting owner acceptance.
 bool atlas::scripting::statistics::failed = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/scripting/include/atlas/scripting/session.hpp#L56)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/scripting/include/atlas/scripting/session.hpp#L56)
 
 Reload required; model committed state is retained.
 

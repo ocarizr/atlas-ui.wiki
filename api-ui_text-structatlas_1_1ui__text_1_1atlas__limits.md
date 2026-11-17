@@ -2,7 +2,7 @@
 
 [Library index](library-ui_text)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/ui_text/include/atlas/ui_text/glyph_atlas.hpp#L12)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_text/include/atlas/ui_text/glyph_atlas.hpp#L12)
 
 Atlas pages have a fixed square extent with one transparent pixel between masks.
 
@@ -16,7 +16,7 @@ Atlas pages have a fixed square extent with one transparent pixel between masks.
 std::uint32_t atlas::ui_text::atlas_limits::side = 512
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/ui_text/include/atlas/ui_text/glyph_atlas.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_text/include/atlas/ui_text/glyph_atlas.hpp#L14)
 
 Physical page dimension in pixels, from 4 to 2048.
 
@@ -28,7 +28,7 @@ Physical page dimension in pixels, from 4 to 2048.
 std::size_t atlas::ui_text::atlas_limits::max_pages = 8
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/ui_text/include/atlas/ui_text/glyph_atlas.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_text/include/atlas/ui_text/glyph_atlas.hpp#L15)
 
 Maximum number of simultaneously packed pages.
 

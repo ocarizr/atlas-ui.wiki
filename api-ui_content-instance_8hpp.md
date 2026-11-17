@@ -2,9 +2,11 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/ui_content/include/atlas/ui_content/instance.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/instance.hpp#L1)
 
 Owner-thread construction of authored viewport UI.
+
+- [atlas::ui_content::staged_asset](api-ui_content-structatlas_1_1ui__content_1_1staged__asset)
 
 - [atlas::ui_content::prepared_model](api-ui_content-structatlas_1_1ui__content_1_1prepared__model)
 

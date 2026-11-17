@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/ui_content/include/atlas/ui_content/animation.hpp#L44)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/animation.hpp#L44)
 
 A typed notification key relative to the clip start.
 
@@ -16,7 +16,7 @@ A typed notification key relative to the clip start.
 animation_time atlas::ui_content::animation_marker::time
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/ui_content/include/atlas/ui_content/animation.hpp#L46)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/animation.hpp#L46)
 
 Crossed during playback, silent during seek.
 
@@ -28,7 +28,7 @@ Crossed during playback, silent during seek.
 std::uint32_t atlas::ui_content::animation_marker::id
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/ui_content/include/atlas/ui_content/animation.hpp#L47)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/animation.hpp#L47)
 
 Nonzero application-defined marker identity.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-streaming)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L69)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L69)
 
 Immutable validated mapping and existing asynchronous storage ownership for one mount.
 
@@ -16,7 +16,7 @@ Immutable validated mapping and existing asynchronous storage ownership for one 
 atlas::streaming::catalog_streamer::catalog_streamer(jobs::job_system &jobs, const assets::catalog &catalog, storage_mount storage, streamer_limits limits={}, std::shared_ptr< std::pmr::memory_resource > buffers={}, const diagnostics::services &sinks={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L73)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L73)
 
 Validate the entire prepared mount before starting the storage worker.
 
@@ -28,7 +28,7 @@ Validate the entire prepared mount before starting the storage worker.
 atlas::streaming::catalog_streamer::~catalog_streamer()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L77)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L77)
 
 Drain on the creating coordinator before releasing the job pool.
 
@@ -40,7 +40,7 @@ Drain on the creating coordinator before releasing the job pool.
 atlas::streaming::catalog_streamer::catalog_streamer(const catalog_streamer &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L78)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L78)
 
 One storage owner.
 
@@ -52,7 +52,7 @@ One storage owner.
 catalog_streamer & atlas::streaming::catalog_streamer::operator=(const catalog_streamer &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L79)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L79)
 
 Replace mounts explicitly.
 
@@ -64,7 +64,7 @@ Replace mounts explicitly.
 assets::asset_info atlas::streaming::catalog_streamer::describe(assets::asset_ref reference) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L82)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L82)
 
 Resolve typed metadata without exposing a path or a backing key.
 
@@ -76,7 +76,7 @@ Resolve typed metadata without exposing a path or a backing key.
 read_stamp atlas::streaming::catalog_streamer::stamp(assets::asset_ref reference) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L84)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L84)
 
 Capture typed revision and mount identity without acquiring payload bytes.
 
@@ -88,7 +88,7 @@ Capture typed revision and mount identity without acquiring payload bytes.
 std::future< void > atlas::streaming::catalog_streamer::read(typed_read_request request, typed_read_completion completion, read_options options={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L86)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L86)
 
 Validate logical range and revision before admitting the underlying read.
 
@@ -100,7 +100,7 @@ Validate logical range and revision before admitting the underlying read.
 bool atlas::streaming::catalog_streamer::accepts(read_stamp stamp) const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L89)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L89)
 
 Check the stamp against the current mount on the resource publication owner.
 
@@ -112,7 +112,7 @@ Check the stamp against the current mount on the resource publication owner.
 void atlas::streaming::catalog_streamer::shutdown()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L91)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L91)
 
 Stop admission and drain accepted callbacks on the coordinator.
 

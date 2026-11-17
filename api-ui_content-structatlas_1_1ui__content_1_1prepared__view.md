@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/ui_content/include/atlas/ui_content/prepared.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/prepared.hpp#L33)
 
 Typed intermediate representation independent of XML and backing storage.
 
@@ -16,7 +16,7 @@ Typed intermediate representation independent of XML and backing storage.
 assets::asset_ref atlas::ui_content::prepared_view::source
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/ui_content/include/atlas/ui_content/prepared.hpp#L34)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/prepared.hpp#L35)
 
 Original UI asset identity.
 
@@ -28,7 +28,7 @@ Original UI asset identity.
 document atlas::ui_content::prepared_view::view
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/ui_content/include/atlas/ui_content/prepared.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/prepared.hpp#L36)
 
 Ordered view authoring data.
 
@@ -40,7 +40,7 @@ Ordered view authoring data.
 std::vector<prepared_dependency> atlas::ui_content::prepared_view::dependencies
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/ui_content/include/atlas/ui_content/prepared.hpp#L36)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/prepared.hpp#L37)
 
 Sorted closure including the view itself.
 
@@ -52,7 +52,7 @@ Sorted closure including the view itself.
 std::vector<prepared_material_record> atlas::ui_content::prepared_view::materials
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/ui_content/include/atlas/ui_content/prepared.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/prepared.hpp#L38)
 
 Sorted transitive material descriptors.
 
@@ -64,7 +64,7 @@ Sorted transitive material descriptors.
 std::vector<prepared_model_record> atlas::ui_content::prepared_view::models
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/ui_content/include/atlas/ui_content/prepared.hpp#L38)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/prepared.hpp#L39)
 
 Sorted unique ViewModel definitions.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-ui_scripting)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/ui_scripting/include/atlas/ui_scripting/event_handler.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_scripting/include/atlas/ui_scripting/event_handler.hpp#L1)
 
 Shared UI lifecycle/input adapter for independent owner-thread Lua sessions.
 

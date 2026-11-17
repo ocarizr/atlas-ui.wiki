@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/ui_content/include/atlas/ui_content/animation.hpp#L12)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/animation.hpp#L12)
 
 
 
@@ -42,6 +42,28 @@
 
 - [atlas::ui_content::element](api-ui_content-structatlas_1_1ui__content_1_1element)
 
+- [atlas::ui_content::flow_control](api-ui_content-structatlas_1_1ui__content_1_1flow__control)
+
+- [atlas::ui_content::flow_document](api-ui_content-structatlas_1_1ui__content_1_1flow__document)
+
+- [atlas::ui_content::flow_guard](api-ui_content-structatlas_1_1ui__content_1_1flow__guard)
+
+- [atlas::ui_content::flow_load](api-ui_content-classatlas_1_1ui__content_1_1flow__load)
+
+- [atlas::ui_content::flow_load_request](api-ui_content-structatlas_1_1ui__content_1_1flow__load__request)
+
+- [atlas::ui_content::flow_manager](api-ui_content-classatlas_1_1ui__content_1_1flow__manager)
+
+- [atlas::ui_content::flow_parameter](api-ui_content-structatlas_1_1ui__content_1_1flow__parameter)
+
+- [atlas::ui_content::flow_presentation](api-ui_content-structatlas_1_1ui__content_1_1flow__presentation)
+
+- [atlas::ui_content::flow_region](api-ui_content-structatlas_1_1ui__content_1_1flow__region)
+
+- [atlas::ui_content::flow_screen](api-ui_content-structatlas_1_1ui__content_1_1flow__screen)
+
+- [atlas::ui_content::flow_transition](api-ui_content-structatlas_1_1ui__content_1_1flow__transition)
+
 - [atlas::ui_content::instance](api-ui_content-classatlas_1_1ui__content_1_1instance)
 
 - [atlas::ui_content::material_instance](api-ui_content-structatlas_1_1ui__content_1_1material__instance)
@@ -53,6 +75,10 @@
 - [atlas::ui_content::model_context](api-ui_content-structatlas_1_1ui__content_1_1model__context)
 
 - [atlas::ui_content::prepared_dependency](api-ui_content-structatlas_1_1ui__content_1_1prepared__dependency)
+
+- [atlas::ui_content::prepared_flow](api-ui_content-structatlas_1_1ui__content_1_1prepared__flow)
+
+- [atlas::ui_content::prepared_flow_screen](api-ui_content-structatlas_1_1ui__content_1_1prepared__flow__screen)
 
 - [atlas::ui_content::prepared_material](api-ui_content-structatlas_1_1ui__content_1_1prepared__material)
 
@@ -70,6 +96,8 @@
 
 - [atlas::ui_content::sibling_boundary](api-ui_content-structatlas_1_1ui__content_1_1sibling__boundary)
 
+- [atlas::ui_content::staged_asset](api-ui_content-structatlas_1_1ui__content_1_1staged__asset)
+
 - [atlas::ui_content::xml_source](api-ui_content-structatlas_1_1ui__content_1_1xml__source)
 
 ## Enum
@@ -82,7 +110,7 @@
 animation_curve
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/ui_content/include/atlas/ui_content/animation.hpp#L17)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/animation.hpp#L17)
 
 Interpolation from a key to the following key in the same track.
 
@@ -124,7 +152,7 @@ Endpoint-normalized, critically damped response.
 animation_repeat
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/ui_content/include/atlas/ui_content/animation.hpp#L59)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/animation.hpp#L59)
 
 Treatment of the terminal clip time.
 
@@ -154,7 +182,7 @@ Alternate traversal directions.
 animation_group_order
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/ui_content/include/atlas/ui_content/animation.hpp#L134)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/animation.hpp#L134)
 
 Interpret delays from the group origin or the previous entry's end.
 
@@ -178,7 +206,7 @@ Each entry follows the previous one.
 animation_event_kind
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/ui_content/include/atlas/ui_content/animation.hpp#L141)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/animation.hpp#L141)
 
 Owner notifications delivered by draining the bounded event queue.
 
@@ -200,6 +228,96 @@ Reached the final endpoint.
 
 Explicitly retired before its terminal sample.
 
+<a name="flow_8hpp_1a175a2e1d08224de10b83e8a94658412f"></a>
+
+### `flow_operation`
+
+```cpp
+flow_operation
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/flow.hpp#L28)
+
+Authored history changes applied at the owner synchronization point.
+
+<a name="flow_8hpp_1a175a2e1d08224de10b83e8a94658412fa21a361d96e3e13f5f109748c2a9d2434"></a>
+
+#### `push`
+
+Add a screen to the region's history.
+
+<a name="flow_8hpp_1a175a2e1d08224de10b83e8a94658412fa9dde360102c103867bd2f45872f1129c"></a>
+
+#### `replace`
+
+Replace the selected screen.
+
+<a name="flow_8hpp_1a175a2e1d08224de10b83e8a94658412fab21afc54fb48d153c19101658f4a2a48"></a>
+
+#### `pop`
+
+Close the top entry of its own region.
+
+<a name="flow_8hpp_1a175a2e1d08224de10b83e8a94658412fa469bba0a564235dfceede42db14f17b0"></a>
+
+#### `back`
+
+Pop this region or the nearest ancestor with history.
+
+<a name="flow_8hpp_1a175a2e1d08224de10b83e8a94658412fa380e537acdaedd487ca1adb49d020f7e"></a>
+
+#### `overlay`
+
+Present above the previous entry without giving it input.
+
+<a name="flow_8hpp_1a175a2e1d08224de10b83e8a94658412fa24bc8a6655a0623a7f4e402c12df4b9c"></a>
+
+#### `reload`
+
+Reconstruct the current screen and preserve its history position.
+
+<a name="flow_8hpp_1a18f4415853fddb7634b8f11a7460221d"></a>
+
+### `flow_status`
+
+```cpp
+flow_status
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/flow.hpp#L113)
+
+Outcome of an owner synchronization point.
+
+<a name="flow_8hpp_1a18f4415853fddb7634b8f11a7460221daec2f993aec2c27fc750119ab17b16cdb"></a>
+
+#### `idle`
+
+No command pending.
+
+<a name="flow_8hpp_1a18f4415853fddb7634b8f11a7460221daa14fa2166ed698f3d04061f57e5ab9b9"></a>
+
+#### `loading`
+
+Active screens are still usable while candidates load.
+
+<a name="flow_8hpp_1a18f4415853fddb7634b8f11a7460221dafebbaa1b242d391642fb9eddfb06ff83"></a>
+
+#### `committed`
+
+New navigation state published.
+
+<a name="flow_8hpp_1a18f4415853fddb7634b8f11a7460221dac7537d6d48ecf261749c09a9f284bd45"></a>
+
+#### `rejected`
+
+Invalid origin, guard, history operation or capacity.
+
+<a name="flow_8hpp_1a18f4415853fddb7634b8f11a7460221da26934eb377001f66e37289a5c93fe284"></a>
+
+#### `failed`
+
+Candidate failed; previously published screens remain active.
+
 ## Typedef
 
 <a name="animation_8hpp_1a8e28551c02117581900ff66fd237a67a"></a>
@@ -210,9 +328,34 @@ Explicitly retired before its terminal sample.
 using atlas::ui_content::animation_time = std::chrono::nanoseconds
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/ui_content/include/atlas/ui_content/animation.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/animation.hpp#L14)
 
 Integral elapsed time supplied by the host.
+
+<a name="flow_8hpp_1a1bd0b62b394dad81b7f4eb90e222ec53"></a>
+
+### `flow_dispatch`
+
+```cpp
+using atlas::ui_content::flow_dispatch = std::function<bool(std::string_view)>
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/flow.hpp#L89)
+
+Queue a control action on owner.
+
+<a name="flow_8hpp_1a150a55f8c73a7c4ed16572f46525608e"></a>
+
+### `flow_loader`
+
+```cpp
+using atlas::ui_content::flow_loader = 
+std::function<std::unique_ptr<flow_load>(flow_load_request)>
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/flow.hpp#L106)
+
+Owner factory.
 
 <a name="instance_8hpp_1aa2cc49b9cfad6e6c2c694287e19deae5"></a>
 
@@ -223,7 +366,7 @@ using atlas::ui_content::model_factory = std::unique_ptr<mvvm::view_model> (*)(
    mvvm::runtime_limits, std::shared_ptr<std::pmr::memory_resource>, const diagnostics::services&)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/ui_content/include/atlas/ui_content/instance.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/instance.hpp#L24)
 
 Exact signature emitted by the existing ViewModel factory generator.
 
@@ -235,7 +378,7 @@ Exact signature emitted by the existing ViewModel factory generator.
 using atlas::ui_content::material_document = std::variant<material_template, material_instance>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/ui_content/include/atlas/ui_content/material.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/material.hpp#L28)
 
 XML v1 values.
 
@@ -249,7 +392,7 @@ XML v1 values.
 document atlas::ui_content::parse_xml(xml_source source, const diagnostics::services &sinks={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/ui_content/include/atlas/ui_content/document.hpp#L88)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/document.hpp#L88)
 
 Parse bounded, strict XML and validate document-local names and relationships.
 
@@ -261,9 +404,93 @@ Parse bounded, strict XML and validate document-local names and relationships.
 std::string atlas::ui_content::write_xml(const document &source, const diagnostics::services &sinks={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/ui_content/include/atlas/ui_content/document.hpp#L90)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/document.hpp#L90)
 
 Write canonical XML to bytes for the host's persistence boundary.
+
+<a name="flow_8hpp_1a24a40bd6fdd75d0f622e6fce838371e9"></a>
+
+### `validate_flow`
+
+```cpp
+void atlas::ui_content::validate_flow(const flow_document &source)
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/flow.hpp#L70)
+
+Validate topology and typed references.
+
+<a name="flow_8hpp_1a939e3c1f26b31b703c2cc0292acdc3ff"></a>
+
+### `parse_flow_xml`
+
+```cpp
+flow_document atlas::ui_content::parse_flow_xml(xml_source source)
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/flow.hpp#L71)
+
+Read strict version 1 XML.
+
+<a name="flow_8hpp_1aa18ad08406142bde619df8ebdcff8cd3"></a>
+
+### `write_flow_xml`
+
+```cpp
+std::string atlas::ui_content::write_flow_xml(const flow_document &source)
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/flow.hpp#L72)
+
+Emit canonical XML.
+
+<a name="flow_8hpp_1a5d4596f7a9ab3da1aaae77dd6eae8f6e"></a>
+
+### `load_flow`
+
+```cpp
+flow_document atlas::ui_content::load_flow(assets::asset_ref source, const construction &options)
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/flow.hpp#L74)
+
+Read a flow asset through its typed mount at bootstrap.
+
+<a name="flow_8hpp_1a22145f0197e22162b9bd6f2238bcafb4"></a>
+
+### `plan_flow_path`
+
+```cpp
+std::vector< std::string > atlas::ui_content::plan_flow_path(const flow_document &source, std::string_view from, std::string_view to)
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/flow.hpp#L77)
+
+Compute a bounded shortest forward path, using declared initial guard values.
+
+<a name="flow_8hpp_1a94243c75c7a8129ad51ee457019c1b8d"></a>
+
+### `flow_dead_ends`
+
+```cpp
+std::vector< std::string > atlas::ui_content::flow_dead_ends(const flow_document &source)
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/flow.hpp#L80)
+
+Report screens without an enabled authored exit, including explicit terminal screens.
+
+<a name="flow_8hpp_1adde5bdb279b4870ce990c45cc877cd80"></a>
+
+### `make_flow_loader`
+
+```cpp
+flow_loader atlas::ui_content::make_flow_loader(const construction &options)
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/flow.hpp#L110)
+
+Prepare XML screens and bootstrap dependencies through existing streamer jobs. The supplied mount and any borrowed construction tables outlive the loader.
 
 <a name="instance_8hpp_1a9afb2006a8447d876ba7e6b02cd5ef0b"></a>
 
@@ -273,7 +500,7 @@ Write canonical XML to bytes for the host's persistence boundary.
 document atlas::ui_content::load(assets::asset_ref source, const construction &options)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/ui_content/include/atlas/ui_content/instance.hpp#L49)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/instance.hpp#L61)
 
 Acquire an authored UI document through a typed catalog mount.
 
@@ -285,7 +512,7 @@ Acquire an authored UI document through a typed catalog mount.
 material_document atlas::ui_content::parse_material_xml(xml_source source, const diagnostics::services &sinks={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/ui_content/include/atlas/ui_content/material.hpp#L31)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/material.hpp#L31)
 
 Parse a strict, versioned material template or override without storage access.
 
@@ -297,7 +524,7 @@ Parse a strict, versioned material template or override without storage access.
 std::string atlas::ui_content::write_material_xml(const material_document &source, const diagnostics::services &sinks={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/ui_content/include/atlas/ui_content/material.hpp#L34)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/material.hpp#L34)
 
 Produce canonical XML while retaining explicitly authored override values.
 
@@ -309,7 +536,7 @@ Produce canonical XML while retaining explicitly authored override values.
 prepared_view atlas::ui_content::prepare_view(assets::asset_ref source, const construction &options)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/ui_content/include/atlas/ui_content/prepared.hpp#L42)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/prepared.hpp#L43)
 
 Prepare the current XML UI revision and its material closure from a catalog mount.
 
@@ -321,7 +548,7 @@ Prepare the current XML UI revision and its material closure from a catalog moun
 std::vector< std::byte > atlas::ui_content::encode_prepared(const prepared_view &source)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/ui_content/include/atlas/ui_content/prepared.hpp#L44)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/prepared.hpp#L45)
 
 Encode the typed data as bounded, deterministic prepared bytes.
 
@@ -333,7 +560,7 @@ Encode the typed data as bounded, deterministic prepared bytes.
 prepared_view atlas::ui_content::decode_prepared(std::span< const std::byte > bytes)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/ui_content/include/atlas/ui_content/prepared.hpp#L46)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/prepared.hpp#L47)
 
 Validate and decode a complete prepared payload without parsing XML.
 
@@ -345,7 +572,7 @@ Validate and decode a complete prepared payload without parsing XML.
 prepared_view atlas::ui_content::load_prepared(assets::asset_ref source, const construction &options)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/ui_content/include/atlas/ui_content/prepared.hpp#L48)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/prepared.hpp#L49)
 
 Read a prepared UI record through the current storage mount.
 
@@ -357,7 +584,79 @@ Read a prepared UI record through the current storage mount.
 std::unique_ptr< instance > atlas::ui_content::build_prepared(const prepared_view &source, const construction &options)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5379a0177ce7b4cdaff8d3587663f34407fab3bd/libs/ui_content/include/atlas/ui_content/prepared.hpp#L50)
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/prepared.hpp#L51)
 
 Check mounted revisions and construct a private runtime instance.
+
+<a name="prepared_8hpp_1a25fb701b596a199573dc8922d8e265d0"></a>
+
+### `prepare_flow`
+
+```cpp
+prepared_flow atlas::ui_content::prepare_flow(assets::asset_ref source, const construction &options)
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/prepared.hpp#L70)
+
+Read the authored graph and prepare the exact dependency contract for every screen.
+
+<a name="prepared_8hpp_1adadb48d9dc725c31f0ca106107240e45"></a>
+
+### `flow_dependencies`
+
+```cpp
+std::vector< prepared_dependency > atlas::ui_content::flow_dependencies(const prepared_flow &source)
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/prepared.hpp#L72)
+
+Collect the sorted unique Flow, screen and transitive dependency revisions.
+
+<a name="prepared_8hpp_1a0fc52548d76977a95ccf00800632f33f"></a>
+
+### `encode_prepared`
+
+```cpp
+std::vector< std::byte > atlas::ui_content::encode_prepared(const prepared_flow &source)
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/prepared.hpp#L74)
+
+Encode a validated graph and its screen contracts with a version and checksum.
+
+<a name="prepared_8hpp_1a7d16846619470e06de4bc899f1ac81df"></a>
+
+### `decode_prepared_flow`
+
+```cpp
+prepared_flow atlas::ui_content::decode_prepared_flow(std::span< const std::byte > bytes)
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/prepared.hpp#L76)
+
+Decode a binary graph without XML parsing.
+
+<a name="prepared_8hpp_1a22b54c01a0fc6dfef1c497fe31943d0b"></a>
+
+### `load_prepared_flow`
+
+```cpp
+prepared_flow atlas::ui_content::load_prepared_flow(assets::asset_ref source, const construction &options)
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/prepared.hpp#L78)
+
+Read and verify a typed binary Flow asset and its mounted dependency revisions.
+
+<a name="prepared_8hpp_1ae9cc43767c59243469b7732aa5ee60d3"></a>
+
+### `build_prepared_flow`
+
+```cpp
+std::unique_ptr< flow_manager > atlas::ui_content::build_prepared_flow(const prepared_flow &source, const construction &options)
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/prepared.hpp#L81)
+
+Construct the normal Flow Manager with nonblocking prepared screen reads.
 
