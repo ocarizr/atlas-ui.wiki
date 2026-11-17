@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/flow.hpp#L19)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0329606b84469bc63b7e1580f8d3f272e27ab5ea/libs/ui_content/include/atlas/ui_content/flow.hpp#L19)
 
 Stable menu identity paired with a typed viewport asset.
 
@@ -16,7 +16,7 @@ Stable menu identity paired with a typed viewport asset.
 std::string atlas::ui_content::flow_screen::id
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/flow.hpp#L21)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0329606b84469bc63b7e1580f8d3f272e27ab5ea/libs/ui_content/include/atlas/ui_content/flow.hpp#L21)
 
 Stable screen name.
 
@@ -28,7 +28,7 @@ Stable screen name.
 std::string atlas::ui_content::flow_screen::region
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/flow.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0329606b84469bc63b7e1580f8d3f272e27ab5ea/libs/ui_content/include/atlas/ui_content/flow.hpp#L22)
 
 Owning region.
 
@@ -40,7 +40,7 @@ Owning region.
 assets::asset_ref atlas::ui_content::flow_screen::asset
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/flow.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0329606b84469bc63b7e1580f8d3f272e27ab5ea/libs/ui_content/include/atlas/ui_content/flow.hpp#L23)
 
 Composed UI asset.
 
@@ -52,7 +52,7 @@ Composed UI asset.
 std::string atlas::ui_content::flow_screen::focus {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/flow.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0329606b84469bc63b7e1580f8d3f272e27ab5ea/libs/ui_content/include/atlas/ui_content/flow.hpp#L24)
 
 Optional authored default focus element.
 

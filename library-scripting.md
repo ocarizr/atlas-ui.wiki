@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/scripting)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/0329606b84469bc63b7e1580f8d3f272e27ab5ea/libs/scripting)
 
 - [atlas::scripting::debug_transport](api-scripting-classatlas_1_1scripting_1_1debug__transport) (class)
 - [atlas::scripting::domain](api-scripting-classatlas_1_1scripting_1_1domain) (class)

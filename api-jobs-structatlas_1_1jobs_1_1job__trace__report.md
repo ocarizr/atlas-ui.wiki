@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/jobs/include/atlas/jobs/job_trace.hpp#L87)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0329606b84469bc63b7e1580f8d3f272e27ab5ea/libs/jobs/include/atlas/jobs/job_trace.hpp#L87)
 
 Owning bounded trace snapshot with explicit pending and dropped counts.
 
@@ -16,7 +16,7 @@ Owning bounded trace snapshot with explicit pending and dropped counts.
 bool atlas::jobs::job_trace_report::enabled
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/jobs/include/atlas/jobs/job_trace.hpp#L90)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0329606b84469bc63b7e1580f8d3f272e27ab5ea/libs/jobs/include/atlas/jobs/job_trace.hpp#L90)
 
 Whether this explicitly configured capture/checker is active.
 
@@ -28,7 +28,7 @@ Whether this explicitly configured capture/checker is active.
 std::size_t atlas::jobs::job_trace_report::worker_count
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/jobs/include/atlas/jobs/job_trace.hpp#L92)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0329606b84469bc63b7e1580f8d3f272e27ab5ea/libs/jobs/include/atlas/jobs/job_trace.hpp#L92)
 
 Configured persistent worker count; must be positive.
 
@@ -40,7 +40,7 @@ Configured persistent worker count; must be positive.
 std::size_t atlas::jobs::job_trace_report::dropped
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/jobs/include/atlas/jobs/job_trace.hpp#L94)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0329606b84469bc63b7e1580f8d3f272e27ab5ea/libs/jobs/include/atlas/jobs/job_trace.hpp#L94)
 
 Direct tasks excluded because trace capacity was exhausted.
 
@@ -52,7 +52,7 @@ Direct tasks excluded because trace capacity was exhausted.
 std::size_t atlas::jobs::job_trace_report::pending
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/jobs/include/atlas/jobs/job_trace.hpp#L96)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0329606b84469bc63b7e1580f8d3f272e27ab5ea/libs/jobs/include/atlas/jobs/job_trace.hpp#L96)
 
 Admitted trace records not yet terminal when this snapshot was copied.
 
@@ -64,7 +64,7 @@ Admitted trace records not yet terminal when this snapshot was copied.
 std::vector<task_trace> atlas::jobs::job_trace_report::tasks
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/jobs/include/atlas/jobs/job_trace.hpp#L98)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0329606b84469bc63b7e1580f8d3f272e27ab5ea/libs/jobs/include/atlas/jobs/job_trace.hpp#L98)
 
 Owned bounded direct-task trace records.
 

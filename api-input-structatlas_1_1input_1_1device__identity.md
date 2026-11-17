@@ -2,7 +2,7 @@
 
 [Library index](library-input)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/input/include/atlas/input/events.hpp#L21)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0329606b84469bc63b7e1580f8d3f272e27ab5ea/libs/input/include/atlas/input/events.hpp#L21)
 
 Never an OS pointer, HWND or borrowed SDK object.
 
@@ -16,7 +16,7 @@ Never an OS pointer, HWND or borrowed SDK object.
 std::uint64_t atlas::input::device_identity::id = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/input/include/atlas/input/events.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0329606b84469bc63b7e1580f8d3f272e27ab5ea/libs/input/include/atlas/input/events.hpp#L23)
 
 Backend identity, scoped by source; reconnects need a new ID.
 
@@ -28,7 +28,7 @@ Backend identity, scoped by source; reconnects need a new ID.
 device_kind atlas::input::device_identity::kind = device_kind::keyboard
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/input/include/atlas/input/events.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0329606b84469bc63b7e1580f8d3f272e27ab5ea/libs/input/include/atlas/input/events.hpp#L24)
 
 Device family.
 
@@ -42,7 +42,7 @@ Device family.
 bool atlas::input::device_identity::operator==(const device_identity &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/input/include/atlas/input/events.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0329606b84469bc63b7e1580f8d3f272e27ab5ea/libs/input/include/atlas/input/events.hpp#L25)
 
 Compare identity and family.
 

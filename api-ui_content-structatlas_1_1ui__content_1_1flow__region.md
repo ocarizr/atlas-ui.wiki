@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/flow.hpp#L11)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0329606b84469bc63b7e1580f8d3f272e27ab5ea/libs/ui_content/include/atlas/ui_content/flow.hpp#L11)
 
 A region owns a history stack and is active while its parent screen is presented.
 
@@ -16,7 +16,7 @@ A region owns a history stack and is active while its parent screen is presented
 std::string atlas::ui_content::flow_region::id
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/flow.hpp#L13)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0329606b84469bc63b7e1580f8d3f272e27ab5ea/libs/ui_content/include/atlas/ui_content/flow.hpp#L13)
 
 Stable region name.
 
@@ -28,7 +28,7 @@ Stable region name.
 std::string atlas::ui_content::flow_region::initial
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/flow.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0329606b84469bc63b7e1580f8d3f272e27ab5ea/libs/ui_content/include/atlas/ui_content/flow.hpp#L14)
 
 Initial screen in this region.
 
@@ -40,7 +40,7 @@ Initial screen in this region.
 std::string atlas::ui_content::flow_region::owner
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_content/include/atlas/ui_content/flow.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0329606b84469bc63b7e1580f8d3f272e27ab5ea/libs/ui_content/include/atlas/ui_content/flow.hpp#L15)
 
 Parent screen, empty for the single viewport region.
 

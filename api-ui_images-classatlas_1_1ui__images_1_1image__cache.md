@@ -2,7 +2,7 @@
 
 [Library index](library-ui_images)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L58)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0329606b84469bc63b7e1580f8d3f272e27ab5ea/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L58)
 
 Explicit cache lifetime/admission; no automatic eviction of caller-owned keys.
 
@@ -16,7 +16,7 @@ Explicit cache lifetime/admission; no automatic eviction of caller-owned keys.
 atlas::ui_images::image_cache::image_cache(streaming::asset_streamer &streamer, std::shared_ptr< const renderer_content::image_decoder > decoder, image_cache_limits limits={}, std::shared_ptr< std::pmr::memory_resource > memory={}, diagnostics::services destinations={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L61)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0329606b84469bc63b7e1580f8d3f272e27ab5ea/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L61)
 
 Reuse streamer ready jobs.
 
@@ -28,7 +28,7 @@ Reuse streamer ready jobs.
 atlas::ui_images::image_cache::~image_cache()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L66)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0329606b84469bc63b7e1580f8d3f272e27ab5ea/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L66)
 
 Cancel accepted requests without worker waits; streamer must drain later.
 
@@ -40,7 +40,7 @@ Cancel accepted requests without worker waits; streamer must drain later.
 atlas::ui_images::image_cache::image_cache(const image_cache &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L67)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0329606b84469bc63b7e1580f8d3f272e27ab5ea/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L67)
 
 One coordinator owns mutable request state.
 
@@ -52,7 +52,7 @@ One coordinator owns mutable request state.
 image_cache & atlas::ui_images::image_cache::operator=(const image_cache &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L68)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0329606b84469bc63b7e1580f8d3f272e27ab5ea/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L68)
 
 Never duplicate lifecycle ownership.
 
@@ -64,7 +64,7 @@ Never duplicate lifecycle ownership.
 std::uint64_t atlas::ui_images::image_cache::request(streaming::read_request source, renderer_content::image_limits limits={4096, 16ULL *1024 *1024})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L70)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0329606b84469bc63b7e1580f8d3f272e27ab5ea/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L70)
 
 Reserve a decoded ceiling before admission and return a distinct identity.
 
@@ -78,7 +78,7 @@ Reserve the per-image ceiling before admission; repeated requests are explicit i
 void atlas::ui_images::image_cache::poll()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L73)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0329606b84469bc63b7e1580f8d3f272e27ab5ea/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L73)
 
 Consume only ready completions; original failures become observable state.
 
@@ -90,7 +90,7 @@ Consume only ready completions; original failures become observable state.
 void atlas::ui_images::image_cache::cancel(std::uint64_t key)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L74)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0329606b84469bc63b7e1580f8d3f272e27ab5ea/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L74)
 
 Suppress publication and request real storage cancellation.
 
@@ -102,7 +102,7 @@ Suppress publication and request real storage cancellation.
 void atlas::ui_images::image_cache::release(std::uint64_t key)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L75)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0329606b84469bc63b7e1580f8d3f272e27ab5ea/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L75)
 
 Cancel/remove; retained frames/jobs keep budget charges.
 
@@ -114,7 +114,7 @@ Cancel/remove; retained frames/jobs keep budget charges.
 image_frame atlas::ui_images::image_cache::snapshot() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L76)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0329606b84469bc63b7e1580f8d3f272e27ab5ea/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L76)
 
 Capture current states without implicitly polling.
 
@@ -126,7 +126,7 @@ Capture current states without implicitly polling.
 image_cache_statistics atlas::ui_images::image_cache::statistics() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L77)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0329606b84469bc63b7e1580f8d3f272e27ab5ea/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L77)
 
 Owner-thread ledger observation.
 

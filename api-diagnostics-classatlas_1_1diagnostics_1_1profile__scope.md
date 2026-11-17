@@ -2,7 +2,7 @@
 
 [Library index](library-diagnostics)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L139)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0329606b84469bc63b7e1580f8d3f272e27ab5ea/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L139)
 
 RAII duration capture owning its labels and borrowing a profiler that must outlive it.
 
@@ -16,7 +16,7 @@ RAII duration capture owning its labels and borrowing a profiler that must outli
 atlas::diagnostics::profile_scope::profile_scope(profiler &capture, std::string_view name, std::string_view category) noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L143)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0329606b84469bc63b7e1580f8d3f272e27ab5ea/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L143)
 
 Labels are owned; the profiler must survive this scope.
 
@@ -28,7 +28,7 @@ Labels are owned; the profiler must survive this scope.
 atlas::diagnostics::profile_scope::~profile_scope()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L145)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0329606b84469bc63b7e1580f8d3f272e27ab5ea/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L145)
 
 Record the elapsed interval only if owned scope-label initialization succeeded.
 
@@ -40,7 +40,7 @@ Record the elapsed interval only if owned scope-label initialization succeeded.
 atlas::diagnostics::profile_scope::profile_scope(const profile_scope &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L148)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0329606b84469bc63b7e1580f8d3f272e27ab5ea/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L148)
 
 Copy scope labels and capture start time while borrowing a profiler that must outlive the scope.
 
@@ -52,7 +52,7 @@ Copy scope labels and capture start time while borrowing a profiler that must ou
 profile_scope & atlas::diagnostics::profile_scope::operator=(const profile_scope &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/98bb2841e4f7696a323287ebc03eb541bed7dfc0/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L150)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0329606b84469bc63b7e1580f8d3f272e27ab5ea/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L150)
 
 Disable copy construction/assignment to preserve unique lifecycle ownership.
 
