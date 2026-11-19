@@ -2,7 +2,7 @@
 
 [Library index](library-diagnostics)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L60)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L60)
 
 Call-scoped structured message views; copy fields before asynchronous forwarding.
 
@@ -16,7 +16,7 @@ Call-scoped structured message views; copy fields before asynchronous forwarding
 log_level atlas::diagnostics::log_record::level
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L63)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L63)
 
 Severity of the structured record being delivered.
 
@@ -28,7 +28,7 @@ Severity of the structured record being delivered.
 std::string_view atlas::diagnostics::log_record::category
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L65)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L65)
 
 Borrowed category; copy before retaining asynchronously.
 
@@ -40,7 +40,7 @@ Borrowed category; copy before retaining asynchronously.
 std::string_view atlas::diagnostics::log_record::message
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L67)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L67)
 
 Borrowed message; copy before retaining asynchronously.
 
@@ -52,7 +52,7 @@ Borrowed message; copy before retaining asynchronously.
 std::string_view atlas::diagnostics::log_record::formatted
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L69)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L69)
 
 Borrowed formatted text; copy before retaining asynchronously.
 
@@ -64,7 +64,7 @@ Borrowed formatted text; copy before retaining asynchronously.
 std::chrono::system_clock::time_point atlas::diagnostics::log_record::timestamp
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L71)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L71)
 
 Producer wall-clock timestamp supplied with this record.
 
@@ -76,7 +76,7 @@ Producer wall-clock timestamp supplied with this record.
 std::uint64_t atlas::diagnostics::log_record::thread_id
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L73)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L73)
 
 Original producer thread identity, independent of the output backend's thread.
 

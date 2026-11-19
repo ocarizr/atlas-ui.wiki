@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/ui/include/atlas/ui/panel_layout.hpp#L17)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui/include/atlas/ui/panel_layout.hpp#L17)
 
 Single content slot inside padding.
 
@@ -16,7 +16,7 @@ Single content slot inside padding.
 bool atlas::ui::size_box_layout::operator==(const size_box_layout &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/ui/include/atlas/ui/panel_layout.hpp#L19)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui/include/atlas/ui/panel_layout.hpp#L19)
 
 At most one child.
 

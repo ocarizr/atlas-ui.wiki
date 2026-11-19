@@ -2,7 +2,7 @@
 
 [Library index](library-ui_images)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L1)
 
 GPU-coordinator image residency and automatic fence accounting for UI submissions.
 

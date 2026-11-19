@@ -2,7 +2,7 @@
 
 [Library index](library-ui_scripting)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/ui_scripting/include/atlas/ui_scripting/event_handler.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui_scripting/include/atlas/ui_scripting/event_handler.hpp#L14)
 
 Forward UI events to named handlers; model demands remain deferred until sync points.
 
@@ -16,7 +16,7 @@ Forward UI events to named handlers; model demands remain deferred until sync po
 atlas::ui_scripting::event_handler::event_handler(std::shared_ptr< scripting::session > behavior, diagnostics::services destinations={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/ui_scripting/include/atlas/ui_scripting/event_handler.hpp#L17)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui_scripting/include/atlas/ui_scripting/event_handler.hpp#L17)
 
 Retain behavior owner.
 
@@ -28,7 +28,7 @@ Retain behavior owner.
 atlas::ui_scripting::event_handler::~event_handler() override
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/ui_scripting/include/atlas/ui_scripting/event_handler.hpp#L19)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui_scripting/include/atlas/ui_scripting/event_handler.hpp#L19)
 
 Release on the VM owner outside event dispatch.
 
@@ -40,7 +40,7 @@ Release on the VM owner outside event dispatch.
 atlas::ui_scripting::event_handler::event_handler(std::shared_ptr< scripting::domain > runtime, scripting::instance_handle instance, diagnostics::services destinations={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/ui_scripting/include/atlas/ui_scripting/event_handler.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui_scripting/include/atlas/ui_scripting/event_handler.hpp#L20)
 
 Retain one generation-validated domain target.
 
@@ -52,7 +52,7 @@ Retain one generation-validated domain target.
 ui::event_response atlas::ui_scripting::event_handler::on_event(const ui::routed_event &event, ui::command_buffer &commands) override
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/ui_scripting/include/atlas/ui_scripting/event_handler.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui_scripting/include/atlas/ui_scripting/event_handler.hpp#L24)
 
 Forward the event vocabulary and scalar metadata on the owning thread.
 

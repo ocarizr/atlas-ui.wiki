@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/ui_content)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui_content)
 
 - [animation.hpp](api-ui_content-animation_8hpp) (file)
 - [atlas::ui_content::flow_load](api-ui_content-classatlas_1_1ui__content_1_1flow__load) (class)

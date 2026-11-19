@@ -2,7 +2,7 @@
 
 [Library index](library-asset_catalog)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/asset_catalog/include/atlas/assets/catalog.hpp#L101)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/asset_catalog/include/atlas/assets/catalog.hpp#L102)
 
 Editable central document; compile validates the entire candidate before publication.
 
@@ -16,7 +16,7 @@ Editable central document; compile validates the entire candidate before publica
 namespace_id atlas::assets::catalog_document::space
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/asset_catalog/include/atlas/assets/catalog.hpp#L103)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/asset_catalog/include/atlas/assets/catalog.hpp#L104)
 
 Namespace of every owned record.
 
@@ -28,7 +28,7 @@ Namespace of every owned record.
 std::uint64_t atlas::assets::catalog_document::next_local {1}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/asset_catalog/include/atlas/assets/catalog.hpp#L104)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/asset_catalog/include/atlas/assets/catalog.hpp#L105)
 
 Monotonic allocation watermark, persisted through deletion.
 
@@ -40,7 +40,7 @@ Monotonic allocation watermark, persisted through deletion.
 std::vector<asset_record> atlas::assets::catalog_document::records {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/asset_catalog/include/atlas/assets/catalog.hpp#L105)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/asset_catalog/include/atlas/assets/catalog.hpp#L106)
 
 Untrusted authored metadata before compilation.
 
@@ -54,7 +54,7 @@ Untrusted authored metadata before compilation.
 bool atlas::assets::catalog_document::operator==(const catalog_document &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/asset_catalog/include/atlas/assets/catalog.hpp#L106)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/asset_catalog/include/atlas/assets/catalog.hpp#L107)
 
 Exact metadata comparison.
 

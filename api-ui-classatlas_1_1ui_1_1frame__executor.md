@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/ui/include/atlas/ui/frame_executor.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui/include/atlas/ui/frame_executor.hpp#L37)
 
 One application-owned dispatcher; execute is synchronous and never waits from a worker.
 
@@ -16,7 +16,7 @@ One application-owned dispatcher; execute is synchronous and never waits from a 
 atlas::ui::frame_executor::frame_executor(jobs::job_dispatcher dispatcher, frame_limits limits={}, std::shared_ptr< std::pmr::memory_resource > memory={}, diagnostics::services destinations={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/ui/include/atlas/ui/frame_executor.hpp#L40)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui/include/atlas/ui/frame_executor.hpp#L40)
 
 Reserve bounded phase names.
 
@@ -28,7 +28,7 @@ Reserve bounded phase names.
 atlas::ui::frame_executor::~frame_executor()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/ui/include/atlas/ui/frame_executor.hpp#L44)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui/include/atlas/ui/frame_executor.hpp#L44)
 
 Destroy on the owner after returning from all callbacks.
 
@@ -40,7 +40,7 @@ Destroy on the owner after returning from all callbacks.
 atlas::ui::frame_executor::frame_executor(const frame_executor &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/ui/include/atlas/ui/frame_executor.hpp#L45)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui/include/atlas/ui/frame_executor.hpp#L45)
 
 A frame has one coordinator.
 
@@ -52,7 +52,7 @@ A frame has one coordinator.
 frame_executor & atlas::ui::frame_executor::operator=(const frame_executor &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/ui/include/atlas/ui/frame_executor.hpp#L46)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui/include/atlas/ui/frame_executor.hpp#L46)
 
 Never alias mutable frame state.
 
@@ -64,7 +64,7 @@ Never alias mutable frame state.
 void atlas::ui::frame_executor::begin_frame(std::uint64_t frame, jobs::job_options options={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/ui/include/atlas/ui/frame_executor.hpp#L47)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui/include/atlas/ui/frame_executor.hpp#L47)
 
 Explicit per-frame priority/token.
 
@@ -76,7 +76,7 @@ Explicit per-frame priority/token.
 void atlas::ui::frame_executor::end_frame()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/ui/include/atlas/ui/frame_executor.hpp#L49)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui/include/atlas/ui/frame_executor.hpp#L49)
 
 Require all attempted phases succeeded; no job can escape this boundary.
 
@@ -88,7 +88,7 @@ Require all attempted phases succeeded; no job can escape this boundary.
 frame_statistics atlas::ui::frame_executor::statistics() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/ui/include/atlas/ui/frame_executor.hpp#L50)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui/include/atlas/ui/frame_executor.hpp#L50)
 
 Owner-only, non-reentrant observations.
 
@@ -102,7 +102,7 @@ void atlas::ui::frame_executor::dispatch(std::string_view name, Function functio
 requires std::invocable<Function&> && std::destructible<Function>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/ui/include/atlas/ui/frame_executor.hpp#L54)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui/include/atlas/ui/frame_executor.hpp#L54)
 
 Run lightweight command/event production or publication on the calling owner.
 
@@ -116,7 +116,7 @@ phase_results< Output > atlas::ui::frame_executor::run_phase(std::string_view na
 requires std::default_initializable<Output> && std::destructible<Function> && (std::is_empty_v<Function> || (std::is_pointer_v<Function> && std::is_function_v<std::remove_pointer_t<Function>>)) && std::invocable<Function&, const phase_range<Input, Output>&> && std::same_as<std::invoke_result_t<Function&, const phase_range<Input, Output>&>, void>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/ui/include/atlas/ui/frame_executor.hpp#L72)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui/include/atlas/ui/frame_executor.hpp#L72)
 
 Allocate privately, join accepted ranges, then publish immutable ordered outputs.
 

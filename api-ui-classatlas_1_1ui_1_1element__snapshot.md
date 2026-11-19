@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/ui/include/atlas/ui/element_snapshot.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui/include/atlas/ui/element_snapshot.hpp#L18)
 
 Safe const reads after synchronized publication; does not retain a mutable tree.
 
@@ -16,7 +16,7 @@ Safe const reads after synchronized publication; does not retain a mutable tree.
 atlas::ui::element_snapshot::element_snapshot()=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/ui/include/atlas/ui/element_snapshot.hpp#L21)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui/include/atlas/ui/element_snapshot.hpp#L21)
 
 Empty identity-zero snapshot.
 
@@ -28,7 +28,7 @@ Empty identity-zero snapshot.
 std::uint64_t atlas::ui::element_snapshot::session() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/ui/include/atlas/ui/element_snapshot.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui/include/atlas/ui/element_snapshot.hpp#L22)
 
 Capture session, or zero for empty/moved-from.
 
@@ -40,7 +40,7 @@ Capture session, or zero for empty/moved-from.
 std::span< const element_record > atlas::ui::element_snapshot::elements() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/ui/include/atlas/ui/element_snapshot.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui/include/atlas/ui/element_snapshot.hpp#L23)
 
 Ascending live slot order.
 
@@ -52,7 +52,7 @@ Ascending live slot order.
 std::uint64_t atlas::ui::element_snapshot::revision() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/ui/include/atlas/ui/element_snapshot.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui/include/atlas/ui/element_snapshot.hpp#L24)
 
 Geometry-input revision, independent of paint.
 
@@ -64,7 +64,7 @@ Geometry-input revision, independent of paint.
 layout_rect atlas::ui::element_snapshot::viewport() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/ui/include/atlas/ui/element_snapshot.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui/include/atlas/ui/element_snapshot.hpp#L25)
 
 Available logical root rectangle.
 
@@ -76,7 +76,7 @@ Available logical root rectangle.
 std::span< const canvas_slot_record > atlas::ui::element_snapshot::canvas_slots() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/ui/include/atlas/ui/element_snapshot.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui/include/atlas/ui/element_snapshot.hpp#L27)
 
 Explicit sparse overrides.
 
@@ -88,7 +88,7 @@ Explicit sparse overrides.
 std::span< const stack_slot_record > atlas::ui::element_snapshot::stack_slots() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/ui/include/atlas/ui/element_snapshot.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui/include/atlas/ui/element_snapshot.hpp#L29)
 
 Sparse overrides, ordered by live slot.
 
@@ -100,7 +100,7 @@ Sparse overrides, ordered by live slot.
 std::span< const boundary_record > atlas::ui::element_snapshot::boundaries() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/ui/include/atlas/ui/element_snapshot.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui/include/atlas/ui/element_snapshot.hpp#L30)
 
 Sparse directed dependencies.
 
