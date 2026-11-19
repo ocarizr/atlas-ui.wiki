@@ -2,7 +2,7 @@
 
 [Library index](library-streaming)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0329606b84469bc63b7e1580f8d3f272e27ab5ea/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L81)
+[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L81)
 
 CPU priority and cancellation; native pending transfers receive best-effort OS cancellation.
 
@@ -16,7 +16,7 @@ CPU priority and cancellation; native pending transfers receive best-effort OS c
 jobs::job_priority atlas::streaming::read_options::priority {jobs::job_priority::background}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0329606b84469bc63b7e1580f8d3f272e27ab5ea/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L84)
+[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L84)
 
 Weighted scheduler class used by ready acquisition/delivery work.
 
@@ -28,7 +28,7 @@ Weighted scheduler class used by ready acquisition/delivery work.
 std::stop_token atlas::streaming::read_options::cancellation {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0329606b84469bc63b7e1580f8d3f272e27ab5ea/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L87)
+[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L87)
 
 Caller-owned cancellation signal checked before acquisition, between chunks and before delivery.
 

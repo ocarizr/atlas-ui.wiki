@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0329606b84469bc63b7e1580f8d3f272e27ab5ea/libs/ui_content/include/atlas/ui_content/instance.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/ui_content/include/atlas/ui_content/instance.hpp#L1)
 
 Owner-thread construction of authored viewport UI.
 

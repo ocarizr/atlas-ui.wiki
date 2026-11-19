@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0329606b84469bc63b7e1580f8d3f272e27ab5ea/libs/ui_content/include/atlas/ui_content/prepared.hpp#L62)
+[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/ui_content/include/atlas/ui_content/prepared.hpp#L62)
 
 Prepared Flow graph and catalog bindings, independent of physical storage.
 
@@ -16,7 +16,7 @@ Prepared Flow graph and catalog bindings, independent of physical storage.
 prepared_dependency atlas::ui_content::prepared_flow::source
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0329606b84469bc63b7e1580f8d3f272e27ab5ea/libs/ui_content/include/atlas/ui_content/prepared.hpp#L64)
+[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/ui_content/include/atlas/ui_content/prepared.hpp#L64)
 
 Original Flow asset identity and revision.
 
@@ -28,7 +28,7 @@ Original Flow asset identity and revision.
 flow_document atlas::ui_content::prepared_flow::graph
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0329606b84469bc63b7e1580f8d3f272e27ab5ea/libs/ui_content/include/atlas/ui_content/prepared.hpp#L65)
+[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/ui_content/include/atlas/ui_content/prepared.hpp#L65)
 
 Validated authoring graph used by the normal runtime.
 
@@ -40,7 +40,7 @@ Validated authoring graph used by the normal runtime.
 std::vector<prepared_flow_screen> atlas::ui_content::prepared_flow::screens
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0329606b84469bc63b7e1580f8d3f272e27ab5ea/libs/ui_content/include/atlas/ui_content/prepared.hpp#L66)
+[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/ui_content/include/atlas/ui_content/prepared.hpp#L66)
 
 Sorted distinct UI dependency contracts.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0329606b84469bc63b7e1580f8d3f272e27ab5ea/libs/ui/include/atlas/ui/image_fit.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/ui/include/atlas/ui/image_fit.hpp#L25)
 
 Numeric output contains no resource, codec or platform dependency.
 
@@ -16,7 +16,7 @@ Numeric output contains no resource, codec or platform dependency.
 layout_rect atlas::ui::image_placement::bounds
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0329606b84469bc63b7e1580f8d3f272e27ab5ea/libs/ui/include/atlas/ui/image_fit.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/ui/include/atlas/ui/image_fit.hpp#L27)
 
 Fitted logical rectangle.
 
@@ -28,7 +28,7 @@ Fitted logical rectangle.
 layout_rect atlas::ui::image_placement::uv
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0329606b84469bc63b7e1580f8d3f272e27ab5ea/libs/ui/include/atlas/ui/image_fit.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/eb23c1666fd2ae2f02531decda0bc421fd5c0d70/libs/ui/include/atlas/ui/image_fit.hpp#L28)
 
 Selected source region after aspect crop.
 
