@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui_content/include/atlas/ui_content/document.hpp#L74)
+[Source](https://github.com/ocarizr/atlas-ui/blob/d0ee4fa20435f04e358aeb7a179a10f42f245312/libs/ui_content/include/atlas/ui_content/document.hpp#L95)
 
 Ordered authoring data shared by parsed XML and prepared/native sources.
 
@@ -16,7 +16,7 @@ Ordered authoring data shared by parsed XML and prepared/native sources.
 std::vector<model_context> atlas::ui_content::document::models
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui_content/include/atlas/ui_content/document.hpp#L76)
+[Source](https://github.com/ocarizr/atlas-ui/blob/d0ee4fa20435f04e358aeb7a179a10f42f245312/libs/ui_content/include/atlas/ui_content/document.hpp#L97)
 
 Named ViewModel instances.
 
@@ -28,7 +28,19 @@ Named ViewModel instances.
 std::vector<element> atlas::ui_content::document::elements
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui_content/include/atlas/ui_content/document.hpp#L77)
+[Source](https://github.com/ocarizr/atlas-ui/blob/d0ee4fa20435f04e358aeb7a179a10f42f245312/libs/ui_content/include/atlas/ui_content/document.hpp#L98)
 
 Parent-before-child order preserves sibling order.
+
+<a name="structatlas_1_1ui__content_1_1document_1a412f715c676619a8ab5004d25e5e3371"></a>
+
+### `presentation`
+
+```cpp
+presentation_options atlas::ui_content::document::presentation {}
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/d0ee4fa20435f04e358aeb7a179a10f42f245312/libs/ui_content/include/atlas/ui_content/document.hpp#L99)
+
+Stable authored kind and popup defaults.
 

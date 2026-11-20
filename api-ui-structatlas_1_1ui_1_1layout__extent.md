@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui/include/atlas/ui/layout_types.hpp#L12)
+[Source](https://github.com/ocarizr/atlas-ui/blob/d0ee4fa20435f04e358aeb7a179a10f42f245312/libs/ui/include/atlas/ui/layout_types.hpp#L12)
 
 Finite nonnegative logical extents, independent of physical pixels.
 
@@ -16,7 +16,7 @@ Finite nonnegative logical extents, independent of physical pixels.
 float atlas::ui::layout_extent::width = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui/include/atlas/ui/layout_types.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/d0ee4fa20435f04e358aeb7a179a10f42f245312/libs/ui/include/atlas/ui/layout_types.hpp#L14)
 
 Horizontal extent.
 
@@ -28,7 +28,7 @@ Horizontal extent.
 float atlas::ui::layout_extent::height = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui/include/atlas/ui/layout_types.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/d0ee4fa20435f04e358aeb7a179a10f42f245312/libs/ui/include/atlas/ui/layout_types.hpp#L15)
 
 Vertical extent.
 
@@ -42,7 +42,7 @@ Vertical extent.
 bool atlas::ui::layout_extent::operator==(const layout_extent &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui/include/atlas/ui/layout_types.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/d0ee4fa20435f04e358aeb7a179a10f42f245312/libs/ui/include/atlas/ui/layout_types.hpp#L16)
 
 Compare both axes.
 

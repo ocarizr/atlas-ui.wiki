@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/render_host)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/d0ee4fa20435f04e358aeb7a179a10f42f245312/libs/render_host)
 
 - [atlas::render_host::frame_handler](api-render_host-classatlas_1_1render__host_1_1frame__handler) (class)
 - [atlas::render_host::frame_payload](api-render_host-classatlas_1_1render__host_1_1frame__payload) (class)

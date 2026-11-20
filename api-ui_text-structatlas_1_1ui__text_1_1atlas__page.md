@@ -2,7 +2,7 @@
 
 [Library index](library-ui_text)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui_text/include/atlas/ui_text/glyph_atlas.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/d0ee4fa20435f04e358aeb7a179a10f42f245312/libs/ui_text/include/atlas/ui_text/glyph_atlas.hpp#L27)
 
 One tight RGBA8 page, white RGB and grayscale coverage in alpha.
 
@@ -16,7 +16,7 @@ One tight RGBA8 page, white RGB and grayscale coverage in alpha.
 std::vector<std::byte> atlas::ui_text::atlas_page::rgba
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui_text/include/atlas/ui_text/glyph_atlas.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/d0ee4fa20435f04e358aeb7a179a10f42f245312/libs/ui_text/include/atlas/ui_text/glyph_atlas.hpp#L29)
 
 Exact square texture upload payload.
 

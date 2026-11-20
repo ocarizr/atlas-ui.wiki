@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui_content/include/atlas/ui_content/flow.hpp#L82)
+[Source](https://github.com/ocarizr/atlas-ui/blob/d0ee4fa20435f04e358aeb7a179a10f42f245312/libs/ui_content/include/atlas/ui_content/flow.hpp#L99)
 
 Resolved by the regular UI composition path.
 
@@ -16,7 +16,7 @@ Resolved by the regular UI composition path.
 std::string atlas::ui_content::flow_control::element
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui_content/include/atlas/ui_content/flow.hpp#L84)
+[Source](https://github.com/ocarizr/atlas-ui/blob/d0ee4fa20435f04e358aeb7a179a10f42f245312/libs/ui_content/include/atlas/ui_content/flow.hpp#L101)
 
 Authored source element ID.
 
@@ -28,7 +28,7 @@ Authored source element ID.
 std::string atlas::ui_content::flow_control::transition
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui_content/include/atlas/ui_content/flow.hpp#L85)
+[Source](https://github.com/ocarizr/atlas-ui/blob/d0ee4fa20435f04e358aeb7a179a10f42f245312/libs/ui_content/include/atlas/ui_content/flow.hpp#L102)
 
 Stable action name to enqueue.
 
@@ -40,7 +40,7 @@ Stable action name to enqueue.
 std::uint32_t atlas::ui_content::flow_control::action {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui_content/include/atlas/ui_content/flow.hpp#L86)
+[Source](https://github.com/ocarizr/atlas-ui/blob/d0ee4fa20435f04e358aeb7a179a10f42f245312/libs/ui_content/include/atlas/ui_content/flow.hpp#L103)
 
 Zero is pointer-up; otherwise a performed semantic action.
 

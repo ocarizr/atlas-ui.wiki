@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui_content)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/d0ee4fa20435f04e358aeb7a179a10f42f245312/libs/ui_content)
 
 - [animation.hpp](api-ui_content-animation_8hpp) (file)
 - [atlas::ui_content::flow_load](api-ui_content-classatlas_1_1ui__content_1_1flow__load) (class)
@@ -46,6 +46,8 @@
 - [atlas::ui_content::material_shader_source](api-ui_content-structatlas_1_1ui__content_1_1material__shader__source) (struct)
 - [atlas::ui_content::material_template](api-ui_content-structatlas_1_1ui__content_1_1material__template) (struct)
 - [atlas::ui_content::model_context](api-ui_content-structatlas_1_1ui__content_1_1model__context) (struct)
+- [atlas::ui_content::popup_overrides](api-ui_content-structatlas_1_1ui__content_1_1popup__overrides) (struct)
+- [atlas::ui_content::popup_policy](api-ui_content-structatlas_1_1ui__content_1_1popup__policy) (struct)
 - [atlas::ui_content::prepared_dependency](api-ui_content-structatlas_1_1ui__content_1_1prepared__dependency) (struct)
 - [atlas::ui_content::prepared_flow](api-ui_content-structatlas_1_1ui__content_1_1prepared__flow) (struct)
 - [atlas::ui_content::prepared_flow_screen](api-ui_content-structatlas_1_1ui__content_1_1prepared__flow__screen) (struct)
@@ -55,6 +57,7 @@
 - [atlas::ui_content::prepared_model_record](api-ui_content-structatlas_1_1ui__content_1_1prepared__model__record) (struct)
 - [atlas::ui_content::prepared_model_schema](api-ui_content-structatlas_1_1ui__content_1_1prepared__model__schema) (struct)
 - [atlas::ui_content::prepared_view](api-ui_content-structatlas_1_1ui__content_1_1prepared__view) (struct)
+- [atlas::ui_content::presentation_options](api-ui_content-structatlas_1_1ui__content_1_1presentation__options) (struct)
 - [atlas::ui_content::property_binding](api-ui_content-structatlas_1_1ui__content_1_1property__binding) (struct)
 - [atlas::ui_content::sibling_boundary](api-ui_content-structatlas_1_1ui__content_1_1sibling__boundary) (struct)
 - [atlas::ui_content::staged_asset](api-ui_content-structatlas_1_1ui__content_1_1staged__asset) (struct)

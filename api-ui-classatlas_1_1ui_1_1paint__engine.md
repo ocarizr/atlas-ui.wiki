@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui/include/atlas/ui/paint_engine.hpp#L71)
+[Source](https://github.com/ocarizr/atlas-ui/blob/d0ee4fa20435f04e358aeb7a179a10f42f245312/libs/ui/include/atlas/ui/paint_engine.hpp#L71)
 
 Prepare stacking/clips serially; optionally tessellate resolved disjoint ranges in jobs.
 
@@ -16,7 +16,7 @@ Prepare stacking/clips serially; optionally tessellate resolved disjoint ranges 
 atlas::ui::paint_engine::paint_engine(jobs::job_dispatcher dispatcher, paint_limits limits={}, std::shared_ptr< std::pmr::memory_resource > memory={}, diagnostics::services destinations={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui/include/atlas/ui/paint_engine.hpp#L74)
+[Source](https://github.com/ocarizr/atlas-ui/blob/d0ee4fa20435f04e358aeb7a179a10f42f245312/libs/ui/include/atlas/ui/paint_engine.hpp#L74)
 
 Borrow one shared pool.
 
@@ -28,7 +28,7 @@ Borrow one shared pool.
 atlas::ui::paint_engine::~paint_engine()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui/include/atlas/ui/paint_engine.hpp#L77)
+[Source](https://github.com/ocarizr/atlas-ui/blob/d0ee4fa20435f04e358aeb7a179a10f42f245312/libs/ui/include/atlas/ui/paint_engine.hpp#L77)
 
 Destroy on the owner outside callbacks and worker execution.
 
@@ -40,7 +40,7 @@ Destroy on the owner outside callbacks and worker execution.
 atlas::ui::paint_engine::paint_engine(const paint_engine &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui/include/atlas/ui/paint_engine.hpp#L78)
+[Source](https://github.com/ocarizr/atlas-ui/blob/d0ee4fa20435f04e358aeb7a179a10f42f245312/libs/ui/include/atlas/ui/paint_engine.hpp#L78)
 
 Unique coordinator ownership.
 
@@ -52,7 +52,7 @@ Unique coordinator ownership.
 paint_engine & atlas::ui::paint_engine::operator=(const paint_engine &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui/include/atlas/ui/paint_engine.hpp#L79)
+[Source](https://github.com/ocarizr/atlas-ui/blob/d0ee4fa20435f04e358aeb7a179a10f42f245312/libs/ui/include/atlas/ui/paint_engine.hpp#L79)
 
 No mutable aliasing.
 
@@ -64,7 +64,7 @@ No mutable aliasing.
 paint_snapshot atlas::ui::paint_engine::calculate(const element_snapshot &input, const layout_snapshot &geometry, const jobs::job_options &options={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui/include/atlas/ui/paint_engine.hpp#L80)
+[Source](https://github.com/ocarizr/atlas-ui/blob/d0ee4fa20435f04e358aeb7a179a10f42f245312/libs/ui/include/atlas/ui/paint_engine.hpp#L80)
 
 Join before publication.
 
@@ -76,7 +76,7 @@ Join before publication.
 paint_statistics atlas::ui::paint_engine::statistics() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e86d2fec07591a74f96877ea09c988f912fe7fa1/libs/ui/include/atlas/ui/paint_engine.hpp#L82)
+[Source](https://github.com/ocarizr/atlas-ui/blob/d0ee4fa20435f04e358aeb7a179a10f42f245312/libs/ui/include/atlas/ui/paint_engine.hpp#L82)
 
 Owner-only, non-reentrant observations.
 
