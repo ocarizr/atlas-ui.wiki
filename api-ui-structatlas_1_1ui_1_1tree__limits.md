@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui/include/atlas/ui/element_tree.hpp#L12)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui/include/atlas/ui/element_tree.hpp#L12)
 
 Fixed live-element capacity and the single producer's per-frame command budgets.
 
@@ -16,7 +16,7 @@ Fixed live-element capacity and the single producer's per-frame command budgets.
 std::uint32_t atlas::ui::tree_limits::max_elements = 4096
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui/include/atlas/ui/element_tree.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui/include/atlas/ui/element_tree.hpp#L14)
 
 Supported range is 1..65536; includes every root.
 
@@ -28,7 +28,7 @@ Supported range is 1..65536; includes every root.
 command_limits atlas::ui::tree_limits::commands {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui/include/atlas/ui/element_tree.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui/include/atlas/ui/element_tree.hpp#L15)
 
 Independent raw-write, batch and warning budgets.
 

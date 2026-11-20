@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui_content/include/atlas/ui_content/flow.hpp#L155)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui_content/include/atlas/ui_content/flow.hpp#L155)
 
 Own independent viewport navigation and publish complete owner-thread transitions.
 
@@ -16,7 +16,7 @@ Own independent viewport navigation and publish complete owner-thread transition
 atlas::ui_content::flow_manager::flow_manager(flow_document graph, flow_loader loader, diagnostics::services sinks={}, flow_guard_evaluator guards={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui_content/include/atlas/ui_content/flow.hpp#L158)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui_content/include/atlas/ui_content/flow.hpp#L158)
 
 One owner per viewport.
 
@@ -28,7 +28,7 @@ One owner per viewport.
 atlas::ui_content::flow_manager::~flow_manager()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui_content/include/atlas/ui_content/flow.hpp#L160)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui_content/include/atlas/ui_content/flow.hpp#L160)
 
 Cancel pending work and release compositions on the owner.
 
@@ -40,7 +40,7 @@ Cancel pending work and release compositions on the owner.
 atlas::ui_content::flow_manager::flow_manager(const flow_manager &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui_content/include/atlas/ui_content/flow.hpp#L161)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui_content/include/atlas/ui_content/flow.hpp#L161)
 
 Mutable history has a single owner.
 
@@ -52,7 +52,7 @@ Mutable history has a single owner.
 flow_manager & atlas::ui_content::flow_manager::operator=(const flow_manager &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui_content/include/atlas/ui_content/flow.hpp#L162)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui_content/include/atlas/ui_content/flow.hpp#L162)
 
 Own independent menu state.
 
@@ -64,7 +64,7 @@ Own independent menu state.
 void atlas::ui_content::flow_manager::start()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui_content/include/atlas/ui_content/flow.hpp#L163)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui_content/include/atlas/ui_content/flow.hpp#L163)
 
 Queue initial screens, or retry initialization after failure.
 
@@ -76,7 +76,7 @@ Queue initial screens, or retry initialization after failure.
 bool atlas::ui_content::flow_manager::request(std::string_view transition)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui_content/include/atlas/ui_content/flow.hpp#L164)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui_content/include/atlas/ui_content/flow.hpp#L164)
 
 Queue one named action.
 
@@ -88,7 +88,7 @@ Queue one named action.
 bool atlas::ui_content::flow_manager::exit_menu(std::string_view source)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui_content/include/atlas/ui_content/flow.hpp#L166)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui_content/include/atlas/ui_content/flow.hpp#L166)
 
 Queue a history return scoped to the active source's owning menu.
 
@@ -100,7 +100,7 @@ Queue a history return scoped to the active source's owning menu.
 bool atlas::ui_content::flow_manager::close_popup(std::string_view source)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui_content/include/atlas/ui_content/flow.hpp#L168)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui_content/include/atlas/ui_content/flow.hpp#L168)
 
 Queue explicit closing of the active popup without a destination edge.
 
@@ -112,7 +112,7 @@ Queue explicit closing of the active popup without a destination edge.
 void atlas::ui_content::flow_manager::set_parameter(std::string_view name, mvvm::value value)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui_content/include/atlas/ui_content/flow.hpp#L169)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui_content/include/atlas/ui_content/flow.hpp#L169)
 
 Update a typed guard value.
 
@@ -124,7 +124,7 @@ Update a typed guard value.
 void atlas::ui_content::flow_manager::cancel()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui_content/include/atlas/ui_content/flow.hpp#L170)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui_content/include/atlas/ui_content/flow.hpp#L170)
 
 Drop candidate generations and preserve the published state.
 
@@ -136,7 +136,7 @@ Drop candidate generations and preserve the published state.
 flow_status atlas::ui_content::flow_manager::advance(std::uint64_t frame)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui_content/include/atlas/ui_content/flow.hpp#L171)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui_content/include/atlas/ui_content/flow.hpp#L171)
 
 Poll and publish between frames.
 
@@ -148,7 +148,7 @@ Poll and publish between frames.
 std::exception_ptr atlas::ui_content::flow_manager::failure() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui_content/include/atlas/ui_content/flow.hpp#L172)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui_content/include/atlas/ui_content/flow.hpp#L172)
 
 Last load or lifecycle failure.
 
@@ -160,7 +160,7 @@ Last load or lifecycle failure.
 std::vector< flow_presentation > atlas::ui_content::flow_manager::presentation() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui_content/include/atlas/ui_content/flow.hpp#L173)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui_content/include/atlas/ui_content/flow.hpp#L173)
 
 Ordered live views.
 
@@ -172,7 +172,7 @@ Ordered live views.
 void atlas::ui_content::flow_manager::restore_focus(instance &view)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui_content/include/atlas/ui_content/flow.hpp#L174)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui_content/include/atlas/ui_content/flow.hpp#L174)
 
 Call after the view's first input begin-frame.
 
@@ -184,7 +184,7 @@ Call after the view's first input begin-frame.
 void atlas::ui_content::flow_manager::shutdown(std::uint64_t frame)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui_content/include/atlas/ui_content/flow.hpp#L175)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui_content/include/atlas/ui_content/flow.hpp#L175)
 
 Cancel, retire active views and close the manager.
 

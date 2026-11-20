@@ -2,13 +2,14 @@
 
 Generated from public C++ headers by Doxygen. Edit source comments to change these pages.
 
-[Source revision `b3418d1606cc`](https://github.com/ocarizr/atlas-ui/tree/b3418d1606cc0e6f01b64ba2b0794787d298d748)
+[Source revision `6f501187ce6b`](https://github.com/ocarizr/atlas-ui/tree/6f501187ce6b1972547d828204dc906766353e04)
 
 ## Libraries
 
 - [application](library-application)
 - [asset_catalog](library-asset_catalog)
 - [diagnostics](library-diagnostics)
+- [editor_flow](library-editor_flow)
 - [input](library-input)
 - [ipc](library-ipc)
 - [jobs](library-jobs)

@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui/include/atlas/ui/frame_executor.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui/include/atlas/ui/frame_executor.hpp#L26)
 
 Owner-thread observations; attempted phases include a failed phase.
 
@@ -16,7 +16,7 @@ Owner-thread observations; attempted phases include a failed phase.
 std::uint64_t atlas::ui::frame_statistics::frame = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui/include/atlas/ui/frame_executor.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui/include/atlas/ui/frame_executor.hpp#L28)
 
 Current or most recently closed frame.
 
@@ -28,7 +28,7 @@ Current or most recently closed frame.
 std::uint32_t atlas::ui::frame_statistics::phases = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui/include/atlas/ui/frame_executor.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui/include/atlas/ui/frame_executor.hpp#L29)
 
 Names admitted in stable call order.
 
@@ -40,7 +40,7 @@ Names admitted in stable call order.
 std::uint32_t atlas::ui::frame_statistics::parallel_phases = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui/include/atlas/ui/frame_executor.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui/include/atlas/ui/frame_executor.hpp#L30)
 
 Work phases attempting worker admission.
 
@@ -52,7 +52,7 @@ Work phases attempting worker admission.
 std::size_t atlas::ui::frame_statistics::admitted_jobs = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui/include/atlas/ui/frame_executor.hpp#L31)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui/include/atlas/ui/frame_executor.hpp#L31)
 
 Actual accepted roots/children, including failed scopes.
 
@@ -64,7 +64,7 @@ Actual accepted roots/children, including failed scopes.
 bool atlas::ui::frame_statistics::failed = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui/include/atlas/ui/frame_executor.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui/include/atlas/ui/frame_executor.hpp#L32)
 
 Later phases are forbidden until a newer frame begins.
 
@@ -76,7 +76,7 @@ Later phases are forbidden until a newer frame begins.
 bool atlas::ui::frame_statistics::closed = true
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui/include/atlas/ui/frame_executor.hpp#L33)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui/include/atlas/ui/frame_executor.hpp#L33)
 
 End-frame completed successfully, or no frame has begun.
 

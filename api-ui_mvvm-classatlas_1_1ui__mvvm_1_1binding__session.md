@@ -2,7 +2,7 @@
 
 [Library index](library-ui_mvvm)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui_mvvm/include/atlas/ui_mvvm/binding_session.hpp#L40)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui_mvvm/include/atlas/ui_mvvm/binding_session.hpp#L40)
 
 Own subscriptions, borrow a live owner tree and publish into its command stream.
 
@@ -16,7 +16,7 @@ Own subscriptions, borrow a live owner tree and publish into its command stream.
 atlas::ui_mvvm::binding_session::binding_session(ui::element_tree &tree, std::shared_ptr< mvvm::view_model > model, std::uint64_t producer, binding_limits limits={}, std::shared_ptr< std::pmr::memory_resource > memory={}, diagnostics::services destinations={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui_mvvm/include/atlas/ui_mvvm/binding_session.hpp#L44)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui_mvvm/include/atlas/ui_mvvm/binding_session.hpp#L44)
 
 Borrow a live tree and retain an independent model.
 
@@ -30,7 +30,7 @@ Producer is a caller-reserved nonzero command identity; tree must outlive this a
 atlas::ui_mvvm::binding_session::~binding_session()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui_mvvm/include/atlas/ui_mvvm/binding_session.hpp#L49)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui_mvvm/include/atlas/ui_mvvm/binding_session.hpp#L49)
 
 Owner-only cleanup releases model subscriptions without callbacks.
 
@@ -42,7 +42,7 @@ Owner-only cleanup releases model subscriptions without callbacks.
 atlas::ui_mvvm::binding_session::binding_session(const binding_session &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui_mvvm/include/atlas/ui_mvvm/binding_session.hpp#L51)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui_mvvm/include/atlas/ui_mvvm/binding_session.hpp#L51)
 
 Borrow a live tree and retain an independent model.
 
@@ -56,7 +56,7 @@ One serial adapter owner.
 binding_session & atlas::ui_mvvm::binding_session::operator=(const binding_session &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui_mvvm/include/atlas/ui_mvvm/binding_session.hpp#L53)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui_mvvm/include/atlas/ui_mvvm/binding_session.hpp#L53)
 
 Never alias mutable subscriptions.
 
@@ -68,7 +68,7 @@ Never alias mutable subscriptions.
 binding_handle atlas::ui_mvvm::binding_session::bind(ui::element_handle target, const binding_definition &definition)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui_mvvm/include/atlas/ui_mvvm/binding_session.hpp#L55)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui_mvvm/include/atlas/ui_mvvm/binding_session.hpp#L55)
 
 Compile a data-authored field/property binding once.
 
@@ -82,7 +82,7 @@ Validate type/defaults and compile the name once; duplicate target properties ar
 void atlas::ui_mvvm::binding_session::unbind(binding_handle token)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui_mvvm/include/atlas/ui_mvvm/binding_session.hpp#L57)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui_mvvm/include/atlas/ui_mvvm/binding_session.hpp#L57)
 
 Idempotent token retirement on the owner.
 
@@ -94,7 +94,7 @@ Idempotent token retirement on the owner.
 void atlas::ui_mvvm::binding_session::publish()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui_mvvm/include/atlas/ui_mvvm/binding_session.hpp#L58)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui_mvvm/include/atlas/ui_mvvm/binding_session.hpp#L58)
 
 Preflight dirty live targets, then enqueue commands in an open UI frame.
 
@@ -106,7 +106,7 @@ Preflight dirty live targets, then enqueue commands in an open UI frame.
 void atlas::ui_mvvm::binding_session::write_back(binding_handle token, ui::property_value value)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui_mvvm/include/atlas/ui_mvvm/binding_session.hpp#L59)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui_mvvm/include/atlas/ui_mvvm/binding_session.hpp#L59)
 
 Explicit reverse demand.
 

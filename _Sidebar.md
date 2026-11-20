@@ -3,6 +3,7 @@
 - [application](library-application)
 - [asset_catalog](library-asset_catalog)
 - [diagnostics](library-diagnostics)
+- [editor_flow](library-editor_flow)
 - [input](library-input)
 - [ipc](library-ipc)
 - [jobs](library-jobs)

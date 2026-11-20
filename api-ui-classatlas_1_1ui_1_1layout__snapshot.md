@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui/include/atlas/ui/layout_snapshot.hpp#L17)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui/include/atlas/ui/layout_snapshot.hpp#L17)
 
 Owned result; other threads require synchronized publication before const reads.
 
@@ -16,7 +16,7 @@ Owned result; other threads require synchronized publication before const reads.
 atlas::ui::layout_snapshot::layout_snapshot()=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui/include/atlas/ui/layout_snapshot.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui/include/atlas/ui/layout_snapshot.hpp#L20)
 
 Empty session/revision-zero result.
 
@@ -28,7 +28,7 @@ Empty session/revision-zero result.
 std::uint64_t atlas::ui::layout_snapshot::session() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui/include/atlas/ui/layout_snapshot.hpp#L21)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui/include/atlas/ui/layout_snapshot.hpp#L21)
 
 Captured tree identity.
 
@@ -40,7 +40,7 @@ Captured tree identity.
 std::uint64_t atlas::ui::layout_snapshot::revision() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui/include/atlas/ui/layout_snapshot.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui/include/atlas/ui/layout_snapshot.hpp#L22)
 
 Captured geometry-input revision.
 
@@ -52,7 +52,7 @@ Captured geometry-input revision.
 layout_rect atlas::ui::layout_snapshot::viewport() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui/include/atlas/ui/layout_snapshot.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui/include/atlas/ui/layout_snapshot.hpp#L23)
 
 Captured logical viewport.
 
@@ -64,7 +64,7 @@ Captured logical viewport.
 std::span< const layout_item > atlas::ui::layout_snapshot::items() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui/include/atlas/ui/layout_snapshot.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui/include/atlas/ui/layout_snapshot.hpp#L24)
 
 Ascending live slot order.
 
@@ -76,7 +76,7 @@ Ascending live slot order.
 std::optional< layout_geometry > atlas::ui::layout_snapshot::find(element_handle target) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui/include/atlas/ui/layout_snapshot.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui/include/atlas/ui/layout_snapshot.hpp#L26)
 
 Reject stale/foreign identities.
 

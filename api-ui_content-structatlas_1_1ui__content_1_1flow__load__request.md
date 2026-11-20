@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui_content/include/atlas/ui_content/flow.hpp#L112)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui_content/include/atlas/ui_content/flow.hpp#L112)
 
 A load owns its request until it returns a privately composed instance.
 
@@ -16,7 +16,7 @@ A load owns its request until it returns a privately composed instance.
 assets::asset_ref atlas::ui_content::flow_load_request::source
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui_content/include/atlas/ui_content/flow.hpp#L114)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui_content/include/atlas/ui_content/flow.hpp#L114)
 
 Typed UI asset to prepare.
 
@@ -28,7 +28,7 @@ Typed UI asset to prepare.
 std::vector<flow_control> atlas::ui_content::flow_load_request::controls
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui_content/include/atlas/ui_content/flow.hpp#L115)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui_content/include/atlas/ui_content/flow.hpp#L115)
 
 Authored routes for this screen only.
 
@@ -40,7 +40,7 @@ Authored routes for this screen only.
 flow_dispatch atlas::ui_content::flow_load_request::dispatch
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui_content/include/atlas/ui_content/flow.hpp#L116)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui_content/include/atlas/ui_content/flow.hpp#L116)
 
 Routes attached to this exact candidate generation.
 

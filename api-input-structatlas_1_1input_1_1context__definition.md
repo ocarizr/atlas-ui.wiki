@@ -2,7 +2,7 @@
 
 [Library index](library-input)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/input/include/atlas/input/input_system.hpp#L76)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/input/include/atlas/input/input_system.hpp#L76)
 
 Copied priority map configuration and its bindings.
 
@@ -16,7 +16,7 @@ Copied priority map configuration and its bindings.
 context_id atlas::input::context_definition::id
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/input/include/atlas/input/input_system.hpp#L78)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/input/include/atlas/input/input_system.hpp#L78)
 
 Unique nonzero map identity.
 
@@ -28,7 +28,7 @@ Unique nonzero map identity.
 std::string_view atlas::input::context_definition::name
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/input/include/atlas/input/input_system.hpp#L79)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/input/include/atlas/input/input_system.hpp#L79)
 
 Copied diagnostic name, at most 64 bytes.
 
@@ -40,7 +40,7 @@ Copied diagnostic name, at most 64 bytes.
 std::int32_t atlas::input::context_definition::priority = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/input/include/atlas/input/input_system.hpp#L80)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/input/include/atlas/input/input_system.hpp#L80)
 
 Larger values win; equal priority uses smaller context ID.
 
@@ -52,7 +52,7 @@ Larger values win; equal priority uses smaller context ID.
 bool atlas::input::context_definition::enabled = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/input/include/atlas/input/input_system.hpp#L81)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/input/include/atlas/input/input_system.hpp#L81)
 
 Initial activation request.
 
@@ -64,7 +64,7 @@ Initial activation request.
 activation_policy atlas::input::context_definition::activation = activation_policy::require_neutral
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/input/include/atlas/input/input_system.hpp#L82)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/input/include/atlas/input/input_system.hpp#L82)
 
 Held-input policy.
 
@@ -76,7 +76,7 @@ Held-input policy.
 std::span<const binding> atlas::input::context_definition::bindings {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/input/include/atlas/input/input_system.hpp#L84)
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/input/include/atlas/input/input_system.hpp#L84)
 
 Copied definitions; no borrowed configuration survives.
 

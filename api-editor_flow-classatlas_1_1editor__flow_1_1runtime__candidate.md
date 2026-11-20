@@ -1,0 +1,34 @@
+# atlas::editor_flow::runtime_candidate
+
+[Library index](library-editor_flow)
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/editor_flow/include/atlas/editor_flow/session.hpp#L15)
+
+Only the session can construct a compiled, generation-bound candidate.
+
+## Public Func
+
+<a name="classatlas_1_1editor__flow_1_1runtime__candidate_1a2b1396604955a41a2882a97216020fbc"></a>
+
+### `graph`
+
+```cpp
+const ui_content::flow_document & atlas::editor_flow::runtime_candidate::graph() const
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/editor_flow/include/atlas/editor_flow/session.hpp#L18)
+
+Immutable runtime values.
+
+<a name="classatlas_1_1editor__flow_1_1runtime__candidate_1afc907561081ddd78f4f7a267111df62e"></a>
+
+### `xml`
+
+```cpp
+std::string atlas::editor_flow::runtime_candidate::xml() const
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/editor_flow/include/atlas/editor_flow/session.hpp#L19)
+
+Canonical runtime XML, with no editor metadata.
+
