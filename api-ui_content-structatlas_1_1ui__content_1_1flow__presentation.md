@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d0ee4fa20435f04e358aeb7a179a10f42f245312/libs/ui_content/include/atlas/ui_content/flow.hpp#L139)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui_content/include/atlas/ui_content/flow.hpp#L143)
 
 Ordered back to front, including child regions.
 
@@ -16,7 +16,7 @@ Ordered back to front, including child regions.
 std::string_view atlas::ui_content::flow_presentation::region
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d0ee4fa20435f04e358aeb7a179a10f42f245312/libs/ui_content/include/atlas/ui_content/flow.hpp#L141)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui_content/include/atlas/ui_content/flow.hpp#L145)
 
 Borrowed region name.
 
@@ -28,7 +28,7 @@ Borrowed region name.
 std::string_view atlas::ui_content::flow_presentation::screen
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d0ee4fa20435f04e358aeb7a179a10f42f245312/libs/ui_content/include/atlas/ui_content/flow.hpp#L142)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui_content/include/atlas/ui_content/flow.hpp#L146)
 
 Borrowed screen name.
 
@@ -40,7 +40,7 @@ Borrowed screen name.
 instance* atlas::ui_content::flow_presentation::view
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d0ee4fa20435f04e358aeb7a179a10f42f245312/libs/ui_content/include/atlas/ui_content/flow.hpp#L143)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui_content/include/atlas/ui_content/flow.hpp#L147)
 
 Borrowed live composition until the next publication.
 
@@ -52,7 +52,7 @@ Borrowed live composition until the next publication.
 bool atlas::ui_content::flow_presentation::input
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d0ee4fa20435f04e358aeb7a179a10f42f245312/libs/ui_content/include/atlas/ui_content/flow.hpp#L144)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui_content/include/atlas/ui_content/flow.hpp#L148)
 
 Host should dispatch input only to foreground compositions.
 
@@ -64,7 +64,7 @@ Host should dispatch input only to foreground compositions.
 std::string_view atlas::ui_content::flow_presentation::host {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d0ee4fa20435f04e358aeb7a179a10f42f245312/libs/ui_content/include/atlas/ui_content/flow.hpp#L145)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui_content/include/atlas/ui_content/flow.hpp#L149)
 
 Stable submenu host ID in the parent composition.
 
@@ -76,7 +76,7 @@ Stable submenu host ID in the parent composition.
 instance* atlas::ui_content::flow_presentation::parent = nullptr
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d0ee4fa20435f04e358aeb7a179a10f42f245312/libs/ui_content/include/atlas/ui_content/flow.hpp#L146)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui_content/include/atlas/ui_content/flow.hpp#L150)
 
 Borrowed parent composition for host layout/clip integration.
 
@@ -88,7 +88,7 @@ Borrowed parent composition for host layout/clip integration.
 std::optional<popup_policy> atlas::ui_content::flow_presentation::popup {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d0ee4fa20435f04e358aeb7a179a10f42f245312/libs/ui_content/include/atlas/ui_content/flow.hpp#L147)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3418d1606cc0e6f01b64ba2b0794787d298d748/libs/ui_content/include/atlas/ui_content/flow.hpp#L151)
 
 Effective popup policy, absent for regular screens.
 
