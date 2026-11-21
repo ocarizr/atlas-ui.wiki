@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/ui_content/include/atlas/ui_content/animation.hpp#L149)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/ui_content/include/atlas/ui_content/animation.hpp#L149)
 
 Stable notification ordered by player creation and then traversal.
 
@@ -16,7 +16,7 @@ Stable notification ordered by player creation and then traversal.
 animation_handle atlas::ui_content::animation_event::player
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/ui_content/include/atlas/ui_content/animation.hpp#L151)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/ui_content/include/atlas/ui_content/animation.hpp#L151)
 
 Source playback identity.
 
@@ -28,7 +28,7 @@ Source playback identity.
 animation_event_kind atlas::ui_content::animation_event::kind
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/ui_content/include/atlas/ui_content/animation.hpp#L152)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/ui_content/include/atlas/ui_content/animation.hpp#L152)
 
 Marker or lifecycle edge.
 
@@ -40,7 +40,7 @@ Marker or lifecycle edge.
 std::uint32_t atlas::ui_content::animation_event::marker = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/ui_content/include/atlas/ui_content/animation.hpp#L153)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/ui_content/include/atlas/ui_content/animation.hpp#L153)
 
 Nonzero only for markers.
 

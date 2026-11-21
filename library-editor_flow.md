@@ -2,11 +2,12 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/editor_flow)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/editor_flow)
 
 - [canvas.hpp](api-editor_flow-canvas_8hpp) (file)
 - [atlas::editor_flow::canvas](api-editor_flow-classatlas_1_1editor__flow_1_1canvas) (class)
 - [atlas::editor_flow::persistence](api-editor_flow-classatlas_1_1editor__flow_1_1persistence) (class)
+- [atlas::editor_flow::preview](api-editor_flow-classatlas_1_1editor__flow_1_1preview) (class)
 - [atlas::editor_flow::runtime_candidate](api-editor_flow-classatlas_1_1editor__flow_1_1runtime__candidate) (class)
 - [atlas::editor_flow::session](api-editor_flow-classatlas_1_1editor__flow_1_1session) (class)
 - [atlas::editor_flow::workspace](api-editor_flow-classatlas_1_1editor__flow_1_1workspace) (class)
@@ -15,6 +16,7 @@
 - [atlas](api-editor_flow-namespaceatlas) (namespace)
 - [atlas::editor_flow](api-editor_flow-namespaceatlas_1_1editor__flow) (namespace)
 - [persistence.hpp](api-editor_flow-persistence_8hpp) (file)
+- [preview.hpp](api-editor_flow-preview_8hpp) (file)
 - [session.hpp](api-editor_flow-session_8hpp) (file)
 - [atlas::editor_flow::authored_condition](api-editor_flow-structatlas_1_1editor__flow_1_1authored__condition) (struct)
 - [atlas::editor_flow::canvas_label](api-editor_flow-structatlas_1_1editor__flow_1_1canvas__label) (struct)
@@ -22,7 +24,9 @@
 - [atlas::editor_flow::item_layout](api-editor_flow-structatlas_1_1editor__flow_1_1item__layout) (struct)
 - [atlas::editor_flow::item_ref](api-editor_flow-structatlas_1_1editor__flow_1_1item__ref) (struct)
 - [atlas::editor_flow::point](api-editor_flow-structatlas_1_1editor__flow_1_1point) (struct)
+- [atlas::editor_flow::preview_screen](api-editor_flow-structatlas_1_1editor__flow_1_1preview__screen) (struct)
 - [atlas::editor_flow::session::revision_state](api-editor_flow-structatlas_1_1editor__flow_1_1session_1_1revision__state) (struct)
 - [atlas::editor_flow::storage](api-editor_flow-structatlas_1_1editor__flow_1_1storage) (struct)
 - [atlas::editor_flow::transition_conditions](api-editor_flow-structatlas_1_1editor__flow_1_1transition__conditions) (struct)
+- [atlas::editor_flow::traversal_plan](api-editor_flow-structatlas_1_1editor__flow_1_1traversal__plan) (struct)
 - [workspace.hpp](api-editor_flow-workspace_8hpp) (file)

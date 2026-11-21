@@ -2,7 +2,7 @@
 
 [Library index](library-diagnostics)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L81)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L81)
 
 Injected output/storage boundary; implementations own persistence and must not reenter their logger.
 
@@ -18,7 +18,7 @@ Do not reenter the same logger from output methods. Paths, archive names and per
 virtual atlas::diagnostics::log_output::~log_output()=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L85)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L85)
 
 Release log output resources and complete its scoped cleanup.
 
@@ -30,7 +30,7 @@ Release log output resources and complete its scoped cleanup.
 virtual void atlas::diagnostics::log_output::append(std::string_view text)=0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L90)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L90)
 
 Accept formatted text from the serialized output path; persistence is owned by the implementation.
 
@@ -44,7 +44,7 @@ Accept formatted text from the serialized output path; persistence is owned by t
 virtual void atlas::diagnostics::log_output::record(const log_record &entry)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L93)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L93)
 
 Borrowed views: copy fields when forwarding records to another thread/editor.
 
@@ -56,7 +56,7 @@ Borrowed views: copy fields when forwarding records to another thread/editor.
 virtual void atlas::diagnostics::log_output::flush()=0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L100)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L100)
 
 Flush implementation-owned output; the logger invokes this on its selected output path.
 
@@ -68,7 +68,7 @@ Flush implementation-owned output; the logger invokes this on its selected outpu
 virtual bool atlas::diagnostics::log_output::supports_rotation() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L103)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L103)
 
 Report whether the injected output implements storage-owned archive rotation.
 
@@ -80,7 +80,7 @@ Report whether the injected output implements storage-owned archive rotation.
 virtual void atlas::diagnostics::log_output::rotate(std::size_t retained_files)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L112)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L112)
 
 Delegate rotation/retention to the output; the base implementation rejects unsupported rotation.
 

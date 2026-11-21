@@ -2,7 +2,7 @@
 
 [Library index](library-input)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/input/include/atlas/input/processors.hpp#L31)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/input/include/atlas/input/processors.hpp#L31)
 
 Map a scalar control into a weighted two-dimensional direction.
 
@@ -18,7 +18,7 @@ Map a scalar control into a weighted two-dimensional direction.
 atlas::input::axis_modifier::axis_modifier(input_value direction)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/input/include/atlas/input/processors.hpp#L34)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/input/include/atlas/input/processors.hpp#L34)
 
 Map a scalar into a vector direction.
 
@@ -30,7 +30,7 @@ Map a scalar into a vector direction.
 input_value atlas::input::axis_modifier::apply(input_value value) const override
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/input/include/atlas/input/processors.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/input/include/atlas/input/processors.hpp#L35)
 
 Explicit scalar-to-vector composite.
 

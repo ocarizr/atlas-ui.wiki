@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/ui)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/ui)
 
 - [atlas::ui::command_batch](api-ui-classatlas_1_1ui_1_1command__batch) (class)
 - [atlas::ui::command_buffer](api-ui-classatlas_1_1ui_1_1command__buffer) (class)
@@ -39,6 +39,7 @@
 - [panel_layout.hpp](api-ui-panel__layout_8hpp) (file)
 - [phase_results.hpp](api-ui-phase__results_8hpp) (file)
 - [phase_work.hpp](api-ui-phase__work_8hpp) (file)
+- [root_presentation.hpp](api-ui-root__presentation_8hpp) (file)
 - [stack_layout.hpp](api-ui-stack__layout_8hpp) (file)
 - [atlas::ui::boundary_record](api-ui-structatlas_1_1ui_1_1boundary__record) (struct)
 - [atlas::ui::boundary_relation](api-ui-structatlas_1_1ui_1_1boundary__relation) (struct)

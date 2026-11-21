@@ -2,7 +2,7 @@
 
 [Library index](library-editor_flow)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/editor_flow/include/atlas/editor_flow/canvas.hpp#L9)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/editor_flow/include/atlas/editor_flow/canvas.hpp#L9)
 
 
 
@@ -22,6 +22,10 @@
 
 - [atlas::editor_flow::point](api-editor_flow-structatlas_1_1editor__flow_1_1point)
 
+- [atlas::editor_flow::preview](api-editor_flow-classatlas_1_1editor__flow_1_1preview)
+
+- [atlas::editor_flow::preview_screen](api-editor_flow-structatlas_1_1editor__flow_1_1preview__screen)
+
 - [atlas::editor_flow::runtime_candidate](api-editor_flow-classatlas_1_1editor__flow_1_1runtime__candidate)
 
 - [atlas::editor_flow::session](api-editor_flow-classatlas_1_1editor__flow_1_1session)
@@ -29,6 +33,8 @@
 - [atlas::editor_flow::storage](api-editor_flow-structatlas_1_1editor__flow_1_1storage)
 
 - [atlas::editor_flow::transition_conditions](api-editor_flow-structatlas_1_1editor__flow_1_1transition__conditions)
+
+- [atlas::editor_flow::traversal_plan](api-editor_flow-structatlas_1_1editor__flow_1_1traversal__plan)
 
 - [atlas::editor_flow::workspace](api-editor_flow-classatlas_1_1editor__flow_1_1workspace)
 
@@ -42,7 +48,7 @@
 item_kind
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/editor_flow/include/atlas/editor_flow/document.hpp#L11)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/editor_flow/include/atlas/editor_flow/document.hpp#L11)
 
 Identities belong to separate stable namespaces, independent of display labels.
 
@@ -72,6 +78,18 @@ Runtime route/edge identity.
 
 ## Typedef
 
+<a name="preview_8hpp_1a6011b254818ffb4a18b2d8007eba9c51"></a>
+
+### `preview_registration`
+
+```cpp
+using atlas::editor_flow::preview_registration = std::function<void(scripting::domain&)>
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L13)
+
+Configure callable implementations from immutable native/Lua registration snapshots.
+
 <a name="session_8hpp_1a5f8fb495a23e2183635730487791d531"></a>
 
 ### `asset_check`
@@ -80,7 +98,7 @@ Runtime route/edge identity.
 using atlas::editor_flow::asset_check = std::function<bool(assets::asset_ref)>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/editor_flow/include/atlas/editor_flow/session.hpp#L12)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/editor_flow/include/atlas/editor_flow/session.hpp#L12)
 
 Optional catalog-snapshot check; no storage is opened by the authoring library.
 
@@ -94,7 +112,7 @@ Optional catalog-snapshot check; no storage is opened by the authoring library.
 void atlas::editor_flow::validate(const document &source)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/editor_flow/include/atlas/editor_flow/document.hpp#L64)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/editor_flow/include/atlas/editor_flow/document.hpp#L64)
 
 Check draft shape, identities and budgets without requiring a runnable graph.
 
@@ -106,7 +124,7 @@ Check draft shape, identities and budgets without requiring a runnable graph.
 document atlas::editor_flow::read_xml(ui_content::xml_source source)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/editor_flow/include/atlas/editor_flow/document.hpp#L66)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/editor_flow/include/atlas/editor_flow/document.hpp#L66)
 
 Read strict version 1 authoring XML; incomplete graph references remain authored.
 
@@ -118,7 +136,7 @@ Read strict version 1 authoring XML; incomplete graph references remain authored
 std::string atlas::editor_flow::write_xml(const document &source)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/editor_flow/include/atlas/editor_flow/document.hpp#L68)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/editor_flow/include/atlas/editor_flow/document.hpp#L68)
 
 Emit canonical version 1 authoring XML without filesystem access.
 
@@ -130,7 +148,7 @@ Emit canonical version 1 authoring XML without filesystem access.
 document atlas::editor_flow::import_runtime(std::string id, ui_content::xml_source source)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/editor_flow/include/atlas/editor_flow/document.hpp#L70)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/editor_flow/include/atlas/editor_flow/document.hpp#L70)
 
 Explicitly import strict runtime Flow XML while preserving every persistent identity.
 
@@ -142,7 +160,7 @@ Explicitly import strict runtime Flow XML while preserving every persistent iden
 std::vector< scripting::callable_descriptor > atlas::editor_flow::callable_choices(const scripting::domain &scripts, scripting::callable_kind kind)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/editor_flow/include/atlas/editor_flow/inspector.hpp#L13)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/editor_flow/include/atlas/editor_flow/inspector.hpp#L13)
 
 Filter a registered metadata snapshot without invoking native or Lua behavior.
 
@@ -154,7 +172,7 @@ Filter a registered metadata snapshot without invoking native or Lua behavior.
 std::vector< mvvm::value > atlas::editor_flow::default_arguments(const scripting::callable_descriptor &descriptor)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/editor_flow/include/atlas/editor_flow/inspector.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/editor_flow/include/atlas/editor_flow/inspector.hpp#L16)
 
 Materialize explicit defaults; required parameters receive their exact neutral scalar.
 
@@ -166,7 +184,7 @@ Materialize explicit defaults; required parameters receive their exact neutral s
 void atlas::editor_flow::validate_arguments(const scripting::callable_descriptor &descriptor, const std::vector< mvvm::value > &arguments)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/editor_flow/include/atlas/editor_flow/inspector.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/editor_flow/include/atlas/editor_flow/inspector.hpp#L18)
 
 Reject arity/type/enum mismatches before creating a binding.
 
@@ -178,7 +196,7 @@ Reject arity/type/enum mismatches before creating a binding.
 std::vector< ui_content::flow_transition > atlas::editor_flow::route_choices(const document &graph, std::string_view screen)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/editor_flow/include/atlas/editor_flow/inspector.hpp#L21)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/editor_flow/include/atlas/editor_flow/inspector.hpp#L21)
 
 Only explicit outgoing routes appear, including distinct routes to one destination.
 
@@ -190,7 +208,7 @@ Only explicit outgoing routes appear, including distinct routes to one destinati
 std::vector< ui_content::authored_event > atlas::editor_flow::supported_events(const ui_content::element &control)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/editor_flow/include/atlas/editor_flow/inspector.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/editor_flow/include/atlas/editor_flow/inspector.hpp#L25)
 
 Reusable controls expose only their declared input and focus capabilities.
 
@@ -202,7 +220,7 @@ Reusable controls expose only their declared input and focus capabilities.
 std::vector< assets::asset_record > atlas::editor_flow::asset_choices(const document &graph, std::string_view region, std::span< const assets::asset_record > catalog)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/editor_flow/include/atlas/editor_flow/inspector.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/editor_flow/include/atlas/editor_flow/inspector.hpp#L28)
 
 Menu-owned regions list only the compatible explicit Submenu assets from a catalog.
 
@@ -214,7 +232,7 @@ Menu-owned regions list only the compatible explicit Submenu assets from a catal
 ui_content::document atlas::editor_flow::bind_event(ui_content::document source, std::string_view element, ui_content::event_action binding, const document &graph, std::span< const scripting::callable_descriptor > registry)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/editor_flow/include/atlas/editor_flow/inspector.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/editor_flow/include/atlas/editor_flow/inspector.hpp#L32)
 
 Validate and replace the selected event binding in an independent UI-asset document.
 
@@ -226,7 +244,7 @@ Validate and replace the selected event binding in an independent UI-asset docum
 std::vector< ui_content::flow_condition_binding > atlas::editor_flow::resolve_conditions(const document &source, scripting::domain &scripts)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/editor_flow/include/atlas/editor_flow/inspector.hpp#L36)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/editor_flow/include/atlas/editor_flow/inspector.hpp#L36)
 
 Bind persistent predicates to exact registry generations only at explicit preview apply.
 
@@ -238,7 +256,7 @@ Bind persistent predicates to exact registry generations only at explicit previe
 void atlas::editor_flow::validate_conditions(const document &source)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/editor_flow/include/atlas/editor_flow/inspector.hpp#L38)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/editor_flow/include/atlas/editor_flow/inspector.hpp#L38)
 
 Bound syntax validation allows missing registrations in saveable drafts.
 
@@ -250,7 +268,7 @@ Bound syntax validation allows missing registrations in saveable drafts.
 std::filesystem::path atlas::editor_flow::recovery_path(const std::filesystem::path &source)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/editor_flow/include/atlas/editor_flow/persistence.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/editor_flow/include/atlas/editor_flow/persistence.hpp#L24)
 
 Keep recovery separate from source and from ordinary UI-document recovery files.
 
