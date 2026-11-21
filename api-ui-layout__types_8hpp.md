@@ -2,9 +2,11 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/ui/include/atlas/ui/layout_types.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/layout_types.hpp#L1)
 
 Logical layout units, constraints and the basic container vocabulary.
+
+- [atlas::ui::layout_point](api-ui-structatlas_1_1ui_1_1layout__point)
 
 - [atlas::ui::layout_extent](api-ui-structatlas_1_1ui_1_1layout__extent)
 
@@ -19,4 +21,8 @@ Logical layout units, constraints and the basic container vocabulary.
 - [atlas::ui::layout_geometry](api-ui-structatlas_1_1ui_1_1layout__geometry)
 
 - [atlas::ui::layout_item](api-ui-structatlas_1_1ui_1_1layout__item)
+
+- [atlas::ui::scroll_geometry](api-ui-structatlas_1_1ui_1_1scroll__geometry)
+
+- [atlas::ui::scroll_item](api-ui-structatlas_1_1ui_1_1scroll__item)
 

@@ -2,7 +2,7 @@
 
 [Library index](library-asset_catalog)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/asset_catalog/include/atlas/assets/catalog.hpp#L77)
+[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/asset_catalog/include/atlas/assets/catalog.hpp#L77)
 
 Portable source location interpreted only by mounting infrastructure.
 
@@ -16,7 +16,7 @@ Portable source location interpreted only by mounting infrastructure.
 std::string atlas::assets::source_locator::root
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/asset_catalog/include/atlas/assets/catalog.hpp#L79)
+[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/asset_catalog/include/atlas/assets/catalog.hpp#L79)
 
 Logical key from the project's authorized root configuration.
 
@@ -28,7 +28,7 @@ Logical key from the project's authorized root configuration.
 std::string atlas::assets::source_locator::path
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/asset_catalog/include/atlas/assets/catalog.hpp#L80)
+[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/asset_catalog/include/atlas/assets/catalog.hpp#L80)
 
 Normalized relative path using forward slashes.
 
@@ -42,7 +42,7 @@ Normalized relative path using forward slashes.
 bool atlas::assets::source_locator::operator==(const source_locator &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/asset_catalog/include/atlas/assets/catalog.hpp#L81)
+[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/asset_catalog/include/atlas/assets/catalog.hpp#L81)
 
 Exact authored spelling.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-asset_catalog)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/asset_catalog/include/atlas/assets/catalog.hpp#L146)
+[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/asset_catalog/include/atlas/assets/catalog.hpp#L146)
 
 Borrow acquired bytes and a separate source name for parser diagnostics.
 
@@ -16,7 +16,7 @@ Borrow acquired bytes and a separate source name for parser diagnostics.
 std::string_view atlas::assets::xml_source::bytes
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/asset_catalog/include/atlas/assets/catalog.hpp#L148)
+[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/asset_catalog/include/atlas/assets/catalog.hpp#L148)
 
 Complete versioned UTF-8 XML document.
 
@@ -28,7 +28,7 @@ Complete versioned UTF-8 XML document.
 std::string_view atlas::assets::xml_source::name {"asset-catalog"}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/asset_catalog/include/atlas/assets/catalog.hpp#L149)
+[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/asset_catalog/include/atlas/assets/catalog.hpp#L149)
 
 Caller-supplied diagnostic identity.
 

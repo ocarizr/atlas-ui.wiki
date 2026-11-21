@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/ui/include/atlas/ui/input_session.hpp#L126)
+[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/input_session.hpp#L126)
 
 Last admitted frame and callback attempts, excluding arbitrary handler allocations.
 
@@ -16,7 +16,7 @@ Last admitted frame and callback attempts, excluding arbitrary handler allocatio
 std::uint64_t atlas::ui::input_statistics::frame = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/ui/include/atlas/ui/input_session.hpp#L128)
+[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/input_session.hpp#L128)
 
 Last admitted frame.
 
@@ -28,7 +28,7 @@ Last admitted frame.
 std::size_t atlas::ui::input_statistics::events = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/ui/include/atlas/ui/input_session.hpp#L129)
+[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/input_session.hpp#L129)
 
 Input packets consumed in order.
 
@@ -40,7 +40,7 @@ Input packets consumed in order.
 std::size_t atlas::ui::input_statistics::callbacks = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/ui/include/atlas/ui/input_session.hpp#L130)
+[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/input_session.hpp#L130)
 
 Callback attempts, including one that throws.
 
@@ -52,7 +52,7 @@ Callback attempts, including one that throws.
 bool atlas::ui::input_statistics::closed = true
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/ui/include/atlas/ui/input_session.hpp#L131)
+[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/input_session.hpp#L131)
 
 End-frame or shutdown completed.
 
@@ -64,7 +64,7 @@ End-frame or shutdown completed.
 bool atlas::ui::input_statistics::failed = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/ui/include/atlas/ui/input_session.hpp#L132)
+[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/input_session.hpp#L132)
 
 Further dispatch waits for a newer begin-frame or shutdown.
 

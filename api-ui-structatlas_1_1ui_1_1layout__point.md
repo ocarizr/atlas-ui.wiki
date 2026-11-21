@@ -2,9 +2,9 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/ui/include/atlas/ui/visual_style.hpp#L10)
+[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/layout_types.hpp#L12)
 
-Lightweight value without native SDK types.
+Lightweight logical or normalized position without native SDK types.
 
 ## Public Attrib
 
@@ -16,9 +16,9 @@ Lightweight value without native SDK types.
 float atlas::ui::layout_point::x = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/ui/include/atlas/ui/visual_style.hpp#L12)
+[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/layout_types.hpp#L14)
 
-Horizontal logical or normalized coordinate, according to the contract.
+Horizontal coordinate, according to the owning contract.
 
 <a name="structatlas_1_1ui_1_1layout__point_1a884793bbb2c3c598ea18e97de8383209"></a>
 
@@ -28,9 +28,9 @@ Horizontal logical or normalized coordinate, according to the contract.
 float atlas::ui::layout_point::y = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/ui/include/atlas/ui/visual_style.hpp#L13)
+[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/layout_types.hpp#L15)
 
-Vertical logical or normalized coordinate.
+Vertical coordinate, according to the owning contract.
 
 ## Public Func
 
@@ -42,7 +42,7 @@ Vertical logical or normalized coordinate.
 bool atlas::ui::layout_point::operator==(const layout_point &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/ui/include/atlas/ui/visual_style.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/layout_types.hpp#L16)
 
 Compare coordinates.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-editor_flow)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/editor_flow/include/atlas/editor_flow/session.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/editor_flow/include/atlas/editor_flow/session.hpp#L15)
 
 Only the session can construct a compiled, generation-bound candidate.
 
@@ -16,7 +16,7 @@ Only the session can construct a compiled, generation-bound candidate.
 const ui_content::flow_document & atlas::editor_flow::runtime_candidate::graph() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/editor_flow/include/atlas/editor_flow/session.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/editor_flow/include/atlas/editor_flow/session.hpp#L18)
 
 Immutable runtime values.
 
@@ -28,7 +28,7 @@ Immutable runtime values.
 std::string atlas::editor_flow::runtime_candidate::xml() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/editor_flow/include/atlas/editor_flow/session.hpp#L19)
+[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/editor_flow/include/atlas/editor_flow/session.hpp#L19)
 
 Canonical runtime XML, with no editor metadata.
 
@@ -40,7 +40,7 @@ Canonical runtime XML, with no editor metadata.
 const std::vector< transition_conditions > & atlas::editor_flow::runtime_candidate::conditions() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/editor_flow/include/atlas/editor_flow/session.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/editor_flow/include/atlas/editor_flow/session.hpp#L22)
 
 Persistent predicates retained for explicit owner-domain resolution by the preview host.
 

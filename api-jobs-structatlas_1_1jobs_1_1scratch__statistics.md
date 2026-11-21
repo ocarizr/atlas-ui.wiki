@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/jobs/include/atlas/jobs/job_memory.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/jobs/include/atlas/jobs/job_memory.hpp#L27)
 
 Terminal scratch usage; storage has already been reclaimed when completed handles expose it.
 
@@ -16,7 +16,7 @@ Terminal scratch usage; storage has already been reclaimed when completed handle
 std::size_t atlas::jobs::scratch_statistics::allocation_calls {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/jobs/include/atlas/jobs/job_memory.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/jobs/include/atlas/jobs/job_memory.hpp#L30)
 
 Successful scratch allocation requests observed in the scope.
 
@@ -28,7 +28,7 @@ Successful scratch allocation requests observed in the scope.
 std::size_t atlas::jobs::scratch_statistics::requested_bytes {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/jobs/include/atlas/jobs/job_memory.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/jobs/include/atlas/jobs/job_memory.hpp#L32)
 
 Requested bytes counted independently of reserved block/storage overhead.
 
@@ -40,7 +40,7 @@ Requested bytes counted independently of reserved block/storage overhead.
 std::size_t atlas::jobs::scratch_statistics::reserved_bytes {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/jobs/include/atlas/jobs/job_memory.hpp#L34)
+[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/jobs/include/atlas/jobs/job_memory.hpp#L34)
 
 High-water reserved scratch block bytes before bulk reclamation.
 
@@ -52,7 +52,7 @@ High-water reserved scratch block bytes before bulk reclamation.
 std::size_t atlas::jobs::scratch_statistics::block_count {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/jobs/include/atlas/jobs/job_memory.hpp#L36)
+[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/jobs/include/atlas/jobs/job_memory.hpp#L36)
 
 Number of scratch blocks obtained by the scope.
 

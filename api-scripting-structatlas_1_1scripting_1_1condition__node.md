@@ -2,7 +2,7 @@
 
 [Library index](library-scripting)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/scripting/include/atlas/scripting/callables.hpp#L124)
+[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/scripting/include/atlas/scripting/callables.hpp#L124)
 
 A bound leaf or an AND group; negation applies only to successfully evaluated values.
 
@@ -16,7 +16,7 @@ A bound leaf or an AND group; negation applies only to successfully evaluated va
 callable_binding atlas::scripting::condition_node::binding {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/scripting/include/atlas/scripting/callables.hpp#L126)
+[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/scripting/include/atlas/scripting/callables.hpp#L126)
 
 Nonzero sequence selects a leaf; zero selects a group.
 
@@ -28,7 +28,7 @@ Nonzero sequence selects a leaf; zero selects a group.
 std::vector<mvvm::value> atlas::scripting::condition_node::arguments {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/scripting/include/atlas/scripting/callables.hpp#L127)
+[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/scripting/include/atlas/scripting/callables.hpp#L127)
 
 Authored scalar inputs for a leaf.
 
@@ -40,7 +40,7 @@ Authored scalar inputs for a leaf.
 std::vector<condition_node> atlas::scripting::condition_node::children {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/scripting/include/atlas/scripting/callables.hpp#L128)
+[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/scripting/include/atlas/scripting/callables.hpp#L128)
 
 Ordered children for an AND group.
 
@@ -52,7 +52,7 @@ Ordered children for an AND group.
 bool atlas::scripting::condition_node::negate = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/scripting/include/atlas/scripting/callables.hpp#L129)
+[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/scripting/include/atlas/scripting/callables.hpp#L129)
 
 Never invert errors or unresolved bindings into permission.
 

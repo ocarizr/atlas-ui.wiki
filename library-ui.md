@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/b661158bfe7bf61b47b2c0bb216a7e8f5484227f/libs/ui)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui)
 
 - [atlas::ui::command_batch](api-ui-classatlas_1_1ui_1_1command__batch) (class)
 - [atlas::ui::command_buffer](api-ui-classatlas_1_1ui_1_1command__buffer) (class)
@@ -88,6 +88,9 @@
 - [atlas::ui::property_write](api-ui-structatlas_1_1ui_1_1property__write) (struct)
 - [atlas::ui::requested_properties](api-ui-structatlas_1_1ui_1_1requested__properties) (struct)
 - [atlas::ui::routed_event](api-ui-structatlas_1_1ui_1_1routed__event) (struct)
+- [atlas::ui::scroll_geometry](api-ui-structatlas_1_1ui_1_1scroll__geometry) (struct)
+- [atlas::ui::scroll_item](api-ui-structatlas_1_1ui_1_1scroll__item) (struct)
+- [atlas::ui::scroll_layout](api-ui-structatlas_1_1ui_1_1scroll__layout) (struct)
 - [atlas::ui::size_box_layout](api-ui-structatlas_1_1ui_1_1size__box__layout) (struct)
 - [atlas::ui::stack_slot](api-ui-structatlas_1_1ui_1_1stack__slot) (struct)
 - [atlas::ui::stack_slot_record](api-ui-structatlas_1_1ui_1_1stack__slot__record) (struct)
