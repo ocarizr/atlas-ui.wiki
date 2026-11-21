@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/6f501187ce6b1972547d828204dc906766353e04/libs/ui_images)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/ui_images)
 
 - [atlas::ui_images::frame_payload](api-ui_images-classatlas_1_1ui__images_1_1frame__payload) (class)
 - [atlas::ui_images::image_cache](api-ui_images-classatlas_1_1ui__images_1_1image__cache) (class)

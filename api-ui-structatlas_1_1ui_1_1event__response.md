@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui/include/atlas/ui/input_session.hpp#L87)
+[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/ui/include/atlas/ui/input_session.hpp#L87)
 
 Direct notifications ignore responses; ensure-visible honors only stop.
 
@@ -16,7 +16,7 @@ Direct notifications ignore responses; ensure-visible honors only stop.
 bool atlas::ui::event_response::stop = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui/include/atlas/ui/input_session.hpp#L89)
+[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/ui/include/atlas/ui/input_session.hpp#L89)
 
 Stop the current route after this handler.
 
@@ -28,7 +28,7 @@ Stop the current route after this handler.
 bool atlas::ui::event_response::capture_pointer = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui/include/atlas/ui/input_session.hpp#L90)
+[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/ui/include/atlas/ui/input_session.hpp#L90)
 
 Capture to current on pointer-down only.
 
@@ -40,7 +40,7 @@ Capture to current on pointer-down only.
 bool atlas::ui::event_response::release_pointer = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui/include/atlas/ui/input_session.hpp#L91)
+[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/ui/include/atlas/ui/input_session.hpp#L91)
 
 Release current capture from a pointer route.
 
@@ -52,7 +52,7 @@ Release current capture from a pointer route.
 bool atlas::ui::event_response::focus = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui/include/atlas/ui/input_session.hpp#L92)
+[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/ui/include/atlas/ui/input_session.hpp#L92)
 
 Focus current if configured focusable.
 
@@ -64,7 +64,7 @@ Focus current if configured focusable.
 bool atlas::ui::event_response::blur = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/ui/include/atlas/ui/input_session.hpp#L93)
+[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/ui/include/atlas/ui/input_session.hpp#L93)
 
 Clear keyboard focus.
 

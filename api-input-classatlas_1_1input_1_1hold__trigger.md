@@ -2,7 +2,7 @@
 
 [Library index](library-input)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/input/include/atlas/input/processors.hpp#L95)
+[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/input/include/atlas/input/processors.hpp#L95)
 
 Perform after continuous actuation for the configured duration.
 
@@ -18,7 +18,7 @@ Perform after continuous actuation for the configured duration.
 atlas::input::hold_trigger::hold_trigger(double seconds)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/input/include/atlas/input/processors.hpp#L98)
+[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/input/include/atlas/input/processors.hpp#L98)
 
 Finite positive recognition duration.
 
@@ -30,7 +30,7 @@ Finite positive recognition duration.
 trigger_decision atlas::input::hold_trigger::evaluate(trigger_sample sample) const override
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/input/include/atlas/input/processors.hpp#L99)
+[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/input/include/atlas/input/processors.hpp#L99)
 
 Perform at the threshold.
 

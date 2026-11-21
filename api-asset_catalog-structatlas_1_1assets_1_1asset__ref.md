@@ -2,7 +2,7 @@
 
 [Library index](library-asset_catalog)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/asset_catalog/include/atlas/assets/catalog.hpp#L69)
+[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/asset_catalog/include/atlas/assets/catalog.hpp#L69)
 
 Authoring reference contains the stable ID and expected type only.
 
@@ -16,7 +16,7 @@ Authoring reference contains the stable ID and expected type only.
 asset_id atlas::assets::asset_ref::id
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/asset_catalog/include/atlas/assets/catalog.hpp#L71)
+[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/asset_catalog/include/atlas/assets/catalog.hpp#L71)
 
 Stable persistent identity.
 
@@ -28,7 +28,7 @@ Stable persistent identity.
 asset_type atlas::assets::asset_ref::type {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/asset_catalog/include/atlas/assets/catalog.hpp#L72)
+[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/asset_catalog/include/atlas/assets/catalog.hpp#L72)
 
 Expected kind checked when resolving.
 
@@ -42,7 +42,7 @@ Expected kind checked when resolving.
 auto atlas::assets::asset_ref::operator<=>(const asset_ref &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/asset_catalog/include/atlas/assets/catalog.hpp#L73)
+[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/asset_catalog/include/atlas/assets/catalog.hpp#L73)
 
 Exact typed identity comparison.
 

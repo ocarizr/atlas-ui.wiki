@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/6f501187ce6b1972547d828204dc906766353e04/libs/ui_content)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/ui_content)
 
 - [animation.hpp](api-ui_content-animation_8hpp) (file)
 - [atlas::ui_content::flow_load](api-ui_content-classatlas_1_1ui__content_1_1flow__load) (class)
@@ -34,6 +34,7 @@
 - [atlas::ui_content::construction](api-ui_content-structatlas_1_1ui__content_1_1construction) (struct)
 - [atlas::ui_content::document](api-ui_content-structatlas_1_1ui__content_1_1document) (struct)
 - [atlas::ui_content::element](api-ui_content-structatlas_1_1ui__content_1_1element) (struct)
+- [atlas::ui_content::event_action](api-ui_content-structatlas_1_1ui__content_1_1event__action) (struct)
 - [atlas::ui_content::flow_condition_binding](api-ui_content-structatlas_1_1ui__content_1_1flow__condition__binding) (struct)
 - [atlas::ui_content::flow_control](api-ui_content-structatlas_1_1ui__content_1_1flow__control) (struct)
 - [atlas::ui_content::flow_document](api-ui_content-structatlas_1_1ui__content_1_1flow__document) (struct)

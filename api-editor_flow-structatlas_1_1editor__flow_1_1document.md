@@ -2,7 +2,7 @@
 
 [Library index](library-editor_flow)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/editor_flow/include/atlas/editor_flow/document.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/editor_flow/include/atlas/editor_flow/document.hpp#L54)
 
 A structurally sound draft can contain disconnected nodes and unresolved references.
 
@@ -16,7 +16,7 @@ A structurally sound draft can contain disconnected nodes and unresolved referen
 std::string atlas::editor_flow::document::id
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/editor_flow/include/atlas/editor_flow/document.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/editor_flow/include/atlas/editor_flow/document.hpp#L56)
 
 Stable document identity supplied by project asset authoring.
 
@@ -28,7 +28,7 @@ Stable document identity supplied by project asset authoring.
 ui_content::flow_document atlas::editor_flow::document::graph
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/editor_flow/include/atlas/editor_flow/document.hpp#L40)
+[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/editor_flow/include/atlas/editor_flow/document.hpp#L57)
 
 Editable runtime declarations, possibly incomplete.
 
@@ -40,7 +40,7 @@ Editable runtime declarations, possibly incomplete.
 std::vector<item_layout> atlas::editor_flow::document::layout
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/editor_flow/include/atlas/editor_flow/document.hpp#L41)
+[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/editor_flow/include/atlas/editor_flow/document.hpp#L58)
 
 Bounded editor-only positions/captions.
 
@@ -52,7 +52,19 @@ Bounded editor-only positions/captions.
 item_ref atlas::editor_flow::document::selection {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/editor_flow/include/atlas/editor_flow/document.hpp#L42)
+[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/editor_flow/include/atlas/editor_flow/document.hpp#L59)
 
 Existing graph item, or no selection.
+
+<a name="structatlas_1_1editor__flow_1_1document_1a39a459da0a357f8d77fd3498242bfb20"></a>
+
+### `conditions`
+
+```cpp
+std::vector<transition_conditions> atlas::editor_flow::document::conditions {}
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/editor_flow/include/atlas/editor_flow/document.hpp#L60)
+
+Version 2 outgoing predicate decorators.
 

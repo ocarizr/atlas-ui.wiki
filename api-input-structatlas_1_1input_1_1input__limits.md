@@ -2,7 +2,7 @@
 
 [Library index](library-input)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/input/include/atlas/input/input_system.hpp#L87)
+[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/input/include/atlas/input/input_system.hpp#L87)
 
 Capacity bounds are not process-memory or hardware-latency guarantees.
 
@@ -16,7 +16,7 @@ Capacity bounds are not process-memory or hardware-latency guarantees.
 std::size_t atlas::input::input_limits::max_actions = 256
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/input/include/atlas/input/input_system.hpp#L89)
+[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/input/include/atlas/input/input_system.hpp#L89)
 
 At most 4096 actions.
 
@@ -28,7 +28,7 @@ At most 4096 actions.
 std::size_t atlas::input::input_limits::max_contexts = 32
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/input/include/atlas/input/input_system.hpp#L90)
+[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/input/include/atlas/input/input_system.hpp#L90)
 
 At most 256 contexts.
 
@@ -40,7 +40,7 @@ At most 256 contexts.
 std::size_t atlas::input::input_limits::max_bindings = 1024
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/input/include/atlas/input/input_system.hpp#L91)
+[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/input/include/atlas/input/input_system.hpp#L91)
 
 At most 16384 copied bindings.
 
@@ -52,7 +52,7 @@ At most 16384 copied bindings.
 std::size_t atlas::input::input_limits::max_devices = 16
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/input/include/atlas/input/input_system.hpp#L92)
+[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/input/include/atlas/input/input_system.hpp#L92)
 
 Source/device instances, at most 256.
 
@@ -64,7 +64,7 @@ Source/device instances, at most 256.
 std::size_t atlas::input::input_limits::max_controls = 1024
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/input/include/atlas/input/input_system.hpp#L93)
+[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/input/include/atlas/input/input_system.hpp#L93)
 
 Retained control states, at most 16384.
 
@@ -76,7 +76,7 @@ Retained control states, at most 16384.
 std::size_t atlas::input::input_limits::max_events = 256
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/input/include/atlas/input/input_system.hpp#L94)
+[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/input/include/atlas/input/input_system.hpp#L94)
 
 Per dispatch, at most 4096.
 
@@ -88,7 +88,7 @@ Per dispatch, at most 4096.
 std::size_t atlas::input::input_limits::max_callbacks = 4096
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/input/include/atlas/input/input_system.hpp#L95)
+[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/input/include/atlas/input/input_system.hpp#L95)
 
 Raw/action callback attempts, at most 1048576.
 

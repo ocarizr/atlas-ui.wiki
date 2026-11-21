@@ -2,7 +2,7 @@
 
 [Library index](library-diagnostics)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L87)
+[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L87)
 
 Implement transport/platform mapping here. No output is installed automatically.
 
@@ -16,7 +16,7 @@ Implement transport/platform mapping here. No output is installed automatically.
 virtual atlas::diagnostics::metrics_output::~metrics_output()=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L91)
+[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L91)
 
 Release metrics output resources and complete its scoped cleanup.
 
@@ -28,7 +28,7 @@ Release metrics output resources and complete its scoped cleanup.
 virtual void atlas::diagnostics::metrics_output::publish(const metric_snapshot &snapshot)=0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L94)
+[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L94)
 
 Accept a call-scoped cumulative snapshot; asynchronous adapters must retain their own owning copy.
 

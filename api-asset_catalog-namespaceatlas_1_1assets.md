@@ -2,7 +2,7 @@
 
 [Library index](library-asset_catalog)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/asset_catalog/include/atlas/assets/catalog.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/asset_catalog/include/atlas/assets/catalog.hpp#L15)
 
 
 
@@ -36,7 +36,7 @@
 asset_type
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/asset_catalog/include/atlas/assets/catalog.hpp#L42)
+[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/asset_catalog/include/atlas/assets/catalog.hpp#L42)
 
 Stable v1 type vocabulary persisted using lowercase names.
 
@@ -134,7 +134,7 @@ Reusable UI composition, not a Flow destination.
 namespace_id atlas::assets::parse_namespace(std::string_view text)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/asset_catalog/include/atlas/assets/catalog.hpp#L33)
+[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/asset_catalog/include/atlas/assets/catalog.hpp#L33)
 
 Parse exactly 32 lowercase hexadecimal digits for a nonzero namespace.
 
@@ -146,7 +146,7 @@ Parse exactly 32 lowercase hexadecimal digits for a nonzero namespace.
 std::string atlas::assets::format_namespace(namespace_id id)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/asset_catalog/include/atlas/assets/catalog.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/asset_catalog/include/atlas/assets/catalog.hpp#L35)
 
 Serialize a namespace to its canonical lowercase hexadecimal form.
 
@@ -158,7 +158,7 @@ Serialize a namespace to its canonical lowercase hexadecimal form.
 asset_id atlas::assets::parse_id(std::string_view text)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/asset_catalog/include/atlas/assets/catalog.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/asset_catalog/include/atlas/assets/catalog.hpp#L37)
 
 Parse a namespace, colon and 16 lowercase hexadecimal digits for the ordinal.
 
@@ -170,7 +170,7 @@ Parse a namespace, colon and 16 lowercase hexadecimal digits for the ordinal.
 std::string atlas::assets::format_id(asset_id id)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/asset_catalog/include/atlas/assets/catalog.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/asset_catalog/include/atlas/assets/catalog.hpp#L39)
 
 Serialize a valid persistent identity independently of any path or revision.
 
@@ -182,7 +182,7 @@ Serialize a valid persistent identity independently of any path or revision.
 bool atlas::assets::is_ui(asset_type type) noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/asset_catalog/include/atlas/assets/catalog.hpp#L61)
+[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/asset_catalog/include/atlas/assets/catalog.hpp#L61)
 
 Recognize legacy UI and explicit presentation assets without treating media as UI.
 
@@ -194,7 +194,7 @@ Recognize legacy UI and explicit presentation assets without treating media as U
 asset_type atlas::assets::parse_type(std::string_view name)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/asset_catalog/include/atlas/assets/catalog.hpp#L64)
+[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/asset_catalog/include/atlas/assets/catalog.hpp#L64)
 
 Read the exact v1 serialized name of a recognized asset type.
 
@@ -206,7 +206,7 @@ Read the exact v1 serialized name of a recognized asset type.
 std::string_view atlas::assets::format_type(asset_type type)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/asset_catalog/include/atlas/assets/catalog.hpp#L66)
+[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/asset_catalog/include/atlas/assets/catalog.hpp#L66)
 
 Obtain the exact v1 name; unknown enumeration values are rejected.
 
@@ -218,7 +218,7 @@ Obtain the exact v1 name; unknown enumeration values are rejected.
 asset_id atlas::assets::allocate_id(catalog_document &draft)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/asset_catalog/include/atlas/assets/catalog.hpp#L118)
+[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/asset_catalog/include/atlas/assets/catalog.hpp#L118)
 
 Allocate a fresh identity and advance the watermark without adding a record.
 
@@ -230,7 +230,7 @@ Allocate a fresh identity and advance the watermark without adding a record.
 catalog atlas::assets::read_xml(xml_source source, const diagnostics::services &sinks={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/asset_catalog/include/atlas/assets/catalog.hpp#L153)
+[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/asset_catalog/include/atlas/assets/catalog.hpp#L153)
 
 Parse strict versioned XML from bytes acquired by the composition root.
 
@@ -242,7 +242,7 @@ Parse strict versioned XML from bytes acquired by the composition root.
 std::string atlas::assets::write_xml(const catalog &snapshot, const diagnostics::services &sinks={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/6f501187ce6b1972547d828204dc906766353e04/libs/asset_catalog/include/atlas/assets/catalog.hpp#L155)
+[Source](https://github.com/ocarizr/atlas-ui/blob/dc3ebe9c7f1161c6782a7b282bb5e1c80e04f6ae/libs/asset_catalog/include/atlas/assets/catalog.hpp#L155)
 
 Produce deterministic canonical v1 XML; persistence is owned by the caller.
 
