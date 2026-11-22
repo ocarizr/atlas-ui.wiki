@@ -2,7 +2,7 @@
 
 [Library index](library-editor_flow)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/editor_flow/include/atlas/editor_flow/document.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/editor_flow/include/atlas/editor_flow/document.hpp#L1)
 
 Editor-owned incomplete Flow graphs and separate runtime compilation.
 

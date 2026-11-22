@@ -2,7 +2,7 @@
 
 [Library index](library-memory)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/memory/include/atlas/memory/memory_resource.hpp#L40)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/memory/include/atlas/memory/memory_resource.hpp#L40)
 
 Thread-safe adapter over the configured allocator, without global allocation replacement.
 
@@ -18,7 +18,7 @@ Resource owners must outlive every borrowing PMR container and job scratch scope
 atlas::memory::memory_resource::memory_resource(resource_options options={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/memory/include/atlas/memory/memory_resource.hpp#L44)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/memory/include/atlas/memory/memory_resource.hpp#L44)
 
 Select observation policy; backend selection belongs to the build/composition policy.
 
@@ -30,7 +30,7 @@ Select observation policy; backend selection belongs to the build/composition po
 std::string_view atlas::memory::memory_resource::backend_name() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/memory/include/atlas/memory/memory_resource.hpp#L46)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/memory/include/atlas/memory/memory_resource.hpp#L46)
 
 Identify the actual backend selected for this build, including the ASan fallback.
 
@@ -42,7 +42,7 @@ Identify the actual backend selected for this build, including the ASan fallback
 allocation_statistics atlas::memory::memory_resource::statistics() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/memory/include/atlas/memory/memory_resource.hpp#L48)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/memory/include/atlas/memory/memory_resource.hpp#L48)
 
 Snapshot optional counters; all fields stay zero when collection is disabled.
 

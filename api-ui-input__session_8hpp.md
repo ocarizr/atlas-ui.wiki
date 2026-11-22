@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/input_session.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui/include/atlas/ui/input_session.hpp#L1)
 
 Owner-thread input routing and ordered lifecycle over immutable presentation geometry.
 
@@ -19,6 +19,8 @@ Owner-thread input routing and ordered lifecycle over immutable presentation geo
 - [atlas::ui::input_limits](api-ui-structatlas_1_1ui_1_1input__limits)
 
 - [atlas::ui::input_statistics](api-ui-structatlas_1_1ui_1_1input__statistics)
+
+- [atlas::ui::scroll_navigation_actions](api-ui-structatlas_1_1ui_1_1scroll__navigation__actions)
 
 - [atlas::ui::input_session](api-ui-classatlas_1_1ui_1_1input__session)
 

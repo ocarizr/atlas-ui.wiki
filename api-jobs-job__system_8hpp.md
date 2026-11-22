@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/jobs/include/atlas/jobs/job_system.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/jobs/include/atlas/jobs/job_system.hpp#L1)
 
 Shared worker-pool lifecycle, coordinator waits and aggregate observation.
 

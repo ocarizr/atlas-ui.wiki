@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/panel_layout.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui/include/atlas/ui/panel_layout.hpp#L37)
 
 Natural-width child slots.
 
@@ -16,7 +16,7 @@ Natural-width child slots.
 float atlas::ui::horizontal_layout::spacing = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/panel_layout.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui/include/atlas/ui/panel_layout.hpp#L39)
 
 Finite nonnegative gap between children.
 
@@ -28,7 +28,7 @@ Finite nonnegative gap between children.
 stack_distribution atlas::ui::horizontal_layout::distribution = stack_distribution::start
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/panel_layout.hpp#L40)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui/include/atlas/ui/panel_layout.hpp#L40)
 
 Remaining-space placement.
 
@@ -40,7 +40,7 @@ Remaining-space placement.
 stack_fill atlas::ui::horizontal_layout::fill = stack_fill::none
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/panel_layout.hpp#L41)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui/include/atlas/ui/panel_layout.hpp#L41)
 
 Explicit growth policy.
 
@@ -52,7 +52,7 @@ Explicit growth policy.
 stack_overflow atlas::ui::horizontal_layout::overflow = stack_overflow::allow
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/panel_layout.hpp#L42)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui/include/atlas/ui/panel_layout.hpp#L42)
 
 Explicit deficit policy.
 
@@ -66,7 +66,7 @@ Explicit deficit policy.
 bool atlas::ui::horizontal_layout::operator==(const horizontal_layout &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/panel_layout.hpp#L43)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui/include/atlas/ui/panel_layout.hpp#L43)
 
 Exact policy equality.
 

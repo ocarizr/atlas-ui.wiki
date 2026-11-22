@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui)
 
 - [atlas::ui::command_batch](api-ui-classatlas_1_1ui_1_1command__batch) (class)
 - [atlas::ui::command_buffer](api-ui-classatlas_1_1ui_1_1command__buffer) (class)
@@ -40,6 +40,7 @@
 - [phase_results.hpp](api-ui-phase__results_8hpp) (file)
 - [phase_work.hpp](api-ui-phase__work_8hpp) (file)
 - [root_presentation.hpp](api-ui-root__presentation_8hpp) (file)
+- [scrollbar.hpp](api-ui-scrollbar_8hpp) (file)
 - [stack_layout.hpp](api-ui-stack__layout_8hpp) (file)
 - [atlas::ui::boundary_record](api-ui-structatlas_1_1ui_1_1boundary__record) (struct)
 - [atlas::ui::boundary_relation](api-ui-structatlas_1_1ui_1_1boundary__relation) (struct)
@@ -91,6 +92,11 @@
 - [atlas::ui::scroll_geometry](api-ui-structatlas_1_1ui_1_1scroll__geometry) (struct)
 - [atlas::ui::scroll_item](api-ui-structatlas_1_1ui_1_1scroll__item) (struct)
 - [atlas::ui::scroll_layout](api-ui-structatlas_1_1ui_1_1scroll__layout) (struct)
+- [atlas::ui::scroll_navigation_actions](api-ui-structatlas_1_1ui_1_1scroll__navigation__actions) (struct)
+- [atlas::ui::scrollbar_geometry](api-ui-structatlas_1_1ui_1_1scrollbar__geometry) (struct)
+- [atlas::ui::scrollbar_item](api-ui-structatlas_1_1ui_1_1scrollbar__item) (struct)
+- [atlas::ui::scrollbar_record](api-ui-structatlas_1_1ui_1_1scrollbar__record) (struct)
+- [atlas::ui::scrollbar_style](api-ui-structatlas_1_1ui_1_1scrollbar__style) (struct)
 - [atlas::ui::size_box_layout](api-ui-structatlas_1_1ui_1_1size__box__layout) (struct)
 - [atlas::ui::stack_slot](api-ui-structatlas_1_1ui_1_1stack__slot) (struct)
 - [atlas::ui::stack_slot_record](api-ui-structatlas_1_1ui_1_1stack__slot__record) (struct)

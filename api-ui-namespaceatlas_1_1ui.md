@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/commands.hpp#L17)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui/include/atlas/ui/commands.hpp#L17)
 
 
 
@@ -128,6 +128,16 @@
 
 - [atlas::ui::scroll_layout](api-ui-structatlas_1_1ui_1_1scroll__layout)
 
+- [atlas::ui::scroll_navigation_actions](api-ui-structatlas_1_1ui_1_1scroll__navigation__actions)
+
+- [atlas::ui::scrollbar_geometry](api-ui-structatlas_1_1ui_1_1scrollbar__geometry)
+
+- [atlas::ui::scrollbar_item](api-ui-structatlas_1_1ui_1_1scrollbar__item)
+
+- [atlas::ui::scrollbar_record](api-ui-structatlas_1_1ui_1_1scrollbar__record)
+
+- [atlas::ui::scrollbar_style](api-ui-structatlas_1_1ui_1_1scrollbar__style)
+
 - [atlas::ui::size_box_layout](api-ui-structatlas_1_1ui_1_1size__box__layout)
 
 - [atlas::ui::stack_slot](api-ui-structatlas_1_1ui_1_1stack__slot)
@@ -150,7 +160,7 @@
 property
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/commands.hpp#L31)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui/include/atlas/ui/commands.hpp#L31)
 
 Initial absolute property vocabulary; actions and relative deltas are separate contracts.
 
@@ -436,6 +446,18 @@ Texture V scale in [0, 2].
 
 Mix toward the SDF union.
 
+<a name="commands_8hpp_1a8ec5356fcc73d1d1b326bbaa96abeccaaa883206f76ebc7b2899a6981eb223afc"></a>
+
+#### `scroll_x`
+
+Finite requested horizontal scroll offset; requires a scroll owner.
+
+<a name="commands_8hpp_1a8ec5356fcc73d1d1b326bbaa96abeccaa40e9f0ee90b4179f5eda0c9fb61613b8"></a>
+
+#### `scroll_y`
+
+Finite requested vertical scroll offset; requires a scroll owner.
+
 <a name="image__fit_8hpp_1a731a31e5949d6ac91e7070b139eea4bb"></a>
 
 ### `image_fit`
@@ -444,7 +466,7 @@ Mix toward the SDF union.
 image_fit
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/image_fit.hpp#L11)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui/include/atlas/ui/image_fit.hpp#L11)
 
 Explicit aspect policy independent from source loading.
 
@@ -474,7 +496,7 @@ Fill the border and crop normalized UVs symmetrically.
 input_kind
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/input_session.hpp#L12)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui/include/atlas/ui/input_session.hpp#L12)
 
 Platform adapters and replay supply logical viewport coordinates and semantic key IDs.
 
@@ -532,6 +554,12 @@ Semantic action routed to focus.
 
 Release capture, hover and focus after activation/input loss.
 
+<a name="input__session_8hpp_1a8c27dcb76d9e1cde52052b06c936596da7179f894a572dd45dac7cc274dc234c4"></a>
+
+#### `pointer_scroll`
+
+Signed wheel notches at position; positive values advance toward the end.
+
 <a name="input__session_8hpp_1aad06cb6a64fdf7c67b0cf302b2f73eb3"></a>
 
 ### `event_kind`
@@ -540,7 +568,7 @@ Release capture, hover and focus after activation/input loss.
 event_kind
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/input_session.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui/include/atlas/ui/input_session.hpp#L40)
 
 Direct lifecycle events and routed input share one serial handler interface.
 
@@ -668,7 +696,13 @@ Semantic action received from the reusable input library.
 
 #### `ensure_visible`
 
-Bubble a focus-reveal request; scrolling policy belongs to the container.
+Bubble a focus-reveal request.
+
+<a name="input__session_8hpp_1aad06cb6a64fdf7c67b0cf302b2f73eb3a7179f894a572dd45dac7cc274dc234c4"></a>
+
+#### `pointer_scroll`
+
+Signed wheel input routed under the pointer, independently from capture.
 
 <a name="input__session_8hpp_1a630ca4425c7d87debd7523df60ed9a1c"></a>
 
@@ -678,7 +712,7 @@ Bubble a focus-reveal request; scrolling policy belongs to the container.
 route_phase
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/input_session.hpp#L63)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui/include/atlas/ui/input_session.hpp#L67)
 
 Direct notifications and the three ordered hierarchy routing phases.
 
@@ -714,7 +748,7 @@ Parent toward root, or an ancestor focus-reveal request.
 boundary_side
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/layout_boundary.hpp#L12)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui/include/atlas/ui/layout_boundary.hpp#L12)
 
 Direction is explicit; no mutual constraint equation is inferred.
 
@@ -738,7 +772,7 @@ Target outer end precedes the source outer start minus gap.
 boundary_sizing
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/layout_boundary.hpp#L19)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui/include/atlas/ui/layout_boundary.hpp#L19)
 
 Allocation is independent from the direction of the sibling dependency.
 
@@ -762,7 +796,7 @@ Fill toward the parent content edge, subject to own fixed/min/max constraints.
 boundary_overflow
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/layout_boundary.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui/include/atlas/ui/layout_boundary.hpp#L26)
 
 An impossible parent interval is either explicit overflow or an atomic failure.
 
@@ -786,7 +820,7 @@ Fail the entire layout when this axis's outer bounds cannot fit.
 canvas_sizing
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/layout_slot.hpp#L11)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui/include/atlas/ui/layout_slot.hpp#L11)
 
 Common fixed requests take precedence over a stretched canvas slot.
 
@@ -810,7 +844,7 @@ Fill the anchor interval unless the child axis is explicitly fixed.
 layout_alignment
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/layout_types.hpp#L56)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui/include/atlas/ui/layout_types.hpp#L56)
 
 Own alignment inside a parent slot, after margins.
 
@@ -846,7 +880,7 @@ Natural desired size at the trailing edge.
 material_kind
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/material.hpp#L11)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui/include/atlas/ui/material.hpp#L11)
 
 Select the pixel program independently of layout and texture residency.
 
@@ -870,7 +904,7 @@ Paint a procedural signed-distance shape inside the existing border.
 paint_execution
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/paint_engine.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui/include/atlas/ui/paint_engine.hpp#L30)
 
 Runtime scheduling policy fixed for one paint coordinator instance.
 
@@ -900,7 +934,7 @@ Tessellate bounded contiguous painter ranges after dependency resolution.
 canvas_measure
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/panel_layout.hpp#L56)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui/include/atlas/ui/panel_layout.hpp#L56)
 
 Explicitly avoid parent-relative/content-size equations.
 
@@ -916,6 +950,30 @@ Children do not contribute to desired canvas size.
 
 Include only zero-anchored desired-size children; reject other slots.
 
+<a name="scrollbar_8hpp_1af64df2237a069da5131550cafee64b88"></a>
+
+### `scroll_axis`
+
+```cpp
+scroll_axis
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui/include/atlas/ui/scrollbar.hpp#L11)
+
+Axis addressed by an independent scrollbar element.
+
+<a name="scrollbar_8hpp_1af64df2237a069da5131550cafee64b88a4505cad087312551a6fbbe6ebe163e0f"></a>
+
+#### `horizontal`
+
+Track advances left to right.
+
+<a name="scrollbar_8hpp_1af64df2237a069da5131550cafee64b88ae6dec152d6a941fccb0a5e8cc2579cc3"></a>
+
+#### `vertical`
+
+Track advances top to bottom.
+
 <a name="stack__layout_8hpp_1a2645d40ad2cdb6bdc2c545ae9bbf2b73"></a>
 
 ### `stack_distribution`
@@ -924,7 +982,7 @@ Include only zero-anchored desired-size children; reject other slots.
 stack_distribution
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/stack_layout.hpp#L11)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui/include/atlas/ui/stack_layout.hpp#L11)
 
 Allocate only nonnegative free space after border sizes, margins and minimum gaps.
 
@@ -972,7 +1030,7 @@ Equal interior and edge free space.
 stack_fill
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/stack_layout.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui/include/atlas/ui/stack_layout.hpp#L22)
 
 Common fixed child requests always retain their size.
 
@@ -996,7 +1054,7 @@ Grow automatic axes using child weights, respecting maxima.
 stack_overflow
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/stack_layout.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui/include/atlas/ui/stack_layout.hpp#L29)
 
 Minimum gaps, margins and fixed/minimum extents can still overflow.
 
@@ -1023,7 +1081,7 @@ using atlas::ui::property_value =
 std::variant<float, bool, std::monostate>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/commands.hpp#L87)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui/include/atlas/ui/commands.hpp#L89)
 
 Monostate restores automatic width/height.
 
@@ -1037,7 +1095,7 @@ std::variant<overlay_layout, leaf_layout, size_box_layout, horizontal_layout, ve
              canvas_layout, scroll_layout>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/panel_layout.hpp#L68)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui/include/atlas/ui/panel_layout.hpp#L68)
 
 Closed typed policies.
 
@@ -1051,7 +1109,7 @@ Closed typed policies.
 bool atlas::ui::valid_scalar(property field, float value) noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/commands.hpp#L83)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui/include/atlas/ui/commands.hpp#L85)
 
 Validate a finite numeric value for the given scalar property.
 
@@ -1063,7 +1121,7 @@ Validate a finite numeric value for the given scalar property.
 std::string_view atlas::ui::property_name(property field) noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/commands.hpp#L85)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui/include/atlas/ui/commands.hpp#L87)
 
 Return the diagnostic name of a validated property.
 
@@ -1075,7 +1133,7 @@ Return the diagnostic name of a validated property.
 image_placement atlas::ui::fit_image(layout_rect bounds, image_sampling sampling, layout_rect uv={0, 0, 1, 1})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/image_fit.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui/include/atlas/ui/image_fit.hpp#L32)
 
 Validate and resolve a centered image into logical bounds and source UVs.
 
@@ -1089,7 +1147,7 @@ Validate inputs and resolve centered aspect fitting, including zero destination 
 void atlas::ui::validate_input_events(std::span< const input_event > events)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/input_session.hpp#L34)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui/include/atlas/ui/input_session.hpp#L37)
 
 Validate a complete replay batch before any view can receive callbacks or mutations.
 
@@ -1101,7 +1159,7 @@ Validate a complete replay batch before any view can receive callbacks or mutati
 bool atlas::ui::material_slot(property field) noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/material.hpp#L46)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui/include/atlas/ui/material.hpp#L46)
 
 Determine whether a command targets a material slot.
 
@@ -1113,7 +1171,7 @@ Determine whether a command targets a material slot.
 bool atlas::ui::valid_material_slot(material_kind kind, property field, float value) noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/material.hpp#L52)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui/include/atlas/ui/material.hpp#L52)
 
 Check the slot's value range and compatibility with its pixel program.
 
@@ -1125,7 +1183,7 @@ Check the slot's value range and compatibility with its pixel program.
 const char * atlas::ui::material_slot_name(property field)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/material.hpp#L54)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui/include/atlas/ui/material.hpp#L54)
 
 Return the stable XML and diagnostic name of a slot.
 
@@ -1137,7 +1195,7 @@ Return the stable XML and diagnostic name of a slot.
 void atlas::ui::validate_material(const material_style &value)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/material.hpp#L56)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui/include/atlas/ui/material.hpp#L56)
 
 Reject malformed instance data before storing or uploading it.
 
@@ -1149,7 +1207,7 @@ Reject malformed instance data before storing or uploading it.
 material_style atlas::ui::resolve_material(const material_style &defaults, std::span< const material_override > overrides)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/material.hpp#L58)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui/include/atlas/ui/material.hpp#L58)
 
 Copy a template and apply a unique set of sparse overrides.
 
@@ -1161,7 +1219,7 @@ Copy a template and apply a unique set of sparse overrides.
 float & atlas::ui::material_value(material_style &value, property field)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/material.hpp#L61)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui/include/atlas/ui/material.hpp#L61)
 
 Select a validated typed slot for owner mutation.
 
@@ -1173,7 +1231,7 @@ Select a validated typed slot for owner mutation.
 layout_rect atlas::ui::intersect_clip(layout_rect a, layout_rect b)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/paint_engine.hpp#L88)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui/include/atlas/ui/paint_engine.hpp#L88)
 
 Checked rectangular intersection.
 
@@ -1185,7 +1243,7 @@ Checked rectangular intersection.
 layout_rect atlas::ui::root_visual_bounds(const element_snapshot &source, const layout_snapshot &geometry, element_handle root)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/root_presentation.hpp#L12)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui/include/atlas/ui/root_presentation.hpp#L12)
 
 Resolve one forest root's transformed border from matching immutable snapshots.
 
@@ -1197,9 +1255,21 @@ Resolve one forest root's transformed border from matching immutable snapshots.
 bool atlas::ui::root_visual_contains(const element_snapshot &source, const layout_snapshot &geometry, element_handle root, layout_point point)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/root_presentation.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui/include/atlas/ui/root_presentation.hpp#L15)
 
 Inverse-hit the same root border; collapsed transforms never contain a point.
+
+<a name="scrollbar_8hpp_1aa87aa1301fb0c79f065ed6a115381fbc"></a>
+
+### `resolve_scrollbar`
+
+```cpp
+scrollbar_geometry atlas::ui::resolve_scrollbar(layout_rect track, const scroll_geometry &scroll, const scrollbar_style &style)
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui/include/atlas/ui/scrollbar.hpp#L56)
+
+Derive proportional thumb geometry without division by zero or live tree access.
 
 <a name="visual__style_8hpp_1ac11436245f2aee7141e8d4b4dc8d80d2"></a>
 
@@ -1209,7 +1279,7 @@ Inverse-hit the same root border; collapsed transforms never contain a point.
 layout_point atlas::ui::resolve_transform_origin(layout_rect bounds, visual_style visual={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/99b2ae7cddfd7bfa4d1df97eda7ec60196e2deff/libs/ui/include/atlas/ui/visual_style.hpp#L17)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui/include/atlas/ui/visual_style.hpp#L17)
 
 Resolve an untransformed border pivot.
 
