@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui/include/atlas/ui/panel_layout.hpp#L62)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/ui/include/atlas/ui/panel_layout.hpp#L62)
 
 Free placement with canvas-specific child slots.
 
@@ -16,7 +16,7 @@ Free placement with canvas-specific child slots.
 canvas_measure atlas::ui::canvas_layout::measure = canvas_measure::intrinsic
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui/include/atlas/ui/panel_layout.hpp#L64)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/ui/include/atlas/ui/panel_layout.hpp#L64)
 
 Noncircular default.
 
@@ -30,7 +30,7 @@ Noncircular default.
 bool atlas::ui::canvas_layout::operator==(const canvas_layout &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui/include/atlas/ui/panel_layout.hpp#L65)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/ui/include/atlas/ui/panel_layout.hpp#L65)
 
 Exact policy equality.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui_content/include/atlas/ui_content/flow.hpp#L61)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/ui_content/include/atlas/ui_content/flow.hpp#L61)
 
 Declarative guard with no script or worker callbacks.
 
@@ -16,7 +16,7 @@ Declarative guard with no script or worker callbacks.
 std::string atlas::ui_content::flow_guard::parameter
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui_content/include/atlas/ui_content/flow.hpp#L63)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/ui_content/include/atlas/ui_content/flow.hpp#L63)
 
 Authored parameter identifier.
 
@@ -28,7 +28,7 @@ Authored parameter identifier.
 mvvm::value atlas::ui_content::flow_guard::equals
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui_content/include/atlas/ui_content/flow.hpp#L64)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/ui_content/include/atlas/ui_content/flow.hpp#L64)
 
 Exact typed equality gate.
 

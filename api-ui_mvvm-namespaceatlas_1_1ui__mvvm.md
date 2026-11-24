@@ -2,7 +2,7 @@
 
 [Library index](library-ui_mvvm)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui_mvvm/include/atlas/ui_mvvm/action_handler.hpp#L8)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/ui_mvvm/include/atlas/ui_mvvm/action_handler.hpp#L8)
 
 
 
@@ -28,7 +28,7 @@
 binding_mode
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui_mvvm/include/atlas/ui_mvvm/binding_session.hpp#L12)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/ui_mvvm/include/atlas/ui_mvvm/binding_session.hpp#L12)
 
 Reverse updates are explicit UI event-handler demands, never hidden state polling.
 

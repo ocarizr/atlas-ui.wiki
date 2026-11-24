@@ -2,7 +2,7 @@
 
 [Library index](library-mvvm)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/mvvm/include/atlas/mvvm/schema.hpp#L59)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/mvvm/include/atlas/mvvm/schema.hpp#L59)
 
 Work and content limits applied before publishing immutable metadata.
 
@@ -16,7 +16,7 @@ Work and content limits applied before publishing immutable metadata.
 std::size_t atlas::mvvm::schema_limits::max_fields = 4096
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/mvvm/include/atlas/mvvm/schema.hpp#L61)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/mvvm/include/atlas/mvvm/schema.hpp#L61)
 
 At most 65536 fields.
 
@@ -28,7 +28,7 @@ At most 65536 fields.
 std::size_t atlas::mvvm::schema_limits::max_signals = 1024
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/mvvm/include/atlas/mvvm/schema.hpp#L62)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/mvvm/include/atlas/mvvm/schema.hpp#L62)
 
 At most 4096 in each signal namespace.
 
@@ -40,7 +40,7 @@ At most 4096 in each signal namespace.
 std::size_t atlas::mvvm::schema_limits::max_parameters = 32
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/mvvm/include/atlas/mvvm/schema.hpp#L63)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/mvvm/include/atlas/mvvm/schema.hpp#L63)
 
 At most 256 parameters per message.
 
@@ -52,7 +52,7 @@ At most 256 parameters per message.
 std::size_t atlas::mvvm::schema_limits::max_text_bytes = 65536
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/mvvm/include/atlas/mvvm/schema.hpp#L64)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/mvvm/include/atlas/mvvm/schema.hpp#L64)
 
 At most 1048576 per text value.
 

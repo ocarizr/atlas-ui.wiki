@@ -2,7 +2,7 @@
 
 [Library index](library-mvvm)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/mvvm/include/atlas/mvvm/schema.hpp#L50)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/mvvm/include/atlas/mvvm/schema.hpp#L50)
 
 Serializable editor data, independent of widgets, renderer and native types.
 
@@ -16,7 +16,7 @@ Serializable editor data, independent of widgets, renderer and native types.
 std::string atlas::mvvm::definition::name
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/mvvm/include/atlas/mvvm/schema.hpp#L52)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/mvvm/include/atlas/mvvm/schema.hpp#L52)
 
 ViewModel definition identity/name.
 
@@ -28,7 +28,7 @@ ViewModel definition identity/name.
 std::vector<field_definition> atlas::mvvm::definition::fields {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/mvvm/include/atlas/mvvm/schema.hpp#L53)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/mvvm/include/atlas/mvvm/schema.hpp#L53)
 
 Editable typed default values.
 
@@ -40,7 +40,7 @@ Editable typed default values.
 std::vector<signal_definition> atlas::mvvm::definition::actions {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/mvvm/include/atlas/mvvm/schema.hpp#L54)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/mvvm/include/atlas/mvvm/schema.hpp#L54)
 
 Invocable input protocol.
 
@@ -52,7 +52,7 @@ Invocable input protocol.
 std::vector<signal_definition> atlas::mvvm::definition::events {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/mvvm/include/atlas/mvvm/schema.hpp#L55)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/mvvm/include/atlas/mvvm/schema.hpp#L55)
 
 Explicit output protocol.
 

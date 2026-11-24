@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui_content/include/atlas/ui_content/flow.hpp#L21)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/ui_content/include/atlas/ui_content/flow.hpp#L21)
 
 Per-instance overrides inherit every unspecified popup default.
 
@@ -16,7 +16,7 @@ Per-instance overrides inherit every unspecified popup default.
 std::optional<bool> atlas::ui_content::popup_overrides::modal {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui_content/include/atlas/ui_content/flow.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/ui_content/include/atlas/ui_content/flow.hpp#L23)
 
 Explicit input ownership override.
 
@@ -28,7 +28,7 @@ Explicit input ownership override.
 std::optional<bool> atlas::ui_content::popup_overrides::dismiss_outside {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui_content/include/atlas/ui_content/flow.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/ui_content/include/atlas/ui_content/flow.hpp#L24)
 
 Explicit outside dismissal override.
 
@@ -40,7 +40,7 @@ Explicit outside dismissal override.
 std::optional<bool> atlas::ui_content::popup_overrides::dismiss_back {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui_content/include/atlas/ui_content/flow.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/ui_content/include/atlas/ui_content/flow.hpp#L25)
 
 Explicit Back dismissal override.
 
@@ -54,7 +54,7 @@ Explicit Back dismissal override.
 bool atlas::ui_content::popup_overrides::operator==(const popup_overrides &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/ui_content/include/atlas/ui_content/flow.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/ui_content/include/atlas/ui_content/flow.hpp#L26)
 
 Exact authored override values.
 

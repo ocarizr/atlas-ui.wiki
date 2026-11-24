@@ -2,7 +2,7 @@
 
 [Library index](library-scripting)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/scripting/include/atlas/scripting/session.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/scripting/include/atlas/scripting/session.hpp#L37)
 
 Per-session and per-call bounds; Lua C library work is not wall-clock preemptible.
 
@@ -16,7 +16,7 @@ Per-session and per-call bounds; Lua C library work is not wall-clock preemptibl
 std::size_t atlas::scripting::session_limits::max_memory_bytes = std::size_t{4} * 1024 * 1024
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/scripting/include/atlas/scripting/session.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/scripting/include/atlas/scripting/session.hpp#L39)
 
 Lua live bytes, cap 64 MiB.
 
@@ -28,7 +28,7 @@ Lua live bytes, cap 64 MiB.
 std::size_t atlas::scripting::session_limits::max_source_bytes = 262144
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/scripting/include/atlas/scripting/session.hpp#L40)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/scripting/include/atlas/scripting/session.hpp#L40)
 
 Text-only source, cap 1 MiB.
 
@@ -40,7 +40,7 @@ Text-only source, cap 1 MiB.
 std::size_t atlas::scripting::session_limits::max_commands = 64
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/scripting/include/atlas/scripting/session.hpp#L41)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/scripting/include/atlas/scripting/session.hpp#L41)
 
 Per-call demands, cap 4096.
 
@@ -52,7 +52,7 @@ Per-call demands, cap 4096.
 std::size_t atlas::scripting::session_limits::max_text_bytes = 65536
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/scripting/include/atlas/scripting/session.hpp#L42)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/scripting/include/atlas/scripting/session.hpp#L42)
 
 Per-call command/input/result text, cap 1 MiB.
 
@@ -64,7 +64,7 @@ Per-call command/input/result text, cap 1 MiB.
 std::size_t atlas::scripting::session_limits::max_pending_work = 64
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/scripting/include/atlas/scripting/session.hpp#L43)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/scripting/include/atlas/scripting/session.hpp#L43)
 
 Session-wide native work entries, cap 1024.
 
@@ -76,7 +76,7 @@ Session-wide native work entries, cap 1024.
 std::size_t atlas::scripting::session_limits::max_pending_bytes = std::size_t{4} * 1024 * 1024
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/scripting/include/atlas/scripting/session.hpp#L44)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/scripting/include/atlas/scripting/session.hpp#L44)
 
 Retained payload, cap 64 MiB.
 
@@ -88,7 +88,7 @@ Retained payload, cap 64 MiB.
 std::uint32_t atlas::scripting::session_limits::max_calls = 256
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/scripting/include/atlas/scripting/session.hpp#L45)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/scripting/include/atlas/scripting/session.hpp#L45)
 
 Per-frame VM calls, cap 65536.
 
@@ -100,7 +100,7 @@ Per-frame VM calls, cap 65536.
 std::uint32_t atlas::scripting::session_limits::max_instructions = 100000
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c056c15da6ff429c2c5440b9b7c175d3a123aa7f/libs/scripting/include/atlas/scripting/session.hpp#L46)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/scripting/include/atlas/scripting/session.hpp#L46)
 
 Per protected call including nested script code.
 
