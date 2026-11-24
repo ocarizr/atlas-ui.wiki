@@ -2,7 +2,7 @@
 
 [Library index](library-input)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/input/include/atlas/input/processors.hpp#L50)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/input/include/atlas/input/processors.hpp#L50)
 
 Useful for composite keyboard directions and gamepad vectors.
 
@@ -18,7 +18,7 @@ Useful for composite keyboard directions and gamepad vectors.
 input_value atlas::input::normalize_modifier::apply(input_value value) const override
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/input/include/atlas/input/processors.hpp#L53)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/input/include/atlas/input/processors.hpp#L53)
 
 Limit magnitude to one, preserve zero.
 

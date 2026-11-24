@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/ui/include/atlas/ui/scrollbar.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/ui/include/atlas/ui/scrollbar.hpp#L1)
 
 Portable scrollbar links and immutable track/thumb presentation geometry.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-scripting)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/scripting/include/atlas/scripting/callables.hpp#L41)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/scripting/include/atlas/scripting/callables.hpp#L41)
 
 Optional integer presentation metadata without introducing a fifth scalar type.
 
@@ -16,7 +16,7 @@ Optional integer presentation metadata without introducing a fifth scalar type.
 std::string atlas::scripting::callable_choice::label
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/scripting/include/atlas/scripting/callables.hpp#L43)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/scripting/include/atlas/scripting/callables.hpp#L43)
 
 Inspector caption.
 
@@ -28,7 +28,7 @@ Inspector caption.
 std::int64_t atlas::scripting::callable_choice::value
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/scripting/include/atlas/scripting/callables.hpp#L44)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/scripting/include/atlas/scripting/callables.hpp#L44)
 
 Exact stored integer.
 
@@ -42,7 +42,7 @@ Exact stored integer.
 bool atlas::scripting::callable_choice::operator==(const callable_choice &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/scripting/include/atlas/scripting/callables.hpp#L45)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/scripting/include/atlas/scripting/callables.hpp#L45)
 
 Stable schema comparison.
 

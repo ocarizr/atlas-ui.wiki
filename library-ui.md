@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/ui)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/7482338358c1a44755efa4cb7a22127859a8d744/libs/ui)
 
 - [atlas::ui::command_batch](api-ui-classatlas_1_1ui_1_1command__batch) (class)
 - [atlas::ui::command_buffer](api-ui-classatlas_1_1ui_1_1command__buffer) (class)
@@ -12,6 +12,7 @@
 - [atlas::ui::element_tree](api-ui-classatlas_1_1ui_1_1element__tree) (class)
 - [atlas::ui::fixed_item_source](api-ui-classatlas_1_1ui_1_1fixed__item__source) (class)
 - [atlas::ui::frame_executor](api-ui-classatlas_1_1ui_1_1frame__executor) (class)
+- [atlas::ui::grid_layout](api-ui-classatlas_1_1ui_1_1grid__layout) (class)
 - [atlas::ui::input_handler](api-ui-classatlas_1_1ui_1_1input__handler) (class)
 - [atlas::ui::input_session](api-ui-classatlas_1_1ui_1_1input__session) (class)
 - [atlas::ui::item_source](api-ui-classatlas_1_1ui_1_1item__source) (class)
@@ -28,6 +29,7 @@
 - [element_state.hpp](api-ui-element__state_8hpp) (file)
 - [element_tree.hpp](api-ui-element__tree_8hpp) (file)
 - [frame_executor.hpp](api-ui-frame__executor_8hpp) (file)
+- [grid_layout.hpp](api-ui-grid__layout_8hpp) (file)
 - [image_fit.hpp](api-ui-image__fit_8hpp) (file)
 - [input_session.hpp](api-ui-input__session_8hpp) (file)
 - [layout_boundary.hpp](api-ui-layout__boundary_8hpp) (file)
@@ -62,6 +64,11 @@
 - [atlas::ui::fixed_item_options](api-ui-structatlas_1_1ui_1_1fixed__item__options) (struct)
 - [atlas::ui::frame_limits](api-ui-structatlas_1_1ui_1_1frame__limits) (struct)
 - [atlas::ui::frame_statistics](api-ui-structatlas_1_1ui_1_1frame__statistics) (struct)
+- [atlas::ui::grid_cell](api-ui-structatlas_1_1ui_1_1grid__cell) (struct)
+- [atlas::ui::grid_definition](api-ui-structatlas_1_1ui_1_1grid__definition) (struct)
+- [atlas::ui::grid_slot](api-ui-structatlas_1_1ui_1_1grid__slot) (struct)
+- [atlas::ui::grid_slot_record](api-ui-structatlas_1_1ui_1_1grid__slot__record) (struct)
+- [atlas::ui::grid_track](api-ui-structatlas_1_1ui_1_1grid__track) (struct)
 - [atlas::ui::horizontal_layout](api-ui-structatlas_1_1ui_1_1horizontal__layout) (struct)
 - [atlas::ui::image_placement](api-ui-structatlas_1_1ui_1_1image__placement) (struct)
 - [atlas::ui::image_sampling](api-ui-structatlas_1_1ui_1_1image__sampling) (struct)

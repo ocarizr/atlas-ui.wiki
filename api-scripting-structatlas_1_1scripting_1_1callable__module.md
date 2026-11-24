@@ -2,7 +2,7 @@
 
 [Library index](library-scripting)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/scripting/include/atlas/scripting/callables.hpp#L70)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/scripting/include/atlas/scripting/callables.hpp#L70)
 
 Resolve a catalog-backed entry module; modules never open files themselves.
 
@@ -16,7 +16,7 @@ Resolve a catalog-backed entry module; modules never open files themselves.
 std::string atlas::scripting::callable_module::source
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/scripting/include/atlas/scripting/callables.hpp#L72)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/scripting/include/atlas/scripting/callables.hpp#L72)
 
 Registered source identity imported by the entrypoint.
 
@@ -28,7 +28,7 @@ Registered source identity imported by the entrypoint.
 callable_origin atlas::scripting::callable_module::origin
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/scripting/include/atlas/scripting/callables.hpp#L73)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/scripting/include/atlas/scripting/callables.hpp#L73)
 
 Namespace and contribution scope.
 

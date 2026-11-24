@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/ui_content/include/atlas/ui_content/document.hpp#L136)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/ui_content/include/atlas/ui_content/document.hpp#L137)
 
 Borrowed XML payload and diagnostic identity.
 
@@ -16,7 +16,7 @@ Borrowed XML payload and diagnostic identity.
 std::string_view atlas::ui_content::xml_source::bytes
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/ui_content/include/atlas/ui_content/document.hpp#L138)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/ui_content/include/atlas/ui_content/document.hpp#L139)
 
 UTF-8 source from the storage boundary.
 
@@ -28,7 +28,7 @@ UTF-8 source from the storage boundary.
 std::string_view atlas::ui_content::xml_source::name = "UI document"
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/ui_content/include/atlas/ui_content/document.hpp#L139)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/ui_content/include/atlas/ui_content/document.hpp#L140)
 
 Diagnostic label.
 

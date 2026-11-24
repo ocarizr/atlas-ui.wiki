@@ -2,7 +2,7 @@
 
 [Library index](library-renderer_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L9)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L9)
 
 
 
@@ -34,7 +34,7 @@
 using atlas::renderer_content::image_request = content_request<std::shared_ptr<const image_data>>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L62)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L62)
 
 Decoded image result.
 
@@ -46,7 +46,7 @@ Decoded image result.
 using atlas::renderer_content::shader_request = content_request<std::string>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L63)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L63)
 
 Bounded in-memory HLSL source result.
 
@@ -60,7 +60,7 @@ Bounded in-memory HLSL source result.
 std::shared_ptr< const image_decoder > atlas::renderer_content::make_image_decoder()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/renderer_content/include/atlas/renderer_content/images.hpp#L47)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/renderer_content/include/atlas/renderer_content/images.hpp#L47)
 
 Select the native buffer-only decoder; SDK-free builds report unavailability.
 

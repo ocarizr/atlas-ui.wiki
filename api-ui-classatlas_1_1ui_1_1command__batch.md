@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/ui/include/atlas/ui/commands.hpp#L125)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/ui/include/atlas/ui/commands.hpp#L125)
 
 Owned immutable batch; const reads may run concurrently after safe publication.
 
@@ -16,7 +16,7 @@ Owned immutable batch; const reads may run concurrently after safe publication.
 std::uint64_t atlas::ui::command_batch::frame() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/ui/include/atlas/ui/commands.hpp#L128)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/ui/include/atlas/ui/commands.hpp#L128)
 
 Zero on a moved-from batch.
 
@@ -28,7 +28,7 @@ Zero on a moved-from batch.
 std::uint32_t atlas::ui::command_batch::ordinal() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/ui/include/atlas/ui/commands.hpp#L129)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/ui/include/atlas/ui/commands.hpp#L129)
 
 One-based sync-boundary identity within the frame.
 
@@ -40,7 +40,7 @@ One-based sync-boundary identity within the frame.
 std::uint64_t atlas::ui::command_batch::session() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/ui/include/atlas/ui/commands.hpp#L130)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/ui/include/atlas/ui/commands.hpp#L130)
 
 Owning tree identity, or zero for unbound packets.
 
@@ -52,7 +52,7 @@ Owning tree identity, or zero for unbound packets.
 std::span< const property_write > atlas::ui::command_batch::writes() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/ui/include/atlas/ui/commands.hpp#L132)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/ui/include/atlas/ui/commands.hpp#L132)
 
 Winners in original sequence order.
 
@@ -64,7 +64,7 @@ Winners in original sequence order.
 std::span< const command_conflict > atlas::ui::command_batch::conflicts() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/ui/include/atlas/ui/commands.hpp#L133)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/ui/include/atlas/ui/commands.hpp#L133)
 
 Sorted by winning sequence.
 

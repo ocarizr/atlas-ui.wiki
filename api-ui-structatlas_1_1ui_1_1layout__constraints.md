@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/ui/include/atlas/ui/layout_types.hpp#L48)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/ui/include/atlas/ui/layout_types.hpp#L48)
 
 Border-size bounds; only maxima may use positive infinity.
 
@@ -16,7 +16,7 @@ Border-size bounds; only maxima may use positive infinity.
 layout_extent atlas::ui::layout_constraints::minimum {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/ui/include/atlas/ui/layout_types.hpp#L50)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/ui/include/atlas/ui/layout_types.hpp#L50)
 
 Finite lower bound on each axis.
 
@@ -29,7 +29,7 @@ layout_extent atlas::ui::layout_constraints::maximum {std::numeric_limits<float>
                           std::numeric_limits<float>::infinity()}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/ui/include/atlas/ui/layout_types.hpp#L51)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/ui/include/atlas/ui/layout_types.hpp#L51)
 
 Unbounded by default.
 
@@ -43,7 +43,7 @@ Unbounded by default.
 bool atlas::ui::layout_constraints::operator==(const layout_constraints &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/ui/include/atlas/ui/layout_types.hpp#L53)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/ui/include/atlas/ui/layout_types.hpp#L53)
 
 Compare both bounds.
 

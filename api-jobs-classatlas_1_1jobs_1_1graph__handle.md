@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/jobs/include/atlas/jobs/job_graph.hpp#L85)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/jobs/include/atlas/jobs/job_graph.hpp#L85)
 
 Retained sealed-graph execution state for per-node status and original failures.
 
@@ -16,7 +16,7 @@ Retained sealed-graph execution state for per-node status and original failures.
 atlas::jobs::graph_handle::graph_handle()=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/jobs/include/atlas/jobs/job_graph.hpp#L89)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/jobs/include/atlas/jobs/job_graph.hpp#L89)
 
 Create an empty handle or retain one accepted sealed-graph execution.
 
@@ -28,7 +28,7 @@ Create an empty handle or retain one accepted sealed-graph execution.
 job_status atlas::jobs::graph_handle::status(const job_id &job) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/jobs/include/atlas/jobs/job_graph.hpp#L93)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/jobs/include/atlas/jobs/job_graph.hpp#L93)
 
 Read the current execution status; terminal status publishes immutable results.
 
@@ -42,7 +42,7 @@ Read the current execution status; terminal status publishes immutable results.
 std::exception_ptr atlas::jobs::graph_handle::exception(const job_id &job) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a7b8de968bb41a6f931b30175a4ff14df8d65c91/libs/jobs/include/atlas/jobs/job_graph.hpp#L95)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/jobs/include/atlas/jobs/job_graph.hpp#L95)
 
 Only directly failed callbacks have an exception; skipped jobs have none.
 
