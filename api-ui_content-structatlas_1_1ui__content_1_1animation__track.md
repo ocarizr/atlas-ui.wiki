@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/ui_content/include/atlas/ui_content/animation.hpp#L36)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui_content/include/atlas/ui_content/animation.hpp#L36)
 
 One absolute scalar property addressed by a document-local ID.
 
@@ -16,7 +16,7 @@ One absolute scalar property addressed by a document-local ID.
 std::string atlas::ui_content::animation_track::element
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/ui_content/include/atlas/ui_content/animation.hpp#L38)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui_content/include/atlas/ui_content/animation.hpp#L38)
 
 Authored target ID.
 
@@ -28,7 +28,7 @@ Authored target ID.
 ui::property atlas::ui_content::animation_track::property
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/ui_content/include/atlas/ui_content/animation.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui_content/include/atlas/ui_content/animation.hpp#L39)
 
 Supported numeric command property.
 
@@ -40,7 +40,7 @@ Supported numeric command property.
 std::vector<animation_key> atlas::ui_content::animation_track::keys
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/ui_content/include/atlas/ui_content/animation.hpp#L40)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui_content/include/atlas/ui_content/animation.hpp#L40)
 
 Strictly ordered nonnegative key times.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/jobs/include/atlas/jobs/job_observer.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/jobs/include/atlas/jobs/job_observer.hpp#L1)
 
 Optional terminal observation without adding diagnostic vendors to the scheduler.
 

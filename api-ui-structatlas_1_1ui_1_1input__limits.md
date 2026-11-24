@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/ui/include/atlas/ui/input_session.hpp#L125)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/input_session.hpp#L125)
 
 Metadata and command/scheduler allocations have separate accounting.
 
@@ -16,7 +16,7 @@ Metadata and command/scheduler allocations have separate accounting.
 std::size_t atlas::ui::input_limits::max_nodes = 65536
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/ui/include/atlas/ui/input_session.hpp#L127)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/input_session.hpp#L127)
 
 Captured presentation bound, at most 65536.
 
@@ -28,7 +28,7 @@ Captured presentation bound, at most 65536.
 std::size_t atlas::ui::input_limits::max_bindings = 1024
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/ui/include/atlas/ui/input_session.hpp#L128)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/input_session.hpp#L128)
 
 Registered handlers including pending retirement.
 
@@ -40,7 +40,7 @@ Registered handlers including pending retirement.
 std::size_t atlas::ui::input_limits::max_events = 256
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/ui/include/atlas/ui/input_session.hpp#L129)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/input_session.hpp#L129)
 
 Validated input packets per frame, at most 4096.
 
@@ -52,7 +52,7 @@ Validated input packets per frame, at most 4096.
 std::size_t atlas::ui::input_limits::max_route_depth = 64
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/ui/include/atlas/ui/input_session.hpp#L130)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/input_session.hpp#L130)
 
 Maximum registered target ancestry, at most 65536.
 
@@ -64,7 +64,7 @@ Maximum registered target ancestry, at most 65536.
 std::size_t atlas::ui::input_limits::max_callbacks = 65536
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/ui/include/atlas/ui/input_session.hpp#L131)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/input_session.hpp#L131)
 
 Includes lifecycle/route/state deliveries per frame.
 

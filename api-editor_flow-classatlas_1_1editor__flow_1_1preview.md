@@ -2,7 +2,7 @@
 
 [Library index](library-editor_flow)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L33)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L33)
 
 Own one independent preview; services and loaders must outlive accepted reads.
 
@@ -16,7 +16,7 @@ Own one independent preview; services and loaders must outlive accepted reads.
 atlas::editor_flow::preview::preview(const jobs::job_dispatcher &jobs, std::shared_ptr< std::pmr::memory_resource > memory={}, diagnostics::services sinks={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L36)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L36)
 
 Reuse the application's job pool.
 
@@ -28,7 +28,7 @@ Reuse the application's job pool.
 atlas::editor_flow::preview::~preview()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L39)
 
 Cancel candidate reads and shut down owner lifecycle before releasing state.
 
@@ -40,7 +40,7 @@ Cancel candidate reads and shut down owner lifecycle before releasing state.
 atlas::editor_flow::preview::preview(const preview &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L40)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L40)
 
 Mutable input and Lua domains have one owner.
 
@@ -52,7 +52,7 @@ Mutable input and Lua domains have one owner.
 preview & atlas::editor_flow::preview::operator=(const preview &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L41)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L41)
 
 Never alias preview ownership.
 
@@ -64,7 +64,7 @@ Never alias preview ownership.
 void atlas::editor_flow::preview::apply(runtime_candidate candidate, ui_content::flow_loader loader, preview_registration registrations={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L43)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L43)
 
 Preflight all screens privately; failure preserves the last running preview.
 
@@ -76,7 +76,7 @@ Preflight all screens privately; failure preserves the last running preview.
 void atlas::editor_flow::preview::cancel()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L45)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L45)
 
 Drop only an unapplied replacement and pending runtime navigation.
 
@@ -88,7 +88,7 @@ Drop only an unapplied replacement and pending runtime navigation.
 void atlas::editor_flow::preview::restart()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L46)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L46)
 
 Reconstruct the last applied snapshot, independent of current edits.
 
@@ -100,7 +100,7 @@ Reconstruct the last applied snapshot, independent of current edits.
 void atlas::editor_flow::preview::stop()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L47)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L47)
 
 Cancel and retire active views; no source document is modified.
 
@@ -112,7 +112,7 @@ Cancel and retire active views; no source document is modified.
 std::vector< ui::paint_quad > atlas::editor_flow::preview::frame(ui::layout_rect bounds, std::span< const ui::input_event > events={}, ui_content::flow_frame_options options={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L49)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L49)
 
 Poll, synchronize and process real/replayed input through the shared viewport.
 
@@ -124,7 +124,7 @@ Poll, synchronize and process real/replayed input through the shared viewport.
 bool atlas::editor_flow::preview::request(std::string_view route)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L52)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L52)
 
 Explicit diagnostic traversal action.
 
@@ -136,7 +136,7 @@ Explicit diagnostic traversal action.
 bool atlas::editor_flow::preview::running() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L53)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L53)
 
 A complete preview has been installed.
 
@@ -148,7 +148,7 @@ A complete preview has been installed.
 bool atlas::editor_flow::preview::applying() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L54)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L54)
 
 A private replacement is still being validated.
 
@@ -160,7 +160,7 @@ A private replacement is still being validated.
 std::string_view atlas::editor_flow::preview::diagnostic() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L55)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L55)
 
 Last apply/runtime error or status.
 
@@ -172,7 +172,7 @@ Last apply/runtime error or status.
 ui_content::flow_status atlas::editor_flow::preview::status() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L56)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L56)
 
 Last runtime synchronization outcome.
 
@@ -184,7 +184,7 @@ Last runtime synchronization outcome.
 std::string_view atlas::editor_flow::preview::active_route() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L57)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L57)
 
 Last explicitly requested route.
 
@@ -196,7 +196,7 @@ Last explicitly requested route.
 std::vector< preview_screen > atlas::editor_flow::preview::presentation() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L58)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L58)
 
 Owned active-layer summary.
 
@@ -208,7 +208,7 @@ Owned active-layer summary.
 std::vector< std::pair< std::string, std::vector< std::string > > > atlas::editor_flow::preview::history() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L60)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L60)
 
 Copy lightweight region histories without retaining retired views.
 
@@ -220,7 +220,7 @@ Copy lightweight region histories without retaining retired views.
 std::vector< std::pair< std::string, bool > > atlas::editor_flow::preview::conditions() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L62)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L62)
 
 Bounded results.
 
@@ -232,7 +232,7 @@ Bounded results.
 traversal_plan atlas::editor_flow::preview::plan(std::string_view from, std::string_view to) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L64)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L64)
 
 Plan a structural path and identify routes requiring actual predicate evaluation.
 
@@ -244,7 +244,7 @@ Plan a structural path and identify routes requiring actual predicate evaluation
 std::vector< std::string > atlas::editor_flow::preview::routes() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L65)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L65)
 
 Applied diagnostic route choices.
 

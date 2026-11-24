@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/7482338358c1a44755efa4cb7a22127859a8d744/libs/mvvm)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/mvvm)
 
 - [atlas::mvvm::observer](api-mvvm-classatlas_1_1mvvm_1_1observer) (class)
 - [atlas::mvvm::schema](api-mvvm-classatlas_1_1mvvm_1_1schema) (class)

@@ -8,6 +8,7 @@
 - [ipc](library-ipc)
 - [jobs](library-jobs)
 - [jobs_diagnostics](library-jobs_diagnostics)
+- [localization](library-localization)
 - [memory](library-memory)
 - [mvvm](library-mvvm)
 - [mvvm_content](library-mvvm_content)

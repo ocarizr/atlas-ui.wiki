@@ -2,7 +2,7 @@
 
 [Library index](library-scripting)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/scripting/include/atlas/scripting/callables.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/scripting/include/atlas/scripting/callables.hpp#L27)
 
 Stable namespace prefix, independent of category labels or physical module paths.
 
@@ -16,7 +16,7 @@ Stable namespace prefix, independent of category labels or physical module paths
 std::string atlas::scripting::callable_origin::name
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/scripting/include/atlas/scripting/callables.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/scripting/include/atlas/scripting/callables.hpp#L29)
 
 IDs must begin with this prefix followed by a dot.
 
@@ -28,7 +28,7 @@ IDs must begin with this prefix followed by a dot.
 callable_origin_kind atlas::scripting::callable_origin::kind = callable_origin_kind::project
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/scripting/include/atlas/scripting/callables.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/scripting/include/atlas/scripting/callables.hpp#L30)
 
 Discovery/inspector grouping.
 
@@ -42,7 +42,7 @@ Discovery/inspector grouping.
 bool atlas::scripting::callable_origin::operator==(const callable_origin &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7482338358c1a44755efa4cb7a22127859a8d744/libs/scripting/include/atlas/scripting/callables.hpp#L31)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/scripting/include/atlas/scripting/callables.hpp#L31)
 
 Exact owner identity.
 
