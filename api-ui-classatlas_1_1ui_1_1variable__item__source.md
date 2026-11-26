@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/virtual_source.hpp#L66)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/virtual_source.hpp#L66)
 
 Exact variable-height prefix index; O(N) source storage is separate from realization.
 
@@ -18,7 +18,7 @@ Exact variable-height prefix index; O(N) source storage is separate from realiza
 atlas::ui::variable_item_source::variable_item_source(std::span< const item_description > items, std::shared_ptr< std::pmr::memory_resource > memory={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/virtual_source.hpp#L69)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/virtual_source.hpp#L69)
 
 Copy a validated immutable index.
 
@@ -30,7 +30,7 @@ Copy a validated immutable index.
 std::size_t atlas::ui::variable_item_source::count() const noexcept override
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/virtual_source.hpp#L72)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/virtual_source.hpp#L72)
 
 Number of logical rows.
 
@@ -42,7 +42,7 @@ Number of logical rows.
 float atlas::ui::variable_item_source::extent() const noexcept override
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/virtual_source.hpp#L73)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/virtual_source.hpp#L73)
 
 Sum of exact supplied heights.
 
@@ -54,7 +54,7 @@ Sum of exact supplied heights.
 logical_item atlas::ui::variable_item_source::item(std::size_t index) const override
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/virtual_source.hpp#L74)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/virtual_source.hpp#L74)
 
 Checked prefix geometry lookup.
 
@@ -66,7 +66,7 @@ Checked prefix geometry lookup.
 std::optional< std::size_t > atlas::ui::variable_item_source::find(item_key key) const override
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/virtual_source.hpp#L75)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/virtual_source.hpp#L75)
 
 Logarithmic key lookup.
 
@@ -78,7 +78,7 @@ Logarithmic key lookup.
 std::size_t atlas::ui::variable_item_source::locate(float position) const override
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/virtual_source.hpp#L76)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/virtual_source.hpp#L76)
 
 Logarithmic half-open extent lookup.
 

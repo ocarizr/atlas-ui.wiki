@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/input_session.hpp#L153)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/input_session.hpp#L172)
 
 No private pool, blocking worker or callbacks from jobs into mutable session state.
 
@@ -16,7 +16,7 @@ No private pool, blocking worker or callbacks from jobs into mutable session sta
 friend class detail::input_edit
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/input_session.hpp#L193)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/input_session.hpp#L241)
 
 Prepare recycling without publishing partial handlers.
 
@@ -30,7 +30,7 @@ Prepare recycling without publishing partial handlers.
 atlas::ui::input_session::input_session(element_tree &tree, input_limits limits={}, std::shared_ptr< std::pmr::memory_resource > memory={}, diagnostics::services destinations={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/input_session.hpp#L156)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/input_session.hpp#L175)
 
 Borrow a live owner tree.
 
@@ -42,7 +42,7 @@ Borrow a live owner tree.
 atlas::ui::input_session::~input_session()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/input_session.hpp#L159)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/input_session.hpp#L178)
 
 Owner-only, no implicit callbacks; explicit shutdown delivers cleanup.
 
@@ -54,7 +54,7 @@ Owner-only, no implicit callbacks; explicit shutdown delivers cleanup.
 atlas::ui::input_session::input_session(const input_session &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/input_session.hpp#L160)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/input_session.hpp#L179)
 
 One serial interaction owner.
 
@@ -66,7 +66,7 @@ One serial interaction owner.
 input_session & atlas::ui::input_session::operator=(const input_session &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/input_session.hpp#L161)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/input_session.hpp#L180)
 
 Never alias mutable state.
 
@@ -78,7 +78,7 @@ Never alias mutable state.
 void atlas::ui::input_session::bind(element_handle target, std::shared_ptr< input_handler > handler, interaction_options options={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/input_session.hpp#L162)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/input_session.hpp#L181)
 
 Between frames; retain handler ownership.
 
@@ -90,7 +90,7 @@ Between frames; retain handler ownership.
 void atlas::ui::input_session::configure(element_handle target, interaction_options options)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/input_session.hpp#L164)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/input_session.hpp#L183)
 
 Between frames only.
 
@@ -102,9 +102,174 @@ Between frames only.
 void atlas::ui::input_session::configure_scroll_navigation(scroll_navigation_actions actions)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/input_session.hpp#L165)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/input_session.hpp#L184)
 
 Between-frame semantic input mappings.
+
+<a name="classatlas_1_1ui_1_1input__session_1a557b49142a8612f0cdc8bb7f008744c1"></a>
+
+### `configure_navigation`
+
+```cpp
+void atlas::ui::input_session::configure_navigation(focus_navigation_actions actions={}, bool keyboard=true)
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/input_session.hpp#L187)
+
+Configure optional keyboard and global semantic navigation between frames.
+
+Opt into keys and/or globally mapped semantic focus requests between frames.
+
+
+Set sparse explicit/blocked destinations and ordered traversal metadata.
+
+<a name="classatlas_1_1ui_1_1input__session_1a6e25d47a24d1f125b0f3d11461f06ab7"></a>
+
+### `configure_navigation`
+
+```cpp
+void atlas::ui::input_session::configure_navigation(element_handle target, const focus_navigation_options &options)
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/input_session.hpp#L190)
+
+Configure a search group and optional group-targeted semantic actions.
+
+Set sparse explicit destinations, blocked directions and ordered focus policy.
+
+<a name="classatlas_1_1ui_1_1input__session_1a3ab842b5a5ffc3482441aa04b2b3cb96"></a>
+
+### `configure_navigation_scope`
+
+```cpp
+void atlas::ui::input_session::configure_navigation_scope(element_handle root, focus_navigation_scope options={})
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/input_session.hpp#L193)
+
+Configure a bounded group and optional independent next/previous actions.
+
+<a name="classatlas_1_1ui_1_1input__session_1ac7ba58fbbdcb595946b3aa093850874e"></a>
+
+### `reset_navigation_scope`
+
+```cpp
+void atlas::ui::input_session::reset_navigation_scope(element_handle root)
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/input_session.hpp#L195)
+
+Restore enclosing/root automatic policy.
+
+<a name="classatlas_1_1ui_1_1input__session_1ac7767f101258bdd4edbe47318e40a025"></a>
+
+### `navigate`
+
+```cpp
+bool atlas::ui::input_session::navigate(focus_direction direction, element_handle scope={})
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/input_session.hpp#L197)
+
+Move focus during an open owner frame without synthesizing activation.
+
+Move focus during an open frame; never synthesize activation.
+
+<a name="classatlas_1_1ui_1_1input__session_1afc33c56fdf9435a4dccb918bbe4b6f11"></a>
+
+### `configure_accessibility`
+
+```cpp
+void atlas::ui::input_session::configure_accessibility(element_handle target, accessible_element value)
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/input_session.hpp#L199)
+
+Between frames.
+
+<a name="classatlas_1_1ui_1_1input__session_1a76f9c7565c8148ee26afb7fefb3ca0d9"></a>
+
+### `reset_accessibility`
+
+```cpp
+void atlas::ui::input_session::reset_accessibility(element_handle target)
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/input_session.hpp#L202)
+
+Omit a decorative or no-longer-semantic node.
+
+<a name="classatlas_1_1ui_1_1input__session_1a2373be814ec8ff887a159621196c722a"></a>
+
+### `accessibility_nodes`
+
+```cpp
+std::vector< accessibility::node > atlas::ui::input_session::accessibility_nodes(accessibility_view view={}, const accessible_text &resolve={}) const
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/input_session.hpp#L204)
+
+Owner capture.
+
+<a name="classatlas_1_1ui_1_1input__session_1a2c2e062fb257084e383beaf786f6c559"></a>
+
+### `process_accessibility`
+
+```cpp
+void atlas::ui::input_session::process_accessibility(std::span< const accessibility::request > requests, element_handle modal_root={})
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/input_session.hpp#L206)
+
+Open input phase.
+
+<a name="classatlas_1_1ui_1_1input__session_1a13a039d141af9ec7744bbcc89245a80d"></a>
+
+### `configure_drag_source`
+
+```cpp
+void atlas::ui::input_session::configure_drag_source(element_handle target, drag_source_options options)
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/input_session.hpp#L208)
+
+Between frames.
+
+<a name="classatlas_1_1ui_1_1input__session_1a3cce6fd7f06c29b548340b14d7743ae7"></a>
+
+### `configure_drop_target`
+
+```cpp
+void atlas::ui::input_session::configure_drop_target(element_handle target, drop_target_options options)
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/input_session.hpp#L210)
+
+Between frames.
+
+<a name="classatlas_1_1ui_1_1input__session_1aaa42cef5f43c552c094a007c1699f928"></a>
+
+### `reset_drag_source`
+
+```cpp
+void atlas::ui::input_session::reset_drag_source(element_handle target)
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/input_session.hpp#L212)
+
+Remove a source at a boundary.
+
+<a name="classatlas_1_1ui_1_1input__session_1a5c1a3b5903430d4a1c8d2d4acb369c32"></a>
+
+### `reset_drop_target`
+
+```cpp
+void atlas::ui::input_session::reset_drop_target(element_handle target)
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/input_session.hpp#L213)
+
+Remove a destination at a boundary.
 
 <a name="classatlas_1_1ui_1_1input__session_1a9f0a35566467479079b4e929d2a38bc7"></a>
 
@@ -114,7 +279,7 @@ Between-frame semantic input mappings.
 void atlas::ui::input_session::unbind(element_handle target)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/input_session.hpp#L167)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/input_session.hpp#L214)
 
 Retire at next begin-frame, with disable/end cleanup.
 
@@ -126,7 +291,7 @@ Retire at next begin-frame, with disable/end cleanup.
 void atlas::ui::input_session::begin_frame(std::uint64_t frame, const element_snapshot &source, const layout_snapshot &geometry, float delta_seconds=0)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/input_session.hpp#L169)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/input_session.hpp#L216)
 
 Prepare matching geometry, begin commands, then start/enable registered handlers.
 
@@ -140,7 +305,7 @@ Prepare matching geometry, begin the tree's command frame, then start/enable han
 void atlas::ui::input_session::process(std::span< const input_event > events)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/input_session.hpp#L172)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/input_session.hpp#L219)
 
 Exactly once, before tick.
 
@@ -152,7 +317,7 @@ Exactly once, before tick.
 void atlas::ui::input_session::process_more(std::span< const input_event > events)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/input_session.hpp#L174)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/input_session.hpp#L221)
 
 Append routed packets before tick, sharing the original frame/event budget.
 
@@ -164,7 +329,7 @@ Append routed packets before tick, sharing the original frame/event budget.
 void atlas::ui::input_session::tick()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/input_session.hpp#L175)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/input_session.hpp#L222)
 
 Broadcast after input; callers can join work between serial stages.
 
@@ -176,7 +341,7 @@ Broadcast after input; callers can join work between serial stages.
 void atlas::ui::input_session::late_tick()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/input_session.hpp#L176)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/input_session.hpp#L223)
 
 Broadcast after tick and any caller-owned sync point.
 
@@ -188,7 +353,7 @@ Broadcast after tick and any caller-owned sync point.
 void atlas::ui::input_session::end_frame()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/input_session.hpp#L177)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/input_session.hpp#L224)
 
 Broadcast after late tick; caller seals/applies remaining commands.
 
@@ -200,7 +365,7 @@ Broadcast after late tick; caller seals/applies remaining commands.
 void atlas::ui::input_session::focus(element_handle target)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/input_session.hpp#L178)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/input_session.hpp#L225)
 
 During an open frame; empty clears focus.
 
@@ -212,7 +377,7 @@ During an open frame; empty clears focus.
 void atlas::ui::input_session::ensure_visible(element_handle target)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/input_session.hpp#L179)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/input_session.hpp#L226)
 
 Queue immediate minimal reveal through scroll ancestors.
 
@@ -224,7 +389,7 @@ Queue immediate minimal reveal through scroll ancestors.
 void atlas::ui::input_session::scroll_by(element_handle viewport, layout_point delta)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/input_session.hpp#L181)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/input_session.hpp#L228)
 
 Queue logical-unit scrolling, including semantic gamepad actions.
 
@@ -236,7 +401,7 @@ Queue logical-unit scrolling, including semantic gamepad actions.
 bool atlas::ui::input_session::can_focus(element_handle target) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/input_session.hpp#L184)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/input_session.hpp#L231)
 
 Check current input eligibility.
 
@@ -248,7 +413,7 @@ Check current input eligibility.
 element_handle atlas::ui::input_session::focused() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/input_session.hpp#L185)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/input_session.hpp#L232)
 
 Owner-only observation outside callbacks.
 
@@ -260,7 +425,7 @@ Owner-only observation outside callbacks.
 element_handle atlas::ui::input_session::captured() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/input_session.hpp#L186)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/input_session.hpp#L233)
 
 Primary-pointer capture, or empty.
 
@@ -272,7 +437,7 @@ Primary-pointer capture, or empty.
 element_handle atlas::ui::input_session::hovered() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/input_session.hpp#L187)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/input_session.hpp#L234)
 
 Geometric hover, independent of capture.
 
@@ -284,7 +449,7 @@ Geometric hover, independent of capture.
 element_handle atlas::ui::input_session::hit_test(layout_point point) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/input_session.hpp#L188)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/input_session.hpp#L235)
 
 Half-open bounds and ancestor clips.
 
@@ -296,7 +461,7 @@ Half-open bounds and ancestor clips.
 void atlas::ui::input_session::shutdown(std::uint64_t frame)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/input_session.hpp#L189)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/input_session.hpp#L236)
 
 New terminal command frame; disable/end exactly once.
 
@@ -308,7 +473,7 @@ New terminal command frame; disable/end exactly once.
 void atlas::ui::input_session::suspend(std::uint64_t frame)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/input_session.hpp#L190)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/input_session.hpp#L237)
 
 Release interaction and disable until the next frame.
 
@@ -320,7 +485,7 @@ Release interaction and disable until the next frame.
 input_statistics atlas::ui::input_session::statistics() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/input_session.hpp#L191)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/input_session.hpp#L238)
 
 Serial owner observation.
 

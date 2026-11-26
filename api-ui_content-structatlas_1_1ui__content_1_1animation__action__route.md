@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui_content/include/atlas/ui_content/animation.hpp#L98)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui_content/include/atlas/ui_content/animation.hpp#L98)
 
 Instance-local ViewModel action used as a declarative playback trigger.
 
@@ -16,7 +16,7 @@ Instance-local ViewModel action used as a declarative playback trigger.
 std::string_view atlas::ui_content::animation_action_route::context
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui_content/include/atlas/ui_content/animation.hpp#L100)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui_content/include/atlas/ui_content/animation.hpp#L100)
 
 Authored model context name.
 
@@ -28,7 +28,7 @@ Authored model context name.
 std::string_view atlas::ui_content::animation_action_route::action
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui_content/include/atlas/ui_content/animation.hpp#L101)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui_content/include/atlas/ui_content/animation.hpp#L101)
 
 Action defined by that model.
 

@@ -9,7 +9,7 @@ concept atlas::jobs::detail::empty_callable =
     (std::is_pointer_v<Function> && std::is_function_v<std::remove_pointer_t<Function>>)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L68)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L68)
 
 Stateless callable object or pointer to a free function; closures carrying state are rejected.
 

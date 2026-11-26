@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/input_session.hpp#L118)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/input_session.hpp#L135)
 
 Sparse registration policy, independent of geometry and widget type.
 
@@ -16,7 +16,7 @@ Sparse registration policy, independent of geometry and widget type.
 bool atlas::ui::interaction_options::enabled = true
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/input_session.hpp#L120)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/input_session.hpp#L137)
 
 A disabled registration also disables its descendants.
 
@@ -28,7 +28,7 @@ A disabled registration also disables its descendants.
 bool atlas::ui::interaction_options::hit_test = true
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/input_session.hpp#L121)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/input_session.hpp#L138)
 
 Own border participates even without a painted background.
 
@@ -40,7 +40,7 @@ Own border participates even without a painted background.
 bool atlas::ui::interaction_options::focusable = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/input_session.hpp#L122)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/input_session.hpp#L139)
 
 Explicit programmatic/response focus eligibility.
 

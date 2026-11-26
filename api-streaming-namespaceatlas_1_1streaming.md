@@ -2,7 +2,7 @@
 
 [Library index](library-streaming)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L24)
 
 
 
@@ -42,7 +42,7 @@
 using atlas::streaming::asset_bytes = std::pmr::vector<std::uint8_t>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L27)
 
 Owned contiguous bytes delivered immutably by the streamer.
 
@@ -54,7 +54,7 @@ Owned contiguous bytes delivered immutably by the streamer.
 using atlas::streaming::asset_source = std::variant<memory_asset, loose_file_asset>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L44)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L44)
 
 Registered memory or authorized loose-file source, hidden from media consumers.
 
@@ -66,7 +66,7 @@ Registered memory or authorized loose-file source, hidden from media consumers.
 using atlas::streaming::asset_catalog = std::unordered_map<std::string, asset_source>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L46)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L46)
 
 Immutable logical asset-ID to registered source mapping.
 
@@ -78,7 +78,7 @@ Immutable logical asset-ID to registered source mapping.
 using atlas::streaming::read_result = std::variant<std::shared_ptr<const asset_bytes>, std::exception_ptr>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L121)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L121)
 
 Owned immutable exact bytes or the original acquisition failure.
 
@@ -90,7 +90,7 @@ Owned immutable exact bytes or the original acquisition failure.
 using atlas::streaming::read_completion = std::function<void(read_result)>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L123)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L123)
 
 Ready-result callback executed as CPU work; it must not block on another read.
 
@@ -102,7 +102,7 @@ Ready-result callback executed as CPU work; it must not block on another read.
 using atlas::streaming::typed_read_completion = std::function<void(read_stamp, read_result)>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L66)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L66)
 
 Ready callback owns its result and carries the generation to the publication owner.
 
@@ -116,7 +116,7 @@ Ready callback owns its result and carries the generation to the publication own
 storage_mount atlas::streaming::prepare_loose_mount(const assets::catalog &catalog, std::span< const source_root > roots, const diagnostics::services &sinks={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L44)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L44)
 
 Validate canonical containment and logical lengths before registering loose files.
 

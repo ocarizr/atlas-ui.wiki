@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui_content)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui_content)
 
 - [animation.hpp](api-ui_content-animation_8hpp) (file)
 - [atlas::ui_content::flow_load](api-ui_content-classatlas_1_1ui__content_1_1flow__load) (class)
@@ -35,6 +35,7 @@
 - [atlas::ui_content::behavior](api-ui_content-structatlas_1_1ui__content_1_1behavior) (struct)
 - [atlas::ui_content::construction](api-ui_content-structatlas_1_1ui__content_1_1construction) (struct)
 - [atlas::ui_content::document](api-ui_content-structatlas_1_1ui__content_1_1document) (struct)
+- [atlas::ui_content::drag_source_definition](api-ui_content-structatlas_1_1ui__content_1_1drag__source__definition) (struct)
 - [atlas::ui_content::element](api-ui_content-structatlas_1_1ui__content_1_1element) (struct)
 - [atlas::ui_content::event_action](api-ui_content-structatlas_1_1ui__content_1_1event__action) (struct)
 - [atlas::ui_content::flow_condition_binding](api-ui_content-structatlas_1_1ui__content_1_1flow__condition__binding) (struct)
@@ -48,10 +49,12 @@
 - [atlas::ui_content::flow_region](api-ui_content-structatlas_1_1ui__content_1_1flow__region) (struct)
 - [atlas::ui_content::flow_screen](api-ui_content-structatlas_1_1ui__content_1_1flow__screen) (struct)
 - [atlas::ui_content::flow_transition](api-ui_content-structatlas_1_1ui__content_1_1flow__transition) (struct)
+- [atlas::ui_content::focus_navigation](api-ui_content-structatlas_1_1ui__content_1_1focus__navigation) (struct)
 - [atlas::ui_content::material_instance](api-ui_content-structatlas_1_1ui__content_1_1material__instance) (struct)
 - [atlas::ui_content::material_shader_source](api-ui_content-structatlas_1_1ui__content_1_1material__shader__source) (struct)
 - [atlas::ui_content::material_template](api-ui_content-structatlas_1_1ui__content_1_1material__template) (struct)
 - [atlas::ui_content::model_context](api-ui_content-structatlas_1_1ui__content_1_1model__context) (struct)
+- [atlas::ui_content::navigation_input](api-ui_content-structatlas_1_1ui__content_1_1navigation__input) (struct)
 - [atlas::ui_content::popup_overrides](api-ui_content-structatlas_1_1ui__content_1_1popup__overrides) (struct)
 - [atlas::ui_content::popup_policy](api-ui_content-structatlas_1_1ui__content_1_1popup__policy) (struct)
 - [atlas::ui_content::prepared_dependency](api-ui_content-structatlas_1_1ui__content_1_1prepared__dependency) (struct)

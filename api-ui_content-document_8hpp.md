@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui_content/include/atlas/ui_content/document.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui_content/include/atlas/ui_content/document.hpp#L1)
 
 Versioned viewport UI authoring data and its XML boundary.
 
@@ -19,6 +19,12 @@ Versioned viewport UI authoring data and its XML boundary.
 - [atlas::ui_content::sibling_boundary](api-ui_content-structatlas_1_1ui__content_1_1sibling__boundary)
 
 - [atlas::ui_content::scrollbar_link](api-ui_content-structatlas_1_1ui__content_1_1scrollbar__link)
+
+- [atlas::ui_content::focus_navigation](api-ui_content-structatlas_1_1ui__content_1_1focus__navigation)
+
+- [atlas::ui_content::navigation_input](api-ui_content-structatlas_1_1ui__content_1_1navigation__input)
+
+- [atlas::ui_content::drag_source_definition](api-ui_content-structatlas_1_1ui__content_1_1drag__source__definition)
 
 - [atlas::ui_content::element](api-ui_content-structatlas_1_1ui__content_1_1element)
 

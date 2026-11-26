@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/paint_engine.hpp#L10)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/paint_engine.hpp#L10)
 
 Fixed value-only vertex independent of the renderer ABI.
 
@@ -16,7 +16,7 @@ Fixed value-only vertex independent of the renderer ABI.
 layout_point atlas::ui::paint_vertex::position
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/paint_engine.hpp#L12)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/paint_engine.hpp#L12)
 
 Logical viewport position, including inherited transforms.
 
@@ -28,7 +28,7 @@ Logical viewport position, including inherited transforms.
 layout_point atlas::ui::paint_vertex::uv
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/paint_engine.hpp#L13)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/paint_engine.hpp#L13)
 
 Normalized texture coordinates.
 
@@ -40,7 +40,7 @@ Normalized texture coordinates.
 std::array<float, 4> atlas::ui::paint_vertex::color
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/paint_engine.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/paint_engine.hpp#L14)
 
 Straight-alpha color including inherited opacity.
 
@@ -54,7 +54,7 @@ Straight-alpha color including inherited opacity.
 bool atlas::ui::paint_vertex::operator==(const paint_vertex &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/ui/include/atlas/ui/paint_engine.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/paint_engine.hpp#L15)
 
 Reference numeric comparison.
 

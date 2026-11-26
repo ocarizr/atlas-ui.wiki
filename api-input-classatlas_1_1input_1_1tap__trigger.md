@@ -2,7 +2,7 @@
 
 [Library index](library-input)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/input/include/atlas/input/processors.hpp#L104)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/input/include/atlas/input/processors.hpp#L104)
 
 A null action trigger implements ordinary press/value behavior.
 
@@ -18,7 +18,7 @@ A null action trigger implements ordinary press/value behavior.
 atlas::input::tap_trigger::tap_trigger(double seconds)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/input/include/atlas/input/processors.hpp#L107)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/input/include/atlas/input/processors.hpp#L107)
 
 Finite positive maximum tap duration.
 
@@ -30,7 +30,7 @@ Finite positive maximum tap duration.
 trigger_decision atlas::input::tap_trigger::evaluate(trigger_sample sample) const override
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c7aafda8e7bdfc6260655d579e9891ed408e790b/libs/input/include/atlas/input/processors.hpp#L108)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/input/include/atlas/input/processors.hpp#L108)
 
 Perform on timely release.
 

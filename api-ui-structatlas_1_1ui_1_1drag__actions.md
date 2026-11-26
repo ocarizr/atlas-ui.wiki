@@ -1,0 +1,94 @@
+# atlas::ui::drag_actions
+
+[Library index](library-ui)
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/drag_drop.hpp#L137)
+
+Device-independent bindings; all zero leaves the optional keyboard controls enabled.
+
+## Public Attrib
+
+<a name="structatlas_1_1ui_1_1drag__actions_1a555d728c913e75cb9840038e096d4da7"></a>
+
+### `lift`
+
+```cpp
+std::uint32_t atlas::ui::drag_actions::lift = 0
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/drag_drop.hpp#L139)
+
+Lift the focused configured source.
+
+<a name="structatlas_1_1ui_1_1drag__actions_1a9b9964c2d2df7fdc6f494d28a9264703"></a>
+
+### `confirm`
+
+```cpp
+std::uint32_t atlas::ui::drag_actions::confirm = 0
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/drag_drop.hpp#L140)
+
+Request a drop on the current destination.
+
+<a name="structatlas_1_1ui_1_1drag__actions_1a340a33b9c4a3b2c22e61774f10775635"></a>
+
+### `cancel`
+
+```cpp
+std::uint32_t atlas::ui::drag_actions::cancel = 0
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/drag_drop.hpp#L141)
+
+Cancel without application mutation.
+
+<a name="structatlas_1_1ui_1_1drag__actions_1ad5b28e617e50321bd045057ca8139110"></a>
+
+### `next`
+
+```cpp
+std::uint32_t atlas::ui::drag_actions::next = 0
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/drag_drop.hpp#L142)
+
+Next configured destination across participating panels.
+
+<a name="structatlas_1_1ui_1_1drag__actions_1a2e569b3266753bbfc3c1e1e180019cba"></a>
+
+### `previous`
+
+```cpp
+std::uint32_t atlas::ui::drag_actions::previous = 0
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/drag_drop.hpp#L143)
+
+Previous configured destination.
+
+<a name="structatlas_1_1ui_1_1drag__actions_1a20d05d7d40a233163c9bc13c9ca8e7a0"></a>
+
+### `copy`
+
+```cpp
+std::uint32_t atlas::ui::drag_actions::copy = 0
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/drag_drop.hpp#L144)
+
+Explicit copy preference.
+
+<a name="structatlas_1_1ui_1_1drag__actions_1aa4a576cc05b71ec2482e4a9ee6c5f70b"></a>
+
+### `move`
+
+```cpp
+std::uint32_t atlas::ui::drag_actions::move = 0
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/drag_drop.hpp#L145)
+
+Explicit move preference.
+
