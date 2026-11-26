@@ -9,7 +9,7 @@ concept atlas::jobs::detail::completion_function =
     std::same_as<std::invoke_result_t<Function&, job_context&, const task_handle&>, void>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L74)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L74)
 
 Capture-free notification accepting its context and immutable completed source handle.
 

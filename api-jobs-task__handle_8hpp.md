@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/jobs/include/atlas/jobs/task_handle.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/jobs/include/atlas/jobs/task_handle.hpp#L1)
 
 Retained direct-task outcomes, timing and coordinator observation.
 

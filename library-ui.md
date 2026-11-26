@@ -2,9 +2,11 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/ui)
 
 - [accessibility.hpp](api-ui-accessibility_8hpp) (file)
+- [accessibility_frame.hpp](api-ui-accessibility__frame_8hpp) (file)
+- [atlas::ui::accessibility_frame](api-ui-classatlas_1_1ui_1_1accessibility__frame) (class)
 - [atlas::ui::command_batch](api-ui-classatlas_1_1ui_1_1command__batch) (class)
 - [atlas::ui::command_buffer](api-ui-classatlas_1_1ui_1_1command__buffer) (class)
 - [atlas::ui::detail::phase_task](api-ui-classatlas_1_1ui_1_1detail_1_1phase__task) (class)

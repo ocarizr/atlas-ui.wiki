@@ -2,7 +2,7 @@
 
 [Library index](library-accessibility)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/accessibility/include/atlas/accessibility/channel.hpp#L84)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/accessibility/include/atlas/accessibility/channel.hpp#L84)
 
 Value-only request; acceptance is asynchronous, never application execution.
 
@@ -16,7 +16,7 @@ Value-only request; acceptance is asynchronous, never application execution.
 identity atlas::accessibility::request::target
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/accessibility/include/atlas/accessibility/channel.hpp#L86)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/accessibility/include/atlas/accessibility/channel.hpp#L86)
 
 Revalidated again after draining.
 
@@ -28,7 +28,7 @@ Revalidated again after draining.
 action atlas::accessibility::request::operation = action::focus
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/accessibility/include/atlas/accessibility/channel.hpp#L87)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/accessibility/include/atlas/accessibility/channel.hpp#L87)
 
 Supported operation.
 

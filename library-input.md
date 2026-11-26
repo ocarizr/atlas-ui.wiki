@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/input)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/input)
 
 - [atlas::input::axis_modifier](api-input-classatlas_1_1input_1_1axis__modifier) (class)
 - [atlas::input::deadzone_modifier](api-input-classatlas_1_1input_1_1deadzone__modifier) (class)
@@ -16,6 +16,7 @@
 - [atlas::input::normalize_modifier](api-input-classatlas_1_1input_1_1normalize__modifier) (class)
 - [atlas::input::scale_modifier](api-input-classatlas_1_1input_1_1scale__modifier) (class)
 - [atlas::input::tap_trigger](api-input-classatlas_1_1input_1_1tap__trigger) (class)
+- [atlas::input::text_entry](api-input-classatlas_1_1input_1_1text__entry) (class)
 - [atlas::input::value_modifier](api-input-classatlas_1_1input_1_1value__modifier) (class)
 - [events.hpp](api-input-events_8hpp) (file)
 - [input_system.hpp](api-input-input__system_8hpp) (file)
@@ -36,3 +37,4 @@
 - [atlas::input::input_statistics](api-input-structatlas_1_1input_1_1input__statistics) (struct)
 - [atlas::input::input_value](api-input-structatlas_1_1input_1_1input__value) (struct)
 - [atlas::input::trigger_sample](api-input-structatlas_1_1input_1_1trigger__sample) (struct)
+- [text_entry.hpp](api-input-text__entry_8hpp) (file)

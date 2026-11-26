@@ -2,7 +2,7 @@
 
 [Library index](library-editor_flow)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/editor_flow/include/atlas/editor_flow/session.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/editor_flow/include/atlas/editor_flow/session.hpp#L35)
 
 Draft editing never mutates the last published runtime snapshot.
 
@@ -18,7 +18,7 @@ Draft editing never mutates the last published runtime snapshot.
 atlas::editor_flow::session::session(document source, bool saved=true, std::size_t history=64, diagnostics::services sinks={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/editor_flow/include/atlas/editor_flow/session.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/editor_flow/include/atlas/editor_flow/session.hpp#L39)
 
 Retain an independent document; bounded history counts retained revisions.
 
@@ -30,7 +30,7 @@ Retain an independent document; bounded history counts retained revisions.
 atlas::editor_flow::session::session(const session &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/editor_flow/include/atlas/editor_flow/session.hpp#L41)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/editor_flow/include/atlas/editor_flow/session.hpp#L41)
 
 One mutable coordinator owner.
 
@@ -42,7 +42,7 @@ One mutable coordinator owner.
 session & atlas::editor_flow::session::operator=(const session &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/editor_flow/include/atlas/editor_flow/session.hpp#L42)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/editor_flow/include/atlas/editor_flow/session.hpp#L42)
 
 Never copy history ownership.
 
@@ -54,7 +54,7 @@ Never copy history ownership.
 const document & atlas::editor_flow::session::current() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/editor_flow/include/atlas/editor_flow/session.hpp#L43)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/editor_flow/include/atlas/editor_flow/session.hpp#L43)
 
 Borrow until the next accepted edit.
 
@@ -66,7 +66,7 @@ Borrow until the next accepted edit.
 std::uint64_t atlas::editor_flow::session::revision() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/editor_flow/include/atlas/editor_flow/session.hpp#L44)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/editor_flow/include/atlas/editor_flow/session.hpp#L44)
 
 Stable revision, restored by undo/redo.
 
@@ -78,7 +78,7 @@ Stable revision, restored by undo/redo.
 bool atlas::editor_flow::session::dirty() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/editor_flow/include/atlas/editor_flow/session.hpp#L45)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/editor_flow/include/atlas/editor_flow/session.hpp#L45)
 
 True until this exact revision is saved.
 
@@ -90,7 +90,7 @@ True until this exact revision is saved.
 bool atlas::editor_flow::session::can_undo() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/editor_flow/include/atlas/editor_flow/session.hpp#L46)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/editor_flow/include/atlas/editor_flow/session.hpp#L46)
 
 Retained earlier revision exists.
 
@@ -102,7 +102,7 @@ Retained earlier revision exists.
 bool atlas::editor_flow::session::can_redo() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/editor_flow/include/atlas/editor_flow/session.hpp#L47)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/editor_flow/include/atlas/editor_flow/session.hpp#L47)
 
 Retained later revision exists.
 
@@ -114,7 +114,7 @@ Retained later revision exists.
 void atlas::editor_flow::session::apply(document source)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/editor_flow/include/atlas/editor_flow/session.hpp#L48)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/editor_flow/include/atlas/editor_flow/session.hpp#L48)
 
 Publish a structurally valid draft as one undoable edit.
 
@@ -126,7 +126,7 @@ Publish a structurally valid draft as one undoable edit.
 bool atlas::editor_flow::session::undo()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/editor_flow/include/atlas/editor_flow/session.hpp#L49)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/editor_flow/include/atlas/editor_flow/session.hpp#L49)
 
 Restore source, graph metadata and selection together.
 
@@ -138,7 +138,7 @@ Restore source, graph metadata and selection together.
 bool atlas::editor_flow::session::redo()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/editor_flow/include/atlas/editor_flow/session.hpp#L50)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/editor_flow/include/atlas/editor_flow/session.hpp#L50)
 
 Restore an exact previously accepted revision.
 
@@ -150,7 +150,7 @@ Restore an exact previously accepted revision.
 void atlas::editor_flow::session::mark_saved()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/editor_flow/include/atlas/editor_flow/session.hpp#L51)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/editor_flow/include/atlas/editor_flow/session.hpp#L51)
 
 Call only after durable source write and recovery cleanup.
 
@@ -162,7 +162,7 @@ Call only after durable source write and recovery cleanup.
 runtime_candidate atlas::editor_flow::session::compile(const asset_check &assets={}) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/editor_flow/include/atlas/editor_flow/session.hpp#L53)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/editor_flow/include/atlas/editor_flow/session.hpp#L53)
 
 Validate a private candidate against topology and optional immutable asset catalog.
 
@@ -174,7 +174,7 @@ Validate a private candidate against topology and optional immutable asset catal
 bool atlas::editor_flow::session::publish(const runtime_candidate &candidate)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/editor_flow/include/atlas/editor_flow/session.hpp#L55)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/editor_flow/include/atlas/editor_flow/session.hpp#L55)
 
 Reject foreign/stale candidates without changing the last valid runtime snapshot.
 
@@ -186,7 +186,7 @@ Reject foreign/stale candidates without changing the last valid runtime snapshot
 std::shared_ptr< const runtime_candidate > atlas::editor_flow::session::published() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/editor_flow/include/atlas/editor_flow/session.hpp#L57)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/editor_flow/include/atlas/editor_flow/session.hpp#L57)
 
 Retain the last valid runtime independently from dirty drafts and their history.
 

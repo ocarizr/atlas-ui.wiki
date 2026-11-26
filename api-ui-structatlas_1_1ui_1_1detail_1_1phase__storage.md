@@ -7,7 +7,7 @@ template <typename T>
 struct atlas::ui::detail::phase_storage
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/phase_results.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/ui/include/atlas/ui/phase_results.hpp#L27)
 
 Only the executing phase mutates this storage before publication.
 
@@ -21,7 +21,7 @@ Only the executing phase mutates this storage before publication.
 std::shared_ptr<std::pmr::memory_resource> atlas::ui::detail::phase_storage< T >::memory
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/phase_results.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/ui/include/atlas/ui/phase_results.hpp#L37)
 
 Outlives all values and container metadata.
 
@@ -33,7 +33,7 @@ Outlives all values and container metadata.
 phase_identity atlas::ui::detail::phase_storage< T >::identity
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/phase_results.hpp#L38)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/ui/include/atlas/ui/phase_results.hpp#L38)
 
 Immutable once the result is published.
 
@@ -45,7 +45,7 @@ Immutable once the result is published.
 std::pmr::vector<T> atlas::ui::detail::phase_storage< T >::values
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/phase_results.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/ui/include/atlas/ui/phase_results.hpp#L39)
 
 Exclusive slices during execution; const reads after join.
 
@@ -59,7 +59,7 @@ Exclusive slices during execution; const reads after join.
 atlas::ui::detail::phase_storage< T >::phase_storage(std::shared_ptr< std::pmr::memory_resource > resource, phase_identity id, std::size_t count)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0d725ebdbd9158ac5a16b3b0fac4ac72e5649329/libs/ui/include/atlas/ui/phase_results.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/ui/include/atlas/ui/phase_results.hpp#L29)
 
 Construct outputs before job admission; destruction retains the resource.
 
