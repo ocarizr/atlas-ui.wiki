@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/ui_content)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/ui_content)
 
 - [animation.hpp](api-ui_content-animation_8hpp) (file)
 - [atlas::ui_content::flow_load](api-ui_content-classatlas_1_1ui__content_1_1flow__load) (class)
@@ -17,6 +17,7 @@
 - [material.hpp](api-ui_content-material_8hpp) (file)
 - [atlas](api-ui_content-namespaceatlas) (namespace)
 - [atlas::ui_content](api-ui_content-namespaceatlas_1_1ui__content) (namespace)
+- [palette.hpp](api-ui_content-palette_8hpp) (file)
 - [prepared.hpp](api-ui_content-prepared_8hpp) (file)
 - [atlas::ui_content::action_binding](api-ui_content-structatlas_1_1ui__content_1_1action__binding) (struct)
 - [atlas::ui_content::animation_action_route](api-ui_content-structatlas_1_1ui__content_1_1animation__action__route) (struct)
@@ -55,6 +56,7 @@
 - [atlas::ui_content::material_template](api-ui_content-structatlas_1_1ui__content_1_1material__template) (struct)
 - [atlas::ui_content::model_context](api-ui_content-structatlas_1_1ui__content_1_1model__context) (struct)
 - [atlas::ui_content::navigation_input](api-ui_content-structatlas_1_1ui__content_1_1navigation__input) (struct)
+- [atlas::ui_content::palette_asset](api-ui_content-structatlas_1_1ui__content_1_1palette__asset) (struct)
 - [atlas::ui_content::popup_overrides](api-ui_content-structatlas_1_1ui__content_1_1popup__overrides) (struct)
 - [atlas::ui_content::popup_policy](api-ui_content-structatlas_1_1ui__content_1_1popup__policy) (struct)
 - [atlas::ui_content::prepared_dependency](api-ui_content-structatlas_1_1ui__content_1_1prepared__dependency) (struct)

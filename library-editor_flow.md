@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/editor_flow)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/editor_flow)
 
 - [canvas.hpp](api-editor_flow-canvas_8hpp) (file)
 - [atlas::editor_flow::canvas](api-editor_flow-classatlas_1_1editor__flow_1_1canvas) (class)

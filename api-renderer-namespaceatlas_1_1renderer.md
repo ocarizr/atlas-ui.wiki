@@ -2,7 +2,7 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/renderer/include/atlas/renderer/passes.hpp#L10)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/renderer/include/atlas/renderer/passes.hpp#L10)
 
 
 
@@ -82,7 +82,7 @@
 shader_program
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/renderer/include/atlas/renderer/passes.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/renderer/include/atlas/renderer/passes.hpp#L20)
 
 Builtin shaders or caller-provided in-memory HLSL using the same ABI.
 
@@ -118,7 +118,7 @@ R8 linear coverage modulates glyph or mask opacity.
 blend_mode
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/renderer/include/atlas/renderer/passes.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/renderer/include/atlas/renderer/passes.hpp#L28)
 
 Color composition policy, independent of UI concepts.
 
@@ -148,7 +148,7 @@ Source RGB already includes alpha.
 depth_mode
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/renderer/include/atlas/renderer/passes.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/renderer/include/atlas/renderer/passes.hpp#L35)
 
 Optional D32 depth testing.
 
@@ -178,7 +178,7 @@ Less-or-equal comparison without depth writes.
 pixel_resource_policy
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/renderer/include/atlas/renderer/passes.hpp#L43)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/renderer/include/atlas/renderer/passes.hpp#L43)
 
 Optional exact pixel resource contract for reusable material shader families.
 
@@ -208,7 +208,7 @@ Require 16 bytes at pixel b1 and a texture at t0.
 load_action
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/renderer/include/atlas/renderer/passes.hpp#L106)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/renderer/include/atlas/renderer/passes.hpp#L106)
 
 Attachment initialization contract.
 
@@ -232,7 +232,7 @@ Require previously initialized stored contents.
 store_action
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/renderer/include/atlas/renderer/passes.hpp#L112)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/renderer/include/atlas/renderer/passes.hpp#L112)
 
 Whether later passes may observe the resulting attachment contents.
 
@@ -256,7 +256,7 @@ Contents become undefined after this pass.
 adapter_preference
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/renderer/include/atlas/renderer/renderer.hpp#L31)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/renderer/include/atlas/renderer/renderer.hpp#L31)
 
 Device adapter selection policy.
 
@@ -280,7 +280,7 @@ Select the WARP software adapter explicitly.
 device_condition
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/renderer/include/atlas/renderer/renderer.hpp#L40)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/renderer/include/atlas/renderer/renderer.hpp#L40)
 
 Terminal device-loss classification; automatic in-place recovery is not attempted.
 
@@ -322,7 +322,7 @@ Other terminal driver/device failure.
 debug_validation
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/renderer/include/atlas/renderer/renderer.hpp#L76)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/renderer/include/atlas/renderer/renderer.hpp#L76)
 
 Optional native validation, with an explicit required mode for development.
 
@@ -352,7 +352,7 @@ Fail initialization if native validation cannot be enabled.
 frame_result
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/renderer/include/atlas/renderer/renderer.hpp#L121)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/renderer/include/atlas/renderer/renderer.hpp#L121)
 
 Submission outcome; occluded and suspended surfaces should not busy-spin.
 
@@ -388,7 +388,7 @@ The native owner requested close; no commands were submitted.
 resource_state
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/renderer/include/atlas/renderer/resources.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/renderer/include/atlas/renderer/resources.hpp#L39)
 
 Explicit scheduled resource state on the single queue.
 
@@ -430,7 +430,7 @@ Depth attachment read/write state.
 texture_role
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/renderer/include/atlas/renderer/resources.hpp#L52)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/renderer/include/atlas/renderer/resources.hpp#L52)
 
 Texture allocation capabilities fixed at creation.
 
@@ -460,7 +460,7 @@ D32 depth output, not sampleable.
 texture_format
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/renderer/include/atlas/renderer/resources.hpp#L67)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/renderer/include/atlas/renderer/resources.hpp#L67)
 
 Texel storage and transfer function used by shader views and attachments.
 
@@ -504,7 +504,7 @@ IEEE float depth.
 using atlas::renderer::pipeline_handle = resource_handle<pipeline_tag>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/renderer/include/atlas/renderer/passes.hpp#L70)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/renderer/include/atlas/renderer/passes.hpp#L70)
 
 Renderer-local generation and provenance.
 
@@ -516,7 +516,7 @@ Renderer-local generation and provenance.
 using atlas::renderer::buffer_handle = resource_handle<buffer_tag>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/renderer/include/atlas/renderer/resources.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/renderer/include/atlas/renderer/resources.hpp#L28)
 
 Typed GPU buffer identity.
 
@@ -528,7 +528,7 @@ Typed GPU buffer identity.
 using atlas::renderer::texture_handle = resource_handle<texture_tag>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/renderer/include/atlas/renderer/resources.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/renderer/include/atlas/renderer/resources.hpp#L29)
 
 Typed 2D texture identity.
 
@@ -540,7 +540,7 @@ Typed 2D texture identity.
 using atlas::renderer::descriptor_handle = resource_handle<descriptor_tag>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/renderer/include/atlas/renderer/resources.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/renderer/include/atlas/renderer/resources.hpp#L30)
 
 Typed texture SRV identity.
 
@@ -554,7 +554,7 @@ Typed texture SRV identity.
 bool atlas::renderer::backend_available() noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/renderer/include/atlas/renderer/renderer.hpp#L148)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/renderer/include/atlas/renderer/renderer.hpp#L148)
 
 Whether the native graphics backend was compiled.
 

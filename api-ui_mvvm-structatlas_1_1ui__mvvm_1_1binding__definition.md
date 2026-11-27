@@ -2,7 +2,7 @@
 
 [Library index](library-ui_mvvm)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/ui_mvvm/include/atlas/ui_mvvm/binding_session.hpp#L19)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/ui_mvvm/include/atlas/ui_mvvm/binding_session.hpp#L19)
 
 Data-oriented binding descriptor for future UI XML/editor authoring.
 
@@ -16,7 +16,7 @@ Data-oriented binding descriptor for future UI XML/editor authoring.
 std::string atlas::ui_mvvm::binding_definition::source
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/ui_mvvm/include/atlas/ui_mvvm/binding_session.hpp#L21)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/ui_mvvm/include/atlas/ui_mvvm/binding_session.hpp#L21)
 
 Field name resolved once against the selected schema.
 
@@ -28,7 +28,7 @@ Field name resolved once against the selected schema.
 ui::property atlas::ui_mvvm::binding_definition::target
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/ui_mvvm/include/atlas/ui_mvvm/binding_session.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/ui_mvvm/include/atlas/ui_mvvm/binding_session.hpp#L22)
 
 Built-in property on the separately resolved UI element.
 
@@ -40,7 +40,7 @@ Built-in property on the separately resolved UI element.
 binding_mode atlas::ui_mvvm::binding_definition::mode = binding_mode::one_way
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/ui_mvvm/include/atlas/ui_mvvm/binding_session.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/ui_mvvm/include/atlas/ui_mvvm/binding_session.hpp#L23)
 
 Direction contract.
 

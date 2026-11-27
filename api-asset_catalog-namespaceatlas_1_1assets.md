@@ -2,7 +2,7 @@
 
 [Library index](library-asset_catalog)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/asset_catalog/include/atlas/assets/catalog.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/asset_catalog/include/atlas/assets/catalog.hpp#L15)
 
 
 
@@ -36,7 +36,7 @@
 asset_type
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/asset_catalog/include/atlas/assets/catalog.hpp#L42)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/asset_catalog/include/atlas/assets/catalog.hpp#L42)
 
 Stable v1 type vocabulary persisted using lowercase names.
 
@@ -124,6 +124,12 @@ Overlay presentation with input and dismissal policy.
 
 Reusable UI composition, not a Flow destination.
 
+<a name="catalog_8hpp_1a071c9a7701043dfd8708035dc33a511fa5ca5a8d02077b7f6a0da48bda450f755"></a>
+
+#### `palette`
+
+Complete semantic color palette.
+
 ## Func
 
 <a name="catalog_8hpp_1a54903e1ab5c8874f0ea54871688852d0"></a>
@@ -134,7 +140,7 @@ Reusable UI composition, not a Flow destination.
 namespace_id atlas::assets::parse_namespace(std::string_view text)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/asset_catalog/include/atlas/assets/catalog.hpp#L33)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/asset_catalog/include/atlas/assets/catalog.hpp#L33)
 
 Parse exactly 32 lowercase hexadecimal digits for a nonzero namespace.
 
@@ -146,7 +152,7 @@ Parse exactly 32 lowercase hexadecimal digits for a nonzero namespace.
 std::string atlas::assets::format_namespace(namespace_id id)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/asset_catalog/include/atlas/assets/catalog.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/asset_catalog/include/atlas/assets/catalog.hpp#L35)
 
 Serialize a namespace to its canonical lowercase hexadecimal form.
 
@@ -158,7 +164,7 @@ Serialize a namespace to its canonical lowercase hexadecimal form.
 asset_id atlas::assets::parse_id(std::string_view text)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/asset_catalog/include/atlas/assets/catalog.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/asset_catalog/include/atlas/assets/catalog.hpp#L37)
 
 Parse a namespace, colon and 16 lowercase hexadecimal digits for the ordinal.
 
@@ -170,7 +176,7 @@ Parse a namespace, colon and 16 lowercase hexadecimal digits for the ordinal.
 std::string atlas::assets::format_id(asset_id id)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/asset_catalog/include/atlas/assets/catalog.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/asset_catalog/include/atlas/assets/catalog.hpp#L39)
 
 Serialize a valid persistent identity independently of any path or revision.
 
@@ -182,7 +188,7 @@ Serialize a valid persistent identity independently of any path or revision.
 bool atlas::assets::is_ui(asset_type type) noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/asset_catalog/include/atlas/assets/catalog.hpp#L61)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/asset_catalog/include/atlas/assets/catalog.hpp#L62)
 
 Recognize legacy UI and explicit presentation assets without treating media as UI.
 
@@ -194,7 +200,7 @@ Recognize legacy UI and explicit presentation assets without treating media as U
 asset_type atlas::assets::parse_type(std::string_view name)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/asset_catalog/include/atlas/assets/catalog.hpp#L64)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/asset_catalog/include/atlas/assets/catalog.hpp#L65)
 
 Read the exact v1 serialized name of a recognized asset type.
 
@@ -206,7 +212,7 @@ Read the exact v1 serialized name of a recognized asset type.
 std::string_view atlas::assets::format_type(asset_type type)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/asset_catalog/include/atlas/assets/catalog.hpp#L66)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/asset_catalog/include/atlas/assets/catalog.hpp#L67)
 
 Obtain the exact v1 name; unknown enumeration values are rejected.
 
@@ -218,7 +224,7 @@ Obtain the exact v1 name; unknown enumeration values are rejected.
 asset_id atlas::assets::allocate_id(catalog_document &draft)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/asset_catalog/include/atlas/assets/catalog.hpp#L118)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/asset_catalog/include/atlas/assets/catalog.hpp#L119)
 
 Allocate a fresh identity and advance the watermark without adding a record.
 
@@ -230,7 +236,7 @@ Allocate a fresh identity and advance the watermark without adding a record.
 catalog atlas::assets::read_xml(xml_source source, const diagnostics::services &sinks={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/asset_catalog/include/atlas/assets/catalog.hpp#L153)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/asset_catalog/include/atlas/assets/catalog.hpp#L154)
 
 Parse strict versioned XML from bytes acquired by the composition root.
 
@@ -242,7 +248,7 @@ Parse strict versioned XML from bytes acquired by the composition root.
 std::string atlas::assets::write_xml(const catalog &snapshot, const diagnostics::services &sinks={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/asset_catalog/include/atlas/assets/catalog.hpp#L155)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/asset_catalog/include/atlas/assets/catalog.hpp#L156)
 
 Produce deterministic canonical v1 XML; persistence is owned by the caller.
 

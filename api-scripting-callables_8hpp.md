@@ -2,7 +2,7 @@
 
 [Library index](library-scripting)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/scripting/include/atlas/scripting/callables.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/scripting/include/atlas/scripting/callables.hpp#L1)
 
 Typed reusable action/condition contracts owned by a scripting domain.
 

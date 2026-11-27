@@ -2,7 +2,7 @@
 
 [Library index](library-scripting)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/scripting/include/atlas/scripting/callables.hpp#L87)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/scripting/include/atlas/scripting/callables.hpp#L87)
 
 A read capability borrowed only during the current synchronous callback.
 
@@ -16,7 +16,7 @@ A read capability borrowed only during the current synchronous callback.
 friend class domain
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/scripting/include/atlas/scripting/callables.hpp#L95)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/scripting/include/atlas/scripting/callables.hpp#L95)
 
 Only the owning registry creates a capability.
 
@@ -28,7 +28,7 @@ Only the owning registry creates a capability.
 friend class detail::lua_vm
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/scripting/include/atlas/scripting/callables.hpp#L96)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/scripting/include/atlas/scripting/callables.hpp#L96)
 
 Protected Lua calls receive the same scoped capability.
 
@@ -42,7 +42,7 @@ Protected Lua calls receive the same scoped capability.
 detail::call_scope& atlas::scripting::condition_context::scope_
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/scripting/include/atlas/scripting/callables.hpp#L98)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/scripting/include/atlas/scripting/callables.hpp#L98)
 
 Never shared with a worker or retained by a descriptor.
 
@@ -56,7 +56,7 @@ Never shared with a worker or retained by a descriptor.
 mvvm::value atlas::scripting::condition_context::get(std::string_view field) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/scripting/include/atlas/scripting/callables.hpp#L90)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/scripting/include/atlas/scripting/callables.hpp#L90)
 
 Read committed model state by stable name.
 
@@ -68,7 +68,7 @@ Read committed model state by stable name.
 atlas::scripting::condition_context::condition_context(const condition_context &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/scripting/include/atlas/scripting/callables.hpp#L91)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/scripting/include/atlas/scripting/callables.hpp#L91)
 
 Never retain borrowed invocation state.
 
@@ -80,7 +80,7 @@ Never retain borrowed invocation state.
 condition_context & atlas::scripting::condition_context::operator=(const condition_context &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/scripting/include/atlas/scripting/callables.hpp#L93)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/scripting/include/atlas/scripting/callables.hpp#L93)
 
 Preserve scoped lifetime.
 
@@ -94,7 +94,7 @@ Preserve scoped lifetime.
 atlas::scripting::condition_context::condition_context(detail::call_scope &scope)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/scripting/include/atlas/scripting/callables.hpp#L97)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/scripting/include/atlas/scripting/callables.hpp#L97)
 
 Borrow one invocation.
 

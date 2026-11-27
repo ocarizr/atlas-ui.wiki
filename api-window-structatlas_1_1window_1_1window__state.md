@@ -2,7 +2,7 @@
 
 [Library index](library-window)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/window/include/atlas/window/window.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/window/include/atlas/window/window.hpp#L32)
 
 Snapshot produced by processing native window messages.
 
@@ -16,7 +16,7 @@ Snapshot produced by processing native window messages.
 std::uint32_t atlas::window::window_state::width = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/window/include/atlas/window/window.hpp#L34)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/window/include/atlas/window/window.hpp#L34)
 
 Current physical client width.
 
@@ -28,7 +28,7 @@ Current physical client width.
 std::uint32_t atlas::window::window_state::height = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/window/include/atlas/window/window.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/window/include/atlas/window/window.hpp#L35)
 
 Current physical client height.
 
@@ -40,7 +40,7 @@ Current physical client height.
 float atlas::window::window_state::dpi_scale = 1
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/window/include/atlas/window/window.hpp#L36)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/window/include/atlas/window/window.hpp#L36)
 
 Native DPI relative to 96 DPI.
 
@@ -52,7 +52,7 @@ Native DPI relative to 96 DPI.
 bool atlas::window::window_state::minimized = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/window/include/atlas/window/window.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/window/include/atlas/window/window.hpp#L37)
 
 Rendering should suspend while minimized.
 
@@ -64,7 +64,7 @@ Rendering should suspend while minimized.
 bool atlas::window::window_state::close_requested = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/window/include/atlas/window/window.hpp#L38)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/window/include/atlas/window/window.hpp#L38)
 
 Application should leave its loop.
 

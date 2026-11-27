@@ -2,7 +2,7 @@
 
 [Library index](library-ui_text)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/ui_text/include/atlas/ui_text/paint.hpp#L12)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/ui_text/include/atlas/ui_text/paint.hpp#L12)
 
 Placement, color and resident texture namespace for a shaped label.
 
@@ -16,7 +16,7 @@ Placement, color and resident texture namespace for a shaped label.
 std::size_t atlas::ui_text::paint_label::label = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/ui_text/include/atlas/ui_text/paint.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/ui_text/include/atlas/ui_text/paint.hpp#L14)
 
 Index in the packed atlas.
 
@@ -28,7 +28,7 @@ Index in the packed atlas.
 ui::layout_point atlas::ui_text::paint_label::origin
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/ui_text/include/atlas/ui_text/paint.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/ui_text/include/atlas/ui_text/paint.hpp#L15)
 
 Logical label origin in the viewport.
 
@@ -40,7 +40,7 @@ Logical label origin in the viewport.
 ui::layout_rect atlas::ui_text::paint_label::clip
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/ui_text/include/atlas/ui_text/paint.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/ui_text/include/atlas/ui_text/paint.hpp#L16)
 
 Ancestor/viewport clip.
 
@@ -52,7 +52,7 @@ Ancestor/viewport clip.
 std::array<float, 4> atlas::ui_text::paint_label::color {1, 1, 1, 1}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/ui_text/include/atlas/ui_text/paint.hpp#L17)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/ui_text/include/atlas/ui_text/paint.hpp#L17)
 
 Linear straight-alpha tint.
 
@@ -64,7 +64,7 @@ Linear straight-alpha tint.
 std::uint64_t atlas::ui_text::paint_label::first_texture_key = 1
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/ui_text/include/atlas/ui_text/paint.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/ui_text/include/atlas/ui_text/paint.hpp#L18)
 
 First application-reserved atlas texture key.
 

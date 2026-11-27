@@ -2,7 +2,7 @@
 
 [Library index](library-input)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/input/include/atlas/input/processors.hpp#L12)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/input/include/atlas/input/processors.hpp#L12)
 
 Consumers can extend processing without changing binding dispatch.
 
@@ -16,7 +16,7 @@ Consumers can extend processing without changing binding dispatch.
 virtual atlas::input::value_modifier::~value_modifier()=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/input/include/atlas/input/processors.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/input/include/atlas/input/processors.hpp#L15)
 
 Shared immutable processor ownership.
 
@@ -28,7 +28,7 @@ Shared immutable processor ownership.
 virtual input_value atlas::input::value_modifier::apply(input_value value) const =0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/input/include/atlas/input/processors.hpp#L17)
+[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/input/include/atlas/input/processors.hpp#L17)
 
 Fast finite transformation; no waits.
 

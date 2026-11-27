@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/5c07384a6b7cfe6d12b67ce0882121deaa98009b/libs/ui)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/ui)
 
 - [accessibility.hpp](api-ui-accessibility_8hpp) (file)
 - [accessibility_frame.hpp](api-ui-accessibility__frame_8hpp) (file)
@@ -25,6 +25,8 @@
 - [atlas::ui::layout_snapshot](api-ui-classatlas_1_1ui_1_1layout__snapshot) (class)
 - [atlas::ui::paint_engine](api-ui-classatlas_1_1ui_1_1paint__engine) (class)
 - [atlas::ui::paint_snapshot](api-ui-classatlas_1_1ui_1_1paint__snapshot) (class)
+- [atlas::ui::palette](api-ui-classatlas_1_1ui_1_1palette) (class)
+- [atlas::ui::palette_context](api-ui-classatlas_1_1ui_1_1palette__context) (class)
 - [atlas::ui::phase_results](api-ui-classatlas_1_1ui_1_1phase__results) (class)
 - [atlas::ui::row_context](api-ui-classatlas_1_1ui_1_1row__context) (class)
 - [atlas::ui::variable_item_source](api-ui-classatlas_1_1ui_1_1variable__item__source) (class)
@@ -50,6 +52,7 @@
 - [atlas::ui::detail](api-ui-namespaceatlas_1_1ui_1_1detail) (namespace)
 - [paint_engine.hpp](api-ui-paint__engine_8hpp) (file)
 - [paint_style.hpp](api-ui-paint__style_8hpp) (file)
+- [palette.hpp](api-ui-palette_8hpp) (file)
 - [panel_layout.hpp](api-ui-panel__layout_8hpp) (file)
 - [phase_results.hpp](api-ui-phase__results_8hpp) (file)
 - [phase_work.hpp](api-ui-phase__work_8hpp) (file)
@@ -119,6 +122,8 @@
 - [atlas::ui::paint_statistics](api-ui-structatlas_1_1ui_1_1paint__statistics) (struct)
 - [atlas::ui::paint_style](api-ui-structatlas_1_1ui_1_1paint__style) (struct)
 - [atlas::ui::paint_vertex](api-ui-structatlas_1_1ui_1_1paint__vertex) (struct)
+- [atlas::ui::palette_color](api-ui-structatlas_1_1ui_1_1palette__color) (struct)
+- [atlas::ui::palette_definition](api-ui-structatlas_1_1ui_1_1palette__definition) (struct)
 - [atlas::ui::phase_identity](api-ui-structatlas_1_1ui_1_1phase__identity) (struct)
 - [atlas::ui::phase_range](api-ui-structatlas_1_1ui_1_1phase__range) (struct)
 - [atlas::ui::property_write](api-ui-structatlas_1_1ui_1_1property__write) (struct)
