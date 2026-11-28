@@ -2,7 +2,7 @@
 
 [Library index](library-render_host)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/render_host/include/atlas/render_host/render_loop.hpp#L46)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/render_host/include/atlas/render_host/render_loop.hpp#L46)
 
 Explicit frame lead and shutdown diagnostics; executing work is additional to queue capacity.
 
@@ -16,7 +16,7 @@ Explicit frame lead and shutdown diagnostics; executing work is additional to qu
 std::size_t atlas::render_host::loop_options::capacity = 2
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/render_host/include/atlas/render_host/render_loop.hpp#L48)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/render_host/include/atlas/render_host/render_loop.hpp#L48)
 
 At most this many queued snapshots, plus one executing.
 
@@ -29,7 +29,7 @@ std::uint32_t atlas::render_host::loop_options::drain_timeout_ms =
 15000
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/render_host/include/atlas/render_host/render_loop.hpp#L49)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/render_host/include/atlas/render_host/render_loop.hpp#L49)
 
 Diagnostic deadline while the owner continues pumping.
 

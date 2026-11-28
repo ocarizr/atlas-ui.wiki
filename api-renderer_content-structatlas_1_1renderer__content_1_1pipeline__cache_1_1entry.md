@@ -2,7 +2,7 @@
 
 [Library index](library-renderer_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L58)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L58)
 
 One exact pipeline key and its renderer-owned native identity.
 
@@ -16,7 +16,7 @@ One exact pipeline key and its renderer-owned native identity.
 renderer::pipeline_description atlas::renderer_content::pipeline_cache::entry::description
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L60)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L60)
 
 Exact source, entries and render state key.
 
@@ -28,7 +28,7 @@ Exact source, entries and render state key.
 renderer::pipeline_handle atlas::renderer_content::pipeline_cache::entry::pipeline
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L62)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L62)
 
 Native pipeline owned until cache clear/destruction.
 

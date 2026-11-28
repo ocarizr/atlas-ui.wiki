@@ -2,7 +2,7 @@
 
 [Library index](library-mvvm_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/mvvm_content/include/atlas/mvvm_content/document.hpp#L10)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/mvvm_content/include/atlas/mvvm_content/document.hpp#L10)
 
 Bound XML/source processing separately from runtime dispatch budgets.
 
@@ -16,7 +16,7 @@ Bound XML/source processing separately from runtime dispatch budgets.
 std::size_t atlas::mvvm_content::content_limits::max_bytes = 1048576
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/mvvm_content/include/atlas/mvvm_content/document.hpp#L12)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/mvvm_content/include/atlas/mvvm_content/document.hpp#L12)
 
 Input/output XML bytes, at most 16777216.
 
@@ -28,7 +28,7 @@ Input/output XML bytes, at most 16777216.
 mvvm::schema_limits atlas::mvvm_content::content_limits::schema {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/mvvm_content/include/atlas/mvvm_content/document.hpp#L13)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/mvvm_content/include/atlas/mvvm_content/document.hpp#L13)
 
 Definition/type/text bounds.
 

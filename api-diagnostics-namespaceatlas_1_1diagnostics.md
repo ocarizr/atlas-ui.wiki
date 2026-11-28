@@ -2,7 +2,7 @@
 
 [Library index](library-diagnostics)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L20)
 
 
 
@@ -56,7 +56,7 @@
 log_level
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L20)
 
 Structured logging severity ordered from trace through disabled output.
 
@@ -110,7 +110,7 @@ Disable output for the matching category or logger.
 metric_kind
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L20)
 
 Cumulative counter versus last-value gauge aggregation policy.
 
@@ -136,7 +136,7 @@ Most recently accepted finite numeric value for a metric series.
 using atlas::diagnostics::metric_attributes = std::vector<std::pair<std::string, std::string>>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L28)
 
 Owned key/value dimensions; order is canonicalized before identifying a metric series.
 
@@ -150,7 +150,7 @@ Owned key/value dimensions; order is canonicalized before identifying a metric s
 bool atlas::diagnostics::instrumentation_enabled = ATLAS_PROFILING_ENABLED != 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L23)
 
 Whether library profiling probes are compiled for this configuration.
 
@@ -164,7 +164,7 @@ Whether library profiling probes are compiled for this configuration.
 void atlas::diagnostics::write(const services &destinations, log_level level, std::string_view category, std::string_view message) noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L33)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L33)
 
 Record lifecycle/failure messages without changing library outcomes.
 
@@ -176,7 +176,7 @@ Record lifecycle/failure messages without changing library outcomes.
 void atlas::diagnostics::validate(const logging_options &options)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L134)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L134)
 
 Reject invalid configuration, handles or descriptors before mutating execution state.
 
@@ -190,7 +190,7 @@ Reject invalid configuration, handles or descriptors before mutating execution s
 void atlas::diagnostics::validate(const metrics_options &options)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L100)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L100)
 
 Reject invalid configuration, handles or descriptors before mutating execution state.
 
@@ -204,7 +204,7 @@ Reject invalid configuration, handles or descriptors before mutating execution s
 void atlas::diagnostics::validate(const profiling_options &options)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L71)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L71)
 
 Reject invalid configuration, handles or descriptors before mutating execution state.
 
@@ -218,7 +218,7 @@ Reject invalid configuration, handles or descriptors before mutating execution s
 diagnostics_settings atlas::diagnostics::parse_settings(std::string_view yaml)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/097bdf08a9d9c14dd654699d4a710763f276b5e6/libs/diagnostics/include/atlas/diagnostics/settings.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/diagnostics/include/atlas/diagnostics/settings.hpp#L29)
 
 Parse already-loaded YAML, rejecting unknown/duplicate keys and invalid options; never open files.
 
