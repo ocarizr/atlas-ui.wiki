@@ -2,7 +2,7 @@
 
 [Library index](library-mvvm)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/mvvm/include/atlas/mvvm/view_model.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/mvvm/include/atlas/mvvm/view_model.hpp#L18)
 
 Borrowed only during one synchronous owner callback.
 
@@ -16,7 +16,7 @@ Borrowed only during one synchronous owner callback.
 notification_kind atlas::mvvm::notification::kind
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/mvvm/include/atlas/mvvm/view_model.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/mvvm/include/atlas/mvvm/view_model.hpp#L20)
 
 Address namespace.
 
@@ -28,7 +28,7 @@ Address namespace.
 std::uint32_t atlas::mvvm::notification::index
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/mvvm/include/atlas/mvvm/view_model.hpp#L21)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/mvvm/include/atlas/mvvm/view_model.hpp#L21)
 
 Definition-order slot in that namespace.
 
@@ -40,7 +40,7 @@ Definition-order slot in that namespace.
 std::span<const value> atlas::mvvm::notification::arguments
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/mvvm/include/atlas/mvvm/view_model.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/mvvm/include/atlas/mvvm/view_model.hpp#L22)
 
 One committed new value for a field, ordered signal args.
 
@@ -52,7 +52,7 @@ One committed new value for a field, ordered signal args.
 std::uint64_t atlas::mvvm::notification::frame
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/mvvm/include/atlas/mvvm/view_model.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/mvvm/include/atlas/mvvm/view_model.hpp#L23)
 
 Current increasing frame/transaction identity.
 

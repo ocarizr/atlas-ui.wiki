@@ -2,7 +2,7 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/renderer/include/atlas/renderer/passes.hpp#L145)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/renderer/include/atlas/renderer/passes.hpp#L145)
 
 Deep immutable snapshot, shareable between CPU preparation and submission.
 
@@ -16,7 +16,7 @@ Deep immutable snapshot, shareable between CPU preparation and submission.
 atlas::renderer::frame_plan::frame_plan(std::span< const pass_description > passes)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/renderer/include/atlas/renderer/passes.hpp#L148)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/renderer/include/atlas/renderer/passes.hpp#L148)
 
 Copy all nested data.
 
@@ -28,7 +28,7 @@ Copy all nested data.
 std::span< const pass_description > atlas::renderer::frame_plan::passes() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/renderer/include/atlas/renderer/passes.hpp#L149)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/renderer/include/atlas/renderer/passes.hpp#L149)
 
 Borrow immutable pass values.
 

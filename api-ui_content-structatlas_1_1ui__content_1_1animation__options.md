@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/ui_content/include/atlas/ui_content/animation.hpp#L75)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/ui_content/include/atlas/ui_content/animation.hpp#L75)
 
 Choose timing and deterministic layer composition.
 
@@ -16,7 +16,7 @@ Choose timing and deterministic layer composition.
 animation_time atlas::ui_content::animation_options::delay {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/ui_content/include/atlas/ui_content/animation.hpp#L77)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/ui_content/include/atlas/ui_content/animation.hpp#L77)
 
 Owner time before the first sample.
 
@@ -28,7 +28,7 @@ Owner time before the first sample.
 animation_time atlas::ui_content::animation_options::start {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/ui_content/include/atlas/ui_content/animation.hpp#L78)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/ui_content/include/atlas/ui_content/animation.hpp#L78)
 
 Inclusive lower endpoint in clip time.
 
@@ -40,7 +40,7 @@ Inclusive lower endpoint in clip time.
 std::optional<animation_time> atlas::ui_content::animation_options::end {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/ui_content/include/atlas/ui_content/animation.hpp#L79)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/ui_content/include/atlas/ui_content/animation.hpp#L79)
 
 Upper endpoint, defaulting to clip duration.
 
@@ -52,7 +52,7 @@ Upper endpoint, defaulting to clip duration.
 animation_repeat atlas::ui_content::animation_options::repeat = animation_repeat::once
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/ui_content/include/atlas/ui_content/animation.hpp#L80)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/ui_content/include/atlas/ui_content/animation.hpp#L80)
 
 End behavior.
 
@@ -64,7 +64,7 @@ End behavior.
 std::uint32_t atlas::ui_content::animation_options::traversals = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/ui_content/include/atlas/ui_content/animation.hpp#L81)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/ui_content/include/atlas/ui_content/animation.hpp#L81)
 
 Zero uses one for once and unlimited otherwise.
 
@@ -76,7 +76,7 @@ Zero uses one for once and unlimited otherwise.
 std::uint32_t atlas::ui_content::animation_options::rate_percent = 100
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/ui_content/include/atlas/ui_content/animation.hpp#L82)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/ui_content/include/atlas/ui_content/animation.hpp#L82)
 
 Positive playback speed.
 
@@ -88,7 +88,7 @@ Positive playback speed.
 std::int32_t atlas::ui_content::animation_options::priority = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/ui_content/include/atlas/ui_content/animation.hpp#L83)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/ui_content/include/atlas/ui_content/animation.hpp#L83)
 
 Higher layers compose last.
 
@@ -100,7 +100,7 @@ Higher layers compose last.
 float atlas::ui_content::animation_options::weight = 1
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/ui_content/include/atlas/ui_content/animation.hpp#L84)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/ui_content/include/atlas/ui_content/animation.hpp#L84)
 
 Blend from lower layers to the evaluated sample.
 
@@ -112,7 +112,7 @@ Blend from lower layers to the evaluated sample.
 bool atlas::ui_content::animation_options::backwards = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/ui_content/include/atlas/ui_content/animation.hpp#L85)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/ui_content/include/atlas/ui_content/animation.hpp#L85)
 
 Start at the upper endpoint.
 
@@ -124,7 +124,7 @@ Start at the upper endpoint.
 bool atlas::ui_content::animation_options::restore = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/ui_content/include/atlas/ui_content/animation.hpp#L86)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/ui_content/include/atlas/ui_content/animation.hpp#L86)
 
 Release to the captured base on completion or cancellation.
 
@@ -136,7 +136,7 @@ Release to the captured base on completion or cancellation.
 bool atlas::ui_content::animation_options::additive = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/ui_content/include/atlas/ui_content/animation.hpp#L87)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/ui_content/include/atlas/ui_content/animation.hpp#L87)
 
 Add the offset from the first key on compatible channels.
 

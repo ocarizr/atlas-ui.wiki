@@ -2,7 +2,7 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/renderer/include/atlas/renderer/recording.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/renderer/include/atlas/renderer/recording.hpp#L32)
 
 Actual completed GPU intervals, separate from CPU recording and submission duration.
 
@@ -16,7 +16,7 @@ Actual completed GPU intervals, separate from CPU recording and submission durat
 std::uint64_t atlas::renderer::gpu_timing_statistics::completed_frames = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/renderer/include/atlas/renderer/recording.hpp#L34)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/renderer/include/atlas/renderer/recording.hpp#L34)
 
 Fence-completed measured pass submissions.
 
@@ -28,7 +28,7 @@ Fence-completed measured pass submissions.
 double atlas::renderer::gpu_timing_statistics::last_duration_us = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/renderer/include/atlas/renderer/recording.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/renderer/include/atlas/renderer/recording.hpp#L35)
 
 Latest completed GPU timestamp interval in microseconds.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-localization)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/localization/include/atlas/localization/catalog.hpp#L13)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/localization/include/atlas/localization/catalog.hpp#L13)
 
 
 
@@ -30,7 +30,7 @@
 plural_category
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/localization/include/atlas/localization/catalog.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/localization/include/atlas/localization/catalog.hpp#L16)
 
 Unicode cardinal categories; these are not interchangeable across languages.
 
@@ -78,7 +78,7 @@ Required general fallback form.
 text_direction
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/localization/include/atlas/localization/catalog.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/localization/include/atlas/localization/catalog.hpp#L26)
 
 Base paragraph direction; mixed runs are shaped by the text backend.
 
@@ -104,7 +104,7 @@ Right-origin paragraph.
 using atlas::localization::plural_selector = std::function<plural_category(std::string_view, double)>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/localization/include/atlas/localization/catalog.hpp#L64)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/localization/include/atlas/localization/catalog.hpp#L64)
 
 Injectable pure selector for another platform or deterministic tests.
 
@@ -118,7 +118,7 @@ Injectable pure selector for another platform or deterministic tests.
 std::string atlas::localization::normalize_tag(std::string_view tag)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/localization/include/atlas/localization/catalog.hpp#L56)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/localization/include/atlas/localization/catalog.hpp#L56)
 
 Validate and canonicalize a bounded BCP-47-shaped tag; does not guess a locale.
 
@@ -130,7 +130,7 @@ Validate and canonicalize a bounded BCP-47-shaped tag; does not guess a locale.
 definition atlas::localization::parse_xml(std::string_view bytes, const diagnostics::services &sinks={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/localization/include/atlas/localization/catalog.hpp#L58)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/localization/include/atlas/localization/catalog.hpp#L58)
 
 Parse at most 8 MiB of XML bytes; never open a file or infer project paths.
 
@@ -142,7 +142,7 @@ Parse at most 8 MiB of XML bytes; never open a file or infer project paths.
 plural_category atlas::localization::select_plural(std::string_view locale, double number)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/localization/include/atlas/localization/catalog.hpp#L60)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/localization/include/atlas/localization/catalog.hpp#L60)
 
 Platform adapter for cardinal selection; throws when no backend is available.
 
@@ -154,7 +154,7 @@ Platform adapter for cardinal selection; throws when no backend is available.
 bool atlas::localization::plural_backend_available() noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/localization/include/atlas/localization/catalog.hpp#L62)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/localization/include/atlas/localization/catalog.hpp#L62)
 
 Query whether this build includes native cardinal selection.
 

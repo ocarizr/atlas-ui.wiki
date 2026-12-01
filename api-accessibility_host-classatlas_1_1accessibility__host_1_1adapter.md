@@ -2,7 +2,7 @@
 
 [Library index](library-accessibility_host)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/accessibility_host/include/atlas/accessibility_host/adapter.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/accessibility_host/include/atlas/accessibility_host/adapter.hpp#L22)
 
 Window owner attachment; destroy before its borrowed window and close its channel first.
 
@@ -16,7 +16,7 @@ Window owner attachment; destroy before its borrowed window and close its channe
 atlas::accessibility_host::adapter::adapter(window::window &window, std::shared_ptr< accessibility::channel > source, diagnostics::services sinks={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/accessibility_host/include/atlas/accessibility_host/adapter.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/accessibility_host/include/atlas/accessibility_host/adapter.hpp#L25)
 
 Attach without exposing SDK types.
 
@@ -28,7 +28,7 @@ Attach without exposing SDK types.
 atlas::accessibility_host::adapter::~adapter()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/accessibility_host/include/atlas/accessibility_host/adapter.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/accessibility_host/include/atlas/accessibility_host/adapter.hpp#L27)
 
 Disconnect all retained providers on the creating thread.
 
@@ -40,7 +40,7 @@ Disconnect all retained providers on the creating thread.
 atlas::accessibility_host::adapter::adapter(const adapter &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/accessibility_host/include/atlas/accessibility_host/adapter.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/accessibility_host/include/atlas/accessibility_host/adapter.hpp#L28)
 
 One native attachment.
 
@@ -52,7 +52,7 @@ One native attachment.
 adapter & atlas::accessibility_host::adapter::operator=(const adapter &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/accessibility_host/include/atlas/accessibility_host/adapter.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/accessibility_host/include/atlas/accessibility_host/adapter.hpp#L29)
 
 One native attachment.
 
@@ -64,7 +64,7 @@ One native attachment.
 void atlas::accessibility_host::adapter::notify()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/accessibility_host/include/atlas/accessibility_host/adapter.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/accessibility_host/include/atlas/accessibility_host/adapter.hpp#L30)
 
 After semantic publication, raise committed-state change events.
 
@@ -76,7 +76,7 @@ After semantic publication, raise committed-state change events.
 screen_transform atlas::accessibility_host::adapter::coordinates() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/accessibility_host/include/atlas/accessibility_host/adapter.hpp#L31)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/accessibility_host/include/atlas/accessibility_host/adapter.hpp#L31)
 
 Refresh after window movement/DPI changes.
 

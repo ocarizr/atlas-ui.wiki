@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/ui/include/atlas/ui/scrollbar.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/ui/include/atlas/ui/scrollbar.hpp#L18)
 
 Sparse link from a chrome element outside the viewport subtree to its scroll owner.
 
@@ -16,7 +16,7 @@ Sparse link from a chrome element outside the viewport subtree to its scroll own
 element_handle atlas::ui::scrollbar_style::viewport {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/ui/include/atlas/ui/scrollbar.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/ui/include/atlas/ui/scrollbar.hpp#L20)
 
 Exact live scroll-owner identity, never a path or pointer.
 
@@ -28,7 +28,7 @@ Exact live scroll-owner identity, never a path or pointer.
 scroll_axis atlas::ui::scrollbar_style::axis = scroll_axis::vertical
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/ui/include/atlas/ui/scrollbar.hpp#L21)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/ui/include/atlas/ui/scrollbar.hpp#L21)
 
 Logical axis controlled by the track.
 
@@ -40,7 +40,7 @@ Logical axis controlled by the track.
 float atlas::ui::scrollbar_style::minimum_thumb = 12
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/ui/include/atlas/ui/scrollbar.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/ui/include/atlas/ui/scrollbar.hpp#L22)
 
 Finite nonnegative logical minimum, capped by track length.
 
@@ -52,7 +52,7 @@ Finite nonnegative logical minimum, capped by track length.
 bool atlas::ui::scrollbar_style::hide_when_zero = true
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/ui/include/atlas/ui/scrollbar.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/ui/include/atlas/ui/scrollbar.hpp#L23)
 
 Hide the chrome subtree when its axis has no range.
 
@@ -64,7 +64,7 @@ Hide the chrome subtree when its axis has no range.
 std::array<float, 4> atlas::ui::scrollbar_style::color {0.7f, 0.7f, 0.7f, 1}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/ui/include/atlas/ui/scrollbar.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/ui/include/atlas/ui/scrollbar.hpp#L24)
 
 Solid straight-alpha thumb tint.
 
@@ -78,7 +78,7 @@ Solid straight-alpha thumb tint.
 bool atlas::ui::scrollbar_style::operator==(const scrollbar_style &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/ui/include/atlas/ui/scrollbar.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/ui/include/atlas/ui/scrollbar.hpp#L25)
 
 Exact authored link equality.
 

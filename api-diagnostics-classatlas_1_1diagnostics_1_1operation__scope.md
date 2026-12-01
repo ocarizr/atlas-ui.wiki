@@ -2,7 +2,7 @@
 
 [Library index](library-diagnostics)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L50)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L50)
 
 Borrow stable labels and destinations for one CPU interval; no file or global capture.
 
@@ -16,7 +16,7 @@ Borrow stable labels and destinations for one CPU interval; no file or global ca
 atlas::diagnostics::operation_scope::operation_scope(const services &destinations, operation_label label) noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L54)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L54)
 
 Destinations and label storage must outlive the measured operation.
 
@@ -28,7 +28,7 @@ Destinations and label storage must outlive the measured operation.
 atlas::diagnostics::operation_scope::~operation_scope()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L72)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L72)
 
 Record CPU wall duration and exception unwinding only when probes are compiled in.
 
@@ -40,7 +40,7 @@ Record CPU wall duration and exception unwinding only when probes are compiled i
 atlas::diagnostics::operation_scope::operation_scope(const operation_scope &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L90)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L90)
 
 One scope emits at most one interval.
 
@@ -52,7 +52,7 @@ One scope emits at most one interval.
 operation_scope & atlas::diagnostics::operation_scope::operator=(const operation_scope &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L91)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L91)
 
 Scope ownership is unique.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-scripting)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/scripting/include/atlas/scripting/callables.hpp#L9)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/scripting/include/atlas/scripting/callables.hpp#L9)
 
 
 
@@ -74,7 +74,7 @@
 callable_origin_kind
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/scripting/include/atlas/scripting/callables.hpp#L19)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/scripting/include/atlas/scripting/callables.hpp#L19)
 
 Registry and interpreter owner.
 
@@ -106,7 +106,7 @@ Optional extension contribution.
 callable_kind
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/scripting/include/atlas/scripting/callables.hpp#L34)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/scripting/include/atlas/scripting/callables.hpp#L34)
 
 Registered actions produce demands; conditions return exactly one boolean.
 
@@ -130,7 +130,7 @@ Read-only boolean predicate.
 condition_status
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/scripting/include/atlas/scripting/callables.hpp#L132)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/scripting/include/atlas/scripting/callables.hpp#L132)
 
 Invalid bindings and execution failures remain distinct from a legitimate false result.
 
@@ -169,7 +169,7 @@ using atlas::scripting::native_action = std::function<void(
    action_context&, std::span<const mvvm::value>)>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/scripting/include/atlas/scripting/callables.hpp#L118)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/scripting/include/atlas/scripting/callables.hpp#L118)
 
 Cooperative bounded producer.
 
@@ -182,7 +182,7 @@ using atlas::scripting::native_condition = std::function<bool(
    const condition_context&, std::span<const mvvm::value>)>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/scripting/include/atlas/scripting/callables.hpp#L120)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/scripting/include/atlas/scripting/callables.hpp#L120)
 
 Read-only predicate.
 
@@ -194,7 +194,7 @@ Read-only predicate.
 using atlas::scripting::result_validator = std::function<void(std::span<const mvvm::value>)>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/scripting/include/atlas/scripting/session.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/scripting/include/atlas/scripting/session.hpp#L16)
 
 Validate returned protocol values before any script demands are admitted; throw to reject.
 
@@ -208,7 +208,7 @@ Validate returned protocol values before any script demands are admitted; throw 
 std::string atlas::scripting::generate_callable_category(std::span< const callable_descriptor > definitions)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/scripting/include/atlas/scripting/callables.hpp#L171)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/scripting/include/atlas/scripting/callables.hpp#L171)
 
 Generate a category module with typed descriptors and contributor annotations.
 
@@ -220,7 +220,7 @@ Generate a category module with typed descriptors and contributor annotations.
 std::string atlas::scripting::generate_callable_entrypoint(std::span< const std::string > sources)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3ff503657db45a632a74d94c4ef3697e2b4a71ed/libs/scripting/include/atlas/scripting/callables.hpp#L173)
+[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/scripting/include/atlas/scripting/callables.hpp#L173)
 
 Generate a deterministic entrypoint importing registered catalog source identities.
 
