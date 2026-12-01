@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/ui_text)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/715639150a56723c18d09a1b1fe791cdfabba624/libs/ui_text)
 
 - [atlas::ui_text::glyph_atlas](api-ui_text-classatlas_1_1ui__text_1_1glyph__atlas) (class)
 - [atlas::ui_text::localized_label](api-ui_text-classatlas_1_1ui__text_1_1localized__label) (class)

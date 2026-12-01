@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L119)
+[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L119)
 
 Contract error raised before granting a conflicting or invalid access scope.
 

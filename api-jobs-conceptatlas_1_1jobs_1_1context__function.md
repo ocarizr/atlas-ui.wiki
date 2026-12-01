@@ -11,7 +11,7 @@ concept atlas::jobs::context_function =
     std::same_as<std::invoke_result_t<Function&, job_context&>, void>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L47)
+[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L47)
 
 Capture-free void callback receiving only the executor-created context.
 

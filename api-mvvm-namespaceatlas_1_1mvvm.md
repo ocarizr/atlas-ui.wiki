@@ -2,11 +2,23 @@
 
 [Library index](library-mvvm)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/mvvm/include/atlas/mvvm/schema.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/mvvm/include/atlas/mvvm/collection.hpp#L7)
 
 
 
 - [atlas::mvvm::action_handle](api-mvvm-structatlas_1_1mvvm_1_1action__handle)
+
+- [atlas::mvvm::collection_change](api-mvvm-structatlas_1_1mvvm_1_1collection__change)
+
+- [atlas::mvvm::collection_definition](api-mvvm-structatlas_1_1mvvm_1_1collection__definition)
+
+- [atlas::mvvm::collection_edit](api-mvvm-structatlas_1_1mvvm_1_1collection__edit)
+
+- [atlas::mvvm::collection_handle](api-mvvm-structatlas_1_1mvvm_1_1collection__handle)
+
+- [atlas::mvvm::collection_notification](api-mvvm-structatlas_1_1mvvm_1_1collection__notification)
+
+- [atlas::mvvm::collection_view](api-mvvm-classatlas_1_1mvvm_1_1collection__view)
 
 - [atlas::mvvm::command](api-mvvm-structatlas_1_1mvvm_1_1command)
 
@@ -17,6 +29,12 @@
 - [atlas::mvvm::field_definition](api-mvvm-structatlas_1_1mvvm_1_1field__definition)
 
 - [atlas::mvvm::field_handle](api-mvvm-structatlas_1_1mvvm_1_1field__handle)
+
+- [atlas::mvvm::item_field_handle](api-mvvm-structatlas_1_1mvvm_1_1item__field__handle)
+
+- [atlas::mvvm::item_handle](api-mvvm-structatlas_1_1mvvm_1_1item__handle)
+
+- [atlas::mvvm::item_record](api-mvvm-structatlas_1_1mvvm_1_1item__record)
 
 - [atlas::mvvm::notification](api-mvvm-structatlas_1_1mvvm_1_1notification)
 
@@ -40,6 +58,48 @@
 
 ## Enum
 
+<a name="collection_8hpp_1a646b5960fdfa25f560c0a218825119e6"></a>
+
+### `collection_change_kind`
+
+```cpp
+collection_change_kind
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/mvvm/include/atlas/mvvm/collection.hpp#L50)
+
+Ordered structural and typed item change events.
+
+<a name="collection_8hpp_1a646b5960fdfa25f560c0a218825119e6a6907afc307dfd8d34e093bc14b8f3919"></a>
+
+#### `inserted`
+
+New generation at a validated position.
+
+<a name="collection_8hpp_1a646b5960fdfa25f560c0a218825119e6ab07286ebbb5bc7aa91cc3eaa8bc19711"></a>
+
+#### `removed`
+
+Retired generation; before snapshot retains its values.
+
+<a name="collection_8hpp_1a646b5960fdfa25f560c0a218825119e6a11dfd868d93bc2b0e4ce0bee5756f8b1"></a>
+
+#### `moved`
+
+Same generation at a different ordered position.
+
+<a name="collection_8hpp_1a646b5960fdfa25f560c0a218825119e6a91bb248359043fe98416e259c9bdf10d"></a>
+
+#### `replaced`
+
+Complete record replacement preserves key and generation.
+
+<a name="collection_8hpp_1a646b5960fdfa25f560c0a218825119e6aca6abd6d913dad9b8f79dfe645910dcc"></a>
+
+#### `field_changed`
+
+One typed field changed; equal writes are suppressed.
+
 <a name="schema_8hpp_1ab0b3e749df493b7286142a3368260385"></a>
 
 ### `value_type`
@@ -48,7 +108,7 @@
 value_type
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/mvvm/include/atlas/mvvm/schema.hpp#L17)
+[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/mvvm/include/atlas/mvvm/schema.hpp#L17)
 
 Closed scalar vocabulary with explicit serialization and binding conversions.
 
@@ -84,7 +144,7 @@ Owned UTF-8 text.
 notification_kind
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/mvvm/include/atlas/mvvm/view_model.hpp#L10)
+[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/mvvm/include/atlas/mvvm/view_model.hpp#L10)
 
 Notifications use independent action/event namespaces.
 
@@ -106,6 +166,12 @@ Invoked action, including repeated identical invocations.
 
 Explicit emitted event, including repeated identical emissions.
 
+<a name="view__model_8hpp_1a1ef54ebc583a06eef66b1937fac4e0d8adb6d9b451b818ccc9a449383f2f0c450"></a>
+
+#### `collection`
+
+Atomic ordered collection transaction.
+
 <a name="view__model_8hpp_1a31945b8463ad9532194072458064eba8"></a>
 
 ### `update_kind`
@@ -114,7 +180,7 @@ Explicit emitted event, including repeated identical emissions.
 update_kind
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/mvvm/include/atlas/mvvm/view_model.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/mvvm/include/atlas/mvvm/view_model.hpp#L30)
 
 Unique serial mutation owner.
 
@@ -148,7 +214,7 @@ Checked finite numeric delta.
 using atlas::mvvm::value = std::variant<bool, std::int64_t, double, std::string>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/mvvm/include/atlas/mvvm/schema.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/mvvm/include/atlas/mvvm/schema.hpp#L24)
 
 Owned boundary value.
 
@@ -162,7 +228,7 @@ Owned boundary value.
 void atlas::mvvm::validate_text(std::string_view text, std::size_t max_bytes)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/mvvm/include/atlas/mvvm/schema.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/mvvm/include/atlas/mvvm/schema.hpp#L25)
 
 Checked UTF-8/XML text.
 
@@ -174,7 +240,7 @@ Checked UTF-8/XML text.
 value_type atlas::mvvm::type_of(const value &data) noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/mvvm/include/atlas/mvvm/schema.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/mvvm/include/atlas/mvvm/schema.hpp#L26)
 
 Stable variant-to-schema type mapping.
 
@@ -186,7 +252,7 @@ Stable variant-to-schema type mapping.
 schema atlas::mvvm::compile(const definition &source, schema_limits limits={}, const diagnostics::services &destinations={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/mvvm/include/atlas/mvvm/schema.hpp#L123)
+[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/mvvm/include/atlas/mvvm/schema.hpp#L162)
 
 Copy and validate authored/generated definitions into immutable metadata.
 

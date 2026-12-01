@@ -2,7 +2,7 @@
 
 [Library index](library-mvvm)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/mvvm/include/atlas/mvvm/schema.hpp#L98)
+[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/mvvm/include/atlas/mvvm/schema.hpp#L132)
 
 Shareable immutable compiled metadata; name resolution is outside the update path.
 
@@ -16,7 +16,7 @@ Shareable immutable compiled metadata; name resolution is outside the update pat
 friend struct detail::schema_builder
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/mvvm/include/atlas/mvvm/schema.hpp#L116)
+[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/mvvm/include/atlas/mvvm/schema.hpp#L155)
 
 Validated schema publication only.
 
@@ -30,7 +30,7 @@ Validated schema publication only.
 atlas::mvvm::schema::schema(const schema &)=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/mvvm/include/atlas/mvvm/schema.hpp#L101)
+[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/mvvm/include/atlas/mvvm/schema.hpp#L135)
 
 Share immutable metadata, including rvalue arguments.
 
@@ -42,9 +42,57 @@ Share immutable metadata, including rvalue arguments.
 schema & atlas::mvvm::schema::operator=(const schema &)=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/mvvm/include/atlas/mvvm/schema.hpp#L102)
+[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/mvvm/include/atlas/mvvm/schema.hpp#L136)
 
 Retain validated identity through value copies.
+
+<a name="classatlas_1_1mvvm_1_1schema_1a383d1ff056f4f4c37a57afeade2ea6e5"></a>
+
+### `collection`
+
+```cpp
+collection_handle atlas::mvvm::schema::collection(std::string_view name) const
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/mvvm/include/atlas/mvvm/schema.hpp#L137)
+
+Resolve collection once.
+
+<a name="classatlas_1_1mvvm_1_1schema_1a15b7f57a1dbbfde32c1565b3c5634e57"></a>
+
+### `item_field`
+
+```cpp
+item_field_handle atlas::mvvm::schema::item_field(collection_handle slot, std::string_view name) const
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/mvvm/include/atlas/mvvm/schema.hpp#L138)
+
+Resolve item field.
+
+<a name="classatlas_1_1mvvm_1_1schema_1ace19fceddb0fa16a7df0d6fa9f1bc62d"></a>
+
+### `describe`
+
+```cpp
+const collection_definition & atlas::mvvm::schema::describe(collection_handle slot) const
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/mvvm/include/atlas/mvvm/schema.hpp#L140)
+
+Validate collection.
+
+<a name="classatlas_1_1mvvm_1_1schema_1a218d492aea1405b52b298387c946816b"></a>
+
+### `item_type`
+
+```cpp
+value_type atlas::mvvm::schema::item_type(item_field_handle slot) const
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/mvvm/include/atlas/mvvm/schema.hpp#L141)
+
+Validate item field identity and type.
 
 <a name="classatlas_1_1mvvm_1_1schema_1a7458a5b57b735b809bb67e5257601c63"></a>
 
@@ -54,7 +102,7 @@ Retain validated identity through value copies.
 field_handle atlas::mvvm::schema::field(std::string_view name) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/mvvm/include/atlas/mvvm/schema.hpp#L103)
+[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/mvvm/include/atlas/mvvm/schema.hpp#L142)
 
 Checked named field resolution.
 
@@ -66,7 +114,7 @@ Checked named field resolution.
 action_handle atlas::mvvm::schema::action(std::string_view name) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/mvvm/include/atlas/mvvm/schema.hpp#L104)
+[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/mvvm/include/atlas/mvvm/schema.hpp#L143)
 
 Checked named action resolution.
 
@@ -78,7 +126,7 @@ Checked named action resolution.
 event_handle atlas::mvvm::schema::event(std::string_view name) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/mvvm/include/atlas/mvvm/schema.hpp#L105)
+[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/mvvm/include/atlas/mvvm/schema.hpp#L144)
 
 Checked named event resolution.
 
@@ -90,7 +138,7 @@ Checked named event resolution.
 void atlas::mvvm::schema::validate(action_handle slot, std::span< const value > arguments) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/mvvm/include/atlas/mvvm/schema.hpp#L107)
+[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/mvvm/include/atlas/mvvm/schema.hpp#L146)
 
 Validate an immutable action protocol.
 
@@ -102,7 +150,7 @@ Validate an immutable action protocol.
 void atlas::mvvm::schema::validate(event_handle slot, std::span< const value > arguments) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/mvvm/include/atlas/mvvm/schema.hpp#L110)
+[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/mvvm/include/atlas/mvvm/schema.hpp#L149)
 
 Validate an immutable event protocol.
 
@@ -114,7 +162,7 @@ Validate an immutable event protocol.
 value_type atlas::mvvm::schema::type(field_handle slot) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/mvvm/include/atlas/mvvm/schema.hpp#L112)
+[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/mvvm/include/atlas/mvvm/schema.hpp#L151)
 
 Reject foreign/stale/forged handles.
 
@@ -126,7 +174,7 @@ Reject foreign/stale/forged handles.
 const definition & atlas::mvvm::schema::describe() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/mvvm/include/atlas/mvvm/schema.hpp#L113)
+[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/mvvm/include/atlas/mvvm/schema.hpp#L152)
 
 Borrow immutable authoring metadata.
 
@@ -138,7 +186,7 @@ Borrow immutable authoring metadata.
 std::uint64_t atlas::mvvm::schema::identity() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/mvvm/include/atlas/mvvm/schema.hpp#L114)
+[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/mvvm/include/atlas/mvvm/schema.hpp#L153)
 
 Process-local schema generation.
 

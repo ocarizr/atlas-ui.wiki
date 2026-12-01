@@ -2,7 +2,7 @@
 
 [Library index](library-mvvm)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/mvvm/include/atlas/mvvm/schema.hpp#L59)
+[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/mvvm/include/atlas/mvvm/schema.hpp#L90)
 
 Work and content limits applied before publishing immutable metadata.
 
@@ -16,7 +16,7 @@ Work and content limits applied before publishing immutable metadata.
 std::size_t atlas::mvvm::schema_limits::max_fields = 4096
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/mvvm/include/atlas/mvvm/schema.hpp#L61)
+[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/mvvm/include/atlas/mvvm/schema.hpp#L92)
 
 At most 65536 fields.
 
@@ -28,7 +28,7 @@ At most 65536 fields.
 std::size_t atlas::mvvm::schema_limits::max_signals = 1024
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/mvvm/include/atlas/mvvm/schema.hpp#L62)
+[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/mvvm/include/atlas/mvvm/schema.hpp#L93)
 
 At most 4096 in each signal namespace.
 
@@ -40,7 +40,7 @@ At most 4096 in each signal namespace.
 std::size_t atlas::mvvm::schema_limits::max_parameters = 32
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/mvvm/include/atlas/mvvm/schema.hpp#L63)
+[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/mvvm/include/atlas/mvvm/schema.hpp#L94)
 
 At most 256 parameters per message.
 
@@ -52,7 +52,43 @@ At most 256 parameters per message.
 std::size_t atlas::mvvm::schema_limits::max_text_bytes = 65536
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/mvvm/include/atlas/mvvm/schema.hpp#L64)
+[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/mvvm/include/atlas/mvvm/schema.hpp#L95)
 
 At most 1048576 per text value.
+
+<a name="structatlas_1_1mvvm_1_1schema__limits_1a5780e0358bd5892bcaa332fa849fddf0"></a>
+
+### `max_collections`
+
+```cpp
+std::size_t atlas::mvvm::schema_limits::max_collections = 256
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/mvvm/include/atlas/mvvm/schema.hpp#L96)
+
+At most 4096 collections.
+
+<a name="structatlas_1_1mvvm_1_1schema__limits_1a75f73572283813cf7664f71d12ef9ca6"></a>
+
+### `max_collection_items`
+
+```cpp
+std::size_t atlas::mvvm::schema_limits::max_collection_items = 4096
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/mvvm/include/atlas/mvvm/schema.hpp#L97)
+
+At most 65536 items per snapshot.
+
+<a name="structatlas_1_1mvvm_1_1schema__limits_1ac1acaef68556c9cfcefe8f08f7393e64"></a>
+
+### `max_collection_values`
+
+```cpp
+std::size_t atlas::mvvm::schema_limits::max_collection_values = 65536
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/mvvm/include/atlas/mvvm/schema.hpp#L98)
+
+At most 1048576 values per snapshot.
 

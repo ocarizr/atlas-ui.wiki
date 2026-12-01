@@ -2,7 +2,7 @@
 
 [Library index](library-mvvm)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/38bc9bb83a85143a4e166149035e81eb5884a89c/libs/mvvm/include/atlas/mvvm/schema.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/mvvm/include/atlas/mvvm/schema.hpp#L1)
 
 Editable ViewModel definitions and immutable validated runtime schemas.
 
@@ -11,6 +11,14 @@ Editable ViewModel definitions and immutable validated runtime schemas.
 - [atlas::mvvm::parameter_definition](api-mvvm-structatlas_1_1mvvm_1_1parameter__definition)
 
 - [atlas::mvvm::signal_definition](api-mvvm-structatlas_1_1mvvm_1_1signal__definition)
+
+- [atlas::mvvm::item_record](api-mvvm-structatlas_1_1mvvm_1_1item__record)
+
+- [atlas::mvvm::collection_definition](api-mvvm-structatlas_1_1mvvm_1_1collection__definition)
+
+- [atlas::mvvm::collection_handle](api-mvvm-structatlas_1_1mvvm_1_1collection__handle)
+
+- [atlas::mvvm::item_field_handle](api-mvvm-structatlas_1_1mvvm_1_1item__field__handle)
 
 - [atlas::mvvm::definition](api-mvvm-structatlas_1_1mvvm_1_1definition)
 
