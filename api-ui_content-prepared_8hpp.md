@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/ui_content/include/atlas/ui_content/prepared.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui_content/include/atlas/ui_content/prepared.hpp#L1)
 
 Versioned prepared UI and material descriptors.
 
@@ -11,6 +11,8 @@ Versioned prepared UI and material descriptors.
 - [atlas::ui_content::prepared_material_record](api-ui_content-structatlas_1_1ui__content_1_1prepared__material__record)
 
 - [atlas::ui_content::prepared_model_record](api-ui_content-structatlas_1_1ui__content_1_1prepared__model__record)
+
+- [atlas::ui_content::prepared_widget_record](api-ui_content-structatlas_1_1ui__content_1_1prepared__widget__record)
 
 - [atlas::ui_content::prepared_view](api-ui_content-structatlas_1_1ui__content_1_1prepared__view)
 

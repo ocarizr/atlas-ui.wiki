@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/ui/include/atlas/ui/detail/phase_work.hpp#L47)
+[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui/include/atlas/ui/detail/phase_work.hpp#L47)
 
 Type erasure occurs once per coarse range, never per element.
 
@@ -16,7 +16,7 @@ Type erasure occurs once per coarse range, never per element.
 virtual atlas::ui::detail::phase_task::~phase_task()=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/ui/include/atlas/ui/detail/phase_work.hpp#L50)
+[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui/include/atlas/ui/detail/phase_work.hpp#L50)
 
 Borrowed through execution; never escapes the joined call.
 
@@ -28,7 +28,7 @@ Borrowed through execution; never escapes the joined call.
 virtual void atlas::ui::detail::phase_task::prepare(std::shared_ptr< std::pmr::memory_resource > memory, phase_identity identity)=0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/ui/include/atlas/ui/detail/phase_work.hpp#L51)
+[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui/include/atlas/ui/detail/phase_work.hpp#L51)
 
 Allocate before admitting workers.
 
@@ -40,7 +40,7 @@ Allocate before admitting workers.
 virtual void atlas::ui::detail::phase_task::run(std::size_t first, std::size_t count, std::stop_token cancellation, jobs::job_context *context)=0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/ui/include/atlas/ui/detail/phase_work.hpp#L54)
+[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui/include/atlas/ui/detail/phase_work.hpp#L54)
 
 Null context selects owner-thread execution.
 

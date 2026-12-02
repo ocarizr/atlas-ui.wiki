@@ -2,12 +2,14 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/715639150a56723c18d09a1b1fe791cdfabba624/libs/ui_mvvm)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui_mvvm)
 
 - [action_handler.hpp](api-ui_mvvm-action__handler_8hpp) (file)
 - [binding_session.hpp](api-ui_mvvm-binding__session_8hpp) (file)
 - [atlas::ui_mvvm::action_handler](api-ui_mvvm-classatlas_1_1ui__mvvm_1_1action__handler) (class)
 - [atlas::ui_mvvm::binding_session](api-ui_mvvm-classatlas_1_1ui__mvvm_1_1binding__session) (class)
+- [atlas::ui_mvvm::item_binding](api-ui_mvvm-classatlas_1_1ui__mvvm_1_1item__binding) (class)
+- [item_binding.hpp](api-ui_mvvm-item__binding_8hpp) (file)
 - [atlas](api-ui_mvvm-namespaceatlas) (namespace)
 - [atlas::ui_mvvm](api-ui_mvvm-namespaceatlas_1_1ui__mvvm) (namespace)
 - [ui](api-ui_mvvm-namespaceui) (namespace)

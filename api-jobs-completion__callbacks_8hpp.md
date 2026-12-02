@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L1)
 
 Outcome-filtered notifications with explicit origin-thread affinity.
 

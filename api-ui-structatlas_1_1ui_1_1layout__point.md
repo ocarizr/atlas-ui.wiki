@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/ui/include/atlas/ui/layout_types.hpp#L12)
+[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui/include/atlas/ui/layout_types.hpp#L12)
 
 Lightweight logical or normalized position without native SDK types.
 
@@ -16,7 +16,7 @@ Lightweight logical or normalized position without native SDK types.
 float atlas::ui::layout_point::x = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/ui/include/atlas/ui/layout_types.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui/include/atlas/ui/layout_types.hpp#L14)
 
 Horizontal coordinate, according to the owning contract.
 
@@ -28,7 +28,7 @@ Horizontal coordinate, according to the owning contract.
 float atlas::ui::layout_point::y = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/ui/include/atlas/ui/layout_types.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui/include/atlas/ui/layout_types.hpp#L15)
 
 Vertical coordinate, according to the owning contract.
 
@@ -42,7 +42,7 @@ Vertical coordinate, according to the owning contract.
 bool atlas::ui::layout_point::operator==(const layout_point &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/ui/include/atlas/ui/layout_types.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui/include/atlas/ui/layout_types.hpp#L16)
 
 Compare coordinates.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-editor_flow)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/editor_flow/include/atlas/editor_flow/persistence.hpp#L13)
+[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/editor_flow/include/atlas/editor_flow/persistence.hpp#L13)
 
 Host-authorized paths; reads use the streamer and writes replace complete files atomically.
 
@@ -16,7 +16,7 @@ Host-authorized paths; reads use the streamer and writes replace complete files 
 std::function<std::optional<std::string>(const std::filesystem::path&)> atlas::editor_flow::storage::read
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/editor_flow/include/atlas/editor_flow/persistence.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/editor_flow/include/atlas/editor_flow/persistence.hpp#L16)
 
 Missing returns empty.
 
@@ -28,7 +28,7 @@ Missing returns empty.
 std::function<void(const std::filesystem::path&, std::string_view)> atlas::editor_flow::storage::write
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/editor_flow/include/atlas/editor_flow/persistence.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/editor_flow/include/atlas/editor_flow/persistence.hpp#L18)
 
 All-or-old replacement.
 
@@ -40,7 +40,7 @@ All-or-old replacement.
 std::function<void(const std::filesystem::path&)> atlas::editor_flow::storage::remove
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/editor_flow/include/atlas/editor_flow/persistence.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/editor_flow/include/atlas/editor_flow/persistence.hpp#L20)
 
 Absence succeeds; other failures throw.
 

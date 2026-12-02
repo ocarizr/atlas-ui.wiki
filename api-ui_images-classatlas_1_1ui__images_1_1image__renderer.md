@@ -2,7 +2,7 @@
 
 [Library index](library-ui_images)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L41)
+[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L41)
 
 Missing, pending, failed, cancelled and deferred images render the resident fallback.
 
@@ -16,7 +16,7 @@ Missing, pending, failed, cancelled and deferred images render the resident fall
 atlas::ui_images::image_renderer::image_renderer(renderer::resource_store &resources, renderer::pass_renderer &passes, residency_limits limits={}, std::shared_ptr< std::pmr::memory_resource > memory={}, diagnostics::services destinations={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L44)
+[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L44)
 
 Initialize one tiny gray fallback.
 
@@ -28,7 +28,7 @@ Initialize one tiny gray fallback.
 atlas::ui_images::image_renderer::~image_renderer()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L48)
+[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L48)
 
 Retire handles on their owning coordinator; borrowed services outlive it.
 
@@ -40,7 +40,7 @@ Retire handles on their owning coordinator; borrowed services outlive it.
 atlas::ui_images::image_renderer::image_renderer(const image_renderer &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L50)
+[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L50)
 
 One owner tracks last-use fences.
 
@@ -52,7 +52,7 @@ One owner tracks last-use fences.
 image_renderer & atlas::ui_images::image_renderer::operator=(const image_renderer &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L51)
+[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L51)
 
 Never alias residency mutation.
 
@@ -64,7 +64,7 @@ Never alias residency mutation.
 void atlas::ui_images::image_renderer::collect()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L52)
+[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L52)
 
 Nonblocking upload polling and fence-safe release of retired entries.
 
@@ -76,7 +76,7 @@ Nonblocking upload polling and fence-safe release of retired entries.
 bool atlas::ui_images::image_renderer::ready()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L53)
+[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L53)
 
 Whether the fallback is initialized; no CPU worker or GPU fence wait.
 
@@ -88,7 +88,7 @@ Whether the fallback is initialized; no CPU worker or GPU fence wait.
 renderer::completion_token atlas::ui_images::image_renderer::submit(const frame_payload &frame, renderer::texture_handle target, renderer::surface_extent extent, renderer::recording_executor *recorder=nullptr)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L55)
+[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L55)
 
 Resolve image states and record every successfully submitted last-use fence.
 
@@ -102,7 +102,7 @@ Resolve requested paint keys, admit bounded uploads and automatically record las
 residency_statistics atlas::ui_images::image_renderer::statistics() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L59)
+[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L59)
 
 Owner-only state, excluding external resources.
 

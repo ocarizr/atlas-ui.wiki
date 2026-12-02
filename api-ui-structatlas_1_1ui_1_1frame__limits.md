@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/ui/include/atlas/ui/frame_executor.hpp#L13)
+[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui/include/atlas/ui/frame_executor.hpp#L13)
 
 Explicit admission limits, not a global scheduler or process-memory bound.
 
@@ -16,7 +16,7 @@ Explicit admission limits, not a global scheduler or process-memory bound.
 std::size_t atlas::ui::frame_limits::max_items = 65536
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/ui/include/atlas/ui/frame_executor.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui/include/atlas/ui/frame_executor.hpp#L15)
 
 At most 1048576 inputs/outputs per work phase.
 
@@ -29,7 +29,7 @@ std::size_t atlas::ui::frame_limits::max_output_bytes =
 std::size_t{64} * 1024 * 1024
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/ui/include/atlas/ui/frame_executor.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui/include/atlas/ui/frame_executor.hpp#L16)
 
 Direct output storage, excluding nested allocations.
 
@@ -41,7 +41,7 @@ Direct output storage, excluding nested allocations.
 std::uint32_t atlas::ui::frame_limits::max_phases = 32
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/ui/include/atlas/ui/frame_executor.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui/include/atlas/ui/frame_executor.hpp#L18)
 
 At most 64 distinct serial/work phase names per frame.
 
@@ -54,7 +54,7 @@ std::size_t atlas::ui::frame_limits::min_parallel_items =
 4096
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/ui/include/atlas/ui/frame_executor.hpp#L19)
+[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui/include/atlas/ui/frame_executor.hpp#L19)
 
 Conservative small-work guard; tune per measured kernel.
 
@@ -66,7 +66,7 @@ Conservative small-work guard; tune per measured kernel.
 std::size_t atlas::ui::frame_limits::grain = 128
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/ui/include/atlas/ui/frame_executor.hpp#L21)
+[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui/include/atlas/ui/frame_executor.hpp#L21)
 
 Minimum elements per coarse chunk; never zero.
 
@@ -78,7 +78,7 @@ Minimum elements per coarse chunk; never zero.
 std::uint32_t atlas::ui::frame_limits::max_chunks = 16
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/ui/include/atlas/ui/frame_executor.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui/include/atlas/ui/frame_executor.hpp#L22)
 
 At most 64 attached children plus one root per phase.
 

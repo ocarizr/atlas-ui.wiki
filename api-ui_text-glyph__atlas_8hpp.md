@@ -2,7 +2,7 @@
 
 [Library index](library-ui_text)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/715639150a56723c18d09a1b1fe791cdfabba624/libs/ui_text/include/atlas/ui_text/glyph_atlas.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui_text/include/atlas/ui_text/glyph_atlas.hpp#L1)
 
 Immutable, bounded packing of shaped glyphs into straight-alpha texture pages.
 

@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/715639150a56723c18d09a1b1fe791cdfabba624/libs/ui)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui)
 
 - [accessibility.hpp](api-ui-accessibility_8hpp) (file)
 - [accessibility_frame.hpp](api-ui-accessibility__frame_8hpp) (file)
@@ -29,6 +29,7 @@
 - [atlas::ui::palette_context](api-ui-classatlas_1_1ui_1_1palette__context) (class)
 - [atlas::ui::phase_results](api-ui-classatlas_1_1ui_1_1phase__results) (class)
 - [atlas::ui::row_context](api-ui-classatlas_1_1ui_1_1row__context) (class)
+- [atlas::ui::subtree_transaction](api-ui-classatlas_1_1ui_1_1subtree__transaction) (class)
 - [atlas::ui::variable_item_source](api-ui-classatlas_1_1ui_1_1variable__item__source) (class)
 - [atlas::ui::virtual_list](api-ui-classatlas_1_1ui_1_1virtual__list) (class)
 - [commands.hpp](api-ui-commands_8hpp) (file)
@@ -147,6 +148,7 @@
 - [atlas::ui::virtual_list_limits](api-ui-structatlas_1_1ui_1_1virtual__list__limits) (struct)
 - [atlas::ui::virtual_list_statistics](api-ui-structatlas_1_1ui_1_1virtual__list__statistics) (struct)
 - [atlas::ui::visual_style](api-ui-structatlas_1_1ui_1_1visual__style) (struct)
+- [subtree_transaction.hpp](api-ui-subtree__transaction_8hpp) (file)
 - [virtual_list.hpp](api-ui-virtual__list_8hpp) (file)
 - [virtual_source.hpp](api-ui-virtual__source_8hpp) (file)
 - [visual_style.hpp](api-ui-visual__style_8hpp) (file)
