@@ -2,7 +2,7 @@
 
 [Library index](library-jobs_diagnostics)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/jobs_diagnostics/include/atlas/jobs_diagnostics/observer.hpp#L11)
+[Source](https://github.com/ocarizr/atlas-ui/blob/682ddd736934a49a5ec05029102243f8c112c3b2/libs/jobs_diagnostics/include/atlas/jobs_diagnostics/observer.hpp#L11)
 
 
 
@@ -16,7 +16,7 @@
 std::shared_ptr< jobs::job_observer > atlas::jobs_diagnostics::make_observer(std::shared_ptr< diagnostics::logger > log, std::shared_ptr< diagnostics::profiler > profile)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/jobs_diagnostics/include/atlas/jobs_diagnostics/observer.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/682ddd736934a49a5ec05029102243f8c112c3b2/libs/jobs_diagnostics/include/atlas/jobs_diagnostics/observer.hpp#L15)
 
 At least one destination is required. Destinations outlive all accepted observations. A profile-only request returns null when library profiling probes are compiled out.
 

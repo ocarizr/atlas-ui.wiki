@@ -2,7 +2,7 @@
 
 [Library index](library-render_host)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/render_host/include/atlas/render_host/render_loop.hpp#L10)
+[Source](https://github.com/ocarizr/atlas-ui/blob/682ddd736934a49a5ec05029102243f8c112c3b2/libs/render_host/include/atlas/render_host/render_loop.hpp#L10)
 
 
 
@@ -29,7 +29,7 @@ using atlas::render_host::frame_factory =
 std::function<std::unique_ptr<frame_handler>()>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/render_host/include/atlas/render_host/render_loop.hpp#L41)
+[Source](https://github.com/ocarizr/atlas-ui/blob/682ddd736934a49a5ec05029102243f8c112c3b2/libs/render_host/include/atlas/render_host/render_loop.hpp#L41)
 
 Runs on the render thread.
 

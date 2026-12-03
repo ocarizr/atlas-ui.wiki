@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/450d6106a2294cef741ac75336838cf15ebc423e/libs/streaming)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/682ddd736934a49a5ec05029102243f8c112c3b2/libs/streaming)
 
 - [asset_streamer.hpp](api-streaming-asset__streamer_8hpp) (file)
 - [catalog_streamer.hpp](api-streaming-catalog__streamer_8hpp) (file)

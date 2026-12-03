@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/ui/include/atlas/ui/drag_drop.hpp#L137)
+[Source](https://github.com/ocarizr/atlas-ui/blob/682ddd736934a49a5ec05029102243f8c112c3b2/libs/ui/include/atlas/ui/drag_drop.hpp#L137)
 
 Device-independent bindings; all zero leaves the optional keyboard controls enabled.
 
@@ -16,7 +16,7 @@ Device-independent bindings; all zero leaves the optional keyboard controls enab
 std::uint32_t atlas::ui::drag_actions::lift = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/ui/include/atlas/ui/drag_drop.hpp#L139)
+[Source](https://github.com/ocarizr/atlas-ui/blob/682ddd736934a49a5ec05029102243f8c112c3b2/libs/ui/include/atlas/ui/drag_drop.hpp#L139)
 
 Lift the focused configured source.
 
@@ -28,7 +28,7 @@ Lift the focused configured source.
 std::uint32_t atlas::ui::drag_actions::confirm = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/ui/include/atlas/ui/drag_drop.hpp#L140)
+[Source](https://github.com/ocarizr/atlas-ui/blob/682ddd736934a49a5ec05029102243f8c112c3b2/libs/ui/include/atlas/ui/drag_drop.hpp#L140)
 
 Request a drop on the current destination.
 
@@ -40,7 +40,7 @@ Request a drop on the current destination.
 std::uint32_t atlas::ui::drag_actions::cancel = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/ui/include/atlas/ui/drag_drop.hpp#L141)
+[Source](https://github.com/ocarizr/atlas-ui/blob/682ddd736934a49a5ec05029102243f8c112c3b2/libs/ui/include/atlas/ui/drag_drop.hpp#L141)
 
 Cancel without application mutation.
 
@@ -52,7 +52,7 @@ Cancel without application mutation.
 std::uint32_t atlas::ui::drag_actions::next = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/ui/include/atlas/ui/drag_drop.hpp#L142)
+[Source](https://github.com/ocarizr/atlas-ui/blob/682ddd736934a49a5ec05029102243f8c112c3b2/libs/ui/include/atlas/ui/drag_drop.hpp#L142)
 
 Next configured destination across participating panels.
 
@@ -64,7 +64,7 @@ Next configured destination across participating panels.
 std::uint32_t atlas::ui::drag_actions::previous = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/ui/include/atlas/ui/drag_drop.hpp#L143)
+[Source](https://github.com/ocarizr/atlas-ui/blob/682ddd736934a49a5ec05029102243f8c112c3b2/libs/ui/include/atlas/ui/drag_drop.hpp#L143)
 
 Previous configured destination.
 
@@ -76,7 +76,7 @@ Previous configured destination.
 std::uint32_t atlas::ui::drag_actions::copy = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/ui/include/atlas/ui/drag_drop.hpp#L144)
+[Source](https://github.com/ocarizr/atlas-ui/blob/682ddd736934a49a5ec05029102243f8c112c3b2/libs/ui/include/atlas/ui/drag_drop.hpp#L144)
 
 Explicit copy preference.
 
@@ -88,7 +88,7 @@ Explicit copy preference.
 std::uint32_t atlas::ui::drag_actions::move = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/ui/include/atlas/ui/drag_drop.hpp#L145)
+[Source](https://github.com/ocarizr/atlas-ui/blob/682ddd736934a49a5ec05029102243f8c112c3b2/libs/ui/include/atlas/ui/drag_drop.hpp#L145)
 
 Explicit move preference.
 

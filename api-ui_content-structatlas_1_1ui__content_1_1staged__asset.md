@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/ui_content/include/atlas/ui_content/instance.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/682ddd736934a49a5ec05029102243f8c112c3b2/libs/ui_content/include/atlas/ui_content/instance.hpp#L18)
 
 Control route supplied by an authored Flow graph.
 
@@ -18,7 +18,7 @@ Immutable buffer acquired before a private UI composition.
 streaming::read_stamp atlas::ui_content::staged_asset::stamp
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/ui_content/include/atlas/ui_content/instance.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/682ddd736934a49a5ec05029102243f8c112c3b2/libs/ui_content/include/atlas/ui_content/instance.hpp#L20)
 
 Exact mount and revision.
 
@@ -30,7 +30,7 @@ Exact mount and revision.
 std::shared_ptr<const streaming::asset_bytes> atlas::ui_content::staged_asset::bytes
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/ui_content/include/atlas/ui_content/instance.hpp#L21)
+[Source](https://github.com/ocarizr/atlas-ui/blob/682ddd736934a49a5ec05029102243f8c112c3b2/libs/ui_content/include/atlas/ui_content/instance.hpp#L21)
 
 Owned delivery buffer.
 
