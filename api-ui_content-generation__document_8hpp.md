@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui_content/include/atlas/ui_content/generation_document.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/ui_content/include/atlas/ui_content/generation_document.hpp#L1)
 
 Authored generation policy and typed widget item contracts shared by XML/native data.
 

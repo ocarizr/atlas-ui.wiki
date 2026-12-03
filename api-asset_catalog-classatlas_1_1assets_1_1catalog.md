@@ -2,7 +2,7 @@
 
 [Library index](library-asset_catalog)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/asset_catalog/include/atlas/assets/catalog.hpp#L130)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/asset_catalog/include/atlas/assets/catalog.hpp#L130)
 
 Immutable, shared snapshot with allocation-free typed lookups.
 
@@ -16,7 +16,7 @@ Immutable, shared snapshot with allocation-free typed lookups.
 static catalog atlas::assets::catalog::compile(catalog_document draft, const diagnostics::services &sinks={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/asset_catalog/include/atlas/assets/catalog.hpp#L134)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/asset_catalog/include/atlas/assets/catalog.hpp#L134)
 
 Validate bounds, locators, identities and graph integrity before creating a snapshot.
 
@@ -30,7 +30,7 @@ Validate bounds, locators, identities and graph integrity before creating a snap
 asset_info atlas::assets::catalog::resolve(asset_ref reference) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/asset_catalog/include/atlas/assets/catalog.hpp#L137)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/asset_catalog/include/atlas/assets/catalog.hpp#L137)
 
 Resolve a typed reference or report the missing ID or mismatched type.
 
@@ -42,7 +42,7 @@ Resolve a typed reference or report the missing ID or mismatched type.
 const catalog_document & atlas::assets::catalog::document() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/asset_catalog/include/atlas/assets/catalog.hpp#L139)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/asset_catalog/include/atlas/assets/catalog.hpp#L139)
 
 Borrow immutable sorted metadata for authoring, serialization or mount preparation.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-editor_flow)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/editor_flow/include/atlas/editor_flow/document.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/editor_flow/include/atlas/editor_flow/document.hpp#L37)
 
 Persistent predicate IDs and scalar arguments, never Lua/domain lifetime tokens.
 
@@ -16,7 +16,7 @@ Persistent predicate IDs and scalar arguments, never Lua/domain lifetime tokens.
 std::string atlas::editor_flow::authored_condition::callable {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/editor_flow/include/atlas/editor_flow/document.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/editor_flow/include/atlas/editor_flow/document.hpp#L39)
 
 Empty for an AND group; namespaced predicate ID for a leaf.
 
@@ -28,7 +28,7 @@ Empty for an AND group; namespaced predicate ID for a leaf.
 std::string atlas::editor_flow::authored_condition::context {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/editor_flow/include/atlas/editor_flow/document.hpp#L40)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/editor_flow/include/atlas/editor_flow/document.hpp#L40)
 
 Named model context for a predicate leaf.
 
@@ -40,7 +40,7 @@ Named model context for a predicate leaf.
 std::vector<mvvm::value> atlas::editor_flow::authored_condition::arguments {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/editor_flow/include/atlas/editor_flow/document.hpp#L41)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/editor_flow/include/atlas/editor_flow/document.hpp#L41)
 
 Exact scalar inputs.
 
@@ -52,7 +52,7 @@ Exact scalar inputs.
 std::vector<authored_condition> atlas::editor_flow::authored_condition::children {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/editor_flow/include/atlas/editor_flow/document.hpp#L42)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/editor_flow/include/atlas/editor_flow/document.hpp#L42)
 
 Ordered short-circuit AND members.
 
@@ -64,7 +64,7 @@ Ordered short-circuit AND members.
 bool atlas::editor_flow::authored_condition::negate = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/editor_flow/include/atlas/editor_flow/document.hpp#L43)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/editor_flow/include/atlas/editor_flow/document.hpp#L43)
 
 Invert only a successfully evaluated value, never an error.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui/include/atlas/ui/grid_layout.hpp#L71)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/ui/include/atlas/ui/grid_layout.hpp#L71)
 
 Sparse authored child metadata retained by immutable snapshots.
 
@@ -16,7 +16,7 @@ Sparse authored child metadata retained by immutable snapshots.
 element_handle atlas::ui::grid_slot_record::target
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui/include/atlas/ui/grid_layout.hpp#L73)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/ui/include/atlas/ui/grid_layout.hpp#L73)
 
 Full child identity.
 
@@ -28,7 +28,7 @@ Full child identity.
 grid_slot atlas::ui::grid_slot_record::slot
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui/include/atlas/ui/grid_layout.hpp#L74)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/ui/include/atlas/ui/grid_layout.hpp#L74)
 
 Parent-specific cell placement.
 

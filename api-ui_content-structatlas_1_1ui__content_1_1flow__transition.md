@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui_content/include/atlas/ui_content/flow.hpp#L67)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/ui_content/include/atlas/ui_content/flow.hpp#L67)
 
 Declaration order breaks ties between bindings on one control.
 
@@ -16,7 +16,7 @@ Declaration order breaks ties between bindings on one control.
 std::string atlas::ui_content::flow_transition::id
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui_content/include/atlas/ui_content/flow.hpp#L69)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/ui_content/include/atlas/ui_content/flow.hpp#L69)
 
 Stable action name.
 
@@ -28,7 +28,7 @@ Stable action name.
 std::string atlas::ui_content::flow_transition::from
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui_content/include/atlas/ui_content/flow.hpp#L70)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/ui_content/include/atlas/ui_content/flow.hpp#L70)
 
 The screen that must own input in its region.
 
@@ -40,7 +40,7 @@ The screen that must own input in its region.
 std::string atlas::ui_content::flow_transition::to {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui_content/include/atlas/ui_content/flow.hpp#L71)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/ui_content/include/atlas/ui_content/flow.hpp#L71)
 
 Same-region destination for push/replace/overlay.
 
@@ -52,7 +52,7 @@ Same-region destination for push/replace/overlay.
 flow_operation atlas::ui_content::flow_transition::operation = flow_operation::push
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui_content/include/atlas/ui_content/flow.hpp#L72)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/ui_content/include/atlas/ui_content/flow.hpp#L72)
 
 History operation.
 
@@ -64,7 +64,7 @@ History operation.
 std::optional<flow_guard> atlas::ui_content::flow_transition::guard {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui_content/include/atlas/ui_content/flow.hpp#L73)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/ui_content/include/atlas/ui_content/flow.hpp#L73)
 
 Optional typed gate.
 
@@ -76,7 +76,7 @@ Optional typed gate.
 bool atlas::ui_content::flow_transition::enabled = true
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui_content/include/atlas/ui_content/flow.hpp#L74)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/ui_content/include/atlas/ui_content/flow.hpp#L74)
 
 Disabled actions stay authored but do not execute.
 
@@ -88,7 +88,7 @@ Disabled actions stay authored but do not execute.
 std::string atlas::ui_content::flow_transition::control {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui_content/include/atlas/ui_content/flow.hpp#L75)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/ui_content/include/atlas/ui_content/flow.hpp#L75)
 
 Optional authored element on the source screen.
 
@@ -100,7 +100,7 @@ Optional authored element on the source screen.
 std::uint32_t atlas::ui_content::flow_transition::action {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui_content/include/atlas/ui_content/flow.hpp#L76)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/ui_content/include/atlas/ui_content/flow.hpp#L76)
 
 Zero means pointer-up; otherwise a performed semantic action.
 

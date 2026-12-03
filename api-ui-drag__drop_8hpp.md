@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui/include/atlas/ui/drag_drop.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/ui/include/atlas/ui/drag_drop.hpp#L1)
 
 Window-scoped internal drag-and-drop with owned payloads and explicit transfer confirmation.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-input)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/input/include/atlas/input/input_system.hpp#L58)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/input/include/atlas/input/input_system.hpp#L58)
 
 Several bindings can compose one action without tying it to keyboard/mouse.
 
@@ -16,7 +16,7 @@ Several bindings can compose one action without tying it to keyboard/mouse.
 action_id atlas::input::binding::action
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/input/include/atlas/input/input_system.hpp#L60)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/input/include/atlas/input/input_system.hpp#L60)
 
 Existing action identity.
 
@@ -28,7 +28,7 @@ Existing action identity.
 control_binding atlas::input::binding::control
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/input/include/atlas/input/input_system.hpp#L61)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/input/include/atlas/input/input_system.hpp#L61)
 
 Device/control match.
 
@@ -40,7 +40,7 @@ Device/control match.
 std::shared_ptr<const value_modifier> atlas::input::binding::modifier {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/input/include/atlas/input/input_system.hpp#L62)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/input/include/atlas/input/input_system.hpp#L62)
 
 Optional per-control transformation.
 
@@ -52,7 +52,7 @@ Optional per-control transformation.
 bool atlas::input::binding::consume = true
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/input/include/atlas/input/input_system.hpp#L63)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/input/include/atlas/input/input_system.hpp#L63)
 
 Claim this control against lower-priority contexts.
 
@@ -64,7 +64,7 @@ Claim this control against lower-priority contexts.
 std::uint64_t atlas::input::binding::device = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/input/include/atlas/input/input_system.hpp#L64)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/input/include/atlas/input/input_system.hpp#L64)
 
 Zero matches any device instance in the family.
 
@@ -76,7 +76,7 @@ Zero matches any device instance in the family.
 std::uint64_t atlas::input::binding::source = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/input/include/atlas/input/input_system.hpp#L65)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/input/include/atlas/input/input_system.hpp#L65)
 
 Zero matches any source.
 

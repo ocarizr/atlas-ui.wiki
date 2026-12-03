@@ -2,7 +2,7 @@
 
 [Library index](library-streaming)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L91)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L91)
 
 Observational counters; byte reservations include outputs retained after delivery.
 
@@ -16,7 +16,7 @@ Observational counters; byte reservations include outputs retained after deliver
 std::size_t atlas::streaming::streamer_statistics::pending
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L94)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L94)
 
 Accepted operations whose completion delivery has not retired.
 
@@ -28,7 +28,7 @@ Accepted operations whose completion delivery has not retired.
 std::size_t atlas::streaming::streamer_statistics::resident_bytes
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L96)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L96)
 
 Bytes reserved for reads or held by live output buffers.
 
@@ -40,7 +40,7 @@ Bytes reserved for reads or held by live output buffers.
 std::size_t atlas::streaming::streamer_statistics::peak_resident_bytes
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L98)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L98)
 
 Highest observed simultaneously reserved output byte count.
 
@@ -52,7 +52,7 @@ Highest observed simultaneously reserved output byte count.
 std::size_t atlas::streaming::streamer_statistics::serial_copies
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L100)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L100)
 
 Reads that used one CPU copy without child dispatch.
 
@@ -64,7 +64,7 @@ Reads that used one CPU copy without child dispatch.
 std::size_t atlas::streaming::streamer_statistics::parallel_copies
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L102)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L102)
 
 Reads partitioned into disjoint attached copy jobs.
 
@@ -76,7 +76,7 @@ Reads partitioned into disjoint attached copy jobs.
 std::size_t atlas::streaming::streamer_statistics::completed
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L104)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L104)
 
 Retired completion deliveries, including errors and cancellation.
 
@@ -88,7 +88,7 @@ Retired completion deliveries, including errors and cancellation.
 std::size_t atlas::streaming::streamer_statistics::failed
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L106)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L106)
 
 Retired acquisition/cancellation or callback failures.
 
@@ -100,7 +100,7 @@ Retired acquisition/cancellation or callback failures.
 std::size_t atlas::streaming::streamer_statistics::io_in_flight
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L109)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L109)
 
 Current admitted storage operations, including metadata/submission and pending transfers.
 
@@ -112,7 +112,7 @@ Current admitted storage operations, including metadata/submission and pending t
 std::size_t atlas::streaming::streamer_statistics::peak_io_in_flight
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L111)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L111)
 
 Highest observed simultaneous storage-operation count.
 
@@ -124,7 +124,7 @@ Highest observed simultaneous storage-operation count.
 std::size_t atlas::streaming::streamer_statistics::io_cancellation_requests
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L113)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L113)
 
 Native cancellation API calls; requests do not imply confirmed aborted transfers.
 
@@ -136,7 +136,7 @@ Native cancellation API calls; requests do not imply confirmed aborted transfers
 std::size_t atlas::streaming::streamer_statistics::io_cancellation_races
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L115)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L115)
 
 Native cancellation calls racing with already-completed operations.
 
@@ -148,7 +148,7 @@ Native cancellation calls racing with already-completed operations.
 std::size_t atlas::streaming::streamer_statistics::io_cancellation_errors
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L117)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L117)
 
 Other native cancellation-call failures, still followed by completion draining.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/jobs/include/atlas/jobs/task_handle.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/jobs/include/atlas/jobs/task_handle.hpp#L32)
 
 Terminal durations separating prerequisite, ready queue, body and descendant-join costs.
 
@@ -16,7 +16,7 @@ Terminal durations separating prerequisite, ready queue, body and descendant-joi
 std::chrono::nanoseconds atlas::jobs::task_timing::dependency_wait
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/jobs/include/atlas/jobs/task_handle.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/jobs/include/atlas/jobs/task_handle.hpp#L35)
 
 Time between submission and prerequisite eligibility.
 
@@ -28,7 +28,7 @@ Time between submission and prerequisite eligibility.
 std::chrono::nanoseconds atlas::jobs::task_timing::queue_wait
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/jobs/include/atlas/jobs/task_handle.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/jobs/include/atlas/jobs/task_handle.hpp#L37)
 
 Time spent eligible but waiting for execution.
 
@@ -40,7 +40,7 @@ Time spent eligible but waiting for execution.
 std::chrono::nanoseconds atlas::jobs::task_timing::execution
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/jobs/include/atlas/jobs/task_handle.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/jobs/include/atlas/jobs/task_handle.hpp#L39)
 
 Time spent inside the callback body, excluding descendant join time.
 
@@ -52,7 +52,7 @@ Time spent inside the callback body, excluding descendant join time.
 std::chrono::nanoseconds atlas::jobs::task_timing::join
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/jobs/include/atlas/jobs/task_handle.hpp#L41)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/jobs/include/atlas/jobs/task_handle.hpp#L41)
 
 Time between body return and final scoped completion.
 
@@ -64,7 +64,7 @@ Time between body return and final scoped completion.
 std::chrono::nanoseconds atlas::jobs::task_timing::total
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/jobs/include/atlas/jobs/task_handle.hpp#L43)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/jobs/include/atlas/jobs/task_handle.hpp#L43)
 
 End-to-end duration from admission through terminal scoped cleanup.
 

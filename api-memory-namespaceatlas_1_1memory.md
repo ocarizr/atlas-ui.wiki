@@ -2,7 +2,7 @@
 
 [Library index](library-memory)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/memory/include/atlas/memory/memory_resource.hpp#L12)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/memory/include/atlas/memory/memory_resource.hpp#L12)
 
 
 
@@ -22,7 +22,7 @@
 std::shared_ptr< memory_resource > atlas::memory::make_resource(resource_options options={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/memory/include/atlas/memory/memory_resource.hpp#L70)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/memory/include/atlas/memory/memory_resource.hpp#L70)
 
 Create a shared allocator owner usable by any PMR-aware subsystem.
 

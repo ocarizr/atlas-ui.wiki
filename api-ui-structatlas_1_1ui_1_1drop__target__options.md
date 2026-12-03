@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui/include/atlas/ui/drag_drop.hpp#L69)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/ui/include/atlas/ui/drag_drop.hpp#L69)
 
 Explicit typed drop policy; missing configuration never accepts a drop.
 
@@ -16,7 +16,7 @@ Explicit typed drop policy; missing configuration never accepts a drop.
 std::vector<std::string> atlas::ui::drop_target_options::types
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui/include/atlas/ui/drag_drop.hpp#L71)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/ui/include/atlas/ui/drag_drop.hpp#L71)
 
 Exact type keys, at most 32.
 
@@ -28,7 +28,7 @@ Exact type keys, at most 32.
 drag_operations atlas::ui::drop_target_options::operations = drag_operations::copy
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui/include/atlas/ui/drag_drop.hpp#L72)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/ui/include/atlas/ui/drag_drop.hpp#L72)
 
 Accepted transfer capabilities.
 

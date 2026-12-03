@@ -2,7 +2,7 @@
 
 [Library index](library-ui_images)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L1)
 
 Nonblocking UI image acquisition and allocator-retaining immutable frame metadata.
 

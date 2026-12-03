@@ -2,9 +2,11 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/renderer/include/atlas/renderer/passes.hpp#L145)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/renderer/include/atlas/renderer/passes.hpp#L150)
 
-Deep immutable snapshot, shareable between CPU preparation and submission.
+Immutable snapshot with allocation-free shared-owner copies.
+
+Construction copies mutable caller descriptions and nested draws once. Reuse this snapshot for unchanged content instead of reconstructing it. Handles remain non-owning identities; copying a snapshot does not retain GPU resources or make released handles valid.
 
 ## Public Func
 
@@ -16,9 +18,11 @@ Deep immutable snapshot, shareable between CPU preparation and submission.
 atlas::renderer::frame_plan::frame_plan(std::span< const pass_description > passes)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/renderer/include/atlas/renderer/passes.hpp#L148)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/renderer/include/atlas/renderer/passes.hpp#L157)
 
-Copy all nested data.
+Deep-copy pass descriptions so later caller mutations cannot change this snapshot.
+
+- **std::invalid_argument**: If the pass sequence is empty.
 
 <a name="classatlas_1_1renderer_1_1frame__plan_1a79fa7227844650d6a1b8acb1457fb6dc"></a>
 
@@ -28,7 +32,7 @@ Copy all nested data.
 std::span< const pass_description > atlas::renderer::frame_plan::passes() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/renderer/include/atlas/renderer/passes.hpp#L149)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/renderer/include/atlas/renderer/passes.hpp#L159)
 
-Borrow immutable pass values.
+Borrow immutable values while at least one owner of this snapshot remains alive.
 

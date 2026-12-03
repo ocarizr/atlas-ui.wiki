@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui/include/atlas/ui/virtual_source.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/ui/include/atlas/ui/virtual_source.hpp#L24)
 
 Thread-safe immutable input; implementations must not access storage or mutate widgets.
 
@@ -16,7 +16,7 @@ Thread-safe immutable input; implementations must not access storage or mutate w
 virtual atlas::ui::item_source::~item_source()=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui/include/atlas/ui/virtual_source.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/ui/include/atlas/ui/virtual_source.hpp#L27)
 
 Retain through every joined metadata operation.
 
@@ -28,7 +28,7 @@ Retain through every joined metadata operation.
 virtual std::size_t atlas::ui::item_source::count() const noexcept=0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui/include/atlas/ui/virtual_source.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/ui/include/atlas/ui/virtual_source.hpp#L28)
 
 Logical count, not realized count.
 
@@ -40,7 +40,7 @@ Logical count, not realized count.
 virtual float atlas::ui::item_source::extent() const noexcept=0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui/include/atlas/ui/virtual_source.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/ui/include/atlas/ui/virtual_source.hpp#L29)
 
 Finite exact total logical height.
 
@@ -52,7 +52,7 @@ Finite exact total logical height.
 virtual logical_item atlas::ui::item_source::item(std::size_t index) const =0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui/include/atlas/ui/virtual_source.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/ui/include/atlas/ui/virtual_source.hpp#L30)
 
 Checked logical index lookup.
 
@@ -64,7 +64,7 @@ Checked logical index lookup.
 virtual std::optional< std::size_t > atlas::ui::item_source::find(item_key key) const =0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui/include/atlas/ui/virtual_source.hpp#L31)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/ui/include/atlas/ui/virtual_source.hpp#L31)
 
 Stable-key lookup.
 
@@ -76,7 +76,7 @@ Stable-key lookup.
 virtual std::size_t atlas::ui::item_source::locate(float position) const =0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui/include/atlas/ui/virtual_source.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/ui/include/atlas/ui/virtual_source.hpp#L32)
 
 First row whose end exceeds position.
 

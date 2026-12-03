@@ -2,7 +2,7 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/renderer/include/atlas/renderer/passes.hpp#L51)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/renderer/include/atlas/renderer/passes.hpp#L51)
 
 Immutable pipeline creation input; no shader file access is performed.
 
@@ -16,7 +16,7 @@ Immutable pipeline creation input; no shader file access is performed.
 shader_program atlas::renderer::pipeline_description::program = shader_program::colored
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/renderer/include/atlas/renderer/passes.hpp#L53)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/renderer/include/atlas/renderer/passes.hpp#L53)
 
 Builtin default.
 
@@ -28,7 +28,7 @@ Builtin default.
 blend_mode atlas::renderer::pipeline_description::blend = blend_mode::opaque
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/renderer/include/atlas/renderer/passes.hpp#L54)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/renderer/include/atlas/renderer/passes.hpp#L54)
 
 Color blend equation.
 
@@ -40,7 +40,7 @@ Color blend equation.
 depth_mode atlas::renderer::pipeline_description::depth = depth_mode::disabled
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/renderer/include/atlas/renderer/passes.hpp#L55)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/renderer/include/atlas/renderer/passes.hpp#L55)
 
 Depth attachment compatibility.
 
@@ -52,7 +52,7 @@ Depth attachment compatibility.
 bool atlas::renderer::pipeline_description::linear_sampling = true
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/renderer/include/atlas/renderer/passes.hpp#L56)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/renderer/include/atlas/renderer/passes.hpp#L56)
 
 Clamp sampler uses linear or nearest filtering.
 
@@ -64,7 +64,7 @@ Clamp sampler uses linear or nearest filtering.
 std::string atlas::renderer::pipeline_description::source
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/renderer/include/atlas/renderer/passes.hpp#L57)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/renderer/include/atlas/renderer/passes.hpp#L57)
 
 Custom shader source, bounded to 1 MiB.
 
@@ -76,7 +76,7 @@ Custom shader source, bounded to 1 MiB.
 std::string atlas::renderer::pipeline_description::vertex_entry = "vertex_main"
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/renderer/include/atlas/renderer/passes.hpp#L58)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/renderer/include/atlas/renderer/passes.hpp#L58)
 
 Custom vertex entry identifier.
 
@@ -88,7 +88,7 @@ Custom vertex entry identifier.
 std::string atlas::renderer::pipeline_description::pixel_entry = "pixel_main"
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/renderer/include/atlas/renderer/passes.hpp#L59)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/renderer/include/atlas/renderer/passes.hpp#L59)
 
 Custom pixel entry identifier.
 
@@ -100,7 +100,7 @@ Custom pixel entry identifier.
 bool atlas::renderer::pipeline_description::pixel_parameters = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/renderer/include/atlas/renderer/passes.hpp#L60)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/renderer/include/atlas/renderer/passes.hpp#L60)
 
 Opt in to sixteen float constants at pixel b1.
 
@@ -112,7 +112,7 @@ Opt in to sixteen float constants at pixel b1.
 texture_format atlas::renderer::pipeline_description::color_format = texture_format::rgba8_unorm
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/renderer/include/atlas/renderer/passes.hpp#L61)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/renderer/include/atlas/renderer/passes.hpp#L61)
 
 Required attachment format.
 
@@ -124,7 +124,7 @@ Required attachment format.
 pixel_resource_policy atlas::renderer::pipeline_description::pixel_resources = pixel_resource_policy::infer
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/renderer/include/atlas/renderer/passes.hpp#L62)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/renderer/include/atlas/renderer/passes.hpp#L62)
 
 Reflection policy.
 
@@ -136,7 +136,7 @@ Reflection policy.
 bool atlas::renderer::pipeline_description::builtin_vertex = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/renderer/include/atlas/renderer/passes.hpp#L63)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/renderer/include/atlas/renderer/passes.hpp#L63)
 
 Use the fixed vertex shader with a custom pixel program.
 
@@ -150,7 +150,7 @@ Use the fixed vertex shader with a custom pixel program.
 void atlas::renderer::pipeline_description::validate() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/renderer/include/atlas/renderer/passes.hpp#L64)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/renderer/include/atlas/renderer/passes.hpp#L64)
 
 Reject unsupported enums and malformed shader inputs.
 
@@ -162,7 +162,7 @@ Reject unsupported enums and malformed shader inputs.
 bool atlas::renderer::pipeline_description::operator==(const pipeline_description &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/renderer/include/atlas/renderer/passes.hpp#L65)
+[Source](https://github.com/ocarizr/atlas-ui/blob/450d6106a2294cef741ac75336838cf15ebc423e/libs/renderer/include/atlas/renderer/passes.hpp#L65)
 
 Compare all cache inputs.
 
