@@ -2,7 +2,7 @@
 
 [Library index](library-renderer_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L9)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L9)
 
 
 

@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui/include/atlas/ui/focus_navigation.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui/include/atlas/ui/focus_navigation.hpp#L1)
 
 Device-independent spatial/ordered focus navigation and sparse author overrides.
 

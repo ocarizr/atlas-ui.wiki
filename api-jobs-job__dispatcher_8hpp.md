@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L1)
 
 Direct root/child/continuation dispatch and executor-created context contracts.
 

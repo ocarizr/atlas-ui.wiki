@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L48)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L70)
 
 Never use a physical handle alone to validate a delayed item completion.
 
@@ -16,7 +16,7 @@ Never use a physical handle alone to validate a delayed item completion.
 std::uint64_t atlas::ui_content::entry_ticket::session = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L50)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L72)
 
 Unique generator session lifetime.
 
@@ -28,7 +28,7 @@ Unique generator session lifetime.
 std::size_t atlas::ui_content::entry_ticket::host = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L51)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L73)
 
 Session-local host identity.
 
@@ -40,7 +40,7 @@ Session-local host identity.
 std::uint64_t atlas::ui_content::entry_ticket::generation = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L52)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L74)
 
 Burned on every attempted new binding.
 
@@ -52,7 +52,7 @@ Burned on every attempted new binding.
 std::optional<mvvm::item_handle> atlas::ui_content::entry_ticket::item {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L53)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L75)
 
 Absent is distinct from an empty field value.
 
@@ -64,7 +64,7 @@ Absent is distinct from an empty field value.
 std::size_t atlas::ui_content::entry_ticket::empty_slot = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L54)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L76)
 
 Meaningful only for absent fixed cells.
 
@@ -76,7 +76,7 @@ Meaningful only for absent fixed cells.
 ui::element_handle atlas::ui_content::entry_ticket::root {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L55)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L77)
 
 Published physical root generation.
 
@@ -90,7 +90,7 @@ Published physical root generation.
 bool atlas::ui_content::entry_ticket::operator==(const entry_ticket &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L56)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L78)
 
 Complete binding identity.
 

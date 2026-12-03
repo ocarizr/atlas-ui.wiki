@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui_content/include/atlas/ui_content/document.hpp#L92)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui_content/include/atlas/ui_content/document.hpp#L92)
 
 Optional view-level portable keyboard and semantic action configuration.
 
@@ -16,7 +16,7 @@ Optional view-level portable keyboard and semantic action configuration.
 ui::focus_navigation_actions atlas::ui_content::navigation_input::actions {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui_content/include/atlas/ui_content/document.hpp#L94)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui_content/include/atlas/ui_content/document.hpp#L94)
 
 IDs defined by the host's input contexts.
 
@@ -28,7 +28,7 @@ IDs defined by the host's input contexts.
 bool atlas::ui_content::navigation_input::keyboard = true
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui_content/include/atlas/ui_content/document.hpp#L95)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui_content/include/atlas/ui_content/document.hpp#L95)
 
 Opt-in arrows and Tab/Shift+Tab.
 

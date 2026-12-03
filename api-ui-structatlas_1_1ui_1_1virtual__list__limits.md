@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui/include/atlas/ui/virtual_list.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui/include/atlas/ui/virtual_list.hpp#L32)
 
 Explicit admission and bounded worker grain; no job is created per logical item.
 
@@ -16,7 +16,7 @@ Explicit admission and bounded worker grain; no job is created per logical item.
 std::size_t atlas::ui::virtual_list_limits::max_realized = 128
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui/include/atlas/ui/virtual_list.hpp#L34)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui/include/atlas/ui/virtual_list.hpp#L34)
 
 Visible plus overscan rows; overflow rejects the update.
 
@@ -28,7 +28,7 @@ Visible plus overscan rows; overflow rejects the update.
 std::size_t atlas::ui::virtual_list_limits::overscan = 2
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui/include/atlas/ui/virtual_list.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui/include/atlas/ui/virtual_list.hpp#L35)
 
 Maximum extra rows on each edge.
 
@@ -40,7 +40,7 @@ Maximum extra rows on each edge.
 std::size_t atlas::ui::virtual_list_limits::max_nodes_per_row = 16
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui/include/atlas/ui/virtual_list.hpp#L36)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui/include/atlas/ui/virtual_list.hpp#L36)
 
 Factory subtree admission, including the row root.
 
@@ -52,7 +52,7 @@ Factory subtree admission, including the row root.
 std::size_t atlas::ui::virtual_list_limits::max_bindings_per_row = 8
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui/include/atlas/ui/virtual_list.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui/include/atlas/ui/virtual_list.hpp#L37)
 
 Includes the automatic focusable row root.
 
@@ -64,7 +64,7 @@ Includes the automatic focusable row root.
 std::size_t atlas::ui::virtual_list_limits::min_parallel_items = 4096
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui/include/atlas/ui/virtual_list.hpp#L38)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui/include/atlas/ui/virtual_list.hpp#L38)
 
 Exact metadata normally runs inline.
 
@@ -76,7 +76,7 @@ Exact metadata normally runs inline.
 std::size_t atlas::ui::virtual_list_limits::grain = 128
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui/include/atlas/ui/virtual_list.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui/include/atlas/ui/virtual_list.hpp#L39)
 
 Coarse metadata ranges when explicitly tuned above the crossover.
 
@@ -88,7 +88,7 @@ Coarse metadata ranges when explicitly tuned above the crossover.
 std::uint32_t atlas::ui::virtual_list_limits::max_chunks = 16
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui/include/atlas/ui/virtual_list.hpp#L40)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui/include/atlas/ui/virtual_list.hpp#L40)
 
 Shared dispatcher admission bound.
 

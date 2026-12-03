@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui/include/atlas/ui/drag_drop.hpp#L118)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui/include/atlas/ui/drag_drop.hpp#L118)
 
 Cheap feedback for application painting/cursors; it does not invalidate layout.
 
@@ -16,7 +16,7 @@ Cheap feedback for application painting/cursors; it does not invalidate layout.
 drag_phase atlas::ui::drag_feedback::phase = drag_phase::idle
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui/include/atlas/ui/drag_drop.hpp#L120)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui/include/atlas/ui/drag_drop.hpp#L120)
 
 Current interaction state.
 
@@ -28,7 +28,7 @@ Current interaction state.
 layout_point atlas::ui::drag_feedback::position {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui/include/atlas/ui/drag_drop.hpp#L121)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui/include/atlas/ui/drag_drop.hpp#L121)
 
 Logical window position.
 
@@ -40,7 +40,7 @@ Logical window position.
 element_handle atlas::ui::drag_feedback::source
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui/include/atlas/ui/drag_drop.hpp#L122)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui/include/atlas/ui/drag_drop.hpp#L122)
 
 Empty while idle.
 
@@ -52,7 +52,7 @@ Empty while idle.
 element_handle atlas::ui::drag_feedback::target
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui/include/atlas/ui/drag_drop.hpp#L123)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui/include/atlas/ui/drag_drop.hpp#L123)
 
 Empty if no accepted destination.
 
@@ -64,7 +64,7 @@ Empty if no accepted destination.
 drag_operation atlas::ui::drag_feedback::operation = drag_operation::none
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui/include/atlas/ui/drag_drop.hpp#L124)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui/include/atlas/ui/drag_drop.hpp#L124)
 
 Copy/move or rejected feedback.
 
@@ -76,7 +76,7 @@ Copy/move or rejected feedback.
 bool atlas::ui::drag_feedback::keyboard = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui/include/atlas/ui/drag_drop.hpp#L125)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui/include/atlas/ui/drag_drop.hpp#L125)
 
 Lift/target/confirm alternative to pointer dragging.
 

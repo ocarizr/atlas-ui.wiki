@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/40026fa8158aaa9680ffecb7927f59f414fc4266/libs/ui)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/55199d0e8ac2eb9d03d0d6c255abffa9973ec81c/libs/ui)
 
 - [accessibility.hpp](api-ui-accessibility_8hpp) (file)
 - [accessibility_frame.hpp](api-ui-accessibility__frame_8hpp) (file)
@@ -147,8 +147,10 @@
 - [atlas::ui::vertical_layout](api-ui-structatlas_1_1ui_1_1vertical__layout) (struct)
 - [atlas::ui::virtual_list_limits](api-ui-structatlas_1_1ui_1_1virtual__list__limits) (struct)
 - [atlas::ui::virtual_list_statistics](api-ui-structatlas_1_1ui_1_1virtual__list__statistics) (struct)
+- [atlas::ui::virtual_range](api-ui-structatlas_1_1ui_1_1virtual__range) (struct)
 - [atlas::ui::visual_style](api-ui-structatlas_1_1ui_1_1visual__style) (struct)
 - [subtree_transaction.hpp](api-ui-subtree__transaction_8hpp) (file)
 - [virtual_list.hpp](api-ui-virtual__list_8hpp) (file)
+- [virtual_range.hpp](api-ui-virtual__range_8hpp) (file)
 - [virtual_source.hpp](api-ui-virtual__source_8hpp) (file)
 - [visual_style.hpp](api-ui-visual__style_8hpp) (file)
