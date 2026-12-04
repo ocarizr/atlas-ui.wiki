@@ -2,7 +2,7 @@
 
 [Library index](library-accessibility)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f022f22d80af2b163499d24ac636915bc0f2f232/libs/accessibility/include/atlas/accessibility/channel.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/35c22af791deeecabbae8235bf41ecdaac97e0fe/libs/accessibility/include/atlas/accessibility/channel.hpp#L1)
 
 Reusable semantic snapshots and bounded asynchronous assistive requests.
 

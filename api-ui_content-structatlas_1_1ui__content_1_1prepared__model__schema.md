@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f022f22d80af2b163499d24ac636915bc0f2f232/libs/ui_content/include/atlas/ui_content/instance.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/35c22af791deeecabbae8235bf41ecdaac97e0fe/libs/ui_content/include/atlas/ui_content/instance.hpp#L37)
 
 Revision-checked schema borrowed only during construction.
 
@@ -16,7 +16,7 @@ Revision-checked schema borrowed only during construction.
 assets::asset_ref atlas::ui_content::prepared_model_schema::source
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f022f22d80af2b163499d24ac636915bc0f2f232/libs/ui_content/include/atlas/ui_content/instance.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/35c22af791deeecabbae8235bf41ecdaac97e0fe/libs/ui_content/include/atlas/ui_content/instance.hpp#L39)
 
 Catalog ViewModel identity.
 
@@ -28,7 +28,7 @@ Catalog ViewModel identity.
 std::uint64_t atlas::ui_content::prepared_model_schema::revision = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f022f22d80af2b163499d24ac636915bc0f2f232/libs/ui_content/include/atlas/ui_content/instance.hpp#L40)
+[Source](https://github.com/ocarizr/atlas-ui/blob/35c22af791deeecabbae8235bf41ecdaac97e0fe/libs/ui_content/include/atlas/ui_content/instance.hpp#L40)
 
 Authored revision represented by the schema.
 
@@ -40,7 +40,7 @@ Authored revision represented by the schema.
 const mvvm::schema* atlas::ui_content::prepared_model_schema::value = nullptr
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f022f22d80af2b163499d24ac636915bc0f2f232/libs/ui_content/include/atlas/ui_content/instance.hpp#L41)
+[Source](https://github.com/ocarizr/atlas-ui/blob/35c22af791deeecabbae8235bf41ecdaac97e0fe/libs/ui_content/include/atlas/ui_content/instance.hpp#L41)
 
 Immutable schema used for independent instances.
 

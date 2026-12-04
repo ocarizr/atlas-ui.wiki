@@ -2,7 +2,7 @@
 
 [Library index](library-asset_catalog)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f022f22d80af2b163499d24ac636915bc0f2f232/libs/asset_catalog/include/atlas/assets/catalog.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/35c22af791deeecabbae8235bf41ecdaac97e0fe/libs/asset_catalog/include/atlas/assets/catalog.hpp#L25)
 
 Persistent identity independent of storage location, type, revision and residency.
 
@@ -16,7 +16,7 @@ Persistent identity independent of storage location, type, revision and residenc
 namespace_id atlas::assets::asset_id::space
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f022f22d80af2b163499d24ac636915bc0f2f232/libs/asset_catalog/include/atlas/assets/catalog.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/35c22af791deeecabbae8235bf41ecdaac97e0fe/libs/asset_catalog/include/atlas/assets/catalog.hpp#L27)
 
 Owning project namespace.
 
@@ -28,7 +28,7 @@ Owning project namespace.
 std::uint64_t atlas::assets::asset_id::local {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f022f22d80af2b163499d24ac636915bc0f2f232/libs/asset_catalog/include/atlas/assets/catalog.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/35c22af791deeecabbae8235bf41ecdaac97e0fe/libs/asset_catalog/include/atlas/assets/catalog.hpp#L28)
 
 Positive ordinal allocated within the namespace.
 
@@ -42,7 +42,7 @@ Positive ordinal allocated within the namespace.
 auto atlas::assets::asset_id::operator<=>(const asset_id &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f022f22d80af2b163499d24ac636915bc0f2f232/libs/asset_catalog/include/atlas/assets/catalog.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/35c22af791deeecabbae8235bf41ecdaac97e0fe/libs/asset_catalog/include/atlas/assets/catalog.hpp#L29)
 
 Namespace then ordinal.
 

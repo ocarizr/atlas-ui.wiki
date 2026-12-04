@@ -2,7 +2,7 @@
 
 [Library index](library-scripting)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f022f22d80af2b163499d24ac636915bc0f2f232/libs/scripting/include/atlas/scripting/callables.hpp#L161)
+[Source](https://github.com/ocarizr/atlas-ui/blob/35c22af791deeecabbae8235bf41ecdaac97e0fe/libs/scripting/include/atlas/scripting/callables.hpp#L161)
 
 Completion reports are accepted only on the owner in deterministic context/request order.
 
@@ -16,7 +16,7 @@ Completion reports are accepted only on the owner in deterministic context/reque
 callable_binding atlas::scripting::callable_result::source
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f022f22d80af2b163499d24ac636915bc0f2f232/libs/scripting/include/atlas/scripting/callables.hpp#L163)
+[Source](https://github.com/ocarizr/atlas-ui/blob/35c22af791deeecabbae8235bf41ecdaac97e0fe/libs/scripting/include/atlas/scripting/callables.hpp#L163)
 
 Exact originating registration generation.
 
@@ -28,7 +28,7 @@ Exact originating registration generation.
 std::uint64_t atlas::scripting::callable_result::request = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f022f22d80af2b163499d24ac636915bc0f2f232/libs/scripting/include/atlas/scripting/callables.hpp#L164)
+[Source](https://github.com/ocarizr/atlas-ui/blob/35c22af791deeecabbae8235bf41ecdaac97e0fe/libs/scripting/include/atlas/scripting/callables.hpp#L164)
 
 Context-local work identity.
 
@@ -40,7 +40,7 @@ Context-local work identity.
 bool atlas::scripting::callable_result::success = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f022f22d80af2b163499d24ac636915bc0f2f232/libs/scripting/include/atlas/scripting/callables.hpp#L165)
+[Source](https://github.com/ocarizr/atlas-ui/blob/35c22af791deeecabbae8235bf41ecdaac97e0fe/libs/scripting/include/atlas/scripting/callables.hpp#L165)
 
 Explicit worker completion outcome.
 
@@ -52,7 +52,7 @@ Explicit worker completion outcome.
 std::vector<mvvm::value> atlas::scripting::callable_result::values
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f022f22d80af2b163499d24ac636915bc0f2f232/libs/scripting/include/atlas/scripting/callables.hpp#L166)
+[Source](https://github.com/ocarizr/atlas-ui/blob/35c22af791deeecabbae8235bf41ecdaac97e0fe/libs/scripting/include/atlas/scripting/callables.hpp#L166)
 
 Owned scalar transport for later owner-phase handling.
 
