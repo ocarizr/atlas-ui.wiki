@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/35c22af791deeecabbae8235bf41ecdaac97e0fe/libs/ui/include/atlas/ui/panel_layout.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/ui/include/atlas/ui/panel_layout.hpp#L1)
 
 Typed container policies, separate from common element sizing and child slots.
 

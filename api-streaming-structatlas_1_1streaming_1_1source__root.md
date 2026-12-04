@@ -2,7 +2,7 @@
 
 [Library index](library-streaming)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/35c22af791deeecabbae8235bf41ecdaac97e0fe/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L13)
+[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L13)
 
 Trusted configuration binding for a catalog's logical source root.
 
@@ -16,7 +16,7 @@ Trusted configuration binding for a catalog's logical source root.
 std::string atlas::streaming::source_root::key
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/35c22af791deeecabbae8235bf41ecdaac97e0fe/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L15)
 
 Case-sensitive catalog root key.
 
@@ -28,7 +28,7 @@ Case-sensitive catalog root key.
 std::filesystem::path atlas::streaming::source_root::directory
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/35c22af791deeecabbae8235bf41ecdaac97e0fe/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L16)
 
 Existing absolute directory authorized by the host.
 

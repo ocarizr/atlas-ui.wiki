@@ -11,7 +11,7 @@ concept atlas::jobs::job_function =
     std::same_as<std::invoke_result_t<Function&, job_context&, Data&>, void>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/35c22af791deeecabbae8235bf41ecdaac97e0fe/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L39)
 
 Capture-free void callback receiving the injected context and explicit mutable payload.
 

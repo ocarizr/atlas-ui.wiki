@@ -2,13 +2,14 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/35c22af791deeecabbae8235bf41ecdaac97e0fe/libs/jobs)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/jobs)
 
 - [atlas::jobs::access_guard](api-jobs-classatlas_1_1jobs_1_1access__guard) (class)
 - [atlas::jobs::completion_callbacks](api-jobs-classatlas_1_1jobs_1_1completion__callbacks) (class)
 - [atlas::jobs::graph_error](api-jobs-classatlas_1_1jobs_1_1graph__error) (class)
 - [atlas::jobs::graph_handle](api-jobs-classatlas_1_1jobs_1_1graph__handle) (class)
 - [atlas::jobs::job_cancelled](api-jobs-classatlas_1_1jobs_1_1job__cancelled) (class)
+- [atlas::jobs::job_capacity_exceeded](api-jobs-classatlas_1_1jobs_1_1job__capacity__exceeded) (class)
 - [atlas::jobs::job_context](api-jobs-classatlas_1_1jobs_1_1job__context) (class)
 - [atlas::jobs::job_dispatcher](api-jobs-classatlas_1_1jobs_1_1job__dispatcher) (class)
 - [atlas::jobs::job_graph](api-jobs-classatlas_1_1jobs_1_1job__graph) (class)

@@ -2,9 +2,9 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/35c22af791deeecabbae8235bf41ecdaac97e0fe/libs/jobs/include/atlas/jobs/job_system.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/jobs/include/atlas/jobs/job_system.hpp#L22)
 
-Composition-root worker, scratch, access-checking and optional observation configuration.
+Composition-root worker, scratch, admission, access-checking and observation policy.
 
 ## Public Attrib
 
@@ -16,7 +16,7 @@ Composition-root worker, scratch, access-checking and optional observation confi
 std::size_t atlas::jobs::job_system_options::worker_count {1}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/35c22af791deeecabbae8235bf41ecdaac97e0fe/libs/jobs/include/atlas/jobs/job_system.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/jobs/include/atlas/jobs/job_system.hpp#L25)
 
 Configured persistent worker count; must be positive.
 
@@ -28,7 +28,7 @@ Configured persistent worker count; must be positive.
 job_sanitizer_options atlas::jobs::job_system_options::sanitizer
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/35c22af791deeecabbae8235bf41ecdaac97e0fe/libs/jobs/include/atlas/jobs/job_system.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/jobs/include/atlas/jobs/job_system.hpp#L28)
 
 Declared-access checker configuration/state; disabled checking does not remove basic contracts.
 
@@ -40,9 +40,9 @@ Declared-access checker configuration/state; disabled checking does not remove b
 scratch_options atlas::jobs::job_system_options::scratch
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/35c22af791deeecabbae8235bf41ecdaac97e0fe/libs/jobs/include/atlas/jobs/job_system.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/jobs/include/atlas/jobs/job_system.hpp#L30)
 
-Task-owned temporary resource or its terminal allocation statistics.
+Per-task scratch block size, byte budget and borrowed upstream allocator.
 
 <a name="structatlas_1_1jobs_1_1job__system__options_1a89b96d23a5d8852eb3d388abf2fc5ecb"></a>
 
@@ -52,9 +52,9 @@ Task-owned temporary resource or its terminal allocation statistics.
 std::size_t atlas::jobs::job_system_options::trace_capacity {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/35c22af791deeecabbae8235bf41ecdaac97e0fe/libs/jobs/include/atlas/jobs/job_system.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/jobs/include/atlas/jobs/job_system.hpp#L33)
 
-Maximum admitted direct-task records; zero disables bounded tracing.
+Maximum direct-task trace records captured during this runtime; zero disables tracing.
 
 <a name="structatlas_1_1jobs_1_1job__system__options_1a05f484c8d20bda83f54d3fd579c47081"></a>
 
@@ -64,7 +64,21 @@ Maximum admitted direct-task records; zero disables bounded tracing.
 std::shared_ptr<job_observer> atlas::jobs::job_system_options::observer
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/35c22af791deeecabbae8235bf41ecdaac97e0fe/libs/jobs/include/atlas/jobs/job_system.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/jobs/include/atlas/jobs/job_system.hpp#L36)
 
 Optional retained terminal observer; source publication precedes delivery, but idle/shutdown drains it.
+
+<a name="structatlas_1_1jobs_1_1job__system__options_1a67424836fb4c534e9f95fa1f4c870d43"></a>
+
+### `max_admission_records`
+
+```cpp
+std::size_t atlas::jobs::job_system_options::max_admission_records {0}
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/jobs/include/atlas/jobs/job_system.hpp#L43)
+
+Shared task/result/dependency record limit; zero preserves unlimited admission.
+
+A direct task costs one record, plus one per supplied prerequisite and one for an attached parent join. Graphs cost max(1, nodes) plus unique edges. All priorities and notification clients share the limit. Reservations survive completion while results or dependency/join markers retain storage. This is not a byte budget for client payloads.
 

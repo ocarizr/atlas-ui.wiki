@@ -2,11 +2,11 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/35c22af791deeecabbae8235bf41ecdaac97e0fe/libs/jobs/include/atlas/jobs/task_handle.hpp#L50)
+[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/jobs/include/atlas/jobs/task_handle.hpp#L53)
 
 Retained direct-task result; owned input is cleaned before terminal publication.
 
-An empty handle is invalid for observation. Coordinator waits rethrow stable failures and may pump origin-thread notifications; body cleanup precedes terminal publication.
+An empty handle is invalid for observation. Coordinator waits rethrow stable failures and may pump origin-thread notifications; body cleanup precedes terminal publication. Copies retain the same result and admission reservation, including after runtime destruction. Waiting does not release that storage; other dependency/failure owners can retain it after the last user handle is dropped. Dropping a handle does not cancel accepted work.
 
 ## Friend
 
@@ -18,7 +18,7 @@ An empty handle is invalid for observation. Coordinator waits rethrow stable fai
 friend struct detail::scheduler
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/35c22af791deeecabbae8235bf41ecdaac97e0fe/libs/jobs/include/atlas/jobs/task_handle.hpp#L79)
+[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/jobs/include/atlas/jobs/task_handle.hpp#L81)
 
 
 
@@ -32,7 +32,7 @@ friend struct detail::scheduler
 atlas::jobs::task_handle::task_handle()=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/35c22af791deeecabbae8235bf41ecdaac97e0fe/libs/jobs/include/atlas/jobs/task_handle.hpp#L54)
+[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/jobs/include/atlas/jobs/task_handle.hpp#L57)
 
 Create an empty handle or retain a direct task's execution result.
 
@@ -44,7 +44,7 @@ Create an empty handle or retain a direct task's execution result.
 void atlas::jobs::task_handle::wait() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/35c22af791deeecabbae8235bf41ecdaac97e0fe/libs/jobs/include/atlas/jobs/task_handle.hpp#L56)
+[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/jobs/include/atlas/jobs/task_handle.hpp#L59)
 
 Wait only from a coordinator, publish task effects and rethrow the recorded failure.
 
@@ -56,7 +56,7 @@ Wait only from a coordinator, publish task effects and rethrow the recorded fail
 bool atlas::jobs::task_handle::ready() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/35c22af791deeecabbae8235bf41ecdaac97e0fe/libs/jobs/include/atlas/jobs/task_handle.hpp#L58)
+[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/jobs/include/atlas/jobs/task_handle.hpp#L61)
 
 Report whether the task has published a terminal outcome without waiting.
 
@@ -68,7 +68,7 @@ Report whether the task has published a terminal outcome without waiting.
 job_status atlas::jobs::task_handle::status() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/35c22af791deeecabbae8235bf41ecdaac97e0fe/libs/jobs/include/atlas/jobs/task_handle.hpp#L60)
+[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/jobs/include/atlas/jobs/task_handle.hpp#L63)
 
 Read the current execution status; terminal status publishes immutable results.
 
@@ -80,7 +80,7 @@ Read the current execution status; terminal status publishes immutable results.
 std::string_view atlas::jobs::task_handle::name() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/35c22af791deeecabbae8235bf41ecdaac97e0fe/libs/jobs/include/atlas/jobs/task_handle.hpp#L62)
+[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/jobs/include/atlas/jobs/task_handle.hpp#L65)
 
 Borrow the task's diagnostic label for as long as its handle remains alive.
 
@@ -92,7 +92,7 @@ Borrow the task's diagnostic label for as long as its handle remains alive.
 std::exception_ptr atlas::jobs::task_handle::exception() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/35c22af791deeecabbae8235bf41ecdaac97e0fe/libs/jobs/include/atlas/jobs/task_handle.hpp#L65)
+[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/jobs/include/atlas/jobs/task_handle.hpp#L68)
 
 Return the recorded original failure when available; observe completion before consuming results.
 
@@ -104,7 +104,7 @@ Return the recorded original failure when available; observe completion before c
 task_timing atlas::jobs::task_handle::timing() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/35c22af791deeecabbae8235bf41ecdaac97e0fe/libs/jobs/include/atlas/jobs/task_handle.hpp#L67)
+[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/jobs/include/atlas/jobs/task_handle.hpp#L70)
 
 Return terminal dependency, queue, execution, join and total durations.
 
@@ -116,7 +116,7 @@ Return terminal dependency, queue, execution, join and total durations.
 std::uint64_t atlas::jobs::task_handle::id() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/35c22af791deeecabbae8235bf41ecdaac97e0fe/libs/jobs/include/atlas/jobs/task_handle.hpp#L69)
+[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/jobs/include/atlas/jobs/task_handle.hpp#L72)
 
 Return the runtime-local identity used to correlate direct-task diagnostics.
 
@@ -128,7 +128,7 @@ Return the runtime-local identity used to correlate direct-task diagnostics.
 job_priority atlas::jobs::task_handle::priority() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/35c22af791deeecabbae8235bf41ecdaac97e0fe/libs/jobs/include/atlas/jobs/task_handle.hpp#L71)
+[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/jobs/include/atlas/jobs/task_handle.hpp#L74)
 
 Read this task's effective scheduling class; categories do not set priority.
 
@@ -140,9 +140,9 @@ Read this task's effective scheduling class; categories do not set priority.
 std::string_view atlas::jobs::task_handle::category() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/35c22af791deeecabbae8235bf41ecdaac97e0fe/libs/jobs/include/atlas/jobs/task_handle.hpp#L74)
+[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/jobs/include/atlas/jobs/task_handle.hpp#L76)
 
-Borrow the diagnostic category associated with this task or create its logging backend.
+Borrow the diagnostic category for as long as this handle retains the task.
 
 <a name="classatlas_1_1jobs_1_1task__handle_1a533bf620feaf853b388f59ffe51c2996"></a>
 
@@ -152,7 +152,7 @@ Borrow the diagnostic category associated with this task or create its logging b
 scratch_statistics atlas::jobs::task_handle::scratch_usage() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/35c22af791deeecabbae8235bf41ecdaac97e0fe/libs/jobs/include/atlas/jobs/task_handle.hpp#L76)
+[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/jobs/include/atlas/jobs/task_handle.hpp#L78)
 
 Read terminal scratch allocation statistics after scoped cleanup completes.
 
