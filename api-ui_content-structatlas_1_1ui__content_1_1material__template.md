@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/682ddd736934a49a5ec05029102243f8c112c3b2/libs/ui_content/include/atlas/ui_content/material.hpp#L12)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f022f22d80af2b163499d24ac636915bc0f2f232/libs/ui_content/include/atlas/ui_content/material.hpp#L12)
 
 Directly usable shader pairing and defaults shared by many elements.
 
@@ -16,7 +16,7 @@ Directly usable shader pairing and defaults shared by many elements.
 ui::material_style atlas::ui_content::material_template::defaults {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/682ddd736934a49a5ec05029102243f8c112c3b2/libs/ui_content/include/atlas/ui_content/material.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f022f22d80af2b163499d24ac636915bc0f2f232/libs/ui_content/include/atlas/ui_content/material.hpp#L14)
 
 Typed scalar and vector channels in the fixed UI ABI.
 
@@ -28,7 +28,7 @@ Typed scalar and vector channels in the fixed UI ABI.
 std::optional<assets::asset_ref> atlas::ui_content::material_template::shader {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/682ddd736934a49a5ec05029102243f8c112c3b2/libs/ui_content/include/atlas/ui_content/material.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f022f22d80af2b163499d24ac636915bc0f2f232/libs/ui_content/include/atlas/ui_content/material.hpp#L16)
 
 Optional custom HLSL; absence selects the builtin.
 
@@ -40,7 +40,7 @@ Optional custom HLSL; absence selects the builtin.
 std::optional<assets::asset_ref> atlas::ui_content::material_template::texture {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/682ddd736934a49a5ec05029102243f8c112c3b2/libs/ui_content/include/atlas/ui_content/material.hpp#L17)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f022f22d80af2b163499d24ac636915bc0f2f232/libs/ui_content/include/atlas/ui_content/material.hpp#L17)
 
 Required image default for the texture program.
 

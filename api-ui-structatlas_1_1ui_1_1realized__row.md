@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/682ddd736934a49a5ec05029102243f8c112c3b2/libs/ui/include/atlas/ui/virtual_list.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f022f22d80af2b163499d24ac636915bc0f2f232/libs/ui/include/atlas/ui/virtual_list.hpp#L24)
 
 Immutable realized range observation; valid only until the next successful update.
 
@@ -16,7 +16,7 @@ Immutable realized range observation; valid only until the next successful updat
 std::size_t atlas::ui::realized_row::index = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/682ddd736934a49a5ec05029102243f8c112c3b2/libs/ui/include/atlas/ui/virtual_list.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f022f22d80af2b163499d24ac636915bc0f2f232/libs/ui/include/atlas/ui/virtual_list.hpp#L26)
 
 Current logical order, independent of slot order.
 
@@ -28,7 +28,7 @@ Current logical order, independent of slot order.
 logical_item atlas::ui::realized_row::item {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/682ddd736934a49a5ec05029102243f8c112c3b2/libs/ui/include/atlas/ui/virtual_list.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f022f22d80af2b163499d24ac636915bc0f2f232/libs/ui/include/atlas/ui/virtual_list.hpp#L27)
 
 Exact source geometry and binding revision.
 
@@ -40,7 +40,7 @@ Exact source geometry and binding revision.
 row_ticket atlas::ui::realized_row::ticket {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/682ddd736934a49a5ec05029102243f8c112c3b2/libs/ui/include/atlas/ui/virtual_list.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f022f22d80af2b163499d24ac636915bc0f2f232/libs/ui/include/atlas/ui/virtual_list.hpp#L28)
 
 Current logical-to-physical association.
 

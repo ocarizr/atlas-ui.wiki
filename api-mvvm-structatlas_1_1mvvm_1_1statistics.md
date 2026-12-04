@@ -2,7 +2,7 @@
 
 [Library index](library-mvvm)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/682ddd736934a49a5ec05029102243f8c112c3b2/libs/mvvm/include/atlas/mvvm/view_model.hpp#L74)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f022f22d80af2b163499d24ac636915bc0f2f232/libs/mvvm/include/atlas/mvvm/view_model.hpp#L74)
 
 Last frame counters; equality suppression is distinct from explicit signal delivery.
 
@@ -16,7 +16,7 @@ Last frame counters; equality suppression is distinct from explicit signal deliv
 std::uint64_t atlas::mvvm::statistics::frame = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/682ddd736934a49a5ec05029102243f8c112c3b2/libs/mvvm/include/atlas/mvvm/view_model.hpp#L76)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f022f22d80af2b163499d24ac636915bc0f2f232/libs/mvvm/include/atlas/mvvm/view_model.hpp#L76)
 
 Last admitted frame.
 
@@ -28,7 +28,7 @@ Last admitted frame.
 std::size_t atlas::mvvm::statistics::commands = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/682ddd736934a49a5ec05029102243f8c112c3b2/libs/mvvm/include/atlas/mvvm/view_model.hpp#L77)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f022f22d80af2b163499d24ac636915bc0f2f232/libs/mvvm/include/atlas/mvvm/view_model.hpp#L77)
 
 Includes writes that coalesced or produced no change.
 
@@ -40,7 +40,7 @@ Includes writes that coalesced or produced no change.
 std::size_t atlas::mvvm::statistics::callbacks = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/682ddd736934a49a5ec05029102243f8c112c3b2/libs/mvvm/include/atlas/mvvm/view_model.hpp#L78)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f022f22d80af2b163499d24ac636915bc0f2f232/libs/mvvm/include/atlas/mvvm/view_model.hpp#L78)
 
 Attempts, including a failing observer.
 
@@ -52,7 +52,7 @@ Attempts, including a failing observer.
 std::size_t atlas::mvvm::statistics::conflicts = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/682ddd736934a49a5ec05029102243f8c112c3b2/libs/mvvm/include/atlas/mvvm/view_model.hpp#L79)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f022f22d80af2b163499d24ac636915bc0f2f232/libs/mvvm/include/atlas/mvvm/view_model.hpp#L79)
 
 Different pending values coalesced for one field.
 
@@ -64,7 +64,7 @@ Different pending values coalesced for one field.
 bool atlas::mvvm::statistics::failed = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/682ddd736934a49a5ec05029102243f8c112c3b2/libs/mvvm/include/atlas/mvvm/view_model.hpp#L80)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f022f22d80af2b163499d24ac636915bc0f2f232/libs/mvvm/include/atlas/mvvm/view_model.hpp#L80)
 
 Explicit reset required after an admitted flush failure.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-scripting)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/682ddd736934a49a5ec05029102243f8c112c3b2/libs/scripting/include/atlas/scripting/debugger.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f022f22d80af2b163499d24ac636915bc0f2f232/libs/scripting/include/atlas/scripting/debugger.hpp#L28)
 
 Development-only connection to a local debugger; methods run on the VM owner.
 
@@ -16,7 +16,7 @@ Development-only connection to a local debugger; methods run on the VM owner.
 virtual atlas::scripting::debug_transport::~debug_transport()=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/682ddd736934a49a5ec05029102243f8c112c3b2/libs/scripting/include/atlas/scripting/debugger.hpp#L31)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f022f22d80af2b163499d24ac636915bc0f2f232/libs/scripting/include/atlas/scripting/debugger.hpp#L31)
 
 Release native resources outside VM callbacks.
 
@@ -28,7 +28,7 @@ Release native resources outside VM callbacks.
 virtual bool atlas::scripting::debug_transport::connect(std::uint16_t port)=0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/682ddd736934a49a5ec05029102243f8c112c3b2/libs/scripting/include/atlas/scripting/debugger.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f022f22d80af2b163499d24ac636915bc0f2f232/libs/scripting/include/atlas/scripting/debugger.hpp#L32)
 
 Connect only to loopback.
 
@@ -40,7 +40,7 @@ Connect only to loopback.
 virtual void atlas::scripting::debug_transport::send(std::string_view bytes)=0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/682ddd736934a49a5ec05029102243f8c112c3b2/libs/scripting/include/atlas/scripting/debugger.hpp#L33)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f022f22d80af2b163499d24ac636915bc0f2f232/libs/scripting/include/atlas/scripting/debugger.hpp#L33)
 
 Send bounded debugger protocol bytes.
 
@@ -52,7 +52,7 @@ Send bounded debugger protocol bytes.
 virtual debug_message atlas::scripting::debug_transport::receive(double timeout_seconds)=0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/682ddd736934a49a5ec05029102243f8c112c3b2/libs/scripting/include/atlas/scripting/debugger.hpp#L34)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f022f22d80af2b163499d24ac636915bc0f2f232/libs/scripting/include/atlas/scripting/debugger.hpp#L34)
 
 Bounded wait, including pauses.
 
@@ -64,7 +64,7 @@ Bounded wait, including pauses.
 virtual void atlas::scripting::debug_transport::close() noexcept=0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/682ddd736934a49a5ec05029102243f8c112c3b2/libs/scripting/include/atlas/scripting/debugger.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f022f22d80af2b163499d24ac636915bc0f2f232/libs/scripting/include/atlas/scripting/debugger.hpp#L35)
 
 Idempotent disconnect; never call Lua.
 
