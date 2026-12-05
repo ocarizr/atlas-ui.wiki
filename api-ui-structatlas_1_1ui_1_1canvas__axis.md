@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/ui/include/atlas/ui/layout_slot.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/ui/include/atlas/ui/layout_slot.hpp#L18)
 
 Positions are relative to parent content; offsets are signed logical units.
 
@@ -16,7 +16,7 @@ Positions are relative to parent content; offsets are signed logical units.
 float atlas::ui::canvas_axis::anchor_min = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/ui/include/atlas/ui/layout_slot.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/ui/include/atlas/ui/layout_slot.hpp#L20)
 
 Normalized leading anchor in [0, 1].
 
@@ -28,7 +28,7 @@ Normalized leading anchor in [0, 1].
 float atlas::ui::canvas_axis::anchor_max = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/ui/include/atlas/ui/layout_slot.hpp#L21)
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/ui/include/atlas/ui/layout_slot.hpp#L21)
 
 Normalized trailing anchor, at least anchor_min.
 
@@ -40,7 +40,7 @@ Normalized trailing anchor, at least anchor_min.
 float atlas::ui::canvas_axis::offset_min = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/ui/include/atlas/ui/layout_slot.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/ui/include/atlas/ui/layout_slot.hpp#L22)
 
 Add to the leading anchor position.
 
@@ -52,7 +52,7 @@ Add to the leading anchor position.
 float atlas::ui::canvas_axis::offset_max = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/ui/include/atlas/ui/layout_slot.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/ui/include/atlas/ui/layout_slot.hpp#L23)
 
 Subtract from the trailing anchor position.
 
@@ -64,7 +64,7 @@ Subtract from the trailing anchor position.
 float atlas::ui::canvas_axis::pivot = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/ui/include/atlas/ui/layout_slot.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/ui/include/atlas/ui/layout_slot.hpp#L24)
 
 Normalized alignment of the border within margin-reduced anchor space.
 
@@ -76,7 +76,7 @@ Normalized alignment of the border within margin-reduced anchor space.
 canvas_sizing atlas::ui::canvas_axis::sizing = canvas_sizing::desired
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/ui/include/atlas/ui/layout_slot.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/ui/include/atlas/ui/layout_slot.hpp#L25)
 
 Independent per-axis sizing policy.
 
@@ -90,7 +90,7 @@ Independent per-axis sizing policy.
 bool atlas::ui::canvas_axis::operator==(const canvas_axis &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/ui/include/atlas/ui/layout_slot.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/ui/include/atlas/ui/layout_slot.hpp#L26)
 
 Exact placement identity.
 

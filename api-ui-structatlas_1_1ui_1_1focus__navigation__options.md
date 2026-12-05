@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/ui/include/atlas/ui/focus_navigation.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/ui/include/atlas/ui/focus_navigation.hpp#L35)
 
 Optional per-element overrides; completely default configuration needs no sparse record.
 
@@ -16,7 +16,7 @@ Optional per-element overrides; completely default configuration needs no sparse
 std::array<element_handle, 6> atlas::ui::focus_navigation_options::destinations {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/ui/include/atlas/ui/focus_navigation.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/ui/include/atlas/ui/focus_navigation.hpp#L37)
 
 Direction-indexed; empty means automatic.
 
@@ -28,7 +28,7 @@ Direction-indexed; empty means automatic.
 std::array<bool, 6> atlas::ui::focus_navigation_options::blocked {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/ui/include/atlas/ui/focus_navigation.hpp#L38)
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/ui/include/atlas/ui/focus_navigation.hpp#L38)
 
 Stop that direction; cannot also supply a destination.
 
@@ -40,7 +40,7 @@ Stop that direction; cannot also supply a destination.
 std::int32_t atlas::ui::focus_navigation_options::tab_order = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/ui/include/atlas/ui/focus_navigation.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/ui/include/atlas/ui/focus_navigation.hpp#L39)
 
 Ascending ordered traversal; layout order breaks ties.
 
@@ -53,7 +53,7 @@ bool atlas::ui::focus_navigation_options::tab_stop =
 true
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/ui/include/atlas/ui/focus_navigation.hpp#L40)
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/ui/include/atlas/ui/focus_navigation.hpp#L40)
 
 False excludes only ordered traversal, not directional/programmatic focus.
 
@@ -67,7 +67,7 @@ False excludes only ordered traversal, not directional/programmatic focus.
 bool atlas::ui::focus_navigation_options::operator==(const focus_navigation_options &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/ui/include/atlas/ui/focus_navigation.hpp#L42)
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/ui/include/atlas/ui/focus_navigation.hpp#L42)
 
 Exact sparse defaults.
 

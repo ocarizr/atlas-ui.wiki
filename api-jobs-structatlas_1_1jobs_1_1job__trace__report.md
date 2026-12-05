@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/jobs/include/atlas/jobs/job_trace.hpp#L87)
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/jobs/include/atlas/jobs/job_trace.hpp#L90)
 
 Owning bounded trace snapshot with explicit pending and dropped counts.
 
@@ -16,9 +16,9 @@ Owning bounded trace snapshot with explicit pending and dropped counts.
 bool atlas::jobs::job_trace_report::enabled
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/jobs/include/atlas/jobs/job_trace.hpp#L90)
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/jobs/include/atlas/jobs/job_trace.hpp#L93)
 
-Whether this explicitly configured capture/checker is active.
+Whether bounded direct-task recording is enabled.
 
 <a name="structatlas_1_1jobs_1_1job__trace__report_1ae88b9f97b38c96cbef85469697ad265d"></a>
 
@@ -28,7 +28,7 @@ Whether this explicitly configured capture/checker is active.
 std::size_t atlas::jobs::job_trace_report::worker_count
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/jobs/include/atlas/jobs/job_trace.hpp#L92)
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/jobs/include/atlas/jobs/job_trace.hpp#L95)
 
 Configured persistent worker count; must be positive.
 
@@ -40,7 +40,7 @@ Configured persistent worker count; must be positive.
 std::size_t atlas::jobs::job_trace_report::dropped
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/jobs/include/atlas/jobs/job_trace.hpp#L94)
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/jobs/include/atlas/jobs/job_trace.hpp#L97)
 
 Direct tasks excluded because trace capacity was exhausted.
 
@@ -52,7 +52,7 @@ Direct tasks excluded because trace capacity was exhausted.
 std::size_t atlas::jobs::job_trace_report::pending
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/jobs/include/atlas/jobs/job_trace.hpp#L96)
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/jobs/include/atlas/jobs/job_trace.hpp#L99)
 
 Admitted trace records not yet terminal when this snapshot was copied.
 
@@ -64,7 +64,43 @@ Admitted trace records not yet terminal when this snapshot was copied.
 std::vector<task_trace> atlas::jobs::job_trace_report::tasks
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/jobs/include/atlas/jobs/job_trace.hpp#L98)
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/jobs/include/atlas/jobs/job_trace.hpp#L101)
 
 Owned bounded direct-task trace records.
+
+<a name="structatlas_1_1jobs_1_1job__trace__report_1a535c2fe4134666f1afdda3a45de21bd7"></a>
+
+### `runtime_id`
+
+```cpp
+std::uint64_t atlas::jobs::job_trace_report::runtime_id {0}
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/jobs/include/atlas/jobs/job_trace.hpp#L103)
+
+Process-local runtime identity, unique until process exit; task IDs are local to it.
+
+<a name="structatlas_1_1jobs_1_1job__trace__report_1ab9d37ed6013cba537784984963c39fdc"></a>
+
+### `epoch`
+
+```cpp
+std::chrono::steady_clock::time_point atlas::jobs::job_trace_report::epoch {}
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/jobs/include/atlas/jobs/job_trace.hpp#L106)
+
+Steady-clock origin allowing captures from multiple live runtimes to share a timeline.
+
+<a name="structatlas_1_1jobs_1_1job__trace__report_1afd49d8813c5f47d04523745c4b5ef61a"></a>
+
+### `runtime_record_bytes`
+
+```cpp
+std::size_t atlas::jobs::job_trace_report::runtime_record_bytes {0}
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/jobs/include/atlas/jobs/job_trace.hpp#L109)
+
+Source runtime's reserved record-vector bytes at snapshot time, excluding labels/edges.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/jobs/include/atlas/jobs/job_system.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/jobs/include/atlas/jobs/job_system.hpp#L23)
 
 Composition-root worker, scratch, admission, access-checking and observation policy.
 
@@ -16,7 +16,7 @@ Composition-root worker, scratch, admission, access-checking and observation pol
 std::size_t atlas::jobs::job_system_options::worker_count {1}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/jobs/include/atlas/jobs/job_system.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/jobs/include/atlas/jobs/job_system.hpp#L26)
 
 Configured persistent worker count; must be positive.
 
@@ -28,7 +28,7 @@ Configured persistent worker count; must be positive.
 job_sanitizer_options atlas::jobs::job_system_options::sanitizer
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/jobs/include/atlas/jobs/job_system.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/jobs/include/atlas/jobs/job_system.hpp#L29)
 
 Declared-access checker configuration/state; disabled checking does not remove basic contracts.
 
@@ -40,7 +40,7 @@ Declared-access checker configuration/state; disabled checking does not remove b
 scratch_options atlas::jobs::job_system_options::scratch
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/jobs/include/atlas/jobs/job_system.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/jobs/include/atlas/jobs/job_system.hpp#L31)
 
 Per-task scratch block size, byte budget and borrowed upstream allocator.
 
@@ -52,7 +52,7 @@ Per-task scratch block size, byte budget and borrowed upstream allocator.
 std::size_t atlas::jobs::job_system_options::trace_capacity {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/jobs/include/atlas/jobs/job_system.hpp#L33)
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/jobs/include/atlas/jobs/job_system.hpp#L34)
 
 Maximum direct-task trace records captured during this runtime; zero disables tracing.
 
@@ -64,7 +64,7 @@ Maximum direct-task trace records captured during this runtime; zero disables tr
 std::shared_ptr<job_observer> atlas::jobs::job_system_options::observer
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/jobs/include/atlas/jobs/job_system.hpp#L36)
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/jobs/include/atlas/jobs/job_system.hpp#L37)
 
 Optional retained terminal observer; source publication precedes delivery, but idle/shutdown drains it.
 
@@ -76,9 +76,21 @@ Optional retained terminal observer; source publication precedes delivery, but i
 std::size_t atlas::jobs::job_system_options::max_admission_records {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/jobs/include/atlas/jobs/job_system.hpp#L43)
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/jobs/include/atlas/jobs/job_system.hpp#L44)
 
 Shared task/result/dependency record limit; zero preserves unlimited admission.
 
 A direct task costs one record, plus one per supplied prerequisite and one for an attached parent join. Graphs cost max(1, nodes) plus unique edges. All priorities and notification clients share the limit. Reservations survive completion while results or dependency/join markers retain storage. This is not a byte budget for client payloads.
+
+<a name="structatlas_1_1jobs_1_1job__system__options_1a11d13829e3457092bd3fd0903ecab861"></a>
+
+### `profile_scheduler`
+
+```cpp
+bool atlas::jobs::job_system_options::profile_scheduler {false}
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/jobs/include/atlas/jobs/job_system.hpp#L46)
+
+Intrusive fixed-histogram scheduler attribution; disabled by default.
 

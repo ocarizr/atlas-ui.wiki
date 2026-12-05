@@ -2,7 +2,7 @@
 
 [Library index](library-diagnostics)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L78)
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L80)
 
 Explicit bounded steady-clock capture whose owning snapshots serialize to Chrome Trace Event JSON.
 
@@ -18,7 +18,7 @@ Recording is bounded and changes timings. Inspect pending/loss/error metadata wh
 using atlas::diagnostics::profiler::clock = std::chrono::steady_clock
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L82)
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L84)
 
 Steady clock used to measure elapsed profiling intervals.
 
@@ -32,7 +32,7 @@ Steady clock used to measure elapsed profiling intervals.
 atlas::diagnostics::profiler::profiler(profiling_options options={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L86)
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L88)
 
 Create an empty bounded steady-clock event capture with explicit configuration.
 
@@ -46,9 +46,9 @@ Create an empty bounded steady-clock event capture with explicit configuration.
 atlas::diagnostics::profiler::~profiler()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L88)
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L90)
 
-Release profiler resources and complete its scoped cleanup.
+Release retained capture storage.
 
 <a name="classatlas_1_1diagnostics_1_1profiler_1ac59f876b8305fcf40db4c9fffbdf20c9"></a>
 
@@ -58,9 +58,9 @@ Release profiler resources and complete its scoped cleanup.
 atlas::diagnostics::profiler::profiler(const profiler &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L90)
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L92)
 
-Create an empty bounded steady-clock event capture with explicit configuration.
+Captures cannot be copied.
 
 <a name="classatlas_1_1diagnostics_1_1profiler_1a7aa12b8673f4d57ccd1f4994527daa77"></a>
 
@@ -70,9 +70,9 @@ Create an empty bounded steady-clock event capture with explicit configuration.
 profiler & atlas::diagnostics::profiler::operator=(const profiler &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L92)
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L94)
 
-Disable copy construction/assignment to preserve unique lifecycle ownership.
+Captures cannot be reassigned.
 
 <a name="classatlas_1_1diagnostics_1_1profiler_1aa33202116440121c5db38f0adc8b4c2a"></a>
 
@@ -82,7 +82,7 @@ Disable copy construction/assignment to preserve unique lifecycle ownership.
 bool atlas::diagnostics::profiler::enabled() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L94)
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L96)
 
 Read immutable capture enablement without taking the event mutex.
 
@@ -94,13 +94,13 @@ Read immutable capture enablement without taking the event mutex.
 bool atlas::diagnostics::profiler::duration(std::string_view name, std::string_view category, clock::time_point start, clock::time_point end, event_context context={}, std::thread::id thread=std::this_thread::get_id()) noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L104)
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L105)
 
 Record a validated steady-clock execution interval on the original execution thread.
 
-- **name**: Case-sensitive diagnostic or metric name; metric names must be nonempty bounded UTF-8.
+- **name**: Nonempty UTF-8 event name, copied on admission.
 
-- **category**: Diagnostic grouping or severity override key.
+- **category**: UTF-8 grouping label; empty is allowed.
 
 - **start**: Steady-clock start at or after this profiler's creation.
 
@@ -118,13 +118,13 @@ Record a validated steady-clock execution interval on the original execution thr
 bool atlas::diagnostics::profiler::instant(std::string_view name, std::string_view category, event_context context={}) noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L113)
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L113)
 
 Record a point-in-time observation without implying an execution interval.
 
-- **name**: Case-sensitive diagnostic or metric name; metric names must be nonempty bounded UTF-8.
+- **name**: Nonempty UTF-8 event name, copied on admission.
 
-- **category**: Diagnostic grouping or severity override key.
+- **category**: UTF-8 grouping label; empty is allowed.
 
 - **context**: Optional borrowed correlation metadata copied during capture.
 
@@ -136,15 +136,15 @@ Record a point-in-time observation without implying an execution interval.
 bool atlas::diagnostics::profiler::counter(std::string_view name, std::string_view category, double value) noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L121)
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L120)
 
 Record a numeric event in the profiling timeline; this is not metric aggregation.
 
-- **name**: Case-sensitive diagnostic or metric name; metric names must be nonempty bounded UTF-8.
+- **name**: Nonempty UTF-8 event name, copied on admission.
 
-- **category**: Diagnostic grouping or severity override key.
+- **category**: UTF-8 grouping label; empty is allowed.
 
-- **value**: Finite numeric observation; gauges accept negative values.
+- **value**: Finite numeric trace observation; negative values are allowed.
 
 <a name="classatlas_1_1diagnostics_1_1profiler_1a283b011d8f685eeb69393d235e8d2285"></a>
 
@@ -154,7 +154,7 @@ Record a numeric event in the profiling timeline; this is not metric aggregation
 profile_statistics atlas::diagnostics::profiler::statistics() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L123)
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L122)
 
 Return an observational snapshot of this instance's counters without resetting them.
 
@@ -166,9 +166,9 @@ Return an observational snapshot of this instance's counters without resetting t
 void atlas::diagnostics::profiler::clear()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L126)
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L124)
 
-Discard collected profiling events and reset capture accounting for a new capture window.
+Clear events/tracks and counts while retaining the epoch and event capacity.
 
 <a name="classatlas_1_1diagnostics_1_1profiler_1a69f2db750194b2e5ef8b564fb3cecf86"></a>
 
@@ -178,7 +178,7 @@ Discard collected profiling events and reset capture accounting for a new captur
 void atlas::diagnostics::profiler::write_chrome_trace(std::ostream &output) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L128)
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L126)
 
 Takes an owning snapshot before writing. Storage and stream lifetime belong to the caller.
 

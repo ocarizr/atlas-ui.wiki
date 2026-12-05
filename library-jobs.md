@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/jobs)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/04f54e94794f83d9316894f866ff911998a126c1/libs/jobs)
 
 - [atlas::jobs::access_guard](api-jobs-classatlas_1_1jobs_1_1access__guard) (class)
 - [atlas::jobs::completion_callbacks](api-jobs-classatlas_1_1jobs_1_1completion__callbacks) (class)
@@ -39,8 +39,10 @@
 - [atlas::jobs::detail](api-jobs-namespaceatlas_1_1jobs_1_1detail) (namespace)
 - [std](api-jobs-namespacestd) (namespace)
 - [range_jobs.hpp](api-jobs-range__jobs_8hpp) (file)
+- [scheduler_profile.hpp](api-jobs-scheduler__profile_8hpp) (file)
 - [atlas::jobs::detail::range_chunk](api-jobs-structatlas_1_1jobs_1_1detail_1_1range__chunk) (struct)
 - [atlas::jobs::detail::range_payload](api-jobs-structatlas_1_1jobs_1_1detail_1_1range__payload) (struct)
+- [atlas::jobs::duration_distribution](api-jobs-structatlas_1_1jobs_1_1duration__distribution) (struct)
 - [atlas::jobs::job_diagnostic](api-jobs-structatlas_1_1jobs_1_1job__diagnostic) (struct)
 - [atlas::jobs::job_label](api-jobs-structatlas_1_1jobs_1_1job__label) (struct)
 - [atlas::jobs::job_options](api-jobs-structatlas_1_1jobs_1_1job__options) (struct)
@@ -50,6 +52,7 @@
 - [atlas::jobs::job_system_options](api-jobs-structatlas_1_1jobs_1_1job__system__options) (struct)
 - [atlas::jobs::job_trace_report](api-jobs-structatlas_1_1jobs_1_1job__trace__report) (struct)
 - [atlas::jobs::memory_access](api-jobs-structatlas_1_1jobs_1_1memory__access) (struct)
+- [atlas::jobs::scheduler_profile_report](api-jobs-structatlas_1_1jobs_1_1scheduler__profile__report) (struct)
 - [atlas::jobs::scratch_options](api-jobs-structatlas_1_1jobs_1_1scratch__options) (struct)
 - [atlas::jobs::scratch_statistics](api-jobs-structatlas_1_1jobs_1_1scratch__statistics) (struct)
 - [atlas::jobs::task_event](api-jobs-structatlas_1_1jobs_1_1task__event) (struct)

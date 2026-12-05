@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/jobs/include/atlas/jobs/job_system.hpp#L58)
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/jobs/include/atlas/jobs/job_system.hpp#L61)
 
 Legacy independent-job completion with weak runtime identity for foreign-handle rejection. Copies share result storage and its admission reservation. Waiting does not release capacity; dropping the last result owner and finishing scheduler cleanup does.
 
@@ -16,7 +16,7 @@ Legacy independent-job completion with weak runtime identity for foreign-handle 
 atlas::jobs::job_handle::job_handle()=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/jobs/include/atlas/jobs/job_system.hpp#L63)
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/jobs/include/atlas/jobs/job_system.hpp#L66)
 
 Create an empty legacy handle or retain its shared completion and weak runtime identity.
 
@@ -28,7 +28,7 @@ Create an empty legacy handle or retain its shared completion and weak runtime i
 atlas::jobs::job_handle::job_handle(const job_handle &)=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/jobs/include/atlas/jobs/job_system.hpp#L65)
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/jobs/include/atlas/jobs/job_system.hpp#L68)
 
 Share the retained completion and its admission reservation.
 
@@ -40,7 +40,7 @@ Share the retained completion and its admission reservation.
 atlas::jobs::job_handle::job_handle(job_handle &&) noexcept=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/jobs/include/atlas/jobs/job_system.hpp#L67)
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/jobs/include/atlas/jobs/job_system.hpp#L70)
 
 Transfer completion ownership without releasing its reservation early.
 
@@ -52,7 +52,7 @@ Transfer completion ownership without releasing its reservation early.
 job_handle & atlas::jobs::job_handle::operator=(job_handle other) noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/d1d199c609108bded2cb309ae98bcd42dc7276f5/libs/jobs/include/atlas/jobs/job_system.hpp#L69)
+[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/jobs/include/atlas/jobs/job_system.hpp#L72)
 
 Replace a handle while keeping old result cleanup charged until destruction.
 
