@@ -2,7 +2,7 @@
 
 [Library index](library-ui_renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/51074eaae36b7e9b61611f6d60c3ea86c685906d/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L1)
 
 Ordered UI packets adapted to the generic renderer on its coordinator thread.
 

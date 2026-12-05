@@ -2,9 +2,9 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/51074eaae36b7e9b61611f6d60c3ea86c685906d/libs/jobs/include/atlas/jobs/scheduler_profile.hpp#L38)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/jobs/include/atlas/jobs/scheduler_profile.hpp#L39)
 
-Independent concurrent observations; shutdown makes lock/wakeup samples quiescent.
+Concurrent diagnostic observations; stop producers and finish shutdown for stable counts. Disabled profiling returns zero counters and distributions with enabled=false.
 
 ## Public Attrib
 
@@ -16,7 +16,7 @@ Independent concurrent observations; shutdown makes lock/wakeup samples quiescen
 std::size_t atlas::jobs::scheduler_profile_report::storage_bytes {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/51074eaae36b7e9b61611f6d60c3ea86c685906d/libs/jobs/include/atlas/jobs/scheduler_profile.hpp#L42)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/jobs/include/atlas/jobs/scheduler_profile.hpp#L43)
 
 Histogram/counter allocation bytes, excluding pool control fields and allocator overhead.
 
@@ -28,7 +28,7 @@ Histogram/counter allocation bytes, excluding pool control fields and allocator 
 bool atlas::jobs::scheduler_profile_report::enabled {false}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/51074eaae36b7e9b61611f6d60c3ea86c685906d/libs/jobs/include/atlas/jobs/scheduler_profile.hpp#L43)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/jobs/include/atlas/jobs/scheduler_profile.hpp#L44)
 
 Whether optional scheduler cost attribution is enabled.
 
@@ -40,7 +40,7 @@ Whether optional scheduler cost attribution is enabled.
 std::array<duration_distribution, static_cast<std::size_t>(scheduler_metric::count)> atlas::jobs::scheduler_profile_report::metrics {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/51074eaae36b7e9b61611f6d60c3ea86c685906d/libs/jobs/include/atlas/jobs/scheduler_profile.hpp#L45)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/jobs/include/atlas/jobs/scheduler_profile.hpp#L46)
 
 Wall distributions in [scheduler_metric](api-jobs-namespaceatlas_1_1jobs#scheduler__profile_8hpp_1a56c7add9c93ef4bf1c9fa0a8c2be367a) order.
 
@@ -52,9 +52,9 @@ Wall distributions in [scheduler_metric](api-jobs-namespaceatlas_1_1jobs#schedul
 std::uint64_t atlas::jobs::scheduler_profile_report::notify_one {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/51074eaae36b7e9b61611f6d60c3ea86c685906d/libs/jobs/include/atlas/jobs/scheduler_profile.hpp#L46)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/jobs/include/atlas/jobs/scheduler_profile.hpp#L47)
 
-Explicit scheduler available-condition notify_one calls.
+Worker-condition notify_one calls, not awakened threads.
 
 <a name="structatlas_1_1jobs_1_1scheduler__profile__report_1af17facd9af9c696e5509c2bfdae67522"></a>
 
@@ -64,9 +64,9 @@ Explicit scheduler available-condition notify_one calls.
 std::uint64_t atlas::jobs::scheduler_profile_report::notify_all {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/51074eaae36b7e9b61611f6d60c3ea86c685906d/libs/jobs/include/atlas/jobs/scheduler_profile.hpp#L47)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/jobs/include/atlas/jobs/scheduler_profile.hpp#L48)
 
-Explicit scheduler available-condition notify_all calls.
+Worker-condition broadcasts, excluding stop-token wakes.
 
 <a name="structatlas_1_1jobs_1_1scheduler__profile__report_1afcdc178f2b4912b1213b01b897857a19"></a>
 
@@ -76,7 +76,7 @@ Explicit scheduler available-condition notify_all calls.
 std::uint64_t atlas::jobs::scheduler_profile_report::worker_parks {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/51074eaae36b7e9b61611f6d60c3ea86c685906d/libs/jobs/include/atlas/jobs/scheduler_profile.hpp#L48)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/jobs/include/atlas/jobs/scheduler_profile.hpp#L49)
 
 Initially ineligible wait calls, not an OS parking count.
 
@@ -88,7 +88,7 @@ Initially ineligible wait calls, not an OS parking count.
 std::uint64_t atlas::jobs::scheduler_profile_report::worker_wake_checks {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/51074eaae36b7e9b61611f6d60c3ea86c685906d/libs/jobs/include/atlas/jobs/scheduler_profile.hpp#L51)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/jobs/include/atlas/jobs/scheduler_profile.hpp#L52)
 
 Eligibility checks after condition-wait reacquisition; excludes predicate-only retries.
 
@@ -100,7 +100,19 @@ Eligibility checks after condition-wait reacquisition; excludes predicate-only r
 std::uint64_t atlas::jobs::scheduler_profile_report::empty_wake_checks {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/51074eaae36b7e9b61611f6d60c3ea86c685906d/libs/jobs/include/atlas/jobs/scheduler_profile.hpp#L52)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/jobs/include/atlas/jobs/scheduler_profile.hpp#L53)
 
 Reevaluations finding no shared or origin-affine work.
+
+<a name="structatlas_1_1jobs_1_1scheduler__profile__report_1a5d59a44af886f252d3c5a56c842fd349"></a>
+
+### `coordinator_notify_all`
+
+```cpp
+std::uint64_t atlas::jobs::scheduler_profile_report::coordinator_notify_all {0}
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/jobs/include/atlas/jobs/scheduler_profile.hpp#L55)
+
+Coordinator completion/drain/caller-mailbox broadcasts with registered waiters.
 
