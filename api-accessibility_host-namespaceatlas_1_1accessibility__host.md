@@ -2,7 +2,7 @@
 
 [Library index](library-accessibility_host)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/accessibility_host/include/atlas/accessibility_host/adapter.hpp#L9)
+[Source](https://github.com/ocarizr/atlas-ui/blob/51074eaae36b7e9b61611f6d60c3ea86c685906d/libs/accessibility_host/include/atlas/accessibility_host/adapter.hpp#L9)
 
 
 
@@ -20,7 +20,7 @@
 bool atlas::accessibility_host::available() noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/accessibility_host/include/atlas/accessibility_host/adapter.hpp#L19)
+[Source](https://github.com/ocarizr/atlas-ui/blob/51074eaae36b7e9b61611f6d60c3ea86c685906d/libs/accessibility_host/include/atlas/accessibility_host/adapter.hpp#L19)
 
 Whether a supported native adapter was compiled.
 

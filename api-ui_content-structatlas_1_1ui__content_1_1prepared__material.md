@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/ui_content/include/atlas/ui_content/material.hpp#L38)
+[Source](https://github.com/ocarizr/atlas-ui/blob/51074eaae36b7e9b61611f6d60c3ea86c685906d/libs/ui_content/include/atlas/ui_content/material.hpp#L38)
 
 Authored revision prepared by the host's native or binary construction path.
 
@@ -16,7 +16,7 @@ Authored revision prepared by the host's native or binary construction path.
 assets::asset_ref atlas::ui_content::prepared_material::source
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/ui_content/include/atlas/ui_content/material.hpp#L40)
+[Source](https://github.com/ocarizr/atlas-ui/blob/51074eaae36b7e9b61611f6d60c3ea86c685906d/libs/ui_content/include/atlas/ui_content/material.hpp#L40)
 
 Persistent material asset.
 
@@ -28,7 +28,7 @@ Persistent material asset.
 std::uint64_t atlas::ui_content::prepared_material::revision = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/ui_content/include/atlas/ui_content/material.hpp#L41)
+[Source](https://github.com/ocarizr/atlas-ui/blob/51074eaae36b7e9b61611f6d60c3ea86c685906d/libs/ui_content/include/atlas/ui_content/material.hpp#L41)
 
 Exact mounted authored revision.
 
@@ -40,7 +40,7 @@ Exact mounted authored revision.
 const material_document* atlas::ui_content::prepared_material::value = nullptr
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/ui_content/include/atlas/ui_content/material.hpp#L42)
+[Source](https://github.com/ocarizr/atlas-ui/blob/51074eaae36b7e9b61611f6d60c3ea86c685906d/libs/ui_content/include/atlas/ui_content/material.hpp#L42)
 
 Borrowed during construction only.
 

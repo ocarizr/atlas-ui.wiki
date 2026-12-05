@@ -2,7 +2,7 @@
 
 [Library index](library-mvvm)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/mvvm/include/atlas/mvvm/schema.hpp#L73)
+[Source](https://github.com/ocarizr/atlas-ui/blob/51074eaae36b7e9b61611f6d60c3ea86c685906d/libs/mvvm/include/atlas/mvvm/schema.hpp#L73)
 
 Item field resolved within exactly one collection layout.
 
@@ -16,7 +16,7 @@ Item field resolved within exactly one collection layout.
 collection_handle atlas::mvvm::item_field_handle::collection
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/mvvm/include/atlas/mvvm/schema.hpp#L75)
+[Source](https://github.com/ocarizr/atlas-ui/blob/51074eaae36b7e9b61611f6d60c3ea86c685906d/libs/mvvm/include/atlas/mvvm/schema.hpp#L75)
 
 Owning layout identity.
 
@@ -28,7 +28,7 @@ Owning layout identity.
 std::uint32_t atlas::mvvm::item_field_handle::index = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/mvvm/include/atlas/mvvm/schema.hpp#L76)
+[Source](https://github.com/ocarizr/atlas-ui/blob/51074eaae36b7e9b61611f6d60c3ea86c685906d/libs/mvvm/include/atlas/mvvm/schema.hpp#L76)
 
 Typed field declaration index.
 

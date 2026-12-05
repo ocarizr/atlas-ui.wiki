@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/04f54e94794f83d9316894f866ff911998a126c1/libs/localization)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/51074eaae36b7e9b61611f6d60c3ea86c685906d/libs/localization)
 
 - [catalog.hpp](api-localization-catalog_8hpp) (file)
 - [atlas::localization::context](api-localization-classatlas_1_1localization_1_1context) (class)

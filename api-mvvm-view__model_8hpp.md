@@ -2,7 +2,7 @@
 
 [Library index](library-mvvm)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/mvvm/include/atlas/mvvm/view_model.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/51074eaae36b7e9b61611f6d60c3ea86c685906d/libs/mvvm/include/atlas/mvvm/view_model.hpp#L1)
 
 Owner-affine typed state, bounded queued actions/events and observable changes.
 

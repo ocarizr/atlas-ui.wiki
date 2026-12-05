@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/jobs/include/atlas/jobs/job_policy.hpp#L49)
+[Source](https://github.com/ocarizr/atlas-ui/blob/51074eaae36b7e9b61611f6d60c3ea86c685906d/libs/jobs/include/atlas/jobs/job_policy.hpp#L49)
 
 Exception used as the original cause of a cooperatively cancelled task.
 
@@ -16,7 +16,7 @@ Exception used as the original cause of a cooperatively cancelled task.
 const char * atlas::jobs::job_cancelled::what() const noexcept override
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/jobs/include/atlas/jobs/job_policy.hpp#L53)
+[Source](https://github.com/ocarizr/atlas-ui/blob/51074eaae36b7e9b61611f6d60c3ea86c685906d/libs/jobs/include/atlas/jobs/job_policy.hpp#L53)
 
 Return the stable textual description of cooperative job cancellation.
 

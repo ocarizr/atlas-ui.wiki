@@ -2,7 +2,7 @@
 
 [Library index](library-mvvm)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/mvvm/include/atlas/mvvm/schema.hpp#L80)
+[Source](https://github.com/ocarizr/atlas-ui/blob/51074eaae36b7e9b61611f6d60c3ea86c685906d/libs/mvvm/include/atlas/mvvm/schema.hpp#L80)
 
 Serializable editor data, independent of widgets, renderer and native types.
 
@@ -16,7 +16,7 @@ Serializable editor data, independent of widgets, renderer and native types.
 std::string atlas::mvvm::definition::name
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/mvvm/include/atlas/mvvm/schema.hpp#L82)
+[Source](https://github.com/ocarizr/atlas-ui/blob/51074eaae36b7e9b61611f6d60c3ea86c685906d/libs/mvvm/include/atlas/mvvm/schema.hpp#L82)
 
 ViewModel definition identity/name.
 
@@ -28,7 +28,7 @@ ViewModel definition identity/name.
 std::vector<field_definition> atlas::mvvm::definition::fields {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/mvvm/include/atlas/mvvm/schema.hpp#L83)
+[Source](https://github.com/ocarizr/atlas-ui/blob/51074eaae36b7e9b61611f6d60c3ea86c685906d/libs/mvvm/include/atlas/mvvm/schema.hpp#L83)
 
 Editable typed default values.
 
@@ -40,7 +40,7 @@ Editable typed default values.
 std::vector<signal_definition> atlas::mvvm::definition::actions {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/mvvm/include/atlas/mvvm/schema.hpp#L84)
+[Source](https://github.com/ocarizr/atlas-ui/blob/51074eaae36b7e9b61611f6d60c3ea86c685906d/libs/mvvm/include/atlas/mvvm/schema.hpp#L84)
 
 Invocable input protocol.
 
@@ -52,7 +52,7 @@ Invocable input protocol.
 std::vector<signal_definition> atlas::mvvm::definition::events {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/mvvm/include/atlas/mvvm/schema.hpp#L85)
+[Source](https://github.com/ocarizr/atlas-ui/blob/51074eaae36b7e9b61611f6d60c3ea86c685906d/libs/mvvm/include/atlas/mvvm/schema.hpp#L85)
 
 Explicit output protocol.
 
@@ -64,7 +64,7 @@ Explicit output protocol.
 std::vector<collection_definition> atlas::mvvm::definition::collections {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/04f54e94794f83d9316894f866ff911998a126c1/libs/mvvm/include/atlas/mvvm/schema.hpp#L86)
+[Source](https://github.com/ocarizr/atlas-ui/blob/51074eaae36b7e9b61611f6d60c3ea86c685906d/libs/mvvm/include/atlas/mvvm/schema.hpp#L86)
 
 Typed ordered item state.
 
