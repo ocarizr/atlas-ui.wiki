@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L117)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L117)
 
 One transaction coordinates every dirty collection host in this UI instance.
 
@@ -16,7 +16,7 @@ One transaction coordinates every dirty collection host in this UI instance.
 atlas::ui_content::generation_session::generation_session(ui::element_tree &tree, ui::input_session &input, generation_limits limits={}, std::shared_ptr< std::pmr::memory_resource > memory={}, diagnostics::services destinations={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L120)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L120)
 
 Borrow idle owners.
 
@@ -28,7 +28,7 @@ Borrow idle owners.
 atlas::ui_content::generation_session::~generation_session()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L124)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L124)
 
 Unsubscribe and invalidate tickets without user callbacks.
 
@@ -40,7 +40,7 @@ Unsubscribe and invalidate tickets without user callbacks.
 atlas::ui_content::generation_session::generation_session(const generation_session &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L125)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L125)
 
 One mutable realization owner.
 
@@ -52,7 +52,7 @@ One mutable realization owner.
 generation_session & atlas::ui_content::generation_session::operator=(const generation_session &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L126)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L126)
 
 Never alias ownership.
 
@@ -64,7 +64,7 @@ Never alias ownership.
 std::size_t atlas::ui_content::generation_session::add(ui::element_handle host, std::shared_ptr< mvvm::view_model > model, mvvm::collection_handle collection, entry_factory factory={}, const generation_policy &policy={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L127)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L127)
 
 Compile an observable source route.
 
@@ -76,7 +76,7 @@ Compile an observable source route.
 std::size_t atlas::ui_content::generation_session::add(ui::element_handle host, const mvvm::schema &schema, mvvm::collection_handle collection, const mvvm::collection_view &source, entry_factory factory={}, const generation_policy &policy={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L130)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L130)
 
 Read-only source.
 
@@ -88,7 +88,7 @@ Read-only source.
 void atlas::ui_content::generation_session::replace(std::size_t host, const mvvm::collection_view &source)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L134)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L134)
 
 Immutable source replacement.
 
@@ -100,7 +100,7 @@ Immutable source replacement.
 void atlas::ui_content::generation_session::synchronize(const std::stop_token &cancellation={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L136)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L136)
 
 Between frames, atomic all-host update.
 
@@ -112,7 +112,7 @@ Between frames, atomic all-host update.
 void atlas::ui_content::generation_session::invalidate(std::size_t host)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L138)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L138)
 
 Mark externally changed entry-local values dirty.
 
@@ -124,7 +124,7 @@ Mark externally changed entry-local values dirty.
 void atlas::ui_content::generation_session::set_viewport(std::size_t host, ui::layout_extent viewport)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L139)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L139)
 
 Inside-padding height before publication.
 
@@ -136,7 +136,7 @@ Inside-padding height before publication.
 generation_statistics atlas::ui_content::generation_session::statistics(std::size_t host) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L141)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L141)
 
 Last successful admission.
 
@@ -148,7 +148,7 @@ Last successful admission.
 void atlas::ui_content::generation_session::request_focus(std::size_t host, mvvm::item_handle item)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L142)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L142)
 
 Queue logical reveal/focus.
 
@@ -160,7 +160,7 @@ Queue logical reveal/focus.
 std::optional< mvvm::item_handle > atlas::ui_content::generation_session::focused(std::size_t host) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L143)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L143)
 
 Logical virtual focus.
 
@@ -172,7 +172,7 @@ Logical virtual focus.
 void atlas::ui_content::generation_session::configure_navigation(std::size_t host, ui::scroll_navigation_actions actions)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L144)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L144)
 
 Optional semantic IDs.
 
@@ -184,7 +184,7 @@ Optional semantic IDs.
 std::uint64_t atlas::ui_content::generation_session::revision() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L147)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L147)
 
 Successful publication count, unchanged by no-ops or failures.
 
@@ -196,7 +196,7 @@ Successful publication count, unchanged by no-ops or failures.
 std::span< const entry_ticket > atlas::ui_content::generation_session::entries(std::size_t host) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L148)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L148)
 
 Until next publication.
 
@@ -208,7 +208,7 @@ Until next publication.
 bool atlas::ui_content::generation_session::accepts(const entry_ticket &ticket) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L149)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L149)
 
 Owner-only full completion validation.
 
@@ -220,7 +220,7 @@ Owner-only full completion validation.
 ui::element_handle atlas::ui_content::generation_session::find(const entry_ticket &ticket, std::string_view id) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L150)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L150)
 
 Scoped lookup.
 
@@ -232,7 +232,7 @@ Scoped lookup.
 void atlas::ui_content::generation_session::select(std::size_t host, mvvm::item_handle item, bool selected)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L152)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L152)
 
 Bounded logical state.
 
@@ -244,7 +244,7 @@ Bounded logical state.
 bool atlas::ui_content::generation_session::selected(std::size_t host, mvvm::item_handle item) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L154)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L154)
 
 Includes source-only items.
 
@@ -256,7 +256,7 @@ Includes source-only items.
 void atlas::ui_content::generation_session::restore_focus()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L155)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L155)
 
 After input begin_frame and before event routing.
 

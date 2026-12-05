@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/ui/include/atlas/ui/layout_types.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui/include/atlas/ui/layout_types.hpp#L28)
 
 Logical border rectangle; positions may be negative, extents may not.
 
@@ -16,7 +16,7 @@ Logical border rectangle; positions may be negative, extents may not.
 float atlas::ui::layout_rect::x = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/ui/include/atlas/ui/layout_types.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui/include/atlas/ui/layout_types.hpp#L30)
 
 Left position in viewport coordinates.
 
@@ -28,7 +28,7 @@ Left position in viewport coordinates.
 float atlas::ui::layout_rect::y = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/ui/include/atlas/ui/layout_types.hpp#L31)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui/include/atlas/ui/layout_types.hpp#L31)
 
 Top position in viewport coordinates.
 
@@ -40,7 +40,7 @@ Top position in viewport coordinates.
 float atlas::ui::layout_rect::width = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/ui/include/atlas/ui/layout_types.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui/include/atlas/ui/layout_types.hpp#L32)
 
 Border width.
 
@@ -52,7 +52,7 @@ Border width.
 float atlas::ui::layout_rect::height = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/ui/include/atlas/ui/layout_types.hpp#L33)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui/include/atlas/ui/layout_types.hpp#L33)
 
 Border height.
 
@@ -66,7 +66,7 @@ Border height.
 bool atlas::ui::layout_rect::operator==(const layout_rect &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/ui/include/atlas/ui/layout_types.hpp#L34)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui/include/atlas/ui/layout_types.hpp#L34)
 
 Compare numeric geometry.
 

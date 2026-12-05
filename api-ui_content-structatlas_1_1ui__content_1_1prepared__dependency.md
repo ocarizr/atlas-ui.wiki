@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/ui_content/include/atlas/ui_content/prepared.hpp#L11)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui_content/include/atlas/ui_content/prepared.hpp#L11)
 
 Exact authored revision required in the runtime catalog.
 
@@ -16,7 +16,7 @@ Exact authored revision required in the runtime catalog.
 assets::asset_ref atlas::ui_content::prepared_dependency::source
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/ui_content/include/atlas/ui_content/prepared.hpp#L13)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui_content/include/atlas/ui_content/prepared.hpp#L13)
 
 Stable typed identity.
 
@@ -28,7 +28,7 @@ Stable typed identity.
 std::uint64_t atlas::ui_content::prepared_dependency::revision = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/ui_content/include/atlas/ui_content/prepared.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui_content/include/atlas/ui_content/prepared.hpp#L14)
 
 Positive authored revision.
 
@@ -42,7 +42,7 @@ Positive authored revision.
 bool atlas::ui_content::prepared_dependency::operator==(const prepared_dependency &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/ui_content/include/atlas/ui_content/prepared.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui_content/include/atlas/ui_content/prepared.hpp#L15)
 
 Exact revision match.
 

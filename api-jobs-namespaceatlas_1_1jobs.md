@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L15)
 
 
 
@@ -78,7 +78,7 @@
 completion_event
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L30)
 
 Terminal source-result filters for separately observable origin-thread notifications.
 
@@ -120,7 +120,7 @@ Body suppressed because its source/prerequisite outcome did not allow execution.
 job_status
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/jobs/include/atlas/jobs/job_graph.hpp#L43)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/jobs/include/atlas/jobs/job_graph.hpp#L43)
 
 Direct/graph execution states; only terminal publication makes results immutable.
 
@@ -180,7 +180,7 @@ Terminal cooperative cancellation, distinct from a real callback failure.
 job_priority
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/jobs/include/atlas/jobs/job_policy.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/jobs/include/atlas/jobs/job_policy.hpp#L29)
 
 Weighted high/normal/background dispatch classes, not preemption or real-time deadlines.
 
@@ -210,7 +210,7 @@ Lowest weighted service class with progress while continuously ready.
 access_mode
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L26)
 
 Declared read/write intent used by the optional live-scope checker.
 
@@ -234,7 +234,7 @@ Require exclusive declared write access against overlapping live scopes.
 diagnostic_kind
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L67)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L67)
 
 Declared-access contract violation or cache-line contention heuristic.
 
@@ -264,7 +264,7 @@ A guard survived its callback and cannot safely keep a live registration.
 diagnostic_severity
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L77)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L77)
 
 Error versus advisory warning classification for bounded access diagnostics.
 
@@ -288,7 +288,7 @@ Advisory severity that does not itself fail a task.
 scheduler_metric
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/jobs/include/atlas/jobs/scheduler_profile.hpp#L13)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/jobs/include/atlas/jobs/scheduler_profile.hpp#L13)
 
 Independently measured intervals; nested intervals must not be summed as CPU time.
 
@@ -368,7 +368,7 @@ Number of independently retained distributions.
 using atlas::jobs::job_error = graph_error
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/jobs/include/atlas/jobs/task_handle.hpp#L19)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/jobs/include/atlas/jobs/task_handle.hpp#L19)
 
 Named direct-task failure retaining the same stable original-cause contract as [graph_error](api-jobs-classatlas_1_1jobs_1_1graph__error).
 
@@ -382,7 +382,7 @@ Named direct-task failure retaining the same stable original-cause contract as [
 void atlas::jobs::require_coordinator_thread()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/jobs/include/atlas/jobs/execution.hpp#L11)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/jobs/include/atlas/jobs/execution.hpp#L11)
 
 Throw from workers, executing callbacks or terminal observers before admitting work that requires a coordinator wait.
 
@@ -395,7 +395,7 @@ template <typename T, std::size_t Extent>
 memory_access atlas::jobs::read_access(std::span< T, Extent > values)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L50)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L50)
 
 Describe a borrowed read region; the declaration does not perform or own the access.
 
@@ -411,7 +411,7 @@ memory_access atlas::jobs::write_access(std::span< T, Extent > values)
 requires (!std::is_const_v<T>)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L61)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L61)
 
 Describe a borrowed mutable region; const spans cannot request write access.
 

@@ -7,7 +7,7 @@ template <bool Reading>
 class atlas::mvvm_content::detail::binary
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_binary.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_binary.hpp#L24)
 
 Move bounded chunks into or out of an owned, endian-explicit payload.
 
@@ -21,7 +21,7 @@ Move bounded chunks into or out of an owned, endian-explicit payload.
 bool atlas::mvvm_content::detail::binary< Reading >::reading = Reading
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_binary.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_binary.hpp#L27)
 
 Compile-time codec direction.
 
@@ -35,7 +35,7 @@ Compile-time codec direction.
 std::vector<std::byte> atlas::mvvm_content::detail::binary< Reading >::output
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_binary.hpp#L162)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_binary.hpp#L162)
 
 Owned encoded bytes.
 
@@ -49,7 +49,7 @@ Owned encoded bytes.
 atlas::mvvm_content::detail::binary< Reading >::binary(std::span< const std::byte > bytes={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_binary.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_binary.hpp#L29)
 
 Borrow input on decode; start empty on encode.
 
@@ -61,7 +61,7 @@ Borrow input on decode; start empty on encode.
 void atlas::mvvm_content::detail::binary< Reading >::raw(std::span< std::byte > bytes)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_binary.hpp#L34)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_binary.hpp#L34)
 
 Keep the entire payload within the v1 byte budget.
 
@@ -74,7 +74,7 @@ template <class T>
 void atlas::mvvm_content::detail::binary< Reading >::field(T &value)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_binary.hpp#L58)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_binary.hpp#L58)
 
 Encode supported scalars without persisting native object layout.
 
@@ -87,7 +87,7 @@ template <class... T>
 void atlas::mvvm_content::detail::binary< Reading >::fields(T &... values)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_binary.hpp#L91)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_binary.hpp#L91)
 
 Apply consecutive scalar fields in the documented wire order.
 
@@ -99,7 +99,7 @@ Apply consecutive scalar fields in the documented wire order.
 void atlas::mvvm_content::detail::binary< Reading >::field(std::string &text)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_binary.hpp#L97)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_binary.hpp#L97)
 
 Encode bounded UTF-8 text using a 32-bit byte count.
 
@@ -112,7 +112,7 @@ template <class T>
 void atlas::mvvm_content::detail::binary< Reading >::choice(T &value, T last)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_binary.hpp#L110)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_binary.hpp#L110)
 
 Restrict byte-sized wire enums before casting into the authored vocabulary.
 
@@ -125,7 +125,7 @@ template <class T, class Codec>
 void atlas::mvvm_content::detail::binary< Reading >::sequence(std::vector< T > &items, std::size_t maximum, Codec codec)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_binary.hpp#L124)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_binary.hpp#L124)
 
 Encode ordered bounded records, checking their count before allocation.
 
@@ -138,7 +138,7 @@ template <class T, class Codec>
 void atlas::mvvm_content::detail::binary< Reading >::optional(std::optional< T > &item, Codec codec)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_binary.hpp#L139)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_binary.hpp#L139)
 
 Preserve the distinction between an absent record and explicit default values.
 
@@ -150,7 +150,7 @@ Preserve the distinction between an absent record and explicit default values.
 bool atlas::mvvm_content::detail::binary< Reading >::exhausted() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_binary.hpp#L157)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_binary.hpp#L157)
 
 Detect trailing data after the expected record.
 

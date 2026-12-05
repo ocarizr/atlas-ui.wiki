@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/ui_content/include/atlas/ui_content/prepared.hpp#L33)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui_content/include/atlas/ui_content/prepared.hpp#L33)
 
 One reusable widget document; transitive schemas/materials are deduplicated by the view.
 
@@ -16,7 +16,7 @@ One reusable widget document; transitive schemas/materials are deduplicated by t
 assets::asset_ref atlas::ui_content::prepared_widget_record::source
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/ui_content/include/atlas/ui_content/prepared.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui_content/include/atlas/ui_content/prepared.hpp#L35)
 
 Exact typed widget asset in the dependency closure.
 
@@ -28,7 +28,7 @@ Exact typed widget asset in the dependency closure.
 document atlas::ui_content::prepared_widget_record::value
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/ui_content/include/atlas/ui_content/prepared.hpp#L36)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui_content/include/atlas/ui_content/prepared.hpp#L36)
 
 Typed entry subtree and item contract.
 

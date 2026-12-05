@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/ui_content/include/atlas/ui_content/material.hpp#L21)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui_content/include/atlas/ui_content/material.hpp#L21)
 
 Inherit directly from one template and replace only fields explicitly authored.
 
@@ -16,7 +16,7 @@ Inherit directly from one template and replace only fields explicitly authored.
 assets::asset_ref atlas::ui_content::material_instance::source
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/ui_content/include/atlas/ui_content/material.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui_content/include/atlas/ui_content/material.hpp#L23)
 
 A material template, never another override.
 
@@ -28,7 +28,7 @@ A material template, never another override.
 std::vector<ui::material_override> atlas::ui_content::material_instance::parameters
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/ui_content/include/atlas/ui_content/material.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui_content/include/atlas/ui_content/material.hpp#L24)
 
 Explicit slot replacements.
 
@@ -40,7 +40,7 @@ Explicit slot replacements.
 std::optional<assets::asset_ref> atlas::ui_content::material_instance::texture
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/ui_content/include/atlas/ui_content/material.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui_content/include/atlas/ui_content/material.hpp#L25)
 
 Optional replacement of the default image.
 

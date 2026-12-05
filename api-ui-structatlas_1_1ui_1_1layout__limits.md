@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/ui/include/atlas/ui/layout_engine.hpp#L13)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui/include/atlas/ui/layout_engine.hpp#L13)
 
 Explicit work limits, not global memory quotas.
 
@@ -16,7 +16,7 @@ Explicit work limits, not global memory quotas.
 std::size_t atlas::ui::layout_limits::max_nodes = 65536
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/ui/include/atlas/ui/layout_engine.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui/include/atlas/ui/layout_engine.hpp#L15)
 
 Supported range is 1..65536.
 
@@ -28,7 +28,7 @@ Supported range is 1..65536.
 std::size_t atlas::ui::layout_limits::min_parallel_nodes = 4096
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/ui/include/atlas/ui/layout_engine.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui/include/atlas/ui/layout_engine.hpp#L16)
 
 Small forests stay on the coordinator.
 
@@ -40,7 +40,7 @@ Small forests stay on the coordinator.
 std::uint32_t atlas::ui::layout_limits::max_chunks = 16
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/ui/include/atlas/ui/layout_engine.hpp#L17)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui/include/atlas/ui/layout_engine.hpp#L17)
 
 Root chunk cap; one disables job admission.
 
@@ -52,7 +52,7 @@ Root chunk cap; one disables job admission.
 std::size_t atlas::ui::layout_limits::subtree_grain = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2a63e3965b84dbcd2c850a4f90120e6f6d9abbb3/libs/ui/include/atlas/ui/layout_engine.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui/include/atlas/ui/layout_engine.hpp#L18)
 
 Zero disables intra-root jobs; otherwise minimum split size.
 
