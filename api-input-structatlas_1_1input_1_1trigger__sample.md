@@ -2,7 +2,7 @@
 
 [Library index](library-input)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/input/include/atlas/input/processors.hpp#L69)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/input/include/atlas/input/processors.hpp#L69)
 
 Stateful timing belongs to the action, not a shared trigger instance.
 
@@ -16,7 +16,7 @@ Stateful timing belongs to the action, not a shared trigger instance.
 double atlas::input::trigger_sample::elapsed = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/input/include/atlas/input/processors.hpp#L71)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/input/include/atlas/input/processors.hpp#L71)
 
 Caller-clock seconds since actuation.
 
@@ -28,7 +28,7 @@ Caller-clock seconds since actuation.
 bool atlas::input::trigger_sample::released = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/input/include/atlas/input/processors.hpp#L72)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/input/include/atlas/input/processors.hpp#L72)
 
 The action just became neutral.
 
@@ -40,7 +40,7 @@ The action just became neutral.
 bool atlas::input::trigger_sample::performed = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/input/include/atlas/input/processors.hpp#L73)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/input/include/atlas/input/processors.hpp#L73)
 
 Already performed in the current actuation.
 

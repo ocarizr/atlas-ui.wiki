@@ -2,7 +2,7 @@
 
 [Library index](library-accessibility)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/accessibility/include/atlas/accessibility/channel.hpp#L91)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/accessibility/include/atlas/accessibility/channel.hpp#L91)
 
 Admission budgets; old external snapshots retain independent owned values.
 
@@ -16,7 +16,7 @@ Admission budgets; old external snapshots retain independent owned values.
 std::size_t atlas::accessibility::limits::max_nodes = 65536
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/accessibility/include/atlas/accessibility/channel.hpp#L93)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/accessibility/include/atlas/accessibility/channel.hpp#L93)
 
 Maximum published semantic entries.
 
@@ -28,7 +28,7 @@ Maximum published semantic entries.
 std::size_t atlas::accessibility::limits::max_text_bytes = 4'194'304
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/accessibility/include/atlas/accessibility/channel.hpp#L94)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/accessibility/include/atlas/accessibility/channel.hpp#L94)
 
 Total UTF-8 payload budget.
 
@@ -40,7 +40,7 @@ Total UTF-8 payload budget.
 std::size_t atlas::accessibility::limits::max_requests = 256
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/accessibility/include/atlas/accessibility/channel.hpp#L95)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/accessibility/include/atlas/accessibility/channel.hpp#L95)
 
 Pending action queue capacity.
 

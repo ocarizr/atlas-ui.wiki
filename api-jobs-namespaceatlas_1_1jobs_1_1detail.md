@@ -2,13 +2,17 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L44)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L44)
 
 
+
+- [atlas::jobs::detail::range_access](api-jobs-structatlas_1_1jobs_1_1detail_1_1range__access)
 
 - [atlas::jobs::detail::range_chunk](api-jobs-structatlas_1_1jobs_1_1detail_1_1range__chunk)
 
 - [atlas::jobs::detail::range_payload](api-jobs-structatlas_1_1jobs_1_1detail_1_1range__payload)
+
+- [atlas::jobs::detail::ready_task](api-jobs-structatlas_1_1jobs_1_1detail_1_1ready__task)
 
 ## Typedef
 
@@ -20,7 +24,7 @@
 using atlas::jobs::detail::callback_body = std::function<void(job_context&)>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L58)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L58)
 
 Type-erased notification body retained until origin-affine delivery/cleanup.
 
@@ -32,9 +36,23 @@ Type-erased notification body retained until origin-affine delivery/cleanup.
 using atlas::jobs::detail::task_body = std::function<void(job_context&)>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L56)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L57)
 
 Type-erased executor callback; explicit input ownership is established before admission.
+
+## Var
+
+<a name="job__dispatcher_8hpp_1ae450f93bf41cd0b3db054a3d893a2712"></a>
+
+### `ready_batch_capacity`
+
+```cpp
+std::size_t atlas::jobs::detail::ready_batch_capacity = 8
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L59)
+
+Bounded stack staging amortizes publication without changing logical chunk identity.
 
 ## Func
 
@@ -46,7 +64,7 @@ Type-erased executor callback; explicit input ownership is established before ad
 void atlas::jobs::detail::require_event(completion_event event)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L49)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L49)
 
 Reject completion-event values outside the supported filter set.
 
@@ -60,7 +78,7 @@ Reject completion-event values outside the supported filter set.
 bool atlas::jobs::detail::matches(completion_event event, job_status status) noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L63)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L63)
 
 Determine whether a terminal source outcome satisfies this notification filter.
 
@@ -77,7 +95,7 @@ template <typename Function>
 void atlas::jobs::detail::require_callback(const Function &function)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L88)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L88)
 
 Reject null completion callback pointers before registration.
 
@@ -92,7 +110,7 @@ template <completion_function Function>
 callback_body atlas::jobs::detail::bind_callback(completion_event event, task_handle source, Function function)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L106)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L106)
 
 Retain the completed source and explicit notification input, invoking only the selected outcome filter.
 
@@ -112,7 +130,7 @@ callback_body atlas::jobs::detail::bind_callback(completion_event event, task_ha
 requires completion_data_function<Function, Data>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L129)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L129)
 
 Retain the completed source and explicit notification input, invoking only the selected outcome filter.
 
@@ -133,7 +151,7 @@ template <typename T, typename Function>
 void atlas::jobs::detail::run_chunk(job_context &context, range_chunk< T, Function > &payload)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/jobs/include/atlas/jobs/detail/range_jobs.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/jobs/include/atlas/jobs/detail/range_jobs.hpp#L24)
 
 Execute one borrowed range chunk with its declared access guard held.
 
@@ -150,7 +168,7 @@ template <typename T, typename Function>
 void atlas::jobs::detail::run_ranges(job_context &context, range_payload< T, Function > &payload)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/jobs/include/atlas/jobs/detail/range_jobs.hpp#L59)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/jobs/include/atlas/jobs/detail/range_jobs.hpp#L57)
 
 Validate span/grain inputs and join all admitted chunks, preserving the small-range path.
 
@@ -166,7 +184,7 @@ Validate span/grain inputs and join all admitted chunks, preserving the small-ra
 void atlas::jobs::detail::require_range_policy(range_policy policy)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/jobs/include/atlas/jobs/detail/range_jobs.hpp#L95)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/jobs/include/atlas/jobs/detail/range_jobs.hpp#L128)
 
 Reject invalid policies before scheduler admission, including for empty input.
 
@@ -179,7 +197,7 @@ template <typename Function>
 void atlas::jobs::detail::require_function(const Function &function)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L61)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L80)
 
 Reject null callback pointers before any work is admitted.
 
@@ -194,7 +212,7 @@ template <typename Data, typename Function>
 task_body atlas::jobs::detail::bind_job(Data data, Function function)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L77)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L96)
 
 Retain explicit input with its capture-free function until scoped execution cleanup.
 
@@ -211,7 +229,7 @@ template <context_function Function>
 task_body atlas::jobs::detail::bind_context(Function function)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L120)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L139)
 
 Validate and adapt a capture-free context-only callback.
 

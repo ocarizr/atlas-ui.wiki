@@ -2,7 +2,7 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/renderer/include/atlas/renderer/passes.hpp#L137)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/renderer/include/atlas/renderer/passes.hpp#L137)
 
 Ordered draws sharing attachment and load/store state.
 
@@ -16,7 +16,7 @@ Ordered draws sharing attachment and load/store state.
 color_attachment atlas::renderer::pass_description::color
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/renderer/include/atlas/renderer/passes.hpp#L139)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/renderer/include/atlas/renderer/passes.hpp#L139)
 
 Required color output.
 
@@ -28,7 +28,7 @@ Required color output.
 std::optional<depth_attachment> atlas::renderer::pass_description::depth
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/renderer/include/atlas/renderer/passes.hpp#L140)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/renderer/include/atlas/renderer/passes.hpp#L140)
 
 Optional matching depth output.
 
@@ -40,7 +40,7 @@ Optional matching depth output.
 std::vector<draw_packet> atlas::renderer::pass_description::draws
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/renderer/include/atlas/renderer/passes.hpp#L141)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/renderer/include/atlas/renderer/passes.hpp#L141)
 
 Stable submission order.
 

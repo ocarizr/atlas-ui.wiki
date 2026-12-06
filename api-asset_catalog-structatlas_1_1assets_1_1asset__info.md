@@ -2,7 +2,7 @@
 
 [Library index](library-asset_catalog)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/asset_catalog/include/atlas/assets/catalog.hpp#L122)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/asset_catalog/include/atlas/assets/catalog.hpp#L122)
 
 Runtime resolution exposes revision and extent without exposing a physical locator.
 
@@ -16,7 +16,7 @@ Runtime resolution exposes revision and extent without exposing a physical locat
 asset_ref atlas::assets::asset_info::reference
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/asset_catalog/include/atlas/assets/catalog.hpp#L124)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/asset_catalog/include/atlas/assets/catalog.hpp#L124)
 
 Resolved typed persistent identity.
 
@@ -28,7 +28,7 @@ Resolved typed persistent identity.
 std::uint64_t atlas::assets::asset_info::revision {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/asset_catalog/include/atlas/assets/catalog.hpp#L125)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/asset_catalog/include/atlas/assets/catalog.hpp#L125)
 
 Authored content generation.
 
@@ -40,7 +40,7 @@ Authored content generation.
 std::uint64_t atlas::assets::asset_info::byte_size {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/asset_catalog/include/atlas/assets/catalog.hpp#L126)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/asset_catalog/include/atlas/assets/catalog.hpp#L126)
 
 Logical length used for exact-range acquisition.
 

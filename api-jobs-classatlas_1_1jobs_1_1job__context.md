@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L319)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L338)
 
 Executor-created capability: children join this job, including grandchildren. Context operations require the originating callback on its executing thread. Children share the runtime's record budget; submission can throw [job_capacity_exceeded](api-jobs-classatlas_1_1jobs_1_1job__capacity__exceeded) without waiting for capacity. An uncaught exception fails this scope after accepted children join.
 
@@ -16,7 +16,19 @@ Executor-created capability: children join this job, including grandchildren. Co
 friend struct detail::scheduler
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L520)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L539)
+
+
+
+<a name="classatlas_1_1jobs_1_1job__context_1a4e5e0ae01039383e61b35e58de6ce159"></a>
+
+### `detail::range_access`
+
+```cpp
+friend struct detail::range_access
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L540)
 
 
 
@@ -30,7 +42,7 @@ friend struct detail::scheduler
 completion_callbacks atlas::jobs::job_context::callbacks() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L323)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L342)
 
 Return the origin-thread registration interface for completion notifications.
 
@@ -42,7 +54,7 @@ Return the origin-thread registration interface for completion notifications.
 bool atlas::jobs::job_context::stop_requested() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L326)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L345)
 
 Inspect this scope's cooperative cancellation token without cancelling running code forcibly.
 
@@ -54,7 +66,7 @@ Inspect this scope's cooperative cancellation token without cancelling running c
 void atlas::jobs::job_context::throw_if_cancelled() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L328)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L347)
 
 Throw the cancellation cause when requested; prior writes are not rolled back.
 
@@ -66,7 +78,7 @@ Throw the cancellation cause when requested; prior writes are not rolled back.
 job_priority atlas::jobs::job_context::priority() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L330)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L349)
 
 Read this task's effective scheduling class; categories do not set priority.
 
@@ -78,7 +90,7 @@ Read this task's effective scheduling class; categories do not set priority.
 std::pmr::memory_resource & atlas::jobs::job_context::scratch() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L333)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L352)
 
 Borrow the task-owned monotonic resource until scoped descendants and input cleanup finish.
 
@@ -90,7 +102,7 @@ Borrow the task-owned monotonic resource until scoped descendants and input clea
 access_guard atlas::jobs::job_context::access(std::span< const memory_access > regions) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L338)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L357)
 
 Register declared memory regions atomically and retain the returned guard through the actual accesses.
 
@@ -104,7 +116,7 @@ Register declared memory regions atomically and retain the returned guard throug
 access_guard atlas::jobs::job_context::access(std::initializer_list< memory_access > regions) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L343)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L362)
 
 Register declared memory regions atomically and retain the returned guard through the actual accesses.
 
@@ -118,7 +130,7 @@ Register declared memory regions atomically and retain the returned guard throug
 access_guard atlas::jobs::job_context::access(memory_access region) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L348)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L367)
 
 Register declared memory regions atomically and retain the returned guard through the actual accesses.
 
@@ -132,7 +144,7 @@ Register declared memory regions atomically and retain the returned guard throug
 job_dispatcher atlas::jobs::job_context::dispatcher() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L351)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L370)
 
 Return an independent default-policy client of the same pool; it does not attach new roots to this scope.
 
@@ -145,7 +157,7 @@ template <context_function Function>
 task_handle atlas::jobs::job_context::continue_with(job_label label, Function function) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L359)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L378)
 
 Dispatch an independent success-gated continuation after this task and its descendants finish.
 
@@ -163,7 +175,7 @@ task_handle atlas::jobs::job_context::continue_with(job_label label, Data data, 
 requires job_function<Function, Data>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L373)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L392)
 
 Dispatch an independent success-gated continuation after this task and its descendants finish.
 
@@ -182,7 +194,7 @@ template <context_function Function>
 task_handle atlas::jobs::job_context::spawn(job_label label, Function function) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L384)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L403)
 
 Attach a child to the currently executing scope; parent completion joins it before releasing input.
 
@@ -199,7 +211,7 @@ template <context_function Function>
 task_handle atlas::jobs::job_context::after(const task_handle &prerequisite, job_label label, Function function) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L396)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L415)
 
 Attach a child gated by successful prerequisites; the current parent joins it. Failed prerequisites suppress the child body.
 
@@ -218,7 +230,7 @@ template <context_function Function>
 task_handle atlas::jobs::job_context::after(std::span< const task_handle > prerequisites, job_label label, Function function) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L408)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L427)
 
 Attach a child gated by successful prerequisites; the current parent joins it. Failed prerequisites suppress the child body.
 
@@ -237,7 +249,7 @@ template <context_function Function>
 task_handle atlas::jobs::job_context::after(std::initializer_list< task_handle > prerequisites, job_label label, Function function) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L421)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L440)
 
 Attach a child gated by successful prerequisites; the current parent joins it. Failed prerequisites suppress the child body.
 
@@ -257,7 +269,7 @@ task_handle atlas::jobs::job_context::spawn(job_label label, Data data, Function
 requires job_function<Function, Data>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L437)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L456)
 
 Attach a child to the currently executing scope; parent completion joins it before releasing input.
 
@@ -277,7 +289,7 @@ task_handle atlas::jobs::job_context::after(const task_handle &prerequisite, job
 requires job_function<Function, Data>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L452)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L471)
 
 Attach a child gated by successful prerequisites; the current parent joins it. Failed prerequisites suppress the child body.
 
@@ -299,7 +311,7 @@ task_handle atlas::jobs::job_context::after(std::span< const task_handle > prere
 requires job_function<Function, Data>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L469)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L488)
 
 Attach a child gated by successful prerequisites; the current parent joins it. Failed prerequisites suppress the child body.
 
@@ -321,7 +333,7 @@ task_handle atlas::jobs::job_context::after(std::initializer_list< task_handle >
 requires job_function<Function, Data>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L486)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L505)
 
 Attach a child gated by successful prerequisites; the current parent joins it. Failed prerequisites suppress the child body.
 
@@ -343,7 +355,7 @@ task_handle atlas::jobs::job_context::parallel_for(job_label label, std::span< T
 requires job_function<Function, std::span<T>>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L506)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L525)
 
 Split a borrowed span into disjoint grains and return a handle joining every admitted chunk.
 
@@ -368,7 +380,7 @@ task_handle atlas::jobs::job_context::parallel_for(job_label label, std::span< T
 requires job_function<Function, std::span<T>>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L516)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L535)
 
 Attach a range scope using an explicit grain and execution policy.
 

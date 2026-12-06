@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/jobs)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/jobs)
 
 - [atlas::jobs::access_guard](api-jobs-classatlas_1_1jobs_1_1access__guard) (class)
 - [atlas::jobs::completion_callbacks](api-jobs-classatlas_1_1jobs_1_1completion__callbacks) (class)
@@ -40,8 +40,10 @@
 - [std](api-jobs-namespacestd) (namespace)
 - [range_jobs.hpp](api-jobs-range__jobs_8hpp) (file)
 - [scheduler_profile.hpp](api-jobs-scheduler__profile_8hpp) (file)
+- [atlas::jobs::detail::range_access](api-jobs-structatlas_1_1jobs_1_1detail_1_1range__access) (struct)
 - [atlas::jobs::detail::range_chunk](api-jobs-structatlas_1_1jobs_1_1detail_1_1range__chunk) (struct)
 - [atlas::jobs::detail::range_payload](api-jobs-structatlas_1_1jobs_1_1detail_1_1range__payload) (struct)
+- [atlas::jobs::detail::ready_task](api-jobs-structatlas_1_1jobs_1_1detail_1_1ready__task) (struct)
 - [atlas::jobs::duration_distribution](api-jobs-structatlas_1_1jobs_1_1duration__distribution) (struct)
 - [atlas::jobs::job_diagnostic](api-jobs-structatlas_1_1jobs_1_1job__diagnostic) (struct)
 - [atlas::jobs::job_label](api-jobs-structatlas_1_1jobs_1_1job__label) (struct)

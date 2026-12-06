@@ -2,7 +2,7 @@
 
 [Library index](library-scripting)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/scripting/include/atlas/scripting/callables.hpp#L154)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/scripting/include/atlas/scripting/callables.hpp#L154)
 
 CPU workers receive owned values and an existing generation-safe completion mailbox.
 
@@ -16,7 +16,7 @@ CPU workers receive owned values and an existing generation-safe completion mail
 callable_binding atlas::scripting::callable_work::source
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/scripting/include/atlas/scripting/callables.hpp#L156)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/scripting/include/atlas/scripting/callables.hpp#L156)
 
 Originating action and bound context.
 
@@ -28,7 +28,7 @@ Originating action and bound context.
 work_request atlas::scripting::callable_work::work
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/scripting/include/atlas/scripting/callables.hpp#L157)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/scripting/include/atlas/scripting/callables.hpp#L157)
 
 Complete from a worker without entering Lua or UI state.
 
