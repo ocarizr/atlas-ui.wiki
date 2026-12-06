@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui_content/include/atlas/ui_content/animation.hpp#L105)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/ui_content/include/atlas/ui_content/animation.hpp#L105)
 
 A property controlled by one state group.
 
@@ -16,7 +16,7 @@ A property controlled by one state group.
 std::string atlas::ui_content::animation_channel::element
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui_content/include/atlas/ui_content/animation.hpp#L107)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/ui_content/include/atlas/ui_content/animation.hpp#L107)
 
 Authored element ID.
 
@@ -28,7 +28,7 @@ Authored element ID.
 ui::property atlas::ui_content::animation_channel::field
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui_content/include/atlas/ui_content/animation.hpp#L108)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/ui_content/include/atlas/ui_content/animation.hpp#L108)
 
 Scalar property animated by the group.
 

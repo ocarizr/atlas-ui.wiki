@@ -2,7 +2,7 @@
 
 [Library index](library-render_host)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/render_host/include/atlas/render_host/render_loop.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/render_host/include/atlas/render_host/render_loop.hpp#L20)
 
 Main-thread value snapshot; consumers never access mutable application state implicitly.
 
@@ -16,7 +16,7 @@ Main-thread value snapshot; consumers never access mutable application state imp
 std::uint64_t atlas::render_host::frame_snapshot::id = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/render_host/include/atlas/render_host/render_loop.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/render_host/include/atlas/render_host/render_loop.hpp#L22)
 
 Positive increasing identity assigned before admission.
 
@@ -28,7 +28,7 @@ Positive increasing identity assigned before admission.
 window::window_state atlas::render_host::frame_snapshot::window
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/render_host/include/atlas/render_host/render_loop.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/render_host/include/atlas/render_host/render_loop.hpp#L23)
 
 Published dimensions, visibility and close state.
 
@@ -40,7 +40,7 @@ Published dimensions, visibility and close state.
 std::shared_ptr<const frame_payload> atlas::render_host::frame_snapshot::content {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/render_host/include/atlas/render_host/render_loop.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/render_host/include/atlas/render_host/render_loop.hpp#L25)
 
 Optional immutable UI/world packet, retained through consumption.
 

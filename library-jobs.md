@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/jobs)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/jobs)
 
 - [atlas::jobs::access_guard](api-jobs-classatlas_1_1jobs_1_1access__guard) (class)
 - [atlas::jobs::completion_callbacks](api-jobs-classatlas_1_1jobs_1_1completion__callbacks) (class)
@@ -52,6 +52,7 @@
 - [atlas::jobs::job_system_options](api-jobs-structatlas_1_1jobs_1_1job__system__options) (struct)
 - [atlas::jobs::job_trace_report](api-jobs-structatlas_1_1jobs_1_1job__trace__report) (struct)
 - [atlas::jobs::memory_access](api-jobs-structatlas_1_1jobs_1_1memory__access) (struct)
+- [atlas::jobs::range_policy](api-jobs-structatlas_1_1jobs_1_1range__policy) (struct)
 - [atlas::jobs::scheduler_profile_report](api-jobs-structatlas_1_1jobs_1_1scheduler__profile__report) (struct)
 - [atlas::jobs::scratch_options](api-jobs-structatlas_1_1jobs_1_1scratch__options) (struct)
 - [atlas::jobs::scratch_statistics](api-jobs-structatlas_1_1jobs_1_1scratch__statistics) (struct)

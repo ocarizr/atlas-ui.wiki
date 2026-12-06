@@ -2,7 +2,7 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/renderer/include/atlas/renderer/passes.hpp#L82)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/renderer/include/atlas/renderer/passes.hpp#L82)
 
 Pixel viewport; depth maps to the standard zero-to-one interval.
 
@@ -16,7 +16,7 @@ Pixel viewport; depth maps to the standard zero-to-one interval.
 float atlas::renderer::pixel_viewport::x = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/renderer/include/atlas/renderer/passes.hpp#L84)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/renderer/include/atlas/renderer/passes.hpp#L84)
 
 Left edge.
 
@@ -28,7 +28,7 @@ Left edge.
 float atlas::renderer::pixel_viewport::y = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/renderer/include/atlas/renderer/passes.hpp#L85)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/renderer/include/atlas/renderer/passes.hpp#L85)
 
 Top edge.
 
@@ -40,7 +40,7 @@ Top edge.
 float atlas::renderer::pixel_viewport::width = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/renderer/include/atlas/renderer/passes.hpp#L86)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/renderer/include/atlas/renderer/passes.hpp#L86)
 
 Positive width within the attachment.
 
@@ -52,7 +52,7 @@ Positive width within the attachment.
 float atlas::renderer::pixel_viewport::height = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/renderer/include/atlas/renderer/passes.hpp#L87)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/renderer/include/atlas/renderer/passes.hpp#L87)
 
 Positive height within the attachment.
 

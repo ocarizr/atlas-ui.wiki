@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/jobs/include/atlas/jobs/job_policy.hpp#L40)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/jobs/include/atlas/jobs/job_policy.hpp#L59)
 
 Scheduling class and cooperative stop token inherited by attached child scopes.
 
@@ -16,7 +16,7 @@ Scheduling class and cooperative stop token inherited by attached child scopes.
 job_priority atlas::jobs::job_options::priority {job_priority::normal}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/jobs/include/atlas/jobs/job_policy.hpp#L43)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/jobs/include/atlas/jobs/job_policy.hpp#L62)
 
 Explicit weighted scheduling class inherited by attached children.
 
@@ -28,7 +28,7 @@ Explicit weighted scheduling class inherited by attached children.
 std::stop_token atlas::jobs::job_options::cancellation {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/jobs/include/atlas/jobs/job_policy.hpp#L45)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/jobs/include/atlas/jobs/job_policy.hpp#L64)
 
 Cooperative stop token; running bodies must explicitly check it.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-ui_mvvm)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui_mvvm/include/atlas/ui_mvvm/binding_session.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/ui_mvvm/include/atlas/ui_mvvm/binding_session.hpp#L27)
 
 Owner-local binding identity; removed targets and recycled slots cannot inherit it.
 
@@ -16,7 +16,7 @@ Owner-local binding identity; removed targets and recycled slots cannot inherit 
 std::uint64_t atlas::ui_mvvm::binding_handle::session = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui_mvvm/include/atlas/ui_mvvm/binding_session.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/ui_mvvm/include/atlas/ui_mvvm/binding_session.hpp#L29)
 
 Binding-session identity.
 
@@ -28,7 +28,7 @@ Binding-session identity.
 std::uint64_t atlas::ui_mvvm::binding_handle::sequence = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/ui_mvvm/include/atlas/ui_mvvm/binding_session.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/ui_mvvm/include/atlas/ui_mvvm/binding_session.hpp#L30)
 
 Never reused within this session.
 

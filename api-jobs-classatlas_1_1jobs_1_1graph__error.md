@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/jobs/include/atlas/jobs/job_graph.hpp#L64)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/jobs/include/atlas/jobs/job_graph.hpp#L64)
 
 Named execution failure retaining the original exception as its cause.
 
@@ -16,7 +16,7 @@ Named execution failure retaining the original exception as its cause.
 atlas::jobs::graph_error::graph_error(std::string job_name, const std::exception_ptr &cause)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/jobs/include/atlas/jobs/job_graph.hpp#L71)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/jobs/include/atlas/jobs/job_graph.hpp#L71)
 
 Initialize named execution failure retaining the original exception as its cause.
 
@@ -32,7 +32,7 @@ Initialize named execution failure retaining the original exception as its cause
 const std::string & atlas::jobs::graph_error::job_name() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/jobs/include/atlas/jobs/job_graph.hpp#L73)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/jobs/include/atlas/jobs/job_graph.hpp#L73)
 
 Return the stable job name associated with this failure wrapper.
 
@@ -44,7 +44,7 @@ Return the stable job name associated with this failure wrapper.
 std::exception_ptr atlas::jobs::graph_error::cause() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/5088eba6ce7e46bc182766ef033cd6c0fc92f5d7/libs/jobs/include/atlas/jobs/job_graph.hpp#L75)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c8d1bb0ef29c8d8b289082988c735e325455c6a5/libs/jobs/include/atlas/jobs/job_graph.hpp#L75)
 
 Return the original exception retained by the named failure wrapper.
 
