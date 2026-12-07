@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/ui_content/include/atlas/ui_content/palette.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui_content/include/atlas/ui_content/palette.hpp#L24)
 
 Retain the exact catalog generation until the owner commits the loaded palette.
 
@@ -16,7 +16,7 @@ Retain the exact catalog generation until the owner commits the loaded palette.
 streaming::read_stamp atlas::ui_content::palette_asset::stamp
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/ui_content/include/atlas/ui_content/palette.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui_content/include/atlas/ui_content/palette.hpp#L26)
 
 Source identity, revision and mount generation.
 
@@ -28,7 +28,7 @@ Source identity, revision and mount generation.
 std::shared_ptr<const ui::palette> atlas::ui_content::palette_asset::value
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/ui_content/include/atlas/ui_content/palette.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui_content/include/atlas/ui_content/palette.hpp#L27)
 
 Fully validated, independent immutable candidate.
 

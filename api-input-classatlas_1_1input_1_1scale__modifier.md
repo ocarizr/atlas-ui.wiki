@@ -2,7 +2,7 @@
 
 [Library index](library-input)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/input/include/atlas/input/processors.hpp#L21)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/input/include/atlas/input/processors.hpp#L21)
 
 Independent finite component scaling.
 
@@ -18,7 +18,7 @@ Independent finite component scaling.
 atlas::input::scale_modifier::scale_modifier(input_value factors)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/input/include/atlas/input/processors.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/input/include/atlas/input/processors.hpp#L24)
 
 Finite per-component scale/swizzle weight.
 
@@ -30,7 +30,7 @@ Finite per-component scale/swizzle weight.
 input_value atlas::input::scale_modifier::apply(input_value value) const override
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/input/include/atlas/input/processors.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/input/include/atlas/input/processors.hpp#L25)
 
 Scale both components with checks.
 

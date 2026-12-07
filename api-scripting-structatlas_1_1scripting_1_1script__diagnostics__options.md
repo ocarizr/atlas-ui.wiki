@@ -2,7 +2,7 @@
 
 [Library index](library-scripting)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/scripting/include/atlas/scripting/diagnostics.hpp#L11)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/scripting/include/atlas/scripting/diagnostics.hpp#L11)
 
 Expose diagnostics only when a composition root opts in for its session or domain.
 
@@ -16,7 +16,7 @@ Expose diagnostics only when a composition root opts in for its session or domai
 bool atlas::scripting::script_diagnostics_options::enabled = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/scripting/include/atlas/scripting/diagnostics.hpp#L13)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/scripting/include/atlas/scripting/diagnostics.hpp#L13)
 
 Install the diagnostic table in behavior environments.
 
@@ -28,7 +28,7 @@ Install the diagnostic table in behavior environments.
 std::shared_ptr<diagnostics::metrics> atlas::scripting::script_diagnostics_options::metrics {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/scripting/include/atlas/scripting/diagnostics.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/scripting/include/atlas/scripting/diagnostics.hpp#L14)
 
 Optional bounded numeric registry.
 

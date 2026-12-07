@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/ui_content/include/atlas/ui_content/instance.hpp#L45)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui_content/include/atlas/ui_content/instance.hpp#L45)
 
 Typed widget descriptor compiled at the exact mounted revision without runtime XML.
 
@@ -16,7 +16,7 @@ Typed widget descriptor compiled at the exact mounted revision without runtime X
 assets::asset_ref atlas::ui_content::prepared_widget::source
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/ui_content/include/atlas/ui_content/instance.hpp#L47)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui_content/include/atlas/ui_content/instance.hpp#L47)
 
 Widget catalog identity.
 
@@ -28,7 +28,7 @@ Widget catalog identity.
 std::uint64_t atlas::ui_content::prepared_widget::revision = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/ui_content/include/atlas/ui_content/instance.hpp#L48)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui_content/include/atlas/ui_content/instance.hpp#L48)
 
 Exact authored source revision.
 
@@ -40,7 +40,7 @@ Exact authored source revision.
 const document* atlas::ui_content::prepared_widget::value = nullptr
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/ui_content/include/atlas/ui_content/instance.hpp#L49)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui_content/include/atlas/ui_content/instance.hpp#L49)
 
 Borrowed only while building the private composition.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/ui/include/atlas/ui/subtree_transaction.hpp#L12)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui/include/atlas/ui/subtree_transaction.hpp#L12)
 
 Stage a bounded tree and input table between frames; borrows both owners until destruction.
 
@@ -16,7 +16,7 @@ Stage a bounded tree and input table between frames; borrows both owners until d
 atlas::ui::subtree_transaction::subtree_transaction(element_tree &tree, input_session &input)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/ui/include/atlas/ui/subtree_transaction.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui/include/atlas/ui/subtree_transaction.hpp#L16)
 
 Require matching idle owners before cloning their bounded publication state.
 
@@ -28,7 +28,7 @@ Require matching idle owners before cloning their bounded publication state.
 atlas::ui::subtree_transaction::~subtree_transaction()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/ui/include/atlas/ui/subtree_transaction.hpp#L17)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui/include/atlas/ui/subtree_transaction.hpp#L17)
 
 Discard unpublished state and release both owner guards.
 
@@ -40,7 +40,7 @@ Discard unpublished state and release both owner guards.
 atlas::ui::subtree_transaction::subtree_transaction(const subtree_transaction &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/ui/include/atlas/ui/subtree_transaction.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui/include/atlas/ui/subtree_transaction.hpp#L18)
 
 One publication authority.
 
@@ -52,7 +52,7 @@ One publication authority.
 subtree_transaction & atlas::ui::subtree_transaction::operator=(const subtree_transaction &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/ui/include/atlas/ui/subtree_transaction.hpp#L19)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui/include/atlas/ui/subtree_transaction.hpp#L19)
 
 Never alias staging.
 
@@ -64,7 +64,7 @@ Never alias staging.
 element_tree & atlas::ui::subtree_transaction::tree()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/ui/include/atlas/ui/subtree_transaction.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui/include/atlas/ui/subtree_transaction.hpp#L20)
 
 Borrow the private draft until commit; never retain its reference.
 
@@ -76,7 +76,7 @@ Borrow the private draft until commit; never retain its reference.
 input_session & atlas::ui::subtree_transaction::input()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/ui/include/atlas/ui/subtree_transaction.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui/include/atlas/ui/subtree_transaction.hpp#L22)
 
 Configure navigation, semantics and drag against draft handles only.
 
@@ -88,7 +88,7 @@ Configure navigation, semantics and drag against draft handles only.
 element_handle atlas::ui::subtree_transaction::staged(element_handle live) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/ui/include/atlas/ui/subtree_transaction.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui/include/atlas/ui/subtree_transaction.hpp#L23)
 
 Translate a retained live handle.
 
@@ -100,7 +100,7 @@ Translate a retained live handle.
 element_handle atlas::ui::subtree_transaction::published(element_handle draft) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/ui/include/atlas/ui/subtree_transaction.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui/include/atlas/ui/subtree_transaction.hpp#L24)
 
 Translate a future live handle.
 
@@ -112,7 +112,7 @@ Translate a future live handle.
 void atlas::ui::subtree_transaction::order_children(element_handle parent, std::span< const element_handle > children)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/ui/include/atlas/ui/subtree_transaction.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui/include/atlas/ui/subtree_transaction.hpp#L25)
 
 Complete draft permutation.
 
@@ -124,7 +124,7 @@ Complete draft permutation.
 void atlas::ui::subtree_transaction::bind(element_handle draft, std::shared_ptr< input_handler > handler, interaction_options options={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/ui/include/atlas/ui/subtree_transaction.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui/include/atlas/ui/subtree_transaction.hpp#L27)
 
 Stage a handler for a draft element.
 
@@ -136,7 +136,7 @@ Stage a handler for a draft element.
 void atlas::ui::subtree_transaction::retire(element_handle live)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/ui/include/atlas/ui/subtree_transaction.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui/include/atlas/ui/subtree_transaction.hpp#L29)
 
 Defer old-generation lifecycle cleanup normally.
 
@@ -148,7 +148,7 @@ Defer old-generation lifecycle cleanup normally.
 void atlas::ui::subtree_transaction::manage_scroll_anchor(element_handle draft)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/ui/include/atlas/ui/subtree_transaction.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui/include/atlas/ui/subtree_transaction.hpp#L30)
 
 Logical source owns scroll compensation.
 
@@ -160,7 +160,7 @@ Logical source owns scroll compensation.
 void atlas::ui::subtree_transaction::commit()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/ui/include/atlas/ui/subtree_transaction.hpp#L31)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui/include/atlas/ui/subtree_transaction.hpp#L31)
 
 Publish both candidates without allocation or user callbacks.
 

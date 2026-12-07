@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/ui/include/atlas/ui/layout_engine.hpp#L13)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui/include/atlas/ui/layout_engine.hpp#L13)
 
 Explicit work limits, not global memory quotas.
 
@@ -16,7 +16,7 @@ Explicit work limits, not global memory quotas.
 std::size_t atlas::ui::layout_limits::max_nodes = 65536
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/ui/include/atlas/ui/layout_engine.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui/include/atlas/ui/layout_engine.hpp#L15)
 
 Supported range is 1..65536.
 
@@ -28,7 +28,7 @@ Supported range is 1..65536.
 std::size_t atlas::ui::layout_limits::min_parallel_nodes = 4096
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/ui/include/atlas/ui/layout_engine.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui/include/atlas/ui/layout_engine.hpp#L16)
 
 Small forests stay on the coordinator.
 
@@ -40,7 +40,7 @@ Small forests stay on the coordinator.
 std::uint32_t atlas::ui::layout_limits::max_chunks = 16
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/ui/include/atlas/ui/layout_engine.hpp#L17)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui/include/atlas/ui/layout_engine.hpp#L17)
 
 Root chunk cap; one disables job admission.
 
@@ -52,7 +52,7 @@ Root chunk cap; one disables job admission.
 std::size_t atlas::ui::layout_limits::subtree_grain = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/ui/include/atlas/ui/layout_engine.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui/include/atlas/ui/layout_engine.hpp#L18)
 
 Zero disables intra-root jobs; otherwise minimum split size.
 
@@ -65,7 +65,7 @@ jobs::range_execution atlas::ui::layout_limits::assignment =
 jobs::range_execution::chunks
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/ui/include/atlas/ui/layout_engine.hpp#L19)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui/include/atlas/ui/layout_engine.hpp#L19)
 
 Explicit worker assignment.
 

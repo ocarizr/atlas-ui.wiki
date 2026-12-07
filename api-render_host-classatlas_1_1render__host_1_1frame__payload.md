@@ -2,7 +2,7 @@
 
 [Library index](library-render_host)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/render_host/include/atlas/render_host/render_loop.hpp#L13)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/render_host/include/atlas/render_host/render_loop.hpp#L13)
 
 Type-erased immutable CPU packet; destruction must be safe on either handoff thread.
 
@@ -16,7 +16,7 @@ Type-erased immutable CPU packet; destruction must be safe on either handoff thr
 virtual atlas::render_host::frame_payload::~frame_payload()=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/render_host/include/atlas/render_host/render_loop.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/render_host/include/atlas/render_host/render_loop.hpp#L16)
 
 Never own thread-affine graphics/window objects here.
 

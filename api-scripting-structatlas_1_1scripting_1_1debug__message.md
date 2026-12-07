@@ -2,7 +2,7 @@
 
 [Library index](library-scripting)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/scripting/include/atlas/scripting/debugger.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/scripting/include/atlas/scripting/debugger.hpp#L14)
 
 One bounded line receive without interpreting debugger messages in a worker.
 
@@ -16,7 +16,7 @@ One bounded line receive without interpreting debugger messages in a worker.
 status
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/scripting/include/atlas/scripting/debugger.hpp#L17)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/scripting/include/atlas/scripting/debugger.hpp#L17)
 
 Distinguish complete data, a bounded poll and a disconnected peer.
 
@@ -48,7 +48,7 @@ The peer disconnected or the adapter was closed.
 status atlas::scripting::debug_message::state = status::timeout
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/scripting/include/atlas/scripting/debugger.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/scripting/include/atlas/scripting/debugger.hpp#L23)
 
 No message by default.
 
@@ -60,7 +60,7 @@ No message by default.
 std::string atlas::scripting::debug_message::line
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/scripting/include/atlas/scripting/debugger.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/scripting/include/atlas/scripting/debugger.hpp#L24)
 
 Complete line excluding its terminator; transport caps retained bytes.
 

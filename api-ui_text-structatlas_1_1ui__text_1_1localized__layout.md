@@ -2,7 +2,7 @@
 
 [Library index](library-ui_text)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/ui_text/include/atlas/ui_text/localized_label.hpp#L13)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui_text/include/atlas/ui_text/localized_label.hpp#L13)
 
 Retained text, provenance and glyph metrics from one successful refresh.
 
@@ -16,7 +16,7 @@ Retained text, provenance and glyph metrics from one successful refresh.
 localization::resolved_text atlas::ui_text::localized_layout::content
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/ui_text/include/atlas/ui_text/localized_label.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui_text/include/atlas/ui_text/localized_label.hpp#L15)
 
 Owned UTF-8 and translation direction.
 
@@ -28,7 +28,7 @@ Owned UTF-8 and translation direction.
 text_layout atlas::ui_text::localized_layout::layout
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/ui_text/include/atlas/ui_text/localized_label.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui_text/include/atlas/ui_text/localized_label.hpp#L16)
 
 Owned shaped glyphs and logical size.
 

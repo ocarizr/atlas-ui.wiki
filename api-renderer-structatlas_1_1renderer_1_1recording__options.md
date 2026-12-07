@@ -2,7 +2,7 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/renderer/include/atlas/renderer/recording.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/renderer/include/atlas/renderer/recording.hpp#L14)
 
 Coarse scheduling policy selected from measured CPU recording cost.
 
@@ -16,7 +16,7 @@ Coarse scheduling policy selected from measured CPU recording cost.
 std::uint32_t atlas::renderer::recording_options::min_draws_per_batch = 4096
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/renderer/include/atlas/renderer/recording.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/renderer/include/atlas/renderer/recording.hpp#L16)
 
 Minimum average draws before adding a batch.
 
@@ -28,7 +28,7 @@ Minimum average draws before adding a batch.
 std::uint32_t atlas::renderer::recording_options::max_batches = 4
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/renderer/include/atlas/renderer/recording.hpp#L17)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/renderer/include/atlas/renderer/recording.hpp#L17)
 
 Also limited by the renderer's capacity.
 
@@ -41,7 +41,7 @@ bool atlas::renderer::recording_options::allow_software_parallel =
 false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/renderer/include/atlas/renderer/recording.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/renderer/include/atlas/renderer/recording.hpp#L18)
 
 Opt in after measuring software rasterizer CPU contention.
 
@@ -55,7 +55,7 @@ Opt in after measuring software rasterizer CPU contention.
 void atlas::renderer::recording_options::validate() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/renderer/include/atlas/renderer/recording.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/renderer/include/atlas/renderer/recording.hpp#L20)
 
 Reject zero grain or unsupported concurrency limits.
 

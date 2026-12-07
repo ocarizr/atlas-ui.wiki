@@ -2,7 +2,7 @@
 
 [Library index](library-diagnostics)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L20)
 
 
 
@@ -56,7 +56,7 @@
 log_level
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L20)
 
 Structured logging severity ordered from trace through disabled output.
 
@@ -110,7 +110,7 @@ Disable output for the matching category or logger.
 metric_kind
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L20)
 
 Cumulative counter versus last-value gauge aggregation policy.
 
@@ -126,6 +126,30 @@ Cumulative sum of finite nonnegative increments.
 
 Most recently accepted finite numeric value for a metric series.
 
+<a name="profiling_8hpp_1ad68e7cedf4b7f82c106f047bc133427b"></a>
+
+### `flow_phase`
+
+```cpp
+flow_phase
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L73)
+
+Source and destination endpoints of a namespaced causal connection.
+
+<a name="profiling_8hpp_1ad68e7cedf4b7f82c106f047bc133427ba8d589afa4dfaeeed85fff5aa78e5ff6a"></a>
+
+#### `begin`
+
+Source endpoint of a causal connection.
+
+<a name="profiling_8hpp_1ad68e7cedf4b7f82c106f047bc133427ba7f021a1415b86f2d013b2618fb31ae53"></a>
+
+#### `end`
+
+Destination endpoint, bound to its enclosing duration.
+
 ## Typedef
 
 <a name="metrics_8hpp_1a435f14e23df6e58165171bf3e1abad24"></a>
@@ -136,7 +160,7 @@ Most recently accepted finite numeric value for a metric series.
 using atlas::diagnostics::metric_attributes = std::vector<std::pair<std::string, std::string>>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L28)
 
 Owned key/value dimensions; order is canonicalized before identifying a metric series.
 
@@ -150,7 +174,7 @@ Owned key/value dimensions; order is canonicalized before identifying a metric s
 bool atlas::diagnostics::instrumentation_enabled = ATLAS_PROFILING_ENABLED != 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L23)
 
 Whether library profiling probes are compiled for this configuration.
 
@@ -164,7 +188,7 @@ Whether library profiling probes are compiled for this configuration.
 void atlas::diagnostics::write(const services &destinations, log_level level, std::string_view category, std::string_view message) noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L33)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L33)
 
 Record lifecycle/failure messages without changing library outcomes.
 
@@ -176,7 +200,7 @@ Record lifecycle/failure messages without changing library outcomes.
 void atlas::diagnostics::validate(const logging_options &options)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L134)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L134)
 
 Reject invalid configuration, handles or descriptors before mutating execution state.
 
@@ -190,7 +214,7 @@ Reject invalid configuration, handles or descriptors before mutating execution s
 void atlas::diagnostics::validate(const metrics_options &options)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L100)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L100)
 
 Reject invalid configuration, handles or descriptors before mutating execution state.
 
@@ -204,7 +228,7 @@ Reject invalid configuration, handles or descriptors before mutating execution s
 void atlas::diagnostics::validate(const profiling_options &options)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L73)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L82)
 
 Require positive event/string budgets and process identity.
 
@@ -218,7 +242,7 @@ Require positive event/string budgets and process identity.
 diagnostics_settings atlas::diagnostics::parse_settings(std::string_view yaml)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9dbdd1b107c36742e562b971baa00c17dfb43bc2/libs/diagnostics/include/atlas/diagnostics/settings.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/diagnostics/include/atlas/diagnostics/settings.hpp#L29)
 
 Parse already-loaded YAML, rejecting unknown/duplicate keys and invalid options; never open files.
 
