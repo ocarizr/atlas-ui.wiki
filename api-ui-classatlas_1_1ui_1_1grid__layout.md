@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/ui/include/atlas/ui/grid_layout.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/164b50ed0ce944214cb80c35cf4772ad513522ba/libs/ui/include/atlas/ui/grid_layout.hpp#L39)
 
 Cheap shared immutable policy copies keep vector storage out of every layout node.
 
@@ -16,7 +16,7 @@ Cheap shared immutable policy copies keep vector storage out of every layout nod
 atlas::ui::grid_layout::grid_layout()=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/ui/include/atlas/ui/grid_layout.hpp#L42)
+[Source](https://github.com/ocarizr/atlas-ui/blob/164b50ed0ce944214cb80c35cf4772ad513522ba/libs/ui/include/atlas/ui/grid_layout.hpp#L42)
 
 One weighted column with implicit automatic rows.
 
@@ -28,7 +28,7 @@ One weighted column with implicit automatic rows.
 atlas::ui::grid_layout::grid_layout(grid_definition definition)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/ui/include/atlas/ui/grid_layout.hpp#L43)
+[Source](https://github.com/ocarizr/atlas-ui/blob/164b50ed0ce944214cb80c35cf4772ad513522ba/libs/ui/include/atlas/ui/grid_layout.hpp#L43)
 
 Validate before retaining immutable data.
 
@@ -40,7 +40,7 @@ Validate before retaining immutable data.
 const grid_definition & atlas::ui::grid_layout::definition() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/ui/include/atlas/ui/grid_layout.hpp#L44)
+[Source](https://github.com/ocarizr/atlas-ui/blob/164b50ed0ce944214cb80c35cf4772ad513522ba/libs/ui/include/atlas/ui/grid_layout.hpp#L44)
 
 Stable borrowed immutable track input.
 
@@ -52,7 +52,7 @@ Stable borrowed immutable track input.
 bool atlas::ui::grid_layout::operator==(const grid_layout &other) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/ui/include/atlas/ui/grid_layout.hpp#L46)
+[Source](https://github.com/ocarizr/atlas-ui/blob/164b50ed0ce944214cb80c35cf4772ad513522ba/libs/ui/include/atlas/ui/grid_layout.hpp#L46)
 
 Exact value equality, with identity fast path.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-ui_images)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L9)
+[Source](https://github.com/ocarizr/atlas-ui/blob/164b50ed0ce944214cb80c35cf4772ad513522ba/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L9)
 
 
 
@@ -34,7 +34,7 @@
 image_status
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L12)
+[Source](https://github.com/ocarizr/atlas-ui/blob/164b50ed0ce944214cb80c35cf4772ad513522ba/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L12)
 
 CPU acquisition state, separate from GPU readiness.
 
@@ -72,7 +72,7 @@ Explicit cancellation suppresses publication, even after decode completion.
 ui::layout_extent atlas::ui_images::intrinsic_size(const image_entry &image, ui::layout_extent placeholder={32, 32})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L84)
+[Source](https://github.com/ocarizr/atlas-ui/blob/164b50ed0ce944214cb80c35cf4772ad513522ba/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L84)
 
 Resolve decoded dimensions or an explicit placeholder size.
 

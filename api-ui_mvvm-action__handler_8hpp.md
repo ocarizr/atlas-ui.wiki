@@ -2,7 +2,7 @@
 
 [Library index](library-ui_mvvm)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/ui_mvvm/include/atlas/ui_mvvm/action_handler.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/164b50ed0ce944214cb80c35cf4772ad513522ba/libs/ui_mvvm/include/atlas/ui_mvvm/action_handler.hpp#L1)
 
 Data-authored routing from UI events to independent ViewModel action protocols.
 

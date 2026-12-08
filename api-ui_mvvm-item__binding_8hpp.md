@@ -2,7 +2,7 @@
 
 [Library index](library-ui_mvvm)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/ui_mvvm/include/atlas/ui_mvvm/item_binding.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/164b50ed0ce944214cb80c35cf4772ad513522ba/libs/ui_mvvm/include/atlas/ui_mvvm/item_binding.hpp#L1)
 
 Compiled typed item-field conversion independent of widget realization.
 

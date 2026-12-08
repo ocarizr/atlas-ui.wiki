@@ -2,13 +2,17 @@
 
 [Library index](library-streaming)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/164b50ed0ce944214cb80c35cf4772ad513522ba/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L1)
 
 Exclusive storage acquisition with persistent I/O and job-based ready delivery.
 
 - [atlas::streaming::memory_asset](api-streaming-structatlas_1_1streaming_1_1memory__asset)
 
 - [atlas::streaming::loose_file_asset](api-streaming-structatlas_1_1streaming_1_1loose__file__asset)
+
+- [atlas::streaming::source_changed](api-streaming-classatlas_1_1streaming_1_1source__changed)
+
+- [atlas::streaming::file_snapshot](api-streaming-classatlas_1_1streaming_1_1file__snapshot)
 
 - [atlas::streaming::read_request](api-streaming-structatlas_1_1streaming_1_1read__request)
 

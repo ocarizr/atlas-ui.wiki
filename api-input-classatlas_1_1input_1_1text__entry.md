@@ -2,7 +2,7 @@
 
 [Library index](library-input)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/input/include/atlas/input/text_entry.hpp#L13)
+[Source](https://github.com/ocarizr/atlas-ui/blob/164b50ed0ce944214cb80c35cf4772ad513522ba/libs/input/include/atlas/input/text_entry.hpp#L13)
 
 Single-line UTF-8 edit buffer; commit/cancel and caret policy belong to its consumer.
 
@@ -16,7 +16,7 @@ Single-line UTF-8 edit buffer; commit/cancel and caret policy belong to its cons
 atlas::input::text_entry::text_entry(std::size_t max_bytes=1024)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/input/include/atlas/input/text_entry.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/164b50ed0ce944214cb80c35cf4772ad513522ba/libs/input/include/atlas/input/text_entry.hpp#L16)
 
 Positive encoded-byte capacity.
 
@@ -28,7 +28,7 @@ Positive encoded-byte capacity.
 void atlas::input::text_entry::begin(std::string_view value)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/input/include/atlas/input/text_entry.hpp#L17)
+[Source](https://github.com/ocarizr/atlas-ui/blob/164b50ed0ce944214cb80c35cf4772ad513522ba/libs/input/include/atlas/input/text_entry.hpp#L17)
 
 Validate and copy atomically before starting an edit.
 
@@ -40,7 +40,7 @@ Validate and copy atomically before starting an edit.
 bool atlas::input::text_entry::append(char32_t scalar)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/input/include/atlas/input/text_entry.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/164b50ed0ce944214cb80c35cf4772ad513522ba/libs/input/include/atlas/input/text_entry.hpp#L18)
 
 Reject controls, invalid Unicode and overflow unchanged.
 
@@ -52,7 +52,7 @@ Reject controls, invalid Unicode and overflow unchanged.
 void atlas::input::text_entry::backspace()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/input/include/atlas/input/text_entry.hpp#L19)
+[Source](https://github.com/ocarizr/atlas-ui/blob/164b50ed0ce944214cb80c35cf4772ad513522ba/libs/input/include/atlas/input/text_entry.hpp#L19)
 
 Remove one whole scalar; an empty edit is unchanged.
 
@@ -64,7 +64,7 @@ Remove one whole scalar; an empty edit is unchanged.
 std::string_view atlas::input::text_entry::value() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/input/include/atlas/input/text_entry.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/164b50ed0ce944214cb80c35cf4772ad513522ba/libs/input/include/atlas/input/text_entry.hpp#L20)
 
 Borrow while no edit operation runs.
 
