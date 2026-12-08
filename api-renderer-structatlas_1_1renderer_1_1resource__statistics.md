@@ -2,7 +2,7 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/renderer/include/atlas/renderer/resources.hpp#L104)
+[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/renderer/include/atlas/renderer/resources.hpp#L113)
 
 Snapshot separates logical payload, charged allocation ranges and allocator-reserved heaps.
 
@@ -16,7 +16,7 @@ Snapshot separates logical payload, charged allocation ranges and allocator-rese
 std::size_t atlas::renderer::resource_statistics::live_resources = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/renderer/include/atlas/renderer/resources.hpp#L106)
+[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/renderer/include/atlas/renderer/resources.hpp#L115)
 
 Live buffer/texture handles.
 
@@ -28,7 +28,7 @@ Live buffer/texture handles.
 std::size_t atlas::renderer::resource_statistics::retired_resources = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/renderer/include/atlas/renderer/resources.hpp#L107)
+[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/renderer/include/atlas/renderer/resources.hpp#L116)
 
 Invalidated handles still retaining allocations.
 
@@ -40,7 +40,7 @@ Invalidated handles still retaining allocations.
 std::size_t atlas::renderer::resource_statistics::live_descriptors = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/renderer/include/atlas/renderer/resources.hpp#L108)
+[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/renderer/include/atlas/renderer/resources.hpp#L117)
 
 Live SRV handles.
 
@@ -52,7 +52,7 @@ Live SRV handles.
 std::size_t atlas::renderer::resource_statistics::retired_descriptors = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/renderer/include/atlas/renderer/resources.hpp#L109)
+[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/renderer/include/atlas/renderer/resources.hpp#L118)
 
 SRV slots waiting for GPU completion.
 
@@ -65,7 +65,7 @@ std::uint64_t atlas::renderer::resource_statistics::allocation_bytes =
 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/renderer/include/atlas/renderer/resources.hpp#L110)
+[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/renderer/include/atlas/renderer/resources.hpp#L119)
 
 Charged aligned allocation ranges, including retired resources.
 
@@ -77,9 +77,9 @@ Charged aligned allocation ranges, including retired resources.
 std::uint64_t atlas::renderer::resource_statistics::staging_bytes = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/renderer/include/atlas/renderer/resources.hpp#L112)
+[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/renderer/include/atlas/renderer/resources.hpp#L121)
 
-Pending upload footprints.
+Occupied upload ring ranges, including batch padding.
 
 <a name="structatlas_1_1renderer_1_1resource__statistics_1ab615b7900719209895d83575cc9e4086"></a>
 
@@ -89,7 +89,7 @@ Pending upload footprints.
 std::size_t atlas::renderer::resource_statistics::pending_transfers = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/renderer/include/atlas/renderer/resources.hpp#L113)
+[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/renderer/include/atlas/renderer/resources.hpp#L122)
 
 Retained command allocators/lists and optional staging.
 
@@ -102,7 +102,31 @@ std::uint64_t atlas::renderer::resource_statistics::reserved_heap_bytes =
 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/renderer/include/atlas/renderer/resources.hpp#L114)
+[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/renderer/include/atlas/renderer/resources.hpp#L123)
 
 Device-wide D3D12MA heap reservation; not the admission quota.
+
+<a name="structatlas_1_1renderer_1_1resource__statistics_1a0b0f71f165e748ff92a9ad131021700c"></a>
+
+### `staging_allocations`
+
+```cpp
+std::uint64_t atlas::renderer::resource_statistics::staging_allocations = 0
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/renderer/include/atlas/renderer/resources.hpp#L125)
+
+Cumulative upload ring allocations (zero or one).
+
+<a name="structatlas_1_1renderer_1_1resource__statistics_1a0a100f196bed7668b59a9175e34a8b40"></a>
+
+### `upload_submissions`
+
+```cpp
+std::uint64_t atlas::renderer::resource_statistics::upload_submissions = 0
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/renderer/include/atlas/renderer/resources.hpp#L126)
+
+Cumulative accepted upload batches.
 

@@ -2,11 +2,13 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/renderer/include/atlas/renderer/resources.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/renderer/include/atlas/renderer/resources.hpp#L1)
 
 Typed GPU resources, bounded transfers and fence-based retirement.
 
 - [atlas::renderer::resource_handle](api-renderer-structatlas_1_1renderer_1_1resource__handle)
+
+- [atlas::renderer::resource_upload](api-renderer-structatlas_1_1renderer_1_1resource__upload)
 
 - [atlas::renderer::completion_token](api-renderer-structatlas_1_1renderer_1_1completion__token)
 

@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui_content/include/atlas/ui_content/animation.hpp#L119)
+[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/ui_content/include/atlas/ui_content/animation.hpp#L119)
 
 Fixed state-to-state cross-fade parameters.
 
@@ -16,7 +16,7 @@ Fixed state-to-state cross-fade parameters.
 animation_time atlas::ui_content::animation_transition::duration {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui_content/include/atlas/ui_content/animation.hpp#L121)
+[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/ui_content/include/atlas/ui_content/animation.hpp#L121)
 
 Positive duration in host time.
 
@@ -28,7 +28,7 @@ Positive duration in host time.
 animation_curve atlas::ui_content::animation_transition::curve = animation_curve::smoothstep
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui_content/include/atlas/ui_content/animation.hpp#L122)
+[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/ui_content/include/atlas/ui_content/animation.hpp#L122)
 
 Interpolation between poses.
 
@@ -40,7 +40,7 @@ Interpolation between poses.
 std::array<float, 2> atlas::ui_content::animation_transition::controls {0.33333334f, 0.66666669f}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui_content/include/atlas/ui_content/animation.hpp#L123)
+[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/ui_content/include/atlas/ui_content/animation.hpp#L123)
 
 Normalized cubic value controls.
 

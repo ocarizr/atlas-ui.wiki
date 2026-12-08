@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L87)
+[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L87)
 
 Borrowed only during serial create/refresh; factories must not mutate other owners.
 
@@ -16,7 +16,7 @@ Borrowed only during serial create/refresh; factories must not mutate other owne
 atlas::ui_content::entry_context::entry_context(detail::entry_draft &state)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L90)
+[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L90)
 
 Internal staging facade.
 
@@ -28,7 +28,7 @@ Internal staging facade.
 ui::element_tree & atlas::ui_content::entry_context::tree() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L91)
+[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L91)
 
 Private unpublished tree.
 
@@ -40,7 +40,7 @@ Private unpublished tree.
 ui::input_session & atlas::ui_content::entry_context::input() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L92)
+[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L92)
 
 Configure draft-local navigation and semantic metadata.
 
@@ -52,7 +52,7 @@ Configure draft-local navigation and semantic metadata.
 ui::element_handle atlas::ui_content::entry_context::root() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L93)
+[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L93)
 
 Draft root of this entry only.
 
@@ -64,7 +64,7 @@ Draft root of this entry only.
 const mvvm::collection_view & atlas::ui_content::entry_context::source() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L94)
+[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L94)
 
 Immutable candidate capture.
 
@@ -76,7 +76,7 @@ Immutable candidate capture.
 std::optional< mvvm::item_handle > atlas::ui_content::entry_context::item() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L95)
+[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L95)
 
 Complete present identity or absent state.
 
@@ -88,7 +88,7 @@ Complete present identity or absent state.
 entry_ticket atlas::ui_content::entry_context::ticket() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L96)
+[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L96)
 
 Future publication ticket, invalid until commit.
 
@@ -100,7 +100,7 @@ Future publication ticket, invalid until commit.
 void atlas::ui_content::entry_context::name(std::string id, ui::element_handle target)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L97)
+[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L97)
 
 Create-only scoped descendant name.
 
@@ -112,7 +112,7 @@ Create-only scoped descendant name.
 ui::element_handle atlas::ui_content::entry_context::find(std::string_view id) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L98)
+[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L98)
 
 Resolve a scoped name into the draft.
 
@@ -124,7 +124,7 @@ Resolve a scoped name into the draft.
 void atlas::ui_content::entry_context::set(ui::element_handle target, ui::property property, ui::property_value value)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L99)
+[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L99)
 
 Queue one checked draft-only property write.
 
@@ -136,7 +136,7 @@ Queue one checked draft-only property write.
 void atlas::ui_content::entry_context::bind(ui::element_handle target, std::shared_ptr< ui::input_handler > handler, ui::interaction_options options={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L101)
+[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L101)
 
 Create-only input registration.
 
@@ -148,7 +148,7 @@ Create-only input registration.
 void atlas::ui_content::entry_context::retain(std::shared_ptr< void > resource)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L103)
+[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L103)
 
 Create-only bounded RAII ownership.
 
@@ -160,7 +160,7 @@ Create-only bounded RAII ownership.
 std::shared_ptr< void > atlas::ui_content::entry_context::resource(std::size_t index) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L104)
+[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L104)
 
 Borrow retained entry state.
 

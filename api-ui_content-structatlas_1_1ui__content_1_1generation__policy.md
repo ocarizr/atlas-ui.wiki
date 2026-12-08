@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L47)
+[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L47)
 
 Geometric sizing remains the host panel's responsibility.
 
@@ -16,7 +16,7 @@ Geometric sizing remains the host panel's responsibility.
 generation_capacity atlas::ui_content::generation_policy::capacity = generation_capacity::dynamic
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L49)
+[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L49)
 
 Source-sized by default.
 
@@ -28,7 +28,7 @@ Source-sized by default.
 std::size_t atlas::ui_content::generation_policy::count = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L50)
+[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L50)
 
 Required fixed count; zero is valid.
 
@@ -40,7 +40,7 @@ Required fixed count; zero is valid.
 empty_cell_policy atlas::ui_content::generation_policy::empty = empty_cell_policy::available
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L51)
+[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L51)
 
 Absent record policy.
 
@@ -52,7 +52,7 @@ Absent record policy.
 std::optional<generation_virtualization> atlas::ui_content::generation_policy::virtualization {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L52)
+[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L52)
 
 Opt into vertical scroll cells.
 

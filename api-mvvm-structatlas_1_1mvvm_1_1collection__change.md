@@ -2,7 +2,7 @@
 
 [Library index](library-mvvm)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/mvvm/include/atlas/mvvm/collection.hpp#L80)
+[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/mvvm/include/atlas/mvvm/collection.hpp#L80)
 
 Positions refer to the working state immediately before/after each ordered edit.
 
@@ -16,7 +16,7 @@ Positions refer to the working state immediately before/after each ordered edit.
 collection_change_kind atlas::mvvm::collection_change::kind
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/mvvm/include/atlas/mvvm/collection.hpp#L82)
+[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/mvvm/include/atlas/mvvm/collection.hpp#L82)
 
 Structural or typed event.
 
@@ -28,7 +28,7 @@ Structural or typed event.
 item_handle atlas::mvvm::collection_change::item
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/mvvm/include/atlas/mvvm/collection.hpp#L83)
+[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/mvvm/include/atlas/mvvm/collection.hpp#L83)
 
 Affected stable identity.
 
@@ -40,7 +40,7 @@ Affected stable identity.
 std::size_t atlas::mvvm::collection_change::before
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/mvvm/include/atlas/mvvm/collection.hpp#L84)
+[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/mvvm/include/atlas/mvvm/collection.hpp#L84)
 
 Previous position; size_t max for insertion.
 
@@ -52,7 +52,7 @@ Previous position; size_t max for insertion.
 std::size_t atlas::mvvm::collection_change::after
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/mvvm/include/atlas/mvvm/collection.hpp#L85)
+[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/mvvm/include/atlas/mvvm/collection.hpp#L85)
 
 Resulting position; size_t max for removal.
 
@@ -64,7 +64,7 @@ Resulting position; size_t max for removal.
 item_field_handle atlas::mvvm::collection_change::field {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/mvvm/include/atlas/mvvm/collection.hpp#L86)
+[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/mvvm/include/atlas/mvvm/collection.hpp#L86)
 
 Valid only for field_changed.
 

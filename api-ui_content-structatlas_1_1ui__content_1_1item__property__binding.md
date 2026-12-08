@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui_content/include/atlas/ui_content/generation_document.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/ui_content/include/atlas/ui_content/generation_document.hpp#L27)
 
 One root or descendant property compiled against its entry's immutable capture.
 
@@ -16,7 +16,7 @@ One root or descendant property compiled against its entry's immutable capture.
 std::string atlas::ui_content::item_property_binding::context
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui_content/include/atlas/ui_content/generation_document.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/ui_content/include/atlas/ui_content/generation_document.hpp#L29)
 
 Widget-local item context, never a scalar model name.
 
@@ -28,7 +28,7 @@ Widget-local item context, never a scalar model name.
 ui_mvvm::binding_definition atlas::ui_content::item_property_binding::binding
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui_content/include/atlas/ui_content/generation_document.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/ui_content/include/atlas/ui_content/generation_document.hpp#L30)
 
 Typed field, property and explicit direction.
 
@@ -40,7 +40,7 @@ Typed field, property and explicit direction.
 mvvm::value atlas::ui_content::item_property_binding::absent = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui_content/include/atlas/ui_content/generation_document.hpp#L31)
+[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/ui_content/include/atlas/ui_content/generation_document.hpp#L31)
 
 Explicit absence presentation, validated against the contract.
 
@@ -52,7 +52,7 @@ Explicit absence presentation, validated against the contract.
 bool atlas::ui_content::item_property_binding::presence = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9bc7d4b120a2473cf908a4eab90f7fbf7b2b0c38/libs/ui_content/include/atlas/ui_content/generation_document.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/87301eb9205a6df3c701fc28b7ca20de97e474cf/libs/ui_content/include/atlas/ui_content/generation_document.hpp#L32)
 
 Bind record presence instead of reading an item field.
 
