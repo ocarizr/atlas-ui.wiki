@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/164b50ed0ce944214cb80c35cf4772ad513522ba/libs/ui/include/atlas/ui/material.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui/include/atlas/ui/material.hpp#L39)
 
 One sparse typed override against a material's defaults.
 
@@ -16,7 +16,7 @@ One sparse typed override against a material's defaults.
 property atlas::ui::material_override::slot
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/164b50ed0ce944214cb80c35cf4772ad513522ba/libs/ui/include/atlas/ui/material.hpp#L41)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui/include/atlas/ui/material.hpp#L41)
 
 Stable material parameter identity.
 
@@ -28,7 +28,7 @@ Stable material parameter identity.
 float atlas::ui::material_override::value
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/164b50ed0ce944214cb80c35cf4772ad513522ba/libs/ui/include/atlas/ui/material.hpp#L42)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui/include/atlas/ui/material.hpp#L42)
 
 Value in the slot's domain.
 

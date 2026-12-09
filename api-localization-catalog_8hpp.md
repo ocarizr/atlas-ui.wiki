@@ -2,7 +2,7 @@
 
 [Library index](library-localization)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/164b50ed0ce944214cb80c35cf4772ad513522ba/libs/localization/include/atlas/localization/catalog.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/localization/include/atlas/localization/catalog.hpp#L1)
 
 Portable validated string tables and cardinal plural categories.
 

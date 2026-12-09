@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/164b50ed0ce944214cb80c35cf4772ad513522ba/libs/jobs/include/atlas/jobs/job_policy.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/jobs/include/atlas/jobs/job_policy.hpp#L25)
 
 Caller-tuned range policy without online calibration or element-count heuristics.
 
@@ -16,7 +16,7 @@ Caller-tuned range policy without online calibration or element-count heuristics
 std::size_t atlas::jobs::range_policy::grain
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/164b50ed0ce944214cb80c35cf4772ad513522ba/libs/jobs/include/atlas/jobs/job_policy.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/jobs/include/atlas/jobs/job_policy.hpp#L28)
 
 Positive maximum callback span size, preserved by every execution mode.
 
@@ -28,7 +28,7 @@ Positive maximum callback span size, preserved by every execution mode.
 range_execution atlas::jobs::range_policy::execution {range_execution::chunks}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/164b50ed0ce944214cb80c35cf4772ad513522ba/libs/jobs/include/atlas/jobs/job_policy.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/jobs/include/atlas/jobs/job_policy.hpp#L30)
 
 Legacy chunk fan-out by default; explicitly select single_task to avoid it.
 

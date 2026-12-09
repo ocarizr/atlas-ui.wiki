@@ -2,7 +2,7 @@
 
 [Library index](library-ui_text)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/164b50ed0ce944214cb80c35cf4772ad513522ba/libs/ui_text/include/atlas/ui_text/localized_label.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui_text/include/atlas/ui_text/localized_label.hpp#L20)
 
 Refresh only on locale/reload/count changes; no per-frame parsing or subscriptions.
 
@@ -16,7 +16,7 @@ Refresh only on locale/reload/count changes; no per-frame parsing or subscriptio
 atlas::ui_text::localized_label::localized_label(localization::context &source, localization::message_key key, text_request font={}, std::optional< double > count={}, diagnostics::services sinks={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/164b50ed0ce944214cb80c35cf4772ad513522ba/libs/ui_text/include/atlas/ui_text/localized_label.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui_text/include/atlas/ui_text/localized_label.hpp#L23)
 
 Capture font family ownership.
 
@@ -28,7 +28,7 @@ Capture font family ownership.
 atlas::ui_text::localized_label::~localized_label()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/164b50ed0ce944214cb80c35cf4772ad513522ba/libs/ui_text/include/atlas/ui_text/localized_label.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui_text/include/atlas/ui_text/localized_label.hpp#L26)
 
 Disconnect before releasing private label state.
 
@@ -40,7 +40,7 @@ Disconnect before releasing private label state.
 atlas::ui_text::localized_label::localized_label(const localized_label &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/164b50ed0ce944214cb80c35cf4772ad513522ba/libs/ui_text/include/atlas/ui_text/localized_label.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui_text/include/atlas/ui_text/localized_label.hpp#L27)
 
 One label owns its change subscription.
 
@@ -52,7 +52,7 @@ One label owns its change subscription.
 localized_label & atlas::ui_text::localized_label::operator=(const localized_label &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/164b50ed0ce944214cb80c35cf4772ad513522ba/libs/ui_text/include/atlas/ui_text/localized_label.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui_text/include/atlas/ui_text/localized_label.hpp#L28)
 
 No aliased mutable output.
 
@@ -64,7 +64,7 @@ No aliased mutable output.
 std::shared_ptr< const localized_layout > atlas::ui_text::localized_label::snapshot() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/164b50ed0ce944214cb80c35cf4772ad513522ba/libs/ui_text/include/atlas/ui_text/localized_label.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui_text/include/atlas/ui_text/localized_label.hpp#L30)
 
 Retain the last valid shape independently of source and label lifetimes.
 
@@ -76,7 +76,7 @@ Retain the last valid shape independently of source and label lifetimes.
 void atlas::ui_text::localized_label::set_count(localization::context &source, std::optional< double > count)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/164b50ed0ce944214cb80c35cf4772ad513522ba/libs/ui_text/include/atlas/ui_text/localized_label.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui_text/include/atlas/ui_text/localized_label.hpp#L32)
 
 Shape a candidate count using an explicitly live source context.
 
@@ -88,7 +88,7 @@ Shape a candidate count using an explicitly live source context.
 void atlas::ui_text::localized_label::refresh(localization::context &source)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/164b50ed0ce944214cb80c35cf4772ad513522ba/libs/ui_text/include/atlas/ui_text/localized_label.hpp#L33)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui_text/include/atlas/ui_text/localized_label.hpp#L33)
 
 Retry a failed automatic shape refresh.
 
@@ -100,7 +100,7 @@ Retry a failed automatic shape refresh.
 void atlas::ui_text::localized_label::apply_metrics(ui::element_tree &tree, ui::element_handle target) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/164b50ed0ce944214cb80c35cf4772ad513522ba/libs/ui_text/include/atlas/ui_text/localized_label.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui_text/include/atlas/ui_text/localized_label.hpp#L35)
 
 Publish natural dimensions through normal owner-side layout invalidation.
 
