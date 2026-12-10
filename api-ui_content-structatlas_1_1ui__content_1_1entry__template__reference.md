@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui_content/include/atlas/ui_content/generation_document.hpp#L13)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/ui_content/include/atlas/ui_content/generation_document.hpp#L13)
 
 Document-local alias for one reusable typed widget source.
 
@@ -16,7 +16,7 @@ Document-local alias for one reusable typed widget source.
 std::string atlas::ui_content::entry_template_reference::name
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui_content/include/atlas/ui_content/generation_document.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/ui_content/include/atlas/ui_content/generation_document.hpp#L15)
 
 Alias resolved by a generation declaration.
 
@@ -28,7 +28,7 @@ Alias resolved by a generation declaration.
 assets::asset_ref atlas::ui_content::entry_template_reference::source
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui_content/include/atlas/ui_content/generation_document.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/ui_content/include/atlas/ui_content/generation_document.hpp#L16)
 
 Catalog type must be widget.
 

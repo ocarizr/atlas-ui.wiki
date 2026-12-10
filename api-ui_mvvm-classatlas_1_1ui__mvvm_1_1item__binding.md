@@ -2,7 +2,7 @@
 
 [Library index](library-ui_mvvm)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui_mvvm/include/atlas/ui_mvvm/item_binding.hpp#L17)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/ui_mvvm/include/atlas/ui_mvvm/item_binding.hpp#L17)
 
 Immutable compiled binding; the caller validates its entry ticket before reverse use.
 
@@ -16,7 +16,7 @@ Immutable compiled binding; the caller validates its entry ticket before reverse
 atlas::ui_mvvm::item_binding::item_binding(const mvvm::schema &schema, mvvm::collection_handle collection, const binding_definition &definition, mvvm::value absent)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui_mvvm/include/atlas/ui_mvvm/item_binding.hpp#L21)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/ui_mvvm/include/atlas/ui_mvvm/item_binding.hpp#L21)
 
 Resolve field/type once and validate the explicit absent value eagerly.
 
@@ -28,7 +28,7 @@ Resolve field/type once and validate the explicit absent value eagerly.
 ui::property_value atlas::ui_mvvm::item_binding::read(const mvvm::collection_view &source, std::optional< mvvm::item_handle > item) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui_mvvm/include/atlas/ui_mvvm/item_binding.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/ui_mvvm/include/atlas/ui_mvvm/item_binding.hpp#L24)
 
 Read a captured record or convert the explicit absent value without a fake key.
 
@@ -40,7 +40,7 @@ Read a captured record or convert the explicit absent value without a fake key.
 void atlas::ui_mvvm::item_binding::write_back(mvvm::view_model &model, mvvm::item_handle item, ui::property_value value) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui_mvvm/include/atlas/ui_mvvm/item_binding.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/ui_mvvm/include/atlas/ui_mvvm/item_binding.hpp#L27)
 
 Validate current insertion identity and queue one typed edit on the owner.
 

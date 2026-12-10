@@ -2,7 +2,7 @@
 
 [Library index](library-streaming)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L38)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L38)
 
 Authorized physical source known only to the storage boundary and composition root.
 
@@ -16,7 +16,7 @@ Authorized physical source known only to the storage boundary and composition ro
 std::filesystem::path atlas::streaming::loose_file_asset::path
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L41)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L41)
 
 Authorized physical source path retained only at the storage boundary.
 

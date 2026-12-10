@@ -2,7 +2,7 @@
 
 [Library index](library-ui_images)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L33)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L33)
 
 Safe synchronized main/render handoff; old frames retain their own decoded leases.
 
@@ -16,7 +16,7 @@ Safe synchronized main/render handoff; old frames retain their own decoded lease
 atlas::ui_images::image_frame::image_frame()=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L36)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L36)
 
 Empty frame.
 
@@ -28,7 +28,7 @@ Empty frame.
 std::span< const image_entry > atlas::ui_images::image_frame::entries() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L37)
 
 Stable snapshot values.
 
@@ -40,7 +40,7 @@ Stable snapshot values.
 const image_entry * atlas::ui_images::image_frame::find(std::uint64_t key) const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L38)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L38)
 
 Null for absent keys.
 

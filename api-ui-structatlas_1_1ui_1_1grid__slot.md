@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui/include/atlas/ui/grid_layout.hpp#L61)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/ui/include/atlas/ui/grid_layout.hpp#L61)
 
 Missing position uses stable sparse auto-placement around explicit occupied cells.
 
@@ -16,7 +16,7 @@ Missing position uses stable sparse auto-placement around explicit occupied cell
 std::optional<grid_cell> atlas::ui::grid_slot::position {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui/include/atlas/ui/grid_layout.hpp#L64)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/ui/include/atlas/ui/grid_layout.hpp#L64)
 
 Set both coordinates together, or use automatic placement.
 
@@ -28,7 +28,7 @@ Set both coordinates together, or use automatic placement.
 std::uint32_t atlas::ui::grid_slot::row_span = 1
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui/include/atlas/ui/grid_layout.hpp#L65)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/ui/include/atlas/ui/grid_layout.hpp#L65)
 
 Positive number of rows.
 
@@ -40,7 +40,7 @@ Positive number of rows.
 std::uint32_t atlas::ui::grid_slot::column_span = 1
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui/include/atlas/ui/grid_layout.hpp#L66)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/ui/include/atlas/ui/grid_layout.hpp#L66)
 
 Positive number of columns.
 
@@ -54,7 +54,7 @@ Positive number of columns.
 bool atlas::ui::grid_slot::operator==(const grid_slot &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui/include/atlas/ui/grid_layout.hpp#L67)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/ui/include/atlas/ui/grid_layout.hpp#L67)
 
 Exact authored metadata equality.
 

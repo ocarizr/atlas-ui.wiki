@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui_content/include/atlas/ui_content/flow.hpp#L112)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/ui_content/include/atlas/ui_content/flow.hpp#L112)
 
 A load owns its request until it returns a privately composed instance.
 
@@ -16,7 +16,7 @@ A load owns its request until it returns a privately composed instance.
 assets::asset_ref atlas::ui_content::flow_load_request::source
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui_content/include/atlas/ui_content/flow.hpp#L114)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/ui_content/include/atlas/ui_content/flow.hpp#L114)
 
 Typed UI asset to prepare.
 
@@ -28,7 +28,7 @@ Typed UI asset to prepare.
 std::vector<flow_control> atlas::ui_content::flow_load_request::controls
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui_content/include/atlas/ui_content/flow.hpp#L115)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/ui_content/include/atlas/ui_content/flow.hpp#L115)
 
 Authored routes for this screen only.
 
@@ -40,7 +40,7 @@ Authored routes for this screen only.
 flow_dispatch atlas::ui_content::flow_load_request::dispatch
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui_content/include/atlas/ui_content/flow.hpp#L116)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/ui_content/include/atlas/ui_content/flow.hpp#L116)
 
 Routes attached to this exact candidate generation.
 
@@ -52,7 +52,7 @@ Routes attached to this exact candidate generation.
 std::string atlas::ui_content::flow_load_request::screen {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui_content/include/atlas/ui_content/flow.hpp#L117)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/ui_content/include/atlas/ui_content/flow.hpp#L117)
 
 Exact graph instance, including repeated use of the same asset.
 
@@ -64,7 +64,7 @@ Exact graph instance, including repeated use of the same asset.
 std::function<void(const event_action&)> atlas::ui_content::flow_load_request::dispatch_event {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui_content/include/atlas/ui_content/flow.hpp#L118)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/ui_content/include/atlas/ui_content/flow.hpp#L118)
 
 Exact owning instance bridge.
 

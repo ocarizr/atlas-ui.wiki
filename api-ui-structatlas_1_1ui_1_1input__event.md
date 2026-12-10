@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui/include/atlas/ui/input_session.hpp#L33)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/ui/include/atlas/ui/input_session.hpp#L33)
 
 Value-only, replayable primary-pointer/key packet; no platform or device ownership.
 
@@ -16,7 +16,7 @@ Value-only, replayable primary-pointer/key packet; no platform or device ownersh
 input_kind atlas::ui::input_event::kind = input_kind::pointer_move
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui/include/atlas/ui/input_session.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/ui/include/atlas/ui/input_session.hpp#L35)
 
 Validated before any batch callbacks.
 
@@ -28,7 +28,7 @@ Validated before any batch callbacks.
 layout_point atlas::ui::input_event::position {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui/include/atlas/ui/input_session.hpp#L36)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/ui/include/atlas/ui/input_session.hpp#L36)
 
 Logical viewport coordinates; may lie outside the viewport.
 
@@ -40,7 +40,7 @@ Logical viewport coordinates; may lie outside the viewport.
 std::uint32_t atlas::ui::input_event::key = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui/include/atlas/ui/input_session.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/ui/include/atlas/ui/input_session.hpp#L37)
 
 Host-defined semantic identifier, not a native SDK type.
 
@@ -52,7 +52,7 @@ Host-defined semantic identifier, not a native SDK type.
 std::optional<input::action_event> atlas::ui::input_event::action {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui/include/atlas/ui/input_session.hpp#L38)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/ui/include/atlas/ui/input_session.hpp#L38)
 
 Present only for semantic action packets.
 
@@ -64,7 +64,7 @@ Present only for semantic action packets.
 layout_point atlas::ui::input_event::scroll {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui/include/atlas/ui/input_session.hpp#L40)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/ui/include/atlas/ui/input_session.hpp#L40)
 
 Wheel notches; zero for other packets. One notch is 40 logical units.
 

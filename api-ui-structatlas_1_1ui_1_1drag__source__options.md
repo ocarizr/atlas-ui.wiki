@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui/include/atlas/ui/drag_drop.hpp#L61)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/ui/include/atlas/ui/drag_drop.hpp#L61)
 
 Quiescent source configuration; absent payload lets a prepare handler supply one.
 
@@ -16,7 +16,7 @@ Quiescent source configuration; absent payload lets a prepare handler supply one
 drag_payload atlas::ui::drag_source_options::payload {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui/include/atlas/ui/drag_drop.hpp#L63)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/ui/include/atlas/ui/drag_drop.hpp#L63)
 
 Reused immutable offer, or dynamically supplied data.
 
@@ -28,7 +28,7 @@ Reused immutable offer, or dynamically supplied data.
 drag_operations atlas::ui::drag_source_options::operations = drag_operations::copy
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui/include/atlas/ui/drag_drop.hpp#L64)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/ui/include/atlas/ui/drag_drop.hpp#L64)
 
 Source capabilities.
 
@@ -40,7 +40,7 @@ Source capabilities.
 float atlas::ui::drag_source_options::threshold = 4
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui/include/atlas/ui/drag_drop.hpp#L65)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/ui/include/atlas/ui/drag_drop.hpp#L65)
 
 Logical-unit pointer travel before capture changes ownership.
 

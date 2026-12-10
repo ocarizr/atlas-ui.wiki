@@ -2,7 +2,7 @@
 
 [Library index](library-scripting)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/scripting/include/atlas/scripting/callables.hpp#L59)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/scripting/include/atlas/scripting/callables.hpp#L59)
 
 Inspector-visible schema shared by native callbacks and registered Lua functions.
 
@@ -16,7 +16,7 @@ Inspector-visible schema shared by native callbacks and registered Lua functions
 std::string atlas::scripting::callable_descriptor::id
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/scripting/include/atlas/scripting/callables.hpp#L61)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/scripting/include/atlas/scripting/callables.hpp#L61)
 
 Stable namespaced identity; not a display caption.
 
@@ -28,7 +28,7 @@ Stable namespaced identity; not a display caption.
 std::string atlas::scripting::callable_descriptor::label
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/scripting/include/atlas/scripting/callables.hpp#L62)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/scripting/include/atlas/scripting/callables.hpp#L62)
 
 Human-readable inspector caption.
 
@@ -40,7 +40,7 @@ Human-readable inspector caption.
 std::string atlas::scripting::callable_descriptor::category
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/scripting/include/atlas/scripting/callables.hpp#L63)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/scripting/include/atlas/scripting/callables.hpp#L63)
 
 Presentation grouping, independent of identity.
 
@@ -52,7 +52,7 @@ Presentation grouping, independent of identity.
 std::vector<callable_parameter> atlas::scripting::callable_descriptor::parameters {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/scripting/include/atlas/scripting/callables.hpp#L64)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/scripting/include/atlas/scripting/callables.hpp#L64)
 
 At most 32 scalar parameters.
 
@@ -64,7 +64,7 @@ At most 32 scalar parameters.
 callable_kind atlas::scripting::callable_descriptor::kind = callable_kind::action
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/scripting/include/atlas/scripting/callables.hpp#L65)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/scripting/include/atlas/scripting/callables.hpp#L65)
 
 Supplied by registration API/table.
 
@@ -78,7 +78,7 @@ Supplied by registration API/table.
 bool atlas::scripting::callable_descriptor::operator==(const callable_descriptor &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/scripting/include/atlas/scripting/callables.hpp#L66)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/scripting/include/atlas/scripting/callables.hpp#L66)
 
 Strict reload equivalence.
 

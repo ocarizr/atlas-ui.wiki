@@ -2,7 +2,7 @@
 
 [Library index](library-mvvm_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_binary.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_binary.hpp#L18)
 
 
 
@@ -18,7 +18,7 @@
 using atlas::mvvm_content::detail::signature = std::array<std::byte, 4>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_envelope.hpp#L10)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_envelope.hpp#L10)
 
 Standalone prepared document kind.
 
@@ -32,7 +32,7 @@ Standalone prepared document kind.
 std::size_t atlas::mvvm_content::detail::max_prepared_bytes = std::size_t{16} * 1024 * 1024
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_binary.hpp#L21)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_binary.hpp#L21)
 
 Upper bound for a prepared content payload.
 
@@ -44,7 +44,7 @@ Upper bound for a prepared content payload.
 mvvm::schema_limits atlas::mvvm_content::detail::prepared_schema_limits {4096, 1024, 32, 65536}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_definition.hpp#L12)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_definition.hpp#L12)
 
 Freeze collection bounds for this version of the wire definition.
 
@@ -85,7 +85,7 @@ auto atlas::mvvm_content::detail::prepared_scalar = [](auto& format, mvvm::value
 }
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_definition.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_definition.hpp#L15)
 
 Preserve the exact ViewModel scalar type and value in the prepared format.
 
@@ -97,7 +97,7 @@ Preserve the exact ViewModel scalar type and value in the prepared format.
 std::size_t atlas::mvvm_content::detail::prepared_header_size = 14
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_envelope.hpp#L11)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_envelope.hpp#L11)
 
 Signature, version, size, checksum.
 
@@ -112,7 +112,7 @@ template <class Archive>
 void atlas::mvvm_content::detail::prepared_definition(Archive &format, mvvm::definition &source, bool collections=false)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_definition.hpp#L48)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_definition.hpp#L48)
 
 Preserve schema order and typed action/event protocols without native handles.
 
@@ -124,7 +124,7 @@ Preserve schema order and typed action/event protocols without native handles.
 std::uint32_t atlas::mvvm_content::detail::prepared_checksum(std::span< const std::byte > bytes)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_envelope.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_envelope.hpp#L14)
 
 Detect accidental payload corruption before admitting decoded records.
 
@@ -136,7 +136,7 @@ Detect accidental payload corruption before admitting decoded records.
 std::vector< std::byte > atlas::mvvm_content::detail::seal_prepared(binary< false > &payload, signature magic, std::uint16_t version)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_envelope.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_envelope.hpp#L26)
 
 Wrap one bounded typed payload in its kind and wire version.
 
@@ -148,7 +148,7 @@ Wrap one bounded typed payload in its kind and wire version.
 std::span< const std::byte > atlas::mvvm_content::detail::open_prepared(std::span< const std::byte > bytes, signature magic, std::uint16_t version)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_envelope.hpp#L44)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_envelope.hpp#L44)
 
 Require a complete matching, intact envelope before interpreting its byte payload.
 

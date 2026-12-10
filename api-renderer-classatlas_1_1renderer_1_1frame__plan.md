@@ -2,7 +2,7 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/renderer/include/atlas/renderer/passes.hpp#L150)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/renderer/include/atlas/renderer/passes.hpp#L150)
 
 Immutable snapshot with allocation-free shared-owner copies.
 
@@ -18,7 +18,7 @@ Construction copies mutable caller descriptions and nested draws once. Reuse thi
 atlas::renderer::frame_plan::frame_plan(std::span< const pass_description > passes)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/renderer/include/atlas/renderer/passes.hpp#L157)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/renderer/include/atlas/renderer/passes.hpp#L157)
 
 Deep-copy pass descriptions so later caller mutations cannot change this snapshot.
 
@@ -32,7 +32,7 @@ Deep-copy pass descriptions so later caller mutations cannot change this snapsho
 std::span< const pass_description > atlas::renderer::frame_plan::passes() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/renderer/include/atlas/renderer/passes.hpp#L159)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/renderer/include/atlas/renderer/passes.hpp#L159)
 
 Borrow immutable values while at least one owner of this snapshot remains alive.
 
