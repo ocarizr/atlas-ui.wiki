@@ -2,7 +2,7 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/renderer/include/atlas/renderer/renderer.hpp#L62)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/renderer/include/atlas/renderer/renderer.hpp#L62)
 
 Typed fail-stop error: reconstruct the complete graphics domain or stop the application.
 
@@ -16,7 +16,7 @@ Typed fail-stop error: reconstruct the complete graphics domain or stop the appl
 atlas::renderer::device_lost::device_lost(device_status status, const char *operation)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/renderer/include/atlas/renderer/renderer.hpp#L65)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/renderer/include/atlas/renderer/renderer.hpp#L65)
 
 Preserve loss classification and operation context.
 
@@ -28,7 +28,7 @@ Preserve loss classification and operation context.
 device_status atlas::renderer::device_lost::status() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/renderer/include/atlas/renderer/renderer.hpp#L68)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/renderer/include/atlas/renderer/renderer.hpp#L68)
 
 Observe the original terminal reason.
 

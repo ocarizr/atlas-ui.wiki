@@ -2,7 +2,7 @@
 
 [Library index](library-mvvm)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/mvvm/include/atlas/mvvm/schema.hpp#L65)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/mvvm/include/atlas/mvvm/schema.hpp#L65)
 
 Checked collection slot shared by instances of one schema.
 
@@ -16,7 +16,7 @@ Checked collection slot shared by instances of one schema.
 std::uint64_t atlas::mvvm::collection_handle::schema = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/mvvm/include/atlas/mvvm/schema.hpp#L67)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/mvvm/include/atlas/mvvm/schema.hpp#L67)
 
 Compiled schema generation.
 
@@ -28,7 +28,7 @@ Compiled schema generation.
 std::uint32_t atlas::mvvm::collection_handle::index = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/mvvm/include/atlas/mvvm/schema.hpp#L68)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/mvvm/include/atlas/mvvm/schema.hpp#L68)
 
 Collection declaration index.
 
@@ -42,7 +42,7 @@ Collection declaration index.
 bool atlas::mvvm::collection_handle::operator==(const collection_handle &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/mvvm/include/atlas/mvvm/schema.hpp#L69)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/mvvm/include/atlas/mvvm/schema.hpp#L69)
 
 Full identity.
 

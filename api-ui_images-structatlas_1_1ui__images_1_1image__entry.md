@@ -2,7 +2,7 @@
 
 [Library index](library-ui_images)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L20)
 
 Immutable snapshots copy metadata, never decoded pixel buffers.
 
@@ -16,7 +16,7 @@ Immutable snapshots copy metadata, never decoded pixel buffers.
 std::uint64_t atlas::ui_images::image_entry::key = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L22)
 
 Opaque process-unique positive paint texture key.
 
@@ -28,7 +28,7 @@ Opaque process-unique positive paint texture key.
 image_status atlas::ui_images::image_entry::status = image_status::pending
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L23)
 
 Captured state at this boundary.
 
@@ -40,7 +40,7 @@ Captured state at this boundary.
 std::shared_ptr<const renderer_content::image_data> atlas::ui_images::image_entry::pixels
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L24)
 
 Budget-charged shared storage.
 
@@ -52,7 +52,7 @@ Budget-charged shared storage.
 std::exception_ptr atlas::ui_images::image_entry::error
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L25)
 
 Set only for failed acquisition/preparation.
 

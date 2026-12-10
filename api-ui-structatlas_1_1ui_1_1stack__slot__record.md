@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui/include/atlas/ui/stack_layout.hpp#L45)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui/include/atlas/ui/stack_layout.hpp#L45)
 
 Owned snapshot entry; defaults have no sparse record.
 
@@ -16,7 +16,7 @@ Owned snapshot entry; defaults have no sparse record.
 element_handle atlas::ui::stack_slot_record::target
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui/include/atlas/ui/stack_layout.hpp#L47)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui/include/atlas/ui/stack_layout.hpp#L47)
 
 Exact captured child identity.
 
@@ -28,7 +28,7 @@ Exact captured child identity.
 stack_slot atlas::ui::stack_slot_record::slot
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui/include/atlas/ui/stack_layout.hpp#L48)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui/include/atlas/ui/stack_layout.hpp#L48)
 
 Explicit nondefault parent-owned metadata.
 

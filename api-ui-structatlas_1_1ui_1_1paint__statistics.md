@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui/include/atlas/ui/paint_engine.hpp#L46)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui/include/atlas/ui/paint_engine.hpp#L46)
 
 Last owner-thread calculation observations.
 
@@ -16,7 +16,7 @@ Last owner-thread calculation observations.
 std::size_t atlas::ui::paint_statistics::visited_nodes = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui/include/atlas/ui/paint_engine.hpp#L48)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui/include/atlas/ui/paint_engine.hpp#L48)
 
 Prepared hierarchy size.
 
@@ -28,7 +28,7 @@ Prepared hierarchy size.
 std::size_t atlas::ui::paint_statistics::quads = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui/include/atlas/ui/paint_engine.hpp#L49)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui/include/atlas/ui/paint_engine.hpp#L49)
 
 Nonempty visible rectangle count.
 
@@ -40,7 +40,7 @@ Nonempty visible rectangle count.
 std::size_t atlas::ui::paint_statistics::admitted_jobs = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui/include/atlas/ui/paint_engine.hpp#L50)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui/include/atlas/ui/paint_engine.hpp#L50)
 
 Accepted tasks, including the attached root.
 
@@ -52,7 +52,7 @@ Accepted tasks, including the attached root.
 bool atlas::ui::paint_statistics::failed = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui/include/atlas/ui/paint_engine.hpp#L51)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui/include/atlas/ui/paint_engine.hpp#L51)
 
 Calculation returned no partial packet.
 

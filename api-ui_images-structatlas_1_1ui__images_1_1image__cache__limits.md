@@ -2,7 +2,7 @@
 
 [Library index](library-ui_images)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L44)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L44)
 
 Encoded bytes and codec scratch remain governed by streamer/decoder contracts.
 
@@ -16,7 +16,7 @@ Encoded bytes and codec scratch remain governed by streamer/decoder contracts.
 std::size_t atlas::ui_images::image_cache_limits::max_images = 64
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L46)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L46)
 
 Live request entries, at most 4096.
 
@@ -29,7 +29,7 @@ std::size_t atlas::ui_images::image_cache_limits::max_decoded_bytes =
 64ULL * 1024 * 1024
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L47)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L47)
 
 Pending reservations plus retained pixels.
 

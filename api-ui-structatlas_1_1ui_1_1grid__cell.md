@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui/include/atlas/ui/grid_layout.hpp#L53)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui/include/atlas/ui/grid_layout.hpp#L53)
 
 Explicit zero-based cell coordinates, independent of physical element slots.
 
@@ -16,7 +16,7 @@ Explicit zero-based cell coordinates, independent of physical element slots.
 std::uint32_t atlas::ui::grid_cell::row = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui/include/atlas/ui/grid_layout.hpp#L55)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui/include/atlas/ui/grid_layout.hpp#L55)
 
 Logical row.
 
@@ -28,7 +28,7 @@ Logical row.
 std::uint32_t atlas::ui::grid_cell::column = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui/include/atlas/ui/grid_layout.hpp#L56)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui/include/atlas/ui/grid_layout.hpp#L56)
 
 Logical column.
 
@@ -42,7 +42,7 @@ Logical column.
 bool atlas::ui::grid_cell::operator==(const grid_cell &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui/include/atlas/ui/grid_layout.hpp#L57)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui/include/atlas/ui/grid_layout.hpp#L57)
 
 Compare both coordinates.
 

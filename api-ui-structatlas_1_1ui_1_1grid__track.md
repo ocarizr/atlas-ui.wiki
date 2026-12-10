@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui/include/atlas/ui/grid_layout.hpp#L21)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui/include/atlas/ui/grid_layout.hpp#L21)
 
 A compact track value; automatic tracks use the canonical value zero.
 
@@ -16,7 +16,7 @@ A compact track value; automatic tracks use the canonical value zero.
 grid_unit atlas::ui::grid_track::unit = grid_unit::automatic
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui/include/atlas/ui/grid_layout.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui/include/atlas/ui/grid_layout.hpp#L23)
 
 Validated sizing policy.
 
@@ -28,7 +28,7 @@ Validated sizing policy.
 float atlas::ui::grid_track::value = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui/include/atlas/ui/grid_layout.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui/include/atlas/ui/grid_layout.hpp#L24)
 
 Fixed size, positive fraction weight, or zero for automatic.
 
@@ -42,7 +42,7 @@ Fixed size, positive fraction weight, or zero for automatic.
 bool atlas::ui::grid_track::operator==(const grid_track &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui/include/atlas/ui/grid_layout.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui/include/atlas/ui/grid_layout.hpp#L25)
 
 Exact geometry input equality.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui_content/include/atlas/ui_content/document.hpp#L63)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui_content/include/atlas/ui_content/document.hpp#L63)
 
 Authored edge relation resolved from a sibling ID during construction.
 
@@ -16,7 +16,7 @@ Authored edge relation resolved from a sibling ID during construction.
 std::string atlas::ui_content::sibling_boundary::source
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui_content/include/atlas/ui_content/document.hpp#L65)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui_content/include/atlas/ui_content/document.hpp#L65)
 
 Stable sibling ID.
 
@@ -28,7 +28,7 @@ Stable sibling ID.
 ui::boundary_side atlas::ui_content::sibling_boundary::side = ui::boundary_side::after
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui_content/include/atlas/ui_content/document.hpp#L66)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui_content/include/atlas/ui_content/document.hpp#L66)
 
 Source/target edge pairing.
 
@@ -40,7 +40,7 @@ Source/target edge pairing.
 float atlas::ui_content::sibling_boundary::gap = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui_content/include/atlas/ui_content/document.hpp#L67)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui_content/include/atlas/ui_content/document.hpp#L67)
 
 Logical separation.
 
@@ -52,7 +52,7 @@ Logical separation.
 ui::boundary_sizing atlas::ui_content::sibling_boundary::sizing = ui::boundary_sizing::desired
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui_content/include/atlas/ui_content/document.hpp#L68)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui_content/include/atlas/ui_content/document.hpp#L68)
 
 Axis allocation.
 
@@ -64,7 +64,7 @@ Axis allocation.
 ui::boundary_overflow atlas::ui_content::sibling_boundary::overflow = ui::boundary_overflow::allow
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui_content/include/atlas/ui_content/document.hpp#L69)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui_content/include/atlas/ui_content/document.hpp#L69)
 
 Incompatible bounds policy.
 

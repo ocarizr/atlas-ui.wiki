@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui/include/atlas/ui/virtual_list.hpp#L66)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui/include/atlas/ui/virtual_list.hpp#L66)
 
 Last successful publication accounting; source storage and user assets are separate.
 
@@ -16,7 +16,7 @@ Last successful publication accounting; source storage and user assets are separ
 std::size_t atlas::ui::virtual_list_statistics::logical = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui/include/atlas/ui/virtual_list.hpp#L68)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui/include/atlas/ui/virtual_list.hpp#L68)
 
 Source count; can greatly exceed tree capacity.
 
@@ -28,7 +28,7 @@ Source count; can greatly exceed tree capacity.
 std::size_t atlas::ui::virtual_list_statistics::realized = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui/include/atlas/ui/virtual_list.hpp#L69)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui/include/atlas/ui/virtual_list.hpp#L69)
 
 Published row roots including overscan.
 
@@ -40,7 +40,7 @@ Published row roots including overscan.
 std::size_t atlas::ui::virtual_list_statistics::created = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui/include/atlas/ui/virtual_list.hpp#L70)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui/include/atlas/ui/virtual_list.hpp#L70)
 
 New bindings in the last publication.
 
@@ -52,7 +52,7 @@ New bindings in the last publication.
 std::size_t atlas::ui::virtual_list_statistics::reused = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui/include/atlas/ui/virtual_list.hpp#L71)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui/include/atlas/ui/virtual_list.hpp#L71)
 
 Unchanged key/revision bindings retained without factory calls.
 
@@ -64,7 +64,7 @@ Unchanged key/revision bindings retained without factory calls.
 std::size_t atlas::ui::virtual_list_statistics::admitted_jobs = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui/include/atlas/ui/virtual_list.hpp#L72)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui/include/atlas/ui/virtual_list.hpp#L72)
 
 Joined metadata work, excluding later host layout/paint.
 
@@ -76,7 +76,7 @@ Joined metadata work, excluding later host layout/paint.
 std::size_t atlas::ui::virtual_list_statistics::metadata_bytes = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ee8dac62663731f5b09ac0cd49bce4b715d92cea/libs/ui/include/atlas/ui/virtual_list.hpp#L73)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a2a5fd84747ff6a57d8fceab930b086d27da5fd5/libs/ui/include/atlas/ui/virtual_list.hpp#L73)
 
 Reserved list row bookkeeping; excludes tree/input/source.
 
