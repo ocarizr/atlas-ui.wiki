@@ -2,7 +2,7 @@
 
 [Library index](library-scripting)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/scripting/include/atlas/scripting/domain.hpp#L84)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/scripting/include/atlas/scripting/domain.hpp#L84)
 
 Independent UI/application lifetime; one interpreter, many isolated behavior contexts.
 
@@ -16,7 +16,7 @@ Independent UI/application lifetime; one interpreter, many isolated behavior con
 atlas::scripting::domain::domain(session_limits limits={}, std::shared_ptr< std::pmr::memory_resource > memory={}, diagnostics::services destinations={}, script_diagnostics_options script_diagnostics={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/scripting/include/atlas/scripting/domain.hpp#L87)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/scripting/include/atlas/scripting/domain.hpp#L87)
 
 Retain bounded infrastructure.
 
@@ -28,7 +28,7 @@ Retain bounded infrastructure.
 atlas::scripting::domain::~domain()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/scripting/include/atlas/scripting/domain.hpp#L91)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/scripting/include/atlas/scripting/domain.hpp#L91)
 
 Shut down on the coordinator, outside event dispatch.
 
@@ -40,7 +40,7 @@ Shut down on the coordinator, outside event dispatch.
 atlas::scripting::domain::domain(const domain &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/scripting/include/atlas/scripting/domain.hpp#L92)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/scripting/include/atlas/scripting/domain.hpp#L92)
 
 One interpreter owner.
 
@@ -52,7 +52,7 @@ One interpreter owner.
 domain & atlas::scripting::domain::operator=(const domain &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/scripting/include/atlas/scripting/domain.hpp#L93)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/scripting/include/atlas/scripting/domain.hpp#L93)
 
 No shared mutable domain aliases.
 
@@ -64,7 +64,7 @@ No shared mutable domain aliases.
 void atlas::scripting::domain::bind_context(std::string name, std::shared_ptr< mvvm::view_model > model)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/scripting/include/atlas/scripting/domain.hpp#L94)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/scripting/include/atlas/scripting/domain.hpp#L94)
 
 Register before creating dependent instances.
 
@@ -76,7 +76,7 @@ Register before creating dependent instances.
 void atlas::scripting::domain::release_context(std::string_view name)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/scripting/include/atlas/scripting/domain.hpp#L99)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/scripting/include/atlas/scripting/domain.hpp#L99)
 
 Retire this context's behaviors/work and model ownership without callbacks; idempotent after shutdown.
 
@@ -88,7 +88,7 @@ Retire this context's behaviors/work and model ownership without callbacks; idem
 void atlas::scripting::domain::register_source(source_asset source)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/scripting/include/atlas/scripting/domain.hpp#L100)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/scripting/include/atlas/scripting/domain.hpp#L100)
 
 Admit immutable monotonically versioned bytes.
 
@@ -100,7 +100,7 @@ Admit immutable monotonically versioned bytes.
 void atlas::scripting::domain::register_service(service_definition service)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/scripting/include/atlas/scripting/domain.hpp#L101)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/scripting/include/atlas/scripting/domain.hpp#L101)
 
 Register a typed project capability.
 
@@ -112,7 +112,7 @@ Register a typed project capability.
 void atlas::scripting::domain::register_action(callable_origin origin, callable_descriptor descriptor, native_action action)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/scripting/include/atlas/scripting/domain.hpp#L103)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/scripting/include/atlas/scripting/domain.hpp#L103)
 
 Register a bounded native producer; duplicate IDs never override another origin.
 
@@ -124,7 +124,7 @@ Register a bounded native producer; duplicate IDs never override another origin.
 void atlas::scripting::domain::register_condition(callable_origin origin, callable_descriptor descriptor, native_condition condition)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/scripting/include/atlas/scripting/domain.hpp#L106)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/scripting/include/atlas/scripting/domain.hpp#L106)
 
 Register a bounded native predicate with only a read capability.
 
@@ -136,7 +136,7 @@ Register a bounded native predicate with only a read capability.
 void atlas::scripting::domain::load_callable_module(callable_module module)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/scripting/include/atlas/scripting/domain.hpp#L109)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/scripting/include/atlas/scripting/domain.hpp#L109)
 
 Discover/replace a module atomically from registered immutable source snapshots.
 
@@ -148,7 +148,7 @@ Discover/replace a module atomically from registered immutable source snapshots.
 void atlas::scripting::domain::remove_callable(std::string_view id)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/scripting/include/atlas/scripting/domain.hpp#L111)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/scripting/include/atlas/scripting/domain.hpp#L111)
 
 Retire a registration and invalidate its bound work without reusing its generation.
 
@@ -160,7 +160,7 @@ Retire a registration and invalidate its bound work without reusing its generati
 std::vector< callable_descriptor > atlas::scripting::domain::callable_descriptors() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/scripting/include/atlas/scripting/domain.hpp#L113)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/scripting/include/atlas/scripting/domain.hpp#L113)
 
 Copy bounded inspector metadata; discovery does not execute registered functions.
 
@@ -172,7 +172,7 @@ Copy bounded inspector metadata; discovery does not execute registered functions
 callable_binding atlas::scripting::domain::bind_callable(std::string_view id, std::string_view context)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/scripting/include/atlas/scripting/domain.hpp#L115)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/scripting/include/atlas/scripting/domain.hpp#L115)
 
 Resolve names once; execution uses exact registration/context generation tokens.
 
@@ -184,7 +184,7 @@ Resolve names once; execution uses exact registration/context generation tokens.
 bool atlas::scripting::domain::callable_current(callable_binding binding) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/scripting/include/atlas/scripting/domain.hpp#L117)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/scripting/include/atlas/scripting/domain.hpp#L117)
 
 Owner-only validity check.
 
@@ -196,7 +196,7 @@ Owner-only validity check.
 void atlas::scripting::domain::invoke_action(callable_binding binding, std::span< const mvvm::value > arguments={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/scripting/include/atlas/scripting/domain.hpp#L118)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/scripting/include/atlas/scripting/domain.hpp#L118)
 
 Stage then admit.
 
@@ -208,7 +208,7 @@ Stage then admit.
 bool atlas::scripting::domain::evaluate_condition(callable_binding binding, std::span< const mvvm::value > arguments={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/scripting/include/atlas/scripting/domain.hpp#L121)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/scripting/include/atlas/scripting/domain.hpp#L121)
 
 Exact boolean or throw.
 
@@ -220,7 +220,7 @@ Exact boolean or throw.
 condition_evaluation atlas::scripting::domain::evaluate_conditions(const condition_node &expression)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/scripting/include/atlas/scripting/domain.hpp#L124)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/scripting/include/atlas/scripting/domain.hpp#L124)
 
 Fail-closed bounded AND/NOT.
 
@@ -232,7 +232,7 @@ Fail-closed bounded AND/NOT.
 std::vector< callable_work > atlas::scripting::domain::take_callable_requests()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/scripting/include/atlas/scripting/domain.hpp#L126)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/scripting/include/atlas/scripting/domain.hpp#L126)
 
 Transfer ready owned work descriptions.
 
@@ -244,7 +244,7 @@ Transfer ready owned work descriptions.
 std::vector< callable_result > atlas::scripting::domain::take_callable_results()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/scripting/include/atlas/scripting/domain.hpp#L128)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/scripting/include/atlas/scripting/domain.hpp#L128)
 
 Drain ready deterministic prefixes.
 
@@ -256,7 +256,7 @@ Drain ready deterministic prefixes.
 instance_handle atlas::scripting::domain::create(behavior_spec spec)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/scripting/include/atlas/scripting/domain.hpp#L130)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/scripting/include/atlas/scripting/domain.hpp#L130)
 
 Append one isolated instance in registration order.
 
@@ -268,7 +268,7 @@ Append one isolated instance in registration order.
 instance_handle atlas::scripting::domain::reload(instance_handle instance)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/scripting/include/atlas/scripting/domain.hpp#L131)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/scripting/include/atlas/scripting/domain.hpp#L131)
 
 Transactional fresh script state; retire old handles/results.
 
@@ -280,7 +280,7 @@ Transactional fresh script state; retire old handles/results.
 void atlas::scripting::domain::remove(instance_handle instance)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/scripting/include/atlas/scripting/domain.hpp#L134)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/scripting/include/atlas/scripting/domain.hpp#L134)
 
 Retire subscriptions/work and the instance environment.
 
@@ -292,7 +292,7 @@ Retire subscriptions/work and the instance environment.
 void atlas::scripting::domain::set_enabled(instance_handle instance, bool enabled)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/scripting/include/atlas/scripting/domain.hpp#L135)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/scripting/include/atlas/scripting/domain.hpp#L135)
 
 Disable retires subscriptions and pending work.
 
@@ -304,7 +304,7 @@ Disable retires subscriptions and pending work.
 void atlas::scripting::domain::begin_frame(std::uint64_t frame)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/scripting/include/atlas/scripting/domain.hpp#L137)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/scripting/include/atlas/scripting/domain.hpp#L137)
 
 Models must already have the same healthy frame.
 
@@ -316,7 +316,7 @@ Models must already have the same healthy frame.
 std::vector< mvvm::value > atlas::scripting::domain::call(instance_handle instance, std::string_view handler, std::span< const mvvm::value > arguments={}, std::span< const mvvm::value_type > result_types={}, const result_validator &validate={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/scripting/include/atlas/scripting/domain.hpp#L139)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/scripting/include/atlas/scripting/domain.hpp#L139)
 
 Route one generation-checked event through the Lua director.
 
@@ -328,7 +328,7 @@ Route one generation-checked event through the Lua director.
 void atlas::scripting::domain::dispatch(std::string_view handler, std::span< const mvvm::value > arguments={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/scripting/include/atlas/scripting/domain.hpp#L144)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/scripting/include/atlas/scripting/domain.hpp#L144)
 
 Visit enabled instances in deterministic registration order.
 
@@ -340,7 +340,7 @@ Visit enabled instances in deterministic registration order.
 void atlas::scripting::domain::synchronize()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/scripting/include/atlas/scripting/domain.hpp#L147)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/scripting/include/atlas/scripting/domain.hpp#L147)
 
 Apply script listener changes after all model flushes.
 
@@ -352,7 +352,7 @@ Apply script listener changes after all model flushes.
 std::vector< instance_work > atlas::scripting::domain::take_requests()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/scripting/include/atlas/scripting/domain.hpp#L149)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/scripting/include/atlas/scripting/domain.hpp#L149)
 
 Transfer value-only native requests with their owner identity.
 
@@ -364,7 +364,7 @@ Transfer value-only native requests with their owner identity.
 void atlas::scripting::domain::deliver_results()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/scripting/include/atlas/scripting/domain.hpp#L150)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/scripting/include/atlas/scripting/domain.hpp#L150)
 
 Accept ready per-instance ordered prefixes on the coordinator.
 
@@ -376,7 +376,7 @@ Accept ready per-instance ordered prefixes on the coordinator.
 void atlas::scripting::domain::enqueue(domain_message message)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/scripting/include/atlas/scripting/domain.hpp#L151)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/scripting/include/atlas/scripting/domain.hpp#L151)
 
 Admit owner-thread ingress for the current frame.
 
@@ -388,7 +388,7 @@ Admit owner-thread ingress for the current frame.
 void atlas::scripting::domain::deliver_messages()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/scripting/include/atlas/scripting/domain.hpp#L152)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/scripting/include/atlas/scripting/domain.hpp#L152)
 
 Dispatch in sequence order, dropping retired/disabled targets.
 
@@ -400,7 +400,7 @@ Dispatch in sequence order, dropping retired/disabled targets.
 void atlas::scripting::domain::attach_debugger(instance_handle instance, debugger_options options)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/scripting/include/atlas/scripting/domain.hpp#L153)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/scripting/include/atlas/scripting/domain.hpp#L153)
 
 Debug a selected execution context in this domain.
 
@@ -412,7 +412,7 @@ Debug a selected execution context in this domain.
 void atlas::scripting::domain::detach_debugger(instance_handle instance)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/scripting/include/atlas/scripting/domain.hpp#L156)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/scripting/include/atlas/scripting/domain.hpp#L156)
 
 Retire selected context's development attachment.
 
@@ -424,7 +424,7 @@ Retire selected context's development attachment.
 statistics atlas::scripting::domain::inspect(instance_handle instance) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/scripting/include/atlas/scripting/domain.hpp#L159)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/scripting/include/atlas/scripting/domain.hpp#L159)
 
 Observe one validated execution context.
 
@@ -436,7 +436,7 @@ Observe one validated execution context.
 domain_statistics atlas::scripting::domain::inspect() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/scripting/include/atlas/scripting/domain.hpp#L160)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/scripting/include/atlas/scripting/domain.hpp#L160)
 
 Observe aggregate interpreter usage.
 
@@ -448,7 +448,7 @@ Observe aggregate interpreter usage.
 void atlas::scripting::domain::shutdown()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/scripting/include/atlas/scripting/domain.hpp#L161)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/scripting/include/atlas/scripting/domain.hpp#L161)
 
 Idempotently cancel instances; independent domains remain active.
 

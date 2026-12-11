@@ -2,7 +2,7 @@
 
 [Library index](library-accessibility_host)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/accessibility_host/include/atlas/accessibility_host/adapter.hpp#L12)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/accessibility_host/include/atlas/accessibility_host/adapter.hpp#L12)
 
 Physical client origin and logical-unit scale, captured only by the native owner.
 
@@ -16,7 +16,7 @@ Physical client origin and logical-unit scale, captured only by the native owner
 double atlas::accessibility_host::screen_transform::x = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/accessibility_host/include/atlas/accessibility_host/adapter.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/accessibility_host/include/atlas/accessibility_host/adapter.hpp#L14)
 
 Physical screen client origin.
 
@@ -28,7 +28,7 @@ Physical screen client origin.
 double atlas::accessibility_host::screen_transform::y = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/accessibility_host/include/atlas/accessibility_host/adapter.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/accessibility_host/include/atlas/accessibility_host/adapter.hpp#L15)
 
 Physical screen client origin.
 
@@ -40,7 +40,7 @@ Physical screen client origin.
 double atlas::accessibility_host::screen_transform::scale = 1
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/accessibility_host/include/atlas/accessibility_host/adapter.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/accessibility_host/include/atlas/accessibility_host/adapter.hpp#L16)
 
 Physical pixels per logical unit.
 

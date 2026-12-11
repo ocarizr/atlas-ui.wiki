@@ -2,7 +2,7 @@
 
 [Library index](library-application)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/application/include/atlas/application/entry_point.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/application/include/atlas/application/entry_point.hpp#L1)
 
 Application/tool composition roots and bootstrap argument contracts.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/ui_content/include/atlas/ui_content/flow.hpp#L11)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/ui_content/include/atlas/ui_content/flow.hpp#L11)
 
 A region owns a history stack and is active while its parent screen is presented.
 
@@ -16,7 +16,7 @@ A region owns a history stack and is active while its parent screen is presented
 std::string atlas::ui_content::flow_region::id
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/ui_content/include/atlas/ui_content/flow.hpp#L13)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/ui_content/include/atlas/ui_content/flow.hpp#L13)
 
 Stable region name.
 
@@ -28,7 +28,7 @@ Stable region name.
 std::string atlas::ui_content::flow_region::initial
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/ui_content/include/atlas/ui_content/flow.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/ui_content/include/atlas/ui_content/flow.hpp#L14)
 
 Initial screen in this region.
 
@@ -40,7 +40,7 @@ Initial screen in this region.
 std::string atlas::ui_content::flow_region::owner
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/ui_content/include/atlas/ui_content/flow.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/ui_content/include/atlas/ui_content/flow.hpp#L15)
 
 Parent screen, empty for the single viewport region.
 
@@ -52,7 +52,7 @@ Parent screen, empty for the single viewport region.
 std::string atlas::ui_content::flow_region::host {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/ui_content/include/atlas/ui_content/flow.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/ui_content/include/atlas/ui_content/flow.hpp#L16)
 
 Stable parent panel hosting this region; empty only for legacy roots.
 
@@ -64,7 +64,7 @@ Stable parent panel hosting this region; empty only for legacy roots.
 bool atlas::ui_content::flow_region::remember = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/ui_content/include/atlas/ui_content/flow.hpp#L17)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/ui_content/include/atlas/ui_content/flow.hpp#L17)
 
 Retain lightweight submenu history when its owner is retired.
 
