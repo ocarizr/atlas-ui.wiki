@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/input)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/input)
 
 - [atlas::input::axis_modifier](api-input-classatlas_1_1input_1_1axis__modifier) (class)
 - [atlas::input::deadzone_modifier](api-input-classatlas_1_1input_1_1deadzone__modifier) (class)

@@ -2,7 +2,7 @@
 
 [Library index](library-localization)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/localization/include/atlas/localization/context.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/localization/include/atlas/localization/context.hpp#L18)
 
 A name resolved once against one context's stable fallback-key schema.
 
@@ -16,7 +16,7 @@ A name resolved once against one context's stable fallback-key schema.
 std::uint64_t atlas::localization::message_key::context = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/localization/include/atlas/localization/context.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/localization/include/atlas/localization/context.hpp#L20)
 
 Foreign contexts are rejected.
 
@@ -28,7 +28,7 @@ Foreign contexts are rejected.
 std::uint32_t atlas::localization::message_key::index = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/localization/include/atlas/localization/context.hpp#L21)
+[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/localization/include/atlas/localization/context.hpp#L21)
 
 Compact immutable key index.
 

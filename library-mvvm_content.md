@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/mvvm_content)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/mvvm_content)
 
 - [atlas::mvvm_content::detail::binary](api-mvvm_content-classatlas_1_1mvvm__content_1_1detail_1_1binary) (class)
 - [document.hpp](api-mvvm_content-document_8hpp) (file)

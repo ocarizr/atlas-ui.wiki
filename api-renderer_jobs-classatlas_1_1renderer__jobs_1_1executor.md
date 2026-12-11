@@ -2,7 +2,7 @@
 
 [Library index](library-renderer_jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/renderer_jobs/include/atlas/renderer_jobs/executor.hpp#L12)
+[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/renderer_jobs/include/atlas/renderer_jobs/executor.hpp#L12)
 
 Borrow an existing pool; never create workers or submit graphics queues here.
 
@@ -16,7 +16,7 @@ Borrow an existing pool; never create workers or submit graphics queues here.
 atlas::renderer_jobs::executor::executor(jobs::job_dispatcher dispatcher, jobs::range_policy policy={1})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/renderer_jobs/include/atlas/renderer_jobs/executor.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/renderer_jobs/include/atlas/renderer_jobs/executor.hpp#L15)
 
 Borrow workers and retain explicit policy.
 
@@ -28,7 +28,7 @@ Borrow workers and retain explicit policy.
 void atlas::renderer_jobs::executor::execute(std::span< renderer::recording_task *const > tasks) override
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/renderer_jobs/include/atlas/renderer_jobs/executor.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/renderer_jobs/include/atlas/renderer_jobs/executor.hpp#L18)
 
 Join every accepted child even on recording failure/cancellation.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-input)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/input/include/atlas/input/events.hpp#L11)
+[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/input/include/atlas/input/events.hpp#L11)
 
 
 
@@ -68,7 +68,7 @@
 device_kind
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/input/include/atlas/input/events.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/input/include/atlas/input/events.hpp#L14)
 
 Portable device families independent of SDK handles.
 
@@ -98,7 +98,7 @@ Generic controller buttons and axes; physical backend is separate.
 event_kind
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/input/include/atlas/input/events.hpp#L36)
+[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/input/include/atlas/input/events.hpp#L36)
 
 Ready packet categories and explicit loss/reset notifications.
 
@@ -170,7 +170,7 @@ Committed Unicode scalar in control; never a held physical key.
 value_type
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/input/include/atlas/input/input_system.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/input/include/atlas/input/input_system.hpp#L16)
 
 Semantic action shapes independent of device representation.
 
@@ -200,7 +200,7 @@ Signed finite vector.
 action_phase
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/input/include/atlas/input/input_system.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/input/include/atlas/input/input_system.hpp#L24)
 
 Interaction transitions delivered synchronously in deterministic order.
 
@@ -242,7 +242,7 @@ Reset, preemption or failed interaction recognition.
 activation_policy
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/input/include/atlas/input/input_system.hpp#L69)
+[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/input/include/atlas/input/input_system.hpp#L69)
 
 Policy for controls already held when a map becomes active.
 
@@ -266,7 +266,7 @@ Explicitly allow currently actuated controls.
 key
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/input/include/atlas/input/key.hpp#L11)
+[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/input/include/atlas/input/key.hpp#L11)
 
 ASCII digits/uppercase letters also use their ASCII value; no text/IME interpretation.
 
@@ -570,6 +570,12 @@ Forward deletion intent.
 
 Portable Shift modifier for ordered reverse navigation.
 
+<a name="key_8hpp_1af45519c0d4bccc080de97835ec6554d2afc5364bf9dbfa34954526becad136d4b"></a>
+
+#### `control`
+
+Portable Control modifier for editor shortcuts.
+
 <a name="processors_8hpp_1a6458bc66d5dd353cef0e96b914f4ad4e"></a>
 
 ### `trigger_decision`
@@ -578,7 +584,7 @@ Portable Shift modifier for ordered reverse navigation.
 trigger_decision
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/input/include/atlas/input/processors.hpp#L77)
+[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/input/include/atlas/input/processors.hpp#L77)
 
 One recognition result from a caller-clock interaction sample.
 
@@ -600,6 +606,42 @@ Still recognizing the interaction.
 
 Cancel this actuation until neutral.
 
+<a name="text__entry_8hpp_1a182646cbbee468dffb8ea4ca2296ec1a"></a>
+
+### `text_motion`
+
+```cpp
+text_motion
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/input/include/atlas/input/text_entry.hpp#L13)
+
+Logical editing motions in scalar order.
+
+<a name="text__entry_8hpp_1a182646cbbee468dffb8ea4ca2296ec1aa811882fecd5c7618d7099ebbd39ea254"></a>
+
+#### `left`
+
+Previous scalar or leading edge of selection.
+
+<a name="text__entry_8hpp_1a182646cbbee468dffb8ea4ca2296ec1aa7c4f29407893c334a6cb7a87bf045c0d"></a>
+
+#### `right`
+
+Next scalar or trailing edge of selection.
+
+<a name="text__entry_8hpp_1a182646cbbee468dffb8ea4ca2296ec1aaea2b2676c28c0db26d39331a336c6b92"></a>
+
+#### `start`
+
+Start of the draft.
+
+<a name="text__entry_8hpp_1a182646cbbee468dffb8ea4ca2296ec1aa7f021a1415b86f2d013b2618fb31ae53"></a>
+
+#### `end`
+
+End of the draft.
+
 ## Typedef
 
 <a name="input__system_8hpp_1a05dd0ba2f8dda0781cbce03dd35ea3e2"></a>
@@ -610,7 +652,7 @@ Cancel this actuation until neutral.
 using atlas::input::action_id = std::uint32_t
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/input/include/atlas/input/input_system.hpp#L12)
+[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/input/include/atlas/input/input_system.hpp#L12)
 
 Explicit nonzero semantic identity, not a physical key.
 
@@ -622,7 +664,7 @@ Explicit nonzero semantic identity, not a physical key.
 using atlas::input::context_id = std::uint32_t
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/input/include/atlas/input/input_system.hpp#L13)
+[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/input/include/atlas/input/input_system.hpp#L13)
 
 Explicit nonzero map identity.
 

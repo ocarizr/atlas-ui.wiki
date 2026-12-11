@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L108)
+[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L108)
 
 Owning diagnostic snapshot; absent findings do not prove race freedom.
 
@@ -16,7 +16,7 @@ Owning diagnostic snapshot; absent findings do not prove race freedom.
 bool atlas::jobs::job_sanitizer_report::enabled
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L111)
+[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L111)
 
 Whether active-scope instrumentation was compiled/enabled for this runtime.
 
@@ -28,7 +28,7 @@ Whether active-scope instrumentation was compiled/enabled for this runtime.
 std::vector<job_diagnostic> atlas::jobs::job_sanitizer_report::diagnostics
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L113)
+[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L113)
 
 Owning collection of retained declared-access findings.
 
@@ -40,7 +40,7 @@ Owning collection of retained declared-access findings.
 std::size_t atlas::jobs::job_sanitizer_report::dropped
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L115)
+[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L115)
 
 Findings discarded after report capacity; conflict rejection still remains active.
 

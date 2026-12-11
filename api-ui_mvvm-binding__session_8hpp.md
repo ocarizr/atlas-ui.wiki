@@ -2,7 +2,7 @@
 
 [Library index](library-ui_mvvm)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9ec831dc7a65bc0aa1492f55eb171f81f09bec89/libs/ui_mvvm/include/atlas/ui_mvvm/binding_session.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/ui_mvvm/include/atlas/ui_mvvm/binding_session.hpp#L1)
 
 UI adapter for independent ViewModels and explicit command publication boundaries.
 
