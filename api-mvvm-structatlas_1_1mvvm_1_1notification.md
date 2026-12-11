@@ -2,7 +2,7 @@
 
 [Library index](library-mvvm)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/mvvm/include/atlas/mvvm/view_model.hpp#L19)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/mvvm/include/atlas/mvvm/view_model.hpp#L19)
 
 Borrowed only during one synchronous owner callback.
 
@@ -16,7 +16,7 @@ Borrowed only during one synchronous owner callback.
 notification_kind atlas::mvvm::notification::kind
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/mvvm/include/atlas/mvvm/view_model.hpp#L21)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/mvvm/include/atlas/mvvm/view_model.hpp#L21)
 
 Address namespace.
 
@@ -28,7 +28,7 @@ Address namespace.
 std::uint32_t atlas::mvvm::notification::index
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/mvvm/include/atlas/mvvm/view_model.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/mvvm/include/atlas/mvvm/view_model.hpp#L22)
 
 Definition-order slot in that namespace.
 
@@ -40,7 +40,7 @@ Definition-order slot in that namespace.
 std::span<const value> atlas::mvvm::notification::arguments
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/mvvm/include/atlas/mvvm/view_model.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/mvvm/include/atlas/mvvm/view_model.hpp#L23)
 
 One committed new value for a field, ordered signal args.
 
@@ -52,7 +52,7 @@ One committed new value for a field, ordered signal args.
 std::uint64_t atlas::mvvm::notification::frame
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/mvvm/include/atlas/mvvm/view_model.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/mvvm/include/atlas/mvvm/view_model.hpp#L24)
 
 Current increasing frame/transaction identity.
 
@@ -64,7 +64,7 @@ Current increasing frame/transaction identity.
 const collection_notification* atlas::mvvm::notification::collection = nullptr
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/mvvm/include/atlas/mvvm/view_model.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/mvvm/include/atlas/mvvm/view_model.hpp#L25)
 
 Borrowed collection transaction.
 

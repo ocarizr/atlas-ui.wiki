@@ -2,7 +2,7 @@
 
 [Library index](library-ui_text)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L1)
 
 SDK-free shaping, logical measurement and monochrome glyph coverage.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-diagnostics)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L39)
 
 Immutable severity, category, queue and delegated-rotation configuration for one logger.
 
@@ -16,7 +16,7 @@ Immutable severity, category, queue and delegated-rotation configuration for one
 log_level atlas::diagnostics::logging_options::level {log_level::info}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L42)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L42)
 
 Default minimum severity; category overrides may select a different threshold.
 
@@ -28,7 +28,7 @@ Default minimum severity; category overrides may select a different threshold.
 bool atlas::diagnostics::logging_options::asynchronous {true}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L44)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L44)
 
 Whether an explicitly constructed logger uses its private bounded backend thread.
 
@@ -40,7 +40,7 @@ Whether an explicitly constructed logger uses its private bounded backend thread
 std::size_t atlas::diagnostics::logging_options::queue_capacity {4096}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L46)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L46)
 
 Maximum pending asynchronous log messages before oldest-message overflow.
 
@@ -52,7 +52,7 @@ Maximum pending asynchronous log messages before oldest-message overflow.
 std::size_t atlas::diagnostics::logging_options::max_categories {64}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L48)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L48)
 
 Maximum user-created logging categories, excluding the internal flush control logger.
 
@@ -64,7 +64,7 @@ Maximum user-created logging categories, excluding the internal flush control lo
 std::size_t atlas::diagnostics::logging_options::max_message_bytes {16384}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L50)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L50)
 
 Largest accepted message payload in bytes.
 
@@ -76,7 +76,7 @@ Largest accepted message payload in bytes.
 std::size_t atlas::diagnostics::logging_options::rotation_bytes {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L52)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L52)
 
 Delegated rotation threshold; zero disables archive rotation.
 
@@ -88,7 +88,7 @@ Delegated rotation threshold; zero disables archive rotation.
 std::size_t atlas::diagnostics::logging_options::retained_files {3}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L54)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L54)
 
 Requested archive retention supplied to a storage-owned rotating output.
 
@@ -100,7 +100,7 @@ Requested archive retention supplied to a storage-owned rotating output.
 std::vector<std::pair<std::string, log_level> > atlas::diagnostics::logging_options::category_levels
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L56)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L56)
 
 Explicit per-category severity overrides with unique category names.
 

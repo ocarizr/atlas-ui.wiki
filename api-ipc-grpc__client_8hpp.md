@@ -2,7 +2,7 @@
 
 [Library index](library-ipc)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/ipc/include/atlas/ipc/grpc_client.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/ipc/include/atlas/ipc/grpc_client.hpp#L1)
 
 Public composition boundary for the pinned gRPC C++ client dependency.
 

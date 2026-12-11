@@ -2,7 +2,7 @@
 
 [Library index](library-scripting)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/scripting/include/atlas/scripting/callables.hpp#L77)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/scripting/include/atlas/scripting/callables.hpp#L77)
 
 One domain, registration generation and bound model context; no Lua pointers escape.
 
@@ -16,7 +16,7 @@ One domain, registration generation and bound model context; no Lua pointers esc
 std::uint64_t atlas::scripting::callable_binding::domain = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/scripting/include/atlas/scripting/callables.hpp#L79)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/scripting/include/atlas/scripting/callables.hpp#L79)
 
 Exact domain owner identity.
 
@@ -28,7 +28,7 @@ Exact domain owner identity.
 std::uint64_t atlas::scripting::callable_binding::sequence = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/scripting/include/atlas/scripting/callables.hpp#L80)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/scripting/include/atlas/scripting/callables.hpp#L80)
 
 Stable registration slot.
 
@@ -40,7 +40,7 @@ Stable registration slot.
 std::uint64_t atlas::scripting::callable_binding::generation = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/scripting/include/atlas/scripting/callables.hpp#L81)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/scripting/include/atlas/scripting/callables.hpp#L81)
 
 Registration lifetime.
 
@@ -52,7 +52,7 @@ Registration lifetime.
 std::uint64_t atlas::scripting::callable_binding::context = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/scripting/include/atlas/scripting/callables.hpp#L82)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/scripting/include/atlas/scripting/callables.hpp#L82)
 
 Exact bound model context.
 
@@ -66,7 +66,7 @@ Exact bound model context.
 bool atlas::scripting::callable_binding::operator==(const callable_binding &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/scripting/include/atlas/scripting/callables.hpp#L83)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/scripting/include/atlas/scripting/callables.hpp#L83)
 
 Reject every stale component.
 

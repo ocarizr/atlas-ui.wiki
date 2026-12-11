@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/ui/include/atlas/ui/paint_engine.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/ui/include/atlas/ui/paint_engine.hpp#L37)
 
 Admission limits are not whole-process memory quotas.
 
@@ -16,7 +16,7 @@ Admission limits are not whole-process memory quotas.
 std::size_t atlas::ui::paint_limits::max_nodes = 65536
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/ui/include/atlas/ui/paint_engine.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/ui/include/atlas/ui/paint_engine.hpp#L39)
 
 Captured node bound, including invisible containers.
 
@@ -28,7 +28,7 @@ Captured node bound, including invisible containers.
 std::size_t atlas::ui::paint_limits::min_parallel_quads = 4096
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/ui/include/atlas/ui/paint_engine.hpp#L40)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/ui/include/atlas/ui/paint_engine.hpp#L40)
 
 Minimum surviving rectangles before dispatch.
 
@@ -40,7 +40,7 @@ Minimum surviving rectangles before dispatch.
 std::uint32_t atlas::ui::paint_limits::max_chunks = 16
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/ui/include/atlas/ui/paint_engine.hpp#L41)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/ui/include/atlas/ui/paint_engine.hpp#L41)
 
 At most this many children plus one attached root.
 
@@ -52,7 +52,7 @@ At most this many children plus one attached root.
 paint_execution atlas::ui::paint_limits::execution = paint_execution::sequential
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/ui/include/atlas/ui/paint_engine.hpp#L42)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/ui/include/atlas/ui/paint_engine.hpp#L42)
 
 Explicit opt-in execution.
 
@@ -64,7 +64,7 @@ Explicit opt-in execution.
 jobs::range_execution atlas::ui::paint_limits::assignment = jobs::range_execution::chunks
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/ui/include/atlas/ui/paint_engine.hpp#L43)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/ui/include/atlas/ui/paint_engine.hpp#L43)
 
 Assignment after opt-in.
 

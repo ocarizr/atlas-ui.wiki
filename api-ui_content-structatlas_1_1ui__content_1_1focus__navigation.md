@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/ui_content/include/atlas/ui_content/document.hpp#L83)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/ui_content/include/atlas/ui_content/document.hpp#L83)
 
 Document-local focus destinations without transient runtime identities.
 
@@ -16,7 +16,7 @@ Document-local focus destinations without transient runtime identities.
 std::array<std::string, 6> atlas::ui_content::focus_navigation::destinations {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/ui_content/include/atlas/ui_content/document.hpp#L85)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/ui_content/include/atlas/ui_content/document.hpp#L85)
 
 Direction-indexed stable element IDs.
 
@@ -28,7 +28,7 @@ Direction-indexed stable element IDs.
 std::array<bool, 6> atlas::ui_content::focus_navigation::blocked {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/ui_content/include/atlas/ui_content/document.hpp#L86)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/ui_content/include/atlas/ui_content/document.hpp#L86)
 
 Explicitly disabled directions.
 
@@ -40,7 +40,7 @@ Explicitly disabled directions.
 std::int32_t atlas::ui_content::focus_navigation::tab_order = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/ui_content/include/atlas/ui_content/document.hpp#L87)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/ui_content/include/atlas/ui_content/document.hpp#L87)
 
 Ordered focus priority.
 
@@ -52,7 +52,7 @@ Ordered focus priority.
 bool atlas::ui_content::focus_navigation::tab_stop = true
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/ui_content/include/atlas/ui_content/document.hpp#L88)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/ui_content/include/atlas/ui_content/document.hpp#L88)
 
 Ordered traversal participation.
 

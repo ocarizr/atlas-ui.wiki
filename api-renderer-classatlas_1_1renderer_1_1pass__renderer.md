@@ -2,7 +2,7 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/renderer/include/atlas/renderer/passes.hpp#L177)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/renderer/include/atlas/renderer/passes.hpp#L177)
 
 Device-coordinator pass execution retaining resources through queue completion.
 
@@ -16,7 +16,7 @@ Device-coordinator pass execution retaining resources through queue completion.
 atlas::renderer::pass_renderer::pass_renderer(resource_store &resources, pass_limits limits={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/renderer/include/atlas/renderer/passes.hpp#L180)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/renderer/include/atlas/renderer/passes.hpp#L180)
 
 Retain store state.
 
@@ -28,7 +28,7 @@ Retain store state.
 atlas::renderer::pass_renderer::~pass_renderer()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/renderer/include/atlas/renderer/passes.hpp#L182)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/renderer/include/atlas/renderer/passes.hpp#L182)
 
 Drain before releasing native pipelines and command storage.
 
@@ -40,7 +40,7 @@ Drain before releasing native pipelines and command storage.
 atlas::renderer::pass_renderer::pass_renderer(const pass_renderer &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/renderer/include/atlas/renderer/passes.hpp#L183)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/renderer/include/atlas/renderer/passes.hpp#L183)
 
 Unique coordinator ownership.
 
@@ -52,7 +52,7 @@ Unique coordinator ownership.
 pass_renderer & atlas::renderer::pass_renderer::operator=(const pass_renderer &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/renderer/include/atlas/renderer/passes.hpp#L184)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/renderer/include/atlas/renderer/passes.hpp#L184)
 
 Unique pipeline identity.
 
@@ -64,7 +64,7 @@ Unique pipeline identity.
 pipeline_handle atlas::renderer::pass_renderer::create_pipeline(const pipeline_description &description)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/renderer/include/atlas/renderer/passes.hpp#L186)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/renderer/include/atlas/renderer/passes.hpp#L186)
 
 Compile before publishing.
 
@@ -76,7 +76,7 @@ Compile before publishing.
 void atlas::renderer::pass_renderer::release(pipeline_handle pipeline)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/renderer/include/atlas/renderer/passes.hpp#L187)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/renderer/include/atlas/renderer/passes.hpp#L187)
 
 Invalidate now, reclaim after its last fence.
 
@@ -88,7 +88,7 @@ Invalidate now, reclaim after its last fence.
 void atlas::renderer::pass_renderer::collect()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/renderer/include/atlas/renderer/passes.hpp#L188)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/renderer/include/atlas/renderer/passes.hpp#L188)
 
 Reclaim completed pipeline and command storage without waiting.
 
@@ -100,7 +100,7 @@ Reclaim completed pipeline and command storage without waiting.
 completion_token atlas::renderer::pass_renderer::submit(const frame_plan &frame)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/renderer/include/atlas/renderer/passes.hpp#L195)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/renderer/include/atlas/renderer/passes.hpp#L195)
 
 Fully validate and record a pinned snapshot sequentially on the coordinator.
 
@@ -114,7 +114,7 @@ Uses the same borrowed-parameter resolution as the executor overload. Each call 
 completion_token atlas::renderer::pass_renderer::submit(const frame_plan &frame, recording_executor &executor, recording_options options={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/renderer/include/atlas/renderer/passes.hpp#L204)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/renderer/include/atlas/renderer/passes.hpp#L204)
 
 Fully validate a pinned snapshot, join optional recording batches, then submit in order.
 
@@ -128,7 +128,7 @@ The executor is borrowed only for this call and must join accepted work on succe
 recording_statistics atlas::renderer::pass_renderer::last_recording() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/renderer/include/atlas/renderer/passes.hpp#L206)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/renderer/include/atlas/renderer/passes.hpp#L206)
 
 Last successful recording, coordinator only.
 
@@ -140,7 +140,7 @@ Last successful recording, coordinator only.
 gpu_timing_statistics atlas::renderer::pass_renderer::gpu_timing() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/renderer/include/atlas/renderer/passes.hpp#L208)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/renderer/include/atlas/renderer/passes.hpp#L208)
 
 Completed GPU timestamps; collect after fences complete.
 

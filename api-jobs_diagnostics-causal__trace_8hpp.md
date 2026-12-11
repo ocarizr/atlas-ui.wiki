@@ -2,7 +2,7 @@
 
 [Library index](library-jobs_diagnostics)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/jobs_diagnostics/include/atlas/jobs_diagnostics/causal_trace.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/jobs_diagnostics/include/atlas/jobs_diagnostics/causal_trace.hpp#L1)
 
 Caller-owned combined causal export from bounded native scheduler snapshots.
 

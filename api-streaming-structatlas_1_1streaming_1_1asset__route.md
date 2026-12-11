@@ -2,7 +2,7 @@
 
 [Library index](library-streaming)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L20)
 
 Route a logical asset revision to a raw extent of a registered backing source.
 
@@ -16,7 +16,7 @@ Route a logical asset revision to a raw extent of a registered backing source.
 assets::asset_ref atlas::streaming::asset_route::reference
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L22)
 
 Exact typed asset reference.
 
@@ -28,7 +28,7 @@ Exact typed asset reference.
 std::uint64_t atlas::streaming::asset_route::revision {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L23)
 
 Must match the immutable catalog record.
 
@@ -40,7 +40,7 @@ Must match the immutable catalog record.
 std::string atlas::streaming::asset_route::backing
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L24)
 
 Logical key in this mount's low-level streamer registrations.
 
@@ -52,7 +52,7 @@ Logical key in this mount's low-level streamer registrations.
 std::uint64_t atlas::streaming::asset_route::offset {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/74a4bd9c6b2c8b2f97e9fdaac7795478f94f6b29/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/48a0f000e111d385fa872c55531a080f623f5bf8/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L25)
 
 Backing-relative start of the catalog's logical extent.
 
