@@ -2,7 +2,7 @@
 
 [Library index](library-mvvm)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/mvvm/include/atlas/mvvm/view_model.hpp#L46)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/mvvm/include/atlas/mvvm/view_model.hpp#L46)
 
 Retained observer; heavy work belongs to later joined phases.
 
@@ -16,7 +16,7 @@ Retained observer; heavy work belongs to later joined phases.
 virtual atlas::mvvm::observer::~observer()=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/mvvm/include/atlas/mvvm/view_model.hpp#L49)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/mvvm/include/atlas/mvvm/view_model.hpp#L49)
 
 Release on the owner after subscription cleanup.
 
@@ -28,7 +28,7 @@ Release on the owner after subscription cleanup.
 virtual void atlas::mvvm::observer::on_notify(const notification &event, view_model &model)=0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/mvvm/include/atlas/mvvm/view_model.hpp#L51)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/mvvm/include/atlas/mvvm/view_model.hpp#L51)
 
 Read committed state and enqueue subsequent bounded demands.
 

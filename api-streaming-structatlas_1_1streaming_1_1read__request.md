@@ -2,7 +2,7 @@
 
 [Library index](library-streaming)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L92)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L92)
 
 Exact asset-relative byte range; oversized or overflowing reads are rejected.
 
@@ -16,7 +16,7 @@ Exact asset-relative byte range; oversized or overflowing reads are rejected.
 std::string atlas::streaming::read_request::asset_id
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L95)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L95)
 
 Logical catalog key; consumers do not receive a physical file path.
 
@@ -28,7 +28,7 @@ Logical catalog key; consumers do not receive a physical file path.
 std::uint64_t atlas::streaming::read_request::offset
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L97)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L97)
 
 Asset-relative byte offset validated against source size and integer overflow.
 
@@ -40,7 +40,7 @@ Asset-relative byte offset validated against source size and integer overflow.
 std::size_t atlas::streaming::read_request::size
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L99)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L99)
 
 Exact byte count requested; partial data is not published.
 

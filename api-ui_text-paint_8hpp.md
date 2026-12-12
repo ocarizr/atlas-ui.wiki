@@ -2,7 +2,7 @@
 
 [Library index](library-ui_text)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2b8d64a6da7d863a20ef8eee8a1926e50bae4d2d/libs/ui_text/include/atlas/ui_text/paint.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/ui_text/include/atlas/ui_text/paint.hpp#L1)
 
 Glyph geometry for the ordered UI paint pass and fence-retained atlas uploads.
 
