@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/ui/include/atlas/ui/scrollbar.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/ui/include/atlas/ui/scrollbar.hpp#L29)
 
 Snapshot-owned sparse authored link, in ascending live-slot order.
 
@@ -16,7 +16,7 @@ Snapshot-owned sparse authored link, in ascending live-slot order.
 element_handle atlas::ui::scrollbar_record::target
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/ui/include/atlas/ui/scrollbar.hpp#L31)
+[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/ui/include/atlas/ui/scrollbar.hpp#L31)
 
 Chrome element identity.
 
@@ -28,7 +28,7 @@ Chrome element identity.
 scrollbar_style atlas::ui::scrollbar_record::style
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/ui/include/atlas/ui/scrollbar.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/ui/include/atlas/ui/scrollbar.hpp#L32)
 
 Copied typed configuration.
 

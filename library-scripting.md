@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/68692d476ffb6746119abb870a60673f06bfaeed/libs/scripting)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/scripting)
 
 - [callables.hpp](api-scripting-callables_8hpp) (file)
 - [atlas::scripting::action_context](api-scripting-classatlas_1_1scripting_1_1action__context) (class)

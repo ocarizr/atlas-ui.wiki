@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/ui/include/atlas/ui/layout_types.hpp#L38)
+[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/ui/include/atlas/ui/layout_types.hpp#L38)
 
 Nonnegative finite outer margins or inside-border padding.
 
@@ -16,7 +16,7 @@ Nonnegative finite outer margins or inside-border padding.
 float atlas::ui::layout_insets::left = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/ui/include/atlas/ui/layout_types.hpp#L40)
+[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/ui/include/atlas/ui/layout_types.hpp#L40)
 
 Leading horizontal inset.
 
@@ -28,7 +28,7 @@ Leading horizontal inset.
 float atlas::ui::layout_insets::top = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/ui/include/atlas/ui/layout_types.hpp#L41)
+[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/ui/include/atlas/ui/layout_types.hpp#L41)
 
 Leading vertical inset.
 
@@ -40,7 +40,7 @@ Leading vertical inset.
 float atlas::ui::layout_insets::right = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/ui/include/atlas/ui/layout_types.hpp#L42)
+[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/ui/include/atlas/ui/layout_types.hpp#L42)
 
 Trailing horizontal inset.
 
@@ -52,7 +52,7 @@ Trailing horizontal inset.
 float atlas::ui::layout_insets::bottom = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/ui/include/atlas/ui/layout_types.hpp#L43)
+[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/ui/include/atlas/ui/layout_types.hpp#L43)
 
 Trailing vertical inset.
 
@@ -66,7 +66,7 @@ Trailing vertical inset.
 bool atlas::ui::layout_insets::operator==(const layout_insets &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/ui/include/atlas/ui/layout_types.hpp#L44)
+[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/ui/include/atlas/ui/layout_types.hpp#L44)
 
 Compare every edge.
 

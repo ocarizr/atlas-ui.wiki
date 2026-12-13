@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/ui/include/atlas/ui/virtual_list.hpp#L49)
+[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/ui/include/atlas/ui/virtual_list.hpp#L49)
 
 Owner-only construction of a fresh row subtree; retain resources until retirement.
 
@@ -16,7 +16,7 @@ Owner-only construction of a fresh row subtree; retain resources until retiremen
 friend class detail::row_builder
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/ui/include/atlas/ui/virtual_list.hpp#L60)
+[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/ui/include/atlas/ui/virtual_list.hpp#L60)
 
 Only the bounded staging owner constructs this facade.
 
@@ -30,7 +30,7 @@ Only the bounded staging owner constructs this facade.
 element_tree & atlas::ui::row_context::tree() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/ui/include/atlas/ui/virtual_list.hpp#L52)
+[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/ui/include/atlas/ui/virtual_list.hpp#L52)
 
 Private draft, never the live UI session.
 
@@ -42,7 +42,7 @@ Private draft, never the live UI session.
 element_handle atlas::ui::row_context::root() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/ui/include/atlas/ui/virtual_list.hpp#L53)
+[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/ui/include/atlas/ui/virtual_list.hpp#L53)
 
 Already sized and positioned by the list.
 
@@ -54,7 +54,7 @@ Already sized and positioned by the list.
 const realized_row & atlas::ui::row_context::row() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/ui/include/atlas/ui/virtual_list.hpp#L54)
+[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/ui/include/atlas/ui/virtual_list.hpp#L54)
 
 Logical metadata plus future publication ticket.
 
@@ -66,7 +66,7 @@ Logical metadata plus future publication ticket.
 void atlas::ui::row_context::bind(element_handle target, std::shared_ptr< input_handler > handler, interaction_options options={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/ui/include/atlas/ui/virtual_list.hpp#L55)
+[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/ui/include/atlas/ui/virtual_list.hpp#L55)
 
 Only this row or its descendants.
 
@@ -78,7 +78,7 @@ Only this row or its descendants.
 void atlas::ui::row_context::retain(std::shared_ptr< void > resource)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/ui/include/atlas/ui/virtual_list.hpp#L58)
+[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/ui/include/atlas/ui/virtual_list.hpp#L58)
 
 RAII subscriptions/assets, released after cleanup.
 

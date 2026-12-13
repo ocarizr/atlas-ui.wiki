@@ -2,7 +2,7 @@
 
 [Library index](library-mvvm)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/mvvm/include/atlas/mvvm/schema.hpp#L50)
+[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/mvvm/include/atlas/mvvm/schema.hpp#L50)
 
 Complete typed item payload in declaration order; keys are nonzero and unique.
 
@@ -16,7 +16,7 @@ Complete typed item payload in declaration order; keys are nonzero and unique.
 std::uint64_t atlas::mvvm::item_record::key = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/mvvm/include/atlas/mvvm/schema.hpp#L52)
+[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/mvvm/include/atlas/mvvm/schema.hpp#L52)
 
 Stable application identity, independent of position.
 
@@ -28,7 +28,7 @@ Stable application identity, independent of position.
 std::vector<value> atlas::mvvm::item_record::fields {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/mvvm/include/atlas/mvvm/schema.hpp#L53)
+[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/mvvm/include/atlas/mvvm/schema.hpp#L53)
 
 Exact schema field count and types.
 

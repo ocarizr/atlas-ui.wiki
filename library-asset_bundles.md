@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/68692d476ffb6746119abb870a60673f06bfaeed/libs/asset_bundles)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/asset_bundles)
 
 - [atlas](api-asset_bundles-namespaceatlas) (namespace)
 - [atlas::asset_bundles](api-asset_bundles-namespaceatlas_1_1asset__bundles) (namespace)

@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/ui_content/include/atlas/ui_content/material.hpp#L46)
+[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/ui_content/include/atlas/ui_content/material.hpp#L46)
 
 Owned shader payload suitable for passing to the graphics coordinator.
 
@@ -16,7 +16,7 @@ Owned shader payload suitable for passing to the graphics coordinator.
 std::uint64_t atlas::ui_content::material_shader_source::key = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/ui_content/include/atlas/ui_content/material.hpp#L48)
+[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/ui_content/include/atlas/ui_content/material.hpp#L48)
 
 Runtime binding key copied into immutable paint packets.
 
@@ -28,7 +28,7 @@ Runtime binding key copied into immutable paint packets.
 ui::material_kind atlas::ui_content::material_shader_source::kind = ui::material_kind::texture
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/ui_content/include/atlas/ui_content/material.hpp#L49)
+[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/ui_content/include/atlas/ui_content/material.hpp#L49)
 
 Texture or shape pixel ABI.
 
@@ -40,7 +40,7 @@ Texture or shape pixel ABI.
 std::string atlas::ui_content::material_shader_source::hlsl
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/ui_content/include/atlas/ui_content/material.hpp#L50)
+[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/ui_content/include/atlas/ui_content/material.hpp#L50)
 
 Trusted UTF-8 source acquired through the typed streamer.
 

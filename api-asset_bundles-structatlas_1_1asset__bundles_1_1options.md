@@ -2,7 +2,7 @@
 
 [Library index](library-asset_bundles)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L31)
+[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L31)
 
 Physical placement limits including headers and padding.
 
@@ -16,7 +16,7 @@ Physical placement limits including headers and padding.
 std::uint64_t atlas::asset_bundles::options::chunk_bytes = 65536
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L33)
+[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L33)
 
 Logical bytes per full chunk.
 
@@ -28,7 +28,7 @@ Logical bytes per full chunk.
 std::uint64_t atlas::asset_bundles::options::member_bytes = 67108864
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L34)
+[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L34)
 
 Maximum encoded member length.
 

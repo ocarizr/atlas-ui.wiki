@@ -2,7 +2,7 @@
 
 [Library index](library-localization)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/localization/include/atlas/localization/catalog.hpp#L41)
+[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/localization/include/atlas/localization/catalog.hpp#L41)
 
 Missing keys in a language fall back through parent tags and the explicit default.
 
@@ -16,7 +16,7 @@ Missing keys in a language fall back through parent tags and the explicit defaul
 std::string atlas::localization::language::tag
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/localization/include/atlas/localization/catalog.hpp#L43)
+[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/localization/include/atlas/localization/catalog.hpp#L43)
 
 BCP-47 language tag, canonicalized to ASCII lowercase.
 
@@ -28,7 +28,7 @@ BCP-47 language tag, canonicalized to ASCII lowercase.
 text_direction atlas::localization::language::direction = text_direction::left_to_right
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/localization/include/atlas/localization/catalog.hpp#L44)
+[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/localization/include/atlas/localization/catalog.hpp#L44)
 
 Base paragraph direction.
 
@@ -40,7 +40,7 @@ Base paragraph direction.
 std::vector<message> atlas::localization::language::messages
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/localization/include/atlas/localization/catalog.hpp#L45)
+[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/localization/include/atlas/localization/catalog.hpp#L45)
 
 Unique keys within this language.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-asset_bundles)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L10)
+[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L10)
 
 
 
