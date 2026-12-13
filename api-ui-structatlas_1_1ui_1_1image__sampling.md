@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/ui/include/atlas/ui/image_fit.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/ui/include/atlas/ui/image_fit.hpp#L18)
 
 Optional paint metadata, separate from common layout requests.
 
@@ -16,7 +16,7 @@ Optional paint metadata, separate from common layout requests.
 layout_extent atlas::ui::image_sampling::source
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/ui/include/atlas/ui/image_fit.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/ui/include/atlas/ui/image_fit.hpp#L20)
 
 Positive finite source dimensions, independent of decoded storage.
 
@@ -28,7 +28,7 @@ Positive finite source dimensions, independent of decoded storage.
 image_fit atlas::ui::image_sampling::fit = image_fit::stretch
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/ui/include/atlas/ui/image_fit.hpp#L21)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/ui/include/atlas/ui/image_fit.hpp#L21)
 
 Explicit aspect policy.
 
@@ -42,7 +42,7 @@ Explicit aspect policy.
 bool atlas::ui::image_sampling::operator==(const image_sampling &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/ui/include/atlas/ui/image_fit.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/ui/include/atlas/ui/image_fit.hpp#L22)
 
 Compare typed image parameters.
 

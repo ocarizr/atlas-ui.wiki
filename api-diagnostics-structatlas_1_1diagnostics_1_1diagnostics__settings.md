@@ -2,7 +2,7 @@
 
 [Library index](library-diagnostics)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/diagnostics/include/atlas/diagnostics/settings.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/diagnostics/include/atlas/diagnostics/settings.hpp#L15)
 
 Parsed logging/profiling/metrics options; parsing does not construct collectors or open storage.
 
@@ -16,7 +16,7 @@ Parsed logging/profiling/metrics options; parsing does not construct collectors 
 logging_options atlas::diagnostics::diagnostics_settings::logging
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/diagnostics/include/atlas/diagnostics/settings.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/diagnostics/include/atlas/diagnostics/settings.hpp#L18)
 
 Parsed structured logging options; parsing alone creates no backend.
 
@@ -28,7 +28,7 @@ Parsed structured logging options; parsing alone creates no backend.
 profiling_options atlas::diagnostics::diagnostics_settings::profiling
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/diagnostics/include/atlas/diagnostics/settings.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/diagnostics/include/atlas/diagnostics/settings.hpp#L20)
 
 Parsed bounded profiling options; parsing alone starts no capture.
 
@@ -40,7 +40,7 @@ Parsed bounded profiling options; parsing alone starts no capture.
 metrics_options atlas::diagnostics::diagnostics_settings::metrics
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/diagnostics/include/atlas/diagnostics/settings.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/diagnostics/include/atlas/diagnostics/settings.hpp#L22)
 
 Parsed bounded metrics options; parsing alone records no observations.
 

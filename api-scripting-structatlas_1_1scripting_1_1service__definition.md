@@ -2,7 +2,7 @@
 
 [Library index](library-scripting)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/scripting/include/atlas/scripting/domain.hpp#L75)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/scripting/include/atlas/scripting/domain.hpp#L75)
 
 Exact scalar protocol around a project-provided synchronous capability.
 
@@ -16,7 +16,7 @@ Exact scalar protocol around a project-provided synchronous capability.
 std::string atlas::scripting::service_definition::name
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/scripting/include/atlas/scripting/domain.hpp#L77)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/scripting/include/atlas/scripting/domain.hpp#L77)
 
 Stable capability identity.
 
@@ -28,7 +28,7 @@ Stable capability identity.
 std::vector<mvvm::value_type> atlas::scripting::service_definition::parameters
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/scripting/include/atlas/scripting/domain.hpp#L78)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/scripting/include/atlas/scripting/domain.hpp#L78)
 
 At most 32 exact argument types.
 
@@ -40,7 +40,7 @@ At most 32 exact argument types.
 std::vector<mvvm::value_type> atlas::scripting::service_definition::results
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/scripting/include/atlas/scripting/domain.hpp#L79)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/scripting/include/atlas/scripting/domain.hpp#L79)
 
 At most 32 exact result types.
 
@@ -52,7 +52,7 @@ At most 32 exact result types.
 std::shared_ptr<synchronous_service> atlas::scripting::service_definition::implementation
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/scripting/include/atlas/scripting/domain.hpp#L80)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/scripting/include/atlas/scripting/domain.hpp#L80)
 
 Retained owner-thread implementation.
 

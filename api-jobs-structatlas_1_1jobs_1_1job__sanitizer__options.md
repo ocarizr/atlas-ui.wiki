@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L99)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L99)
 
 Explicit cache-line heuristic and bounded report capacity for declared-access checks.
 
@@ -16,7 +16,7 @@ Explicit cache-line heuristic and bounded report capacity for declared-access ch
 std::size_t atlas::jobs::job_sanitizer_options::cache_line_size {64}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L102)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L102)
 
 Configured power-of-two cache-line heuristic; this is not hardware discovery.
 
@@ -28,7 +28,7 @@ Configured power-of-two cache-line heuristic; this is not hardware discovery.
 std::size_t atlas::jobs::job_sanitizer_options::diagnostic_limit {128}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L104)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/jobs/include/atlas/jobs/job_sanitizer.hpp#L104)
 
 Maximum retained access findings; excess observations increment dropped counts.
 

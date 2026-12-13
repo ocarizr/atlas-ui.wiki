@@ -2,7 +2,7 @@
 
 [Library index](library-asset_catalog)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/asset_catalog/include/atlas/assets/catalog.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/asset_catalog/include/atlas/assets/catalog.hpp#L18)
 
 Nonzero project namespace provisioned once by the composition root.
 
@@ -16,7 +16,7 @@ Nonzero project namespace provisioned once by the composition root.
 std::array<std::uint8_t, 16> atlas::assets::namespace_id::bytes {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/asset_catalog/include/atlas/assets/catalog.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/asset_catalog/include/atlas/assets/catalog.hpp#L20)
 
 Fixed-width persistent namespace value.
 
@@ -30,7 +30,7 @@ Fixed-width persistent namespace value.
 auto atlas::assets::namespace_id::operator<=>(const namespace_id &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/asset_catalog/include/atlas/assets/catalog.hpp#L21)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/asset_catalog/include/atlas/assets/catalog.hpp#L21)
 
 Canonical byte ordering.
 

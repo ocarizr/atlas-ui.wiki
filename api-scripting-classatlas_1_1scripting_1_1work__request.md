@@ -2,7 +2,7 @@
 
 [Library index](library-scripting)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/scripting/include/atlas/scripting/session.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/scripting/include/atlas/scripting/session.hpp#L24)
 
 Bounded native work description; workers only see owned values and cancellation.
 
@@ -16,7 +16,7 @@ Bounded native work description; workers only see owned values and cancellation.
 std::uint64_t atlas::scripting::work_request::id = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/scripting/include/atlas/scripting/session.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/scripting/include/atlas/scripting/session.hpp#L27)
 
 Session generation-local identity, never a Lua reference.
 
@@ -28,7 +28,7 @@ Session generation-local identity, never a Lua reference.
 std::string atlas::scripting::work_request::name
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/scripting/include/atlas/scripting/session.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/scripting/include/atlas/scripting/session.hpp#L28)
 
 Host-registered operation vocabulary.
 
@@ -40,7 +40,7 @@ Host-registered operation vocabulary.
 std::vector<mvvm::value> atlas::scripting::work_request::arguments
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/scripting/include/atlas/scripting/session.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/scripting/include/atlas/scripting/session.hpp#L29)
 
 Owned immutable-by-convention job inputs.
 
@@ -52,7 +52,7 @@ Owned immutable-by-convention job inputs.
 std::stop_token atlas::scripting::work_request::cancellation
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/scripting/include/atlas/scripting/session.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/scripting/include/atlas/scripting/session.hpp#L30)
 
 Requested on reload, failure or shutdown.
 
@@ -66,7 +66,7 @@ Requested on reload, failure or shutdown.
 bool atlas::scripting::work_request::complete(std::span< const mvvm::value > values={}, bool success=true) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/scripting/include/atlas/scripting/session.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/scripting/include/atlas/scripting/session.hpp#L32)
 
 Submit exactly one bounded result without touching the interpreter.
 
