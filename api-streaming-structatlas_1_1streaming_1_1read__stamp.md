@@ -2,7 +2,7 @@
 
 [Library index](library-streaming)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L58)
+[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L58)
 
 Process-local publication token; never serialize it into authoring data.
 
@@ -16,7 +16,7 @@ Process-local publication token; never serialize it into authoring data.
 assets::asset_ref atlas::streaming::read_stamp::reference
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L60)
+[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L60)
 
 Exact mounted asset.
 
@@ -28,7 +28,7 @@ Exact mounted asset.
 std::uint64_t atlas::streaming::read_stamp::revision {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L61)
+[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L61)
 
 Mounted authored content revision.
 
@@ -40,7 +40,7 @@ Mounted authored content revision.
 std::uint64_t atlas::streaming::read_stamp::mount_generation {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L62)
+[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L62)
 
 Distinguishes replacement mounts even at equal revision.
 

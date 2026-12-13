@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/accessibility_host)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/68692d476ffb6746119abb870a60673f06bfaeed/libs/accessibility_host)
 
 - [adapter.hpp](api-accessibility_host-adapter_8hpp) (file)
 - [atlas::accessibility_host::adapter](api-accessibility_host-classatlas_1_1accessibility__host_1_1adapter) (class)

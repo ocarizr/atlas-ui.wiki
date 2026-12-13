@@ -2,7 +2,7 @@
 
 [Library index](library-input)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/input/include/atlas/input/input_system.hpp#L99)
+[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/input/include/atlas/input/input_system.hpp#L99)
 
 Borrowed synchronous observer; handlers must not wait for input or I/O.
 
@@ -16,7 +16,7 @@ Borrowed synchronous observer; handlers must not wait for input or I/O.
 virtual atlas::input::input_listener::~input_listener()=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/input/include/atlas/input/input_system.hpp#L102)
+[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/input/include/atlas/input/input_system.hpp#L102)
 
 Borrowed only for synchronous dispatch.
 
@@ -28,7 +28,7 @@ Borrowed only for synchronous dispatch.
 virtual void atlas::input::input_listener::on_input(const event &)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/input/include/atlas/input/input_system.hpp#L104)
+[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/input/include/atlas/input/input_system.hpp#L104)
 
 Optional normalized raw event delivery.
 
@@ -40,7 +40,7 @@ Optional normalized raw event delivery.
 virtual void atlas::input::input_listener::on_action(const action_event &)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/input/include/atlas/input/input_system.hpp#L108)
+[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/input/include/atlas/input/input_system.hpp#L108)
 
 Optional semantic state transition delivery.
 

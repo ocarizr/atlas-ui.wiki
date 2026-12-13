@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/ui/include/atlas/ui/virtual_range.hpp#L11)
+[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/ui/include/atlas/ui/virtual_range.hpp#L11)
 
 Logical indices only; realizing the admitted rows remains an owner responsibility.
 
@@ -16,7 +16,7 @@ Logical indices only; realizing the admitted rows remains an owner responsibilit
 std::size_t atlas::ui::virtual_range::first = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/ui/include/atlas/ui/virtual_range.hpp#L13)
+[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/ui/include/atlas/ui/virtual_range.hpp#L13)
 
 Inclusive logical index.
 
@@ -28,7 +28,7 @@ Inclusive logical index.
 std::size_t atlas::ui::virtual_range::last = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/ui/include/atlas/ui/virtual_range.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/ui/include/atlas/ui/virtual_range.hpp#L14)
 
 Exclusive logical index.
 
@@ -42,7 +42,7 @@ Exclusive logical index.
 std::size_t atlas::ui::virtual_range::size() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/ui/include/atlas/ui/virtual_range.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/ui/include/atlas/ui/virtual_range.hpp#L16)
 
 Admitted row count.
 

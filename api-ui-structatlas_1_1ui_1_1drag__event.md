@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/ui/include/atlas/ui/drag_drop.hpp#L88)
+[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/ui/include/atlas/ui/drag_drop.hpp#L88)
 
 Value-only metadata delivered with drag lifecycle events.
 
@@ -16,7 +16,7 @@ Value-only metadata delivered with drag lifecycle events.
 element_handle atlas::ui::drag_event::source
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/ui/include/atlas/ui/drag_drop.hpp#L90)
+[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/ui/include/atlas/ui/drag_drop.hpp#L90)
 
 Full source identity.
 
@@ -28,7 +28,7 @@ Full source identity.
 element_handle atlas::ui::drag_event::target
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/ui/include/atlas/ui/drag_drop.hpp#L91)
+[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/ui/include/atlas/ui/drag_drop.hpp#L91)
 
 Current negotiated destination, or empty.
 
@@ -40,7 +40,7 @@ Current negotiated destination, or empty.
 drag_payload atlas::ui::drag_event::payload
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/ui/include/atlas/ui/drag_drop.hpp#L92)
+[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/ui/include/atlas/ui/drag_drop.hpp#L92)
 
 Retained immutable values.
 
@@ -52,7 +52,7 @@ Retained immutable values.
 drag_operation atlas::ui::drag_event::operation = drag_operation::none
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/ui/include/atlas/ui/drag_drop.hpp#L93)
+[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/ui/include/atlas/ui/drag_drop.hpp#L93)
 
 Negotiated choice.
 
@@ -64,7 +64,7 @@ Negotiated choice.
 drag_cancel_reason atlas::ui::drag_event::reason = drag_cancel_reason::none
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/ui/include/atlas/ui/drag_drop.hpp#L94)
+[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/ui/include/atlas/ui/drag_drop.hpp#L94)
 
 Terminal cancellation detail.
 
@@ -76,7 +76,7 @@ Terminal cancellation detail.
 std::uint64_t atlas::ui::drag_event::transfer = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/ui/include/atlas/ui/drag_drop.hpp#L95)
+[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/ui/include/atlas/ui/drag_drop.hpp#L95)
 
 Nonreused confirmation ticket when a drop is pending.
 
@@ -88,7 +88,7 @@ Nonreused confirmation ticket when a drop is pending.
 std::uint64_t atlas::ui::drag_event::frame = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/ui/include/atlas/ui/drag_drop.hpp#L96)
+[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/ui/include/atlas/ui/drag_drop.hpp#L96)
 
 Window drag-domain frame, independent of local view counters.
 

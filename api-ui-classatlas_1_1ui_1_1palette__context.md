@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/ui/include/atlas/ui/palette.hpp#L55)
+[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/ui/include/atlas/ui/palette.hpp#L55)
 
 Explicit noncopyable owner-affine selection; no mutable global theme state.
 
@@ -16,7 +16,7 @@ Explicit noncopyable owner-affine selection; no mutable global theme state.
 atlas::ui::palette_context::palette_context(std::shared_ptr< const palette > initial, diagnostics::services sinks={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/ui/include/atlas/ui/palette.hpp#L58)
+[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/ui/include/atlas/ui/palette.hpp#L58)
 
 Require a complete palette.
 
@@ -28,7 +28,7 @@ Require a complete palette.
 atlas::ui::palette_context::palette_context(const palette_context &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/ui/include/atlas/ui/palette.hpp#L60)
+[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/ui/include/atlas/ui/palette.hpp#L60)
 
 Context identity belongs to its host.
 
@@ -40,7 +40,7 @@ Context identity belongs to its host.
 palette_context & atlas::ui::palette_context::operator=(const palette_context &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/ui/include/atlas/ui/palette.hpp#L61)
+[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/ui/include/atlas/ui/palette.hpp#L61)
 
 No shared mutable copies.
 
@@ -52,7 +52,7 @@ No shared mutable copies.
 void atlas::ui::palette_context::select(std::shared_ptr< const palette > candidate)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/ui/include/atlas/ui/palette.hpp#L62)
+[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/ui/include/atlas/ui/palette.hpp#L62)
 
 Commit compatible snapshot only.
 
@@ -64,7 +64,7 @@ Commit compatible snapshot only.
 std::shared_ptr< const palette > atlas::ui::palette_context::snapshot() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/ui/include/atlas/ui/palette.hpp#L63)
+[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/ui/include/atlas/ui/palette.hpp#L63)
 
 Capture on the owner.
 
@@ -76,7 +76,7 @@ Capture on the owner.
 std::uint64_t atlas::ui::palette_context::revision() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/ui/include/atlas/ui/palette.hpp#L64)
+[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/ui/include/atlas/ui/palette.hpp#L64)
 
 One-based; no-op reselection is unchanged.
 

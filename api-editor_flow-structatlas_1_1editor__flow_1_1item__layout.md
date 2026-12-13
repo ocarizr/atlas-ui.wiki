@@ -2,7 +2,7 @@
 
 [Library index](library-editor_flow)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/editor_flow/include/atlas/editor_flow/document.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/editor_flow/include/atlas/editor_flow/document.hpp#L28)
 
 Graph canvas metadata remains outside runtime/prepared navigation data.
 
@@ -16,7 +16,7 @@ Graph canvas metadata remains outside runtime/prepared navigation data.
 item_ref atlas::editor_flow::item_layout::item
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/editor_flow/include/atlas/editor_flow/document.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/editor_flow/include/atlas/editor_flow/document.hpp#L30)
 
 Existing region, screen or route.
 
@@ -28,7 +28,7 @@ Existing region, screen or route.
 std::string atlas::editor_flow::item_layout::label
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/editor_flow/include/atlas/editor_flow/document.hpp#L31)
+[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/editor_flow/include/atlas/editor_flow/document.hpp#L31)
 
 Editable presentation, independent of item identity.
 
@@ -40,7 +40,7 @@ Editable presentation, independent of item identity.
 double atlas::editor_flow::item_layout::x = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/editor_flow/include/atlas/editor_flow/document.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/editor_flow/include/atlas/editor_flow/document.hpp#L32)
 
 Finite graph-space horizontal position.
 
@@ -52,7 +52,7 @@ Finite graph-space horizontal position.
 double atlas::editor_flow::item_layout::y = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f39a702508a6bac18fd36c3edc89a5a91ff18337/libs/editor_flow/include/atlas/editor_flow/document.hpp#L33)
+[Source](https://github.com/ocarizr/atlas-ui/blob/68692d476ffb6746119abb870a60673f06bfaeed/libs/editor_flow/include/atlas/editor_flow/document.hpp#L33)
 
 Finite graph-space vertical position.
 
