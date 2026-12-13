@@ -2,7 +2,7 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/renderer/include/atlas/renderer/recording.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/renderer/include/atlas/renderer/recording.hpp#L32)
 
 Actual completed GPU intervals, separate from CPU recording and submission duration.
 
@@ -16,7 +16,7 @@ Actual completed GPU intervals, separate from CPU recording and submission durat
 std::uint64_t atlas::renderer::gpu_timing_statistics::completed_frames = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/renderer/include/atlas/renderer/recording.hpp#L34)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/renderer/include/atlas/renderer/recording.hpp#L34)
 
 Fence-completed measured pass submissions.
 
@@ -28,7 +28,7 @@ Fence-completed measured pass submissions.
 double atlas::renderer::gpu_timing_statistics::last_duration_us = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/renderer/include/atlas/renderer/recording.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/renderer/include/atlas/renderer/recording.hpp#L35)
 
 Latest completed GPU timestamp interval in microseconds.
 
@@ -40,7 +40,7 @@ Latest completed GPU timestamp interval in microseconds.
 std::uint64_t atlas::renderer::gpu_timing_statistics::completed_passes = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/renderer/include/atlas/renderer/recording.hpp#L36)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/renderer/include/atlas/renderer/recording.hpp#L36)
 
 Calibrated per-pass intervals exported successfully.
 
@@ -52,7 +52,7 @@ Calibrated per-pass intervals exported successfully.
 std::uint64_t atlas::renderer::gpu_timing_statistics::dropped_intervals = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/renderer/include/atlas/renderer/recording.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/renderer/include/atlas/renderer/recording.hpp#L37)
 
 Query, calibration, cancellation or capture losses.
 
@@ -64,7 +64,7 @@ Query, calibration, cancellation or capture losses.
 std::uint64_t atlas::renderer::gpu_timing_statistics::calibration_failures = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/renderer/include/atlas/renderer/recording.hpp#L38)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/renderer/include/atlas/renderer/recording.hpp#L38)
 
 Frames whose CPU alignment was rejected.
 
@@ -76,7 +76,7 @@ Frames whose CPU alignment was rejected.
 std::uint64_t atlas::renderer::gpu_timing_statistics::cancelled_frames = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/renderer/include/atlas/renderer/recording.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/renderer/include/atlas/renderer/recording.hpp#L39)
 
 Instrumented frames abandoned before publication.
 

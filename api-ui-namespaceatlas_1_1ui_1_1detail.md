@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/ui/include/atlas/ui/commands.hpp#L119)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/ui/include/atlas/ui/commands.hpp#L119)
 
 
 
@@ -23,7 +23,7 @@ template <typename Function>
 void atlas::ui::detail::require_phase_function(const Function &function)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/ui/include/atlas/ui/detail/phase_work.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/ui/include/atlas/ui/detail/phase_work.hpp#L35)
 
 Reject null callbacks without depending on scheduler implementation helpers.
 

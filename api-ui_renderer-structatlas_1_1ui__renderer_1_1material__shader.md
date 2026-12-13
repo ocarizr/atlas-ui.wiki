@@ -2,7 +2,7 @@
 
 [Library index](library-ui_renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L37)
 
 Prepare one trusted pixel program for a specific material ABI and runtime key.
 
@@ -16,7 +16,7 @@ Prepare one trusted pixel program for a specific material ABI and runtime key.
 std::uint64_t atlas::ui_renderer::material_shader::key
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L39)
 
 Nonzero key copied into paint packets.
 
@@ -28,7 +28,7 @@ Nonzero key copied into paint packets.
 ui::material_kind atlas::ui_renderer::material_shader::kind
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L40)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L40)
 
 Select the fixed shape or texture parameter layout.
 
@@ -40,7 +40,7 @@ Select the fixed shape or texture parameter layout.
 std::string_view atlas::ui_renderer::material_shader::hlsl
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L41)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L41)
 
 Borrowed bytes defining atlas_material(float4, float2).
 

@@ -2,7 +2,7 @@
 
 [Library index](library-ui_text)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/ui_text/include/atlas/ui_text/paint.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/ui_text/include/atlas/ui_text/paint.hpp#L26)
 
 GPU-coordinator owner of one immutable atlas version.
 
@@ -16,7 +16,7 @@ GPU-coordinator owner of one immutable atlas version.
 atlas::ui_text::uploaded_atlas::uploaded_atlas(renderer::resource_store &resources, const glyph_atlas &atlas, std::uint64_t first_texture_key, const diagnostics::services &sinks={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/ui_text/include/atlas/ui_text/paint.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/ui_text/include/atlas/ui_text/paint.hpp#L30)
 
 Admit page uploads without waiting; roll back handles if admission fails.
 
@@ -28,7 +28,7 @@ Admit page uploads without waiting; roll back handles if admission fails.
 atlas::ui_text::uploaded_atlas::~uploaded_atlas()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/ui_text/include/atlas/ui_text/paint.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/ui_text/include/atlas/ui_text/paint.hpp#L32)
 
 Release handles on the graphics owner; store retains in-flight uses.
 
@@ -40,7 +40,7 @@ Release handles on the graphics owner; store retains in-flight uses.
 atlas::ui_text::uploaded_atlas::uploaded_atlas(const uploaded_atlas &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/ui_text/include/atlas/ui_text/paint.hpp#L33)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/ui_text/include/atlas/ui_text/paint.hpp#L33)
 
 Unique atlas handle ownership.
 
@@ -52,7 +52,7 @@ Unique atlas handle ownership.
 uploaded_atlas & atlas::ui_text::uploaded_atlas::operator=(const uploaded_atlas &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/ui_text/include/atlas/ui_text/paint.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/ui_text/include/atlas/ui_text/paint.hpp#L35)
 
 No shared release responsibility.
 
@@ -64,7 +64,7 @@ No shared release responsibility.
 bool atlas::ui_text::uploaded_atlas::ready() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/ui_text/include/atlas/ui_text/paint.hpp#L36)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/ui_text/include/atlas/ui_text/paint.hpp#L36)
 
 Poll the atlas's initialization without waiting.
 
@@ -76,7 +76,7 @@ Poll the atlas's initialization without waiting.
 std::span< const ui_renderer::texture_binding > atlas::ui_text::uploaded_atlas::bindings() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/ui_text/include/atlas/ui_text/paint.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/ui_text/include/atlas/ui_text/paint.hpp#L37)
 
 Borrow SRVs.
 

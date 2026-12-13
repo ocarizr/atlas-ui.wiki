@@ -2,7 +2,7 @@
 
 [Library index](library-editor_flow)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L19)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L19)
 
 Reusable tool state borrows a history owner; cheap gestures never spawn CPU jobs.
 
@@ -16,7 +16,7 @@ Reusable tool state borrows a history owner; cheap gestures never spawn CPU jobs
 atlas::editor_flow::workspace::workspace(session &owner)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L22)
 
 Owner must outlive the tool.
 
@@ -28,7 +28,7 @@ Owner must outlive the tool.
 session & atlas::editor_flow::workspace::edit() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L23)
 
 Enforce the session's thread affinity.
 
@@ -40,7 +40,7 @@ Enforce the session's thread affinity.
 void atlas::editor_flow::workspace::select(item_ref item, bool extend=false)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L24)
 
 Transient bounded multi-selection.
 
@@ -52,7 +52,7 @@ Transient bounded multi-selection.
 std::vector< item_ref > atlas::editor_flow::workspace::selection() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L25)
 
 Prune removed items after undo.
 
@@ -64,7 +64,7 @@ Prune removed items after undo.
 point atlas::editor_flow::workspace::position(const item_ref &item) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L26)
 
 Include uncommitted drag delta.
 
@@ -76,7 +76,7 @@ Include uncommitted drag delta.
 void atlas::editor_flow::workspace::begin_move()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L27)
 
 Capture selected layout and exact authored revision.
 
@@ -88,7 +88,7 @@ Capture selected layout and exact authored revision.
 void atlas::editor_flow::workspace::move_by(point delta)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L28)
 
 Replace graph-space displacement from gesture origin.
 
@@ -100,7 +100,7 @@ Replace graph-space displacement from gesture origin.
 void atlas::editor_flow::workspace::end_move(bool cancel=false)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L29)
 
 One revision on release, none on cancel.
 
@@ -112,7 +112,7 @@ One revision on release, none on cancel.
 void atlas::editor_flow::workspace::pan(point delta)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L30)
 
 View-only movement does not dirty the document.
 
@@ -124,7 +124,7 @@ View-only movement does not dirty the document.
 void atlas::editor_flow::workspace::zoom_at(double factor, point anchor)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L31)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L31)
 
 Keep the anchor's graph coordinate fixed.
 
@@ -136,7 +136,7 @@ Keep the anchor's graph coordinate fixed.
 point atlas::editor_flow::workspace::to_graph(point view) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L32)
 
 Inverse view transform.
 
@@ -148,7 +148,7 @@ Inverse view transform.
 point atlas::editor_flow::workspace::to_view(point graph) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L33)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L33)
 
 Forward view transform.
 
@@ -160,7 +160,7 @@ Forward view transform.
 double atlas::editor_flow::workspace::zoom() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L34)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L34)
 
 Bounded scale from 0.25 to 4.
 
@@ -172,7 +172,7 @@ Bounded scale from 0.25 to 4.
 void atlas::editor_flow::workspace::add_region(ui_content::flow_region region)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L35)
 
 Add an editable region declaration.
 
@@ -184,7 +184,7 @@ Add an editable region declaration.
 void atlas::editor_flow::workspace::add_screen(ui_content::flow_screen screen, point at, std::string label={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L36)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L36)
 
 Reject incompatible asset kinds.
 
@@ -196,7 +196,7 @@ Reject incompatible asset kinds.
 void atlas::editor_flow::workspace::connect(ui_content::flow_transition route)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L38)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L38)
 
 Stable ID, same-region permissions.
 
@@ -208,7 +208,7 @@ Stable ID, same-region permissions.
 void atlas::editor_flow::workspace::update_region(ui_content::flow_region region)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L39)
 
 Preserve region identity.
 
@@ -220,7 +220,7 @@ Preserve region identity.
 void atlas::editor_flow::workspace::update_screen(ui_content::flow_screen screen)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L40)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L40)
 
 Preserve node identity.
 
@@ -232,7 +232,7 @@ Preserve node identity.
 void atlas::editor_flow::workspace::update_transition(ui_content::flow_transition route)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L41)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L41)
 
 Preserve route identity.
 
@@ -244,7 +244,7 @@ Preserve route identity.
 void atlas::editor_flow::workspace::rename(item_ref item, std::string label)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L42)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L42)
 
 Captions never rename references.
 
@@ -256,7 +256,7 @@ Captions never rename references.
 void atlas::editor_flow::workspace::erase_selection()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L43)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L43)
 
 Remove selected declarations and dependent links atomically.
 
@@ -268,7 +268,7 @@ Remove selected declarations and dependent links atomically.
 std::vector< ui_content::flow_transition > atlas::editor_flow::workspace::routes(std::string_view source) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L45)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L45)
 
 Only outgoing permissions, in authored order.
 

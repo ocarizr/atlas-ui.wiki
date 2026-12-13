@@ -2,7 +2,7 @@
 
 [Library index](library-mvvm_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_binary.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_binary.hpp#L18)
 
 
 

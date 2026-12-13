@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/ui/include/atlas/ui/commands.hpp#L103)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/ui/include/atlas/ui/commands.hpp#L103)
 
 A repeated frame-local write; last-writer fallback remains an unresolved warning.
 
@@ -16,7 +16,7 @@ A repeated frame-local write; last-writer fallback remains an unresolved warning
 property_write atlas::ui::command_conflict::previous
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/ui/include/atlas/ui/commands.hpp#L105)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/ui/include/atlas/ui/commands.hpp#L105)
 
 Immediately preceding write to this key in frame order.
 
@@ -28,7 +28,7 @@ Immediately preceding write to this key in frame order.
 property_write atlas::ui::command_conflict::replacement
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/ui/include/atlas/ui/commands.hpp#L106)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/ui/include/atlas/ui/commands.hpp#L106)
 
 Last write, selected for the current batch.
 
@@ -40,7 +40,7 @@ Last write, selected for the current batch.
 std::size_t atlas::ui::command_conflict::writes_this_frame = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c61f8e273a56b230da25ed691ba9447efa1357a2/libs/ui/include/atlas/ui/commands.hpp#L107)
+[Source](https://github.com/ocarizr/atlas-ui/blob/03328e66a1d06d9278607a8f0479f5150c2f9386/libs/ui/include/atlas/ui/commands.hpp#L107)
 
 Includes identical writes and earlier sealed batches.
 
