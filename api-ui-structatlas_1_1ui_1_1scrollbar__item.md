@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/ui/include/atlas/ui/scrollbar.hpp#L49)
+[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/ui/include/atlas/ui/scrollbar.hpp#L49)
 
 Sparse scrollbar output with full identity validation.
 
@@ -16,7 +16,7 @@ Sparse scrollbar output with full identity validation.
 element_handle atlas::ui::scrollbar_item::target
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/ui/include/atlas/ui/scrollbar.hpp#L51)
+[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/ui/include/atlas/ui/scrollbar.hpp#L51)
 
 Chrome element identity.
 
@@ -28,7 +28,7 @@ Chrome element identity.
 scrollbar_geometry atlas::ui::scrollbar_item::geometry
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/ui/include/atlas/ui/scrollbar.hpp#L52)
+[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/ui/include/atlas/ui/scrollbar.hpp#L52)
 
 Derived immutable presentation.
 

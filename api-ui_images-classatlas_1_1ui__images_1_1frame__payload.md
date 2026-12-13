@@ -2,7 +2,7 @@
 
 [Library index](library-ui_images)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L11)
+[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L11)
 
 No native objects are destroyed on the handoff thread.
 
@@ -16,7 +16,7 @@ No native objects are destroyed on the handoff thread.
 const ui::paint_snapshot atlas::ui_images::frame_payload::paint
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L19)
+[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L19)
 
 Ordered geometry.
 
@@ -28,7 +28,7 @@ Ordered geometry.
 const image_frame atlas::ui_images::frame_payload::images
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L20)
 
 Image states corresponding to the submitted UI.
 
@@ -42,7 +42,7 @@ Image states corresponding to the submitted UI.
 atlas::ui_images::frame_payload::frame_payload(ui::paint_snapshot paint, image_frame images)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L14)
 
 Retain immutable CPU values and decoded leases through render consumption.
 

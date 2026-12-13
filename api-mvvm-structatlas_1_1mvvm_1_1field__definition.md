@@ -2,7 +2,7 @@
 
 [Library index](library-mvvm)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/mvvm/include/atlas/mvvm/schema.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/mvvm/include/atlas/mvvm/schema.hpp#L29)
 
 Editor-owned field description; changes require compiling a new schema.
 
@@ -16,7 +16,7 @@ Editor-owned field description; changes require compiling a new schema.
 std::string atlas::mvvm::field_definition::name
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/mvvm/include/atlas/mvvm/schema.hpp#L31)
+[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/mvvm/include/atlas/mvvm/schema.hpp#L31)
 
 Unique field name, resolved once at binding setup.
 
@@ -28,7 +28,7 @@ Unique field name, resolved once at binding setup.
 value atlas::mvvm::field_definition::initial
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/mvvm/include/atlas/mvvm/schema.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/mvvm/include/atlas/mvvm/schema.hpp#L32)
 
 Typed default; no native class declaration is required.
 

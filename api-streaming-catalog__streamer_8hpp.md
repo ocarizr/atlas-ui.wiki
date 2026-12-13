@@ -2,7 +2,7 @@
 
 [Library index](library-streaming)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L1)
 
 Typed catalog mounts and generation-stamped reads over the existing streamer.
 
@@ -17,6 +17,10 @@ Typed catalog mounts and generation-stamped reads over the existing streamer.
 - [atlas::streaming::typed_read_request](api-streaming-structatlas_1_1streaming_1_1typed__read__request)
 
 - [atlas::streaming::read_stamp](api-streaming-structatlas_1_1streaming_1_1read__stamp)
+
+- [atlas::streaming::asset_metadata](api-streaming-structatlas_1_1streaming_1_1asset__metadata)
+
+- [atlas::streaming::full_read_request](api-streaming-structatlas_1_1streaming_1_1full__read__request)
 
 - [atlas::streaming::catalog_streamer](api-streaming-classatlas_1_1streaming_1_1catalog__streamer)
 

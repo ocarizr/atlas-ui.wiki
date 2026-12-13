@@ -10,7 +10,7 @@ concept atlas::jobs::detail::completion_data_function =
     std::same_as<std::invoke_result_t<Function&, job_context&, const task_handle&, Data&>, void>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L80)
+[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L80)
 
 Capture-free notification additionally receiving its explicit retained input.
 

@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/streaming)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/streaming)
 
 - [asset_streamer.hpp](api-streaming-asset__streamer_8hpp) (file)
 - [catalog_streamer.hpp](api-streaming-catalog__streamer_8hpp) (file)
@@ -14,8 +14,10 @@
 - [atlas::streaming](api-streaming-namespaceatlas_1_1streaming) (namespace)
 - [atlas::streaming::detail](api-streaming-namespaceatlas_1_1streaming_1_1detail) (namespace)
 - [std](api-streaming-namespacestd) (namespace)
+- [atlas::streaming::asset_metadata](api-streaming-structatlas_1_1streaming_1_1asset__metadata) (struct)
 - [atlas::streaming::asset_route](api-streaming-structatlas_1_1streaming_1_1asset__route) (struct)
 - [atlas::streaming::bundle_mount](api-streaming-structatlas_1_1streaming_1_1bundle__mount) (struct)
+- [atlas::streaming::full_read_request](api-streaming-structatlas_1_1streaming_1_1full__read__request) (struct)
 - [atlas::streaming::loose_file_asset](api-streaming-structatlas_1_1streaming_1_1loose__file__asset) (struct)
 - [atlas::streaming::memory_asset](api-streaming-structatlas_1_1streaming_1_1memory__asset) (struct)
 - [atlas::streaming::read_options](api-streaming-structatlas_1_1streaming_1_1read__options) (struct)

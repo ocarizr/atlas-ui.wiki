@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/ui/include/atlas/ui/panel_layout.hpp#L33)
+[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/ui/include/atlas/ui/panel_layout.hpp#L33)
 
 Default insertion-ordered panel.
 
@@ -16,7 +16,7 @@ Default insertion-ordered panel.
 bool atlas::ui::overlay_layout::operator==(const overlay_layout &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/ui/include/atlas/ui/panel_layout.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/ui/include/atlas/ui/panel_layout.hpp#L35)
 
 Shared content rectangle.
 

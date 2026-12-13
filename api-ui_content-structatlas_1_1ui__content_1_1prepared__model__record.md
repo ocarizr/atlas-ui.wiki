@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/ui_content/include/atlas/ui_content/prepared.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/ui_content/include/atlas/ui_content/prepared.hpp#L26)
 
 Immutable ViewModel schema whose identity and revision remain catalog-backed.
 
@@ -16,7 +16,7 @@ Immutable ViewModel schema whose identity and revision remain catalog-backed.
 assets::asset_ref atlas::ui_content::prepared_model_record::source
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/ui_content/include/atlas/ui_content/prepared.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/ui_content/include/atlas/ui_content/prepared.hpp#L28)
 
 Shared source for any number of named model contexts.
 
@@ -28,7 +28,7 @@ Shared source for any number of named model contexts.
 std::optional<mvvm::schema> atlas::ui_content::prepared_model_record::value
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/ui_content/include/atlas/ui_content/prepared.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/ui_content/include/atlas/ui_content/prepared.hpp#L29)
 
 Validated schema owning fields and signal protocols.
 

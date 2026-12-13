@@ -2,7 +2,7 @@
 
 [Library index](library-input)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/input/include/atlas/input/events.hpp#L68)
+[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/input/include/atlas/input/events.hpp#L68)
 
 No subscription or SDK lifetime crosses this value boundary.
 
@@ -16,7 +16,7 @@ No subscription or SDK lifetime crosses this value boundary.
 std::array<event, 256> atlas::input::event_batch::events {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/input/include/atlas/input/events.hpp#L70)
+[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/input/include/atlas/input/events.hpp#L70)
 
 Bounded transport with no event allocation.
 
@@ -28,7 +28,7 @@ Bounded transport with no event allocation.
 std::size_t atlas::input::event_batch::count = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/input/include/atlas/input/events.hpp#L71)
+[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/input/include/atlas/input/events.hpp#L71)
 
 Initialized entries in FIFO order.
 
@@ -40,7 +40,7 @@ Initialized entries in FIFO order.
 bool atlas::input::event_batch::overflow = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/input/include/atlas/input/events.hpp#L72)
+[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/input/include/atlas/input/events.hpp#L72)
 
 Batch replaced with one source reset on overflow.
 
@@ -54,7 +54,7 @@ Batch replaced with one source reset on overflow.
 std::span< const event > atlas::input::event_batch::values() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/input/include/atlas/input/events.hpp#L75)
+[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/input/include/atlas/input/events.hpp#L75)
 
 Borrow only while this fixed transport remains alive.
 

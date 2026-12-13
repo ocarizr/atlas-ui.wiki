@@ -2,7 +2,7 @@
 
 [Library index](library-input)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/input/include/atlas/input/input_system.hpp#L42)
+[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/input/include/atlas/input/input_system.hpp#L42)
 
 Define between dispatch calls; definitions do not borrow name storage.
 
@@ -16,7 +16,7 @@ Define between dispatch calls; definitions do not borrow name storage.
 action_id atlas::input::action_definition::id
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/input/include/atlas/input/input_system.hpp#L44)
+[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/input/include/atlas/input/input_system.hpp#L44)
 
 Unique nonzero action identity.
 
@@ -28,7 +28,7 @@ Unique nonzero action identity.
 std::string_view atlas::input::action_definition::name
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/input/include/atlas/input/input_system.hpp#L45)
+[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/input/include/atlas/input/input_system.hpp#L45)
 
 Copied diagnostic name, at most 64 bytes.
 
@@ -40,7 +40,7 @@ Copied diagnostic name, at most 64 bytes.
 value_type atlas::input::action_definition::type = value_type::button
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/input/include/atlas/input/input_system.hpp#L46)
+[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/input/include/atlas/input/input_system.hpp#L46)
 
 Declared semantic shape.
 
@@ -52,7 +52,7 @@ Declared semantic shape.
 std::shared_ptr<const value_modifier> atlas::input::action_definition::modifier {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/input/include/atlas/input/input_system.hpp#L47)
+[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/input/include/atlas/input/input_system.hpp#L47)
 
 Optional post-aggregation transformation.
 
@@ -64,7 +64,7 @@ Optional post-aggregation transformation.
 std::shared_ptr<const input_trigger> atlas::input::action_definition::trigger {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/input/include/atlas/input/input_system.hpp#L48)
+[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/input/include/atlas/input/input_system.hpp#L48)
 
 Null selects ordinary press/value behavior.
 

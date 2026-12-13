@@ -2,7 +2,7 @@
 
 [Library index](library-asset_bundles)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L21)
+[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L21)
 
 One borrowed generation in the exact root closure, stable throughout the call.
 
@@ -16,7 +16,7 @@ One borrowed generation in the exact root closure, stable throughout the call.
 assets::asset_ref atlas::asset_bundles::payload::source
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L23)
 
 Typed catalog identity.
 
@@ -28,7 +28,7 @@ Typed catalog identity.
 std::uint64_t atlas::asset_bundles::payload::revision
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L24)
 
 Expected authored revision.
 
@@ -40,7 +40,7 @@ Expected authored revision.
 std::span<const std::byte> atlas::asset_bundles::payload::bytes
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L25)
 
 Original or prepared logical bytes.
 
@@ -52,7 +52,7 @@ Original or prepared logical bytes.
 std::string_view atlas::asset_bundles::payload::context {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L26)
 
 Placement key, compared bytewise.
 
@@ -64,7 +64,7 @@ Placement key, compared bytewise.
 representation atlas::asset_bundles::payload::form = representation::original
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/78f376db5e30eb15215b9666e39a8d1cb600a8a7/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L27)
 
 Stored representation before encoding.
 
