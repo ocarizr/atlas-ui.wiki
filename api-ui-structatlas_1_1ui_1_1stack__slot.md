@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/ui/include/atlas/ui/stack_layout.hpp#L36)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/ui/include/atlas/ui/stack_layout.hpp#L36)
 
 Shared by horizontal/vertical relationships; no paint depth is encoded here.
 
@@ -16,7 +16,7 @@ Shared by horizontal/vertical relationships; no paint depth is encoded here.
 std::int32_t atlas::ui::stack_slot::order = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/ui/include/atlas/ui/stack_layout.hpp#L38)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/ui/include/atlas/ui/stack_layout.hpp#L38)
 
 Ascending key; ties retain sibling insertion order.
 
@@ -28,7 +28,7 @@ Ascending key; ties retain sibling insertion order.
 float atlas::ui::stack_slot::grow = 1
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/ui/include/atlas/ui/stack_layout.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/ui/include/atlas/ui/stack_layout.hpp#L39)
 
 Finite nonnegative surplus weight; zero opts out.
 
@@ -40,7 +40,7 @@ Finite nonnegative surplus weight; zero opts out.
 float atlas::ui::stack_slot::shrink = 1
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/ui/include/atlas/ui/stack_layout.hpp#L40)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/ui/include/atlas/ui/stack_layout.hpp#L40)
 
 Finite nonnegative deficit weight; zero opts out.
 
@@ -54,7 +54,7 @@ Finite nonnegative deficit weight; zero opts out.
 bool atlas::ui::stack_slot::operator==(const stack_slot &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/ui/include/atlas/ui/stack_layout.hpp#L41)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/ui/include/atlas/ui/stack_layout.hpp#L41)
 
 Exact override/cache equality.
 

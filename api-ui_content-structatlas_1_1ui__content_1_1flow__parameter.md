@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/ui_content/include/atlas/ui_content/flow.hpp#L55)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/ui_content/include/atlas/ui_content/flow.hpp#L55)
 
 Host-owned state can supply updated values before asking for navigation.
 
@@ -16,7 +16,7 @@ Host-owned state can supply updated values before asking for navigation.
 std::string atlas::ui_content::flow_parameter::id
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/ui_content/include/atlas/ui_content/flow.hpp#L57)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/ui_content/include/atlas/ui_content/flow.hpp#L57)
 
 Stable parameter name.
 
@@ -28,7 +28,7 @@ Stable parameter name.
 mvvm::value atlas::ui_content::flow_parameter::value
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/ui_content/include/atlas/ui_content/flow.hpp#L58)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/ui_content/include/atlas/ui_content/flow.hpp#L58)
 
 Typed initial value.
 

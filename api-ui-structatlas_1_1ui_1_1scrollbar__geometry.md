@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/ui/include/atlas/ui/scrollbar.hpp#L36)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/ui/include/atlas/ui/scrollbar.hpp#L36)
 
 Derived track/thumb state before the element's presentation transform.
 
@@ -16,7 +16,7 @@ Derived track/thumb state before the element's presentation transform.
 element_handle atlas::ui::scrollbar_geometry::viewport {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/ui/include/atlas/ui/scrollbar.hpp#L38)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/ui/include/atlas/ui/scrollbar.hpp#L38)
 
 Controlled scroll-owner identity.
 
@@ -28,7 +28,7 @@ Controlled scroll-owner identity.
 scroll_axis atlas::ui::scrollbar_geometry::axis = scroll_axis::vertical
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/ui/include/atlas/ui/scrollbar.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/ui/include/atlas/ui/scrollbar.hpp#L39)
 
 Axis shared by paint and pointer input.
 
@@ -40,7 +40,7 @@ Axis shared by paint and pointer input.
 layout_rect atlas::ui::scrollbar_geometry::track {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/ui/include/atlas/ui/scrollbar.hpp#L40)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/ui/include/atlas/ui/scrollbar.hpp#L40)
 
 Chrome element border, in layout coordinates.
 
@@ -52,7 +52,7 @@ Chrome element border, in layout coordinates.
 layout_rect atlas::ui::scrollbar_geometry::thumb {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/ui/include/atlas/ui/scrollbar.hpp#L41)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/ui/include/atlas/ui/scrollbar.hpp#L41)
 
 Finite contained thumb; zero-range uses the entire track.
 
@@ -64,7 +64,7 @@ Finite contained thumb; zero-range uses the entire track.
 bool atlas::ui::scrollbar_geometry::visible = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/ui/include/atlas/ui/scrollbar.hpp#L42)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/ui/include/atlas/ui/scrollbar.hpp#L42)
 
 Includes the zero-range authoring policy.
 
@@ -76,7 +76,7 @@ Includes the zero-range authoring policy.
 bool atlas::ui::scrollbar_geometry::enabled = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/ui/include/atlas/ui/scrollbar.hpp#L43)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/ui/include/atlas/ui/scrollbar.hpp#L43)
 
 Positive range and nonzero finite track travel.
 
@@ -88,7 +88,7 @@ Positive range and nonzero finite track travel.
 std::array<float, 4> atlas::ui::scrollbar_geometry::color {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/ui/include/atlas/ui/scrollbar.hpp#L44)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/ui/include/atlas/ui/scrollbar.hpp#L44)
 
 Retained thumb tint.
 
@@ -102,7 +102,7 @@ Retained thumb tint.
 bool atlas::ui::scrollbar_geometry::operator==(const scrollbar_geometry &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/ui/include/atlas/ui/scrollbar.hpp#L45)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/ui/include/atlas/ui/scrollbar.hpp#L45)
 
 Exact numeric comparison.
 

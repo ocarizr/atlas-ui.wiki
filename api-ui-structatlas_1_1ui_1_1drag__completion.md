@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/ui/include/atlas/ui/drag_drop.hpp#L130)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/ui/include/atlas/ui/drag_drop.hpp#L130)
 
 Last terminal outcome does not retain application payload data.
 
@@ -16,7 +16,7 @@ Last terminal outcome does not retain application payload data.
 std::uint64_t atlas::ui::drag_completion::transfer = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/ui/include/atlas/ui/drag_drop.hpp#L132)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/ui/include/atlas/ui/drag_drop.hpp#L132)
 
 Zero for a gesture cancelled before requesting a transfer.
 
@@ -28,7 +28,7 @@ Zero for a gesture cancelled before requesting a transfer.
 bool atlas::ui::drag_completion::committed = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/ui/include/atlas/ui/drag_drop.hpp#L133)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/ui/include/atlas/ui/drag_drop.hpp#L133)
 
 True only after application confirmation.
 
@@ -40,7 +40,7 @@ True only after application confirmation.
 drag_cancel_reason atlas::ui::drag_completion::reason = drag_cancel_reason::none
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/ui/include/atlas/ui/drag_drop.hpp#L134)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/ui/include/atlas/ui/drag_drop.hpp#L134)
 
 Cancellation or success.
 

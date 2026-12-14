@@ -2,7 +2,7 @@
 
 [Library index](library-asset_bundles)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L54)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L70)
 
 Complete value owned by the caller after successful validation.
 
@@ -16,7 +16,7 @@ Complete value owned by the caller after successful validation.
 buffer atlas::asset_bundles::package::manifest
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L56)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L72)
 
 Single binary route index.
 
@@ -28,7 +28,7 @@ Single binary route index.
 std::vector<member> atlas::asset_bundles::package::members
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L57)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L73)
 
 Files ordered by member ID.
 
@@ -42,7 +42,7 @@ Files ordered by member ID.
 bool atlas::asset_bundles::package::operator==(const package &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L58)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L74)
 
 Exact build equality.
 

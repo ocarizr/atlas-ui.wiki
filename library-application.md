@@ -2,10 +2,14 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/application)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/192db3dadfc62b69563d10d524f121241f141b8d/libs/application)
 
+- [bundle_settings.hpp](api-application-bundle__settings_8hpp) (file)
 - [atlas::application::project_descriptor](api-application-classatlas_1_1application_1_1project__descriptor) (class)
 - [entry_point.hpp](api-application-entry__point_8hpp) (file)
 - [atlas](api-application-namespaceatlas) (namespace)
 - [atlas::application](api-application-namespaceatlas_1_1application) (namespace)
+- [atlas::application::detail](api-application-namespaceatlas_1_1application_1_1detail) (namespace)
 - [project_descriptor.hpp](api-application-project__descriptor_8hpp) (file)
+- [runtime_literal.hpp](api-application-runtime__literal_8hpp) (file)
+- [atlas::application::bundle_settings](api-application-structatlas_1_1application_1_1bundle__settings) (struct)

@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/ui/include/atlas/ui/drag_drop.hpp#L150)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/ui/include/atlas/ui/drag_drop.hpp#L150)
 
 Shared window metadata bounds, independent of each input owner's callback budget.
 
@@ -16,7 +16,7 @@ Shared window metadata bounds, independent of each input owner's callback budget
 std::size_t atlas::ui::drag_limits::max_views = 64
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/ui/include/atlas/ui/drag_drop.hpp#L152)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/ui/include/atlas/ui/drag_drop.hpp#L152)
 
 Simultaneously admitted input contexts.
 
@@ -28,7 +28,7 @@ Simultaneously admitted input contexts.
 std::size_t atlas::ui::drag_limits::max_queries = 65536
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/ui/include/atlas/ui/drag_drop.hpp#L153)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/ui/include/atlas/ui/drag_drop.hpp#L153)
 
 Candidate/policy visits per domain frame.
 

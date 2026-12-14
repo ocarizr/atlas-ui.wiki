@@ -2,7 +2,7 @@
 
 [Library index](library-scripting)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/scripting/include/atlas/scripting/domain.hpp#L54)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/scripting/include/atlas/scripting/domain.hpp#L54)
 
 Domain observations; Lua bytes aggregate all instances, excluding host metadata.
 
@@ -16,7 +16,7 @@ Domain observations; Lua bytes aggregate all instances, excluding host metadata.
 std::uint64_t atlas::scripting::domain_statistics::frame = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/scripting/include/atlas/scripting/domain.hpp#L56)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/scripting/include/atlas/scripting/domain.hpp#L56)
 
 Last admitted logical frame.
 
@@ -28,7 +28,7 @@ Last admitted logical frame.
 std::size_t atlas::scripting::domain_statistics::instances = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/scripting/include/atlas/scripting/domain.hpp#L57)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/scripting/include/atlas/scripting/domain.hpp#L57)
 
 Retained behavior registrations.
 
@@ -40,7 +40,7 @@ Retained behavior registrations.
 std::size_t atlas::scripting::domain_statistics::enabled = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/scripting/include/atlas/scripting/domain.hpp#L58)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/scripting/include/atlas/scripting/domain.hpp#L58)
 
 Active behavior registrations.
 
@@ -52,7 +52,7 @@ Active behavior registrations.
 std::size_t atlas::scripting::domain_statistics::interpreters = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/scripting/include/atlas/scripting/domain.hpp#L59)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/scripting/include/atlas/scripting/domain.hpp#L59)
 
 At most one physical interpreter.
 
@@ -64,7 +64,7 @@ At most one physical interpreter.
 std::size_t atlas::scripting::domain_statistics::lua_bytes = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/scripting/include/atlas/scripting/domain.hpp#L60)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/scripting/include/atlas/scripting/domain.hpp#L60)
 
 Requested live Lua allocation bytes.
 
@@ -76,7 +76,7 @@ Requested live Lua allocation bytes.
 std::size_t atlas::scripting::domain_statistics::lua_peak_bytes = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/scripting/include/atlas/scripting/domain.hpp#L61)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/scripting/include/atlas/scripting/domain.hpp#L61)
 
 Peak aggregate Lua allocation bytes.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-streaming)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L21)
 
 Explicit runtime selection of a read-only bundle package.
 
@@ -16,7 +16,7 @@ Explicit runtime selection of a read-only bundle package.
 std::filesystem::path atlas::streaming::bundle_mount::directory
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L24)
 
 Existing absolute package directory authorized by the host.
 
@@ -28,7 +28,7 @@ Existing absolute package directory authorized by the host.
 std::filesystem::path atlas::streaming::bundle_mount::manifest
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L25)
 
 Manifest path relative to the package directory.
 
@@ -41,7 +41,43 @@ std::size_t atlas::streaming::bundle_mount::max_manifest_bytes {std::size_t{8} *
                                    1024}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L26)
 
 Maximum acquired manifest extent.
+
+<a name="structatlas_1_1streaming_1_1bundle__mount_1aeee0c76b654428c13f38b1934d37a9c8"></a>
+
+### `keys`
+
+```cpp
+asset_crypto::key_provider atlas::streaming::bundle_mount::keys {}
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L28)
+
+Explicit project-scoped credentials.
+
+<a name="structatlas_1_1streaming_1_1bundle__mount_1a6ff11680696629d6cc2da74fb23588ea"></a>
+
+### `require_encryption`
+
+```cpp
+bool atlas::streaming::bundle_mount::require_encryption {}
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L29)
+
+Reject replacement by a plain package.
+
+<a name="structatlas_1_1streaming_1_1bundle__mount_1a8d8fb34655ec7fab6a32c7ee89fb48e9"></a>
+
+### `expected_space`
+
+```cpp
+std::optional<assets::namespace_id> atlas::streaming::bundle_mount::expected_space {}
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L30)
+
+Trusted project identity, if pinned.
 

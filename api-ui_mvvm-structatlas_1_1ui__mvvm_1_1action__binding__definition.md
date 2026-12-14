@@ -2,7 +2,7 @@
 
 [Library index](library-ui_mvvm)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/ui_mvvm/include/atlas/ui_mvvm/action_handler.hpp#L11)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/ui_mvvm/include/atlas/ui_mvvm/action_handler.hpp#L11)
 
 Serializable binding data; UI document persistence remains the UI content boundary.
 
@@ -16,7 +16,7 @@ Serializable binding data; UI document persistence remains the UI content bounda
 ui::event_kind atlas::ui_mvvm::action_binding_definition::event = ui::event_kind::pointer_up
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/ui_mvvm/include/atlas/ui_mvvm/action_handler.hpp#L13)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/ui_mvvm/include/atlas/ui_mvvm/action_handler.hpp#L13)
 
 Authored UI trigger.
 
@@ -28,7 +28,7 @@ Authored UI trigger.
 std::string atlas::ui_mvvm::action_binding_definition::action
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/ui_mvvm/include/atlas/ui_mvvm/action_handler.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/ui_mvvm/include/atlas/ui_mvvm/action_handler.hpp#L14)
 
 Named ViewModel action resolved once at setup.
 
@@ -40,7 +40,7 @@ Named ViewModel action resolved once at setup.
 std::vector<mvvm::value> atlas::ui_mvvm::action_binding_definition::arguments {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/ui_mvvm/include/atlas/ui_mvvm/action_handler.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/ui_mvvm/include/atlas/ui_mvvm/action_handler.hpp#L15)
 
 Owned typed constant payload.
 
@@ -52,7 +52,7 @@ Owned typed constant payload.
 ui::route_phase atlas::ui_mvvm::action_binding_definition::route = ui::route_phase::target
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/ui_mvvm/include/atlas/ui_mvvm/action_handler.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/ui_mvvm/include/atlas/ui_mvvm/action_handler.hpp#L16)
 
 Explicit propagation stage.
 
@@ -64,7 +64,7 @@ Explicit propagation stage.
 std::uint32_t atlas::ui_mvvm::action_binding_definition::input_action = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/ui_mvvm/include/atlas/ui_mvvm/action_handler.hpp#L17)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/ui_mvvm/include/atlas/ui_mvvm/action_handler.hpp#L17)
 
 Required semantic input ID for event_kind::action.
 
@@ -77,7 +77,7 @@ input::action_phase atlas::ui_mvvm::action_binding_definition::input_phase =
 input::action_phase::performed
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/ui_mvvm/include/atlas/ui_mvvm/action_handler.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/ui_mvvm/include/atlas/ui_mvvm/action_handler.hpp#L18)
 
 Semantic input phase filter.
 

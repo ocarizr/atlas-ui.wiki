@@ -2,7 +2,7 @@
 
 [Library index](library-jobs_diagnostics)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/jobs_diagnostics/include/atlas/jobs_diagnostics/causal_trace.hpp#L13)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/jobs_diagnostics/include/atlas/jobs_diagnostics/causal_trace.hpp#L13)
 
 Borrow one immutable snapshot and assign application-owned batch/frame provenance.
 
@@ -16,7 +16,7 @@ Borrow one immutable snapshot and assign application-owned batch/frame provenanc
 const jobs::job_trace_report& atlas::jobs_diagnostics::causal_capture::report
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/jobs_diagnostics/include/atlas/jobs_diagnostics/causal_trace.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/jobs_diagnostics/include/atlas/jobs_diagnostics/causal_trace.hpp#L15)
 
 Snapshot must outlive synchronous export.
 
@@ -28,7 +28,7 @@ Snapshot must outlive synchronous export.
 std::uint64_t atlas::jobs_diagnostics::causal_capture::batch_id {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/jobs_diagnostics/include/atlas/jobs_diagnostics/causal_trace.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/jobs_diagnostics/include/atlas/jobs_diagnostics/causal_trace.hpp#L16)
 
 Optional caller correlation; zero means unspecified.
 

@@ -2,10 +2,11 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/asset_bundles)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/192db3dadfc62b69563d10d524f121241f141b8d/libs/asset_bundles)
 
 - [atlas](api-asset_bundles-namespaceatlas) (namespace)
 - [atlas::asset_bundles](api-asset_bundles-namespaceatlas_1_1asset__bundles) (namespace)
+- [atlas::asset_bundles::encryption](api-asset_bundles-structatlas_1_1asset__bundles_1_1encryption) (struct)
 - [atlas::asset_bundles::member](api-asset_bundles-structatlas_1_1asset__bundles_1_1member) (struct)
 - [atlas::asset_bundles::options](api-asset_bundles-structatlas_1_1asset__bundles_1_1options) (struct)
 - [atlas::asset_bundles::package](api-asset_bundles-structatlas_1_1asset__bundles_1_1package) (struct)

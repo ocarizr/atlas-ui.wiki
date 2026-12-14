@@ -5,6 +5,7 @@
 - [application](library-application)
 - [asset_bundles](library-asset_bundles)
 - [asset_catalog](library-asset_catalog)
+- [asset_crypto](library-asset_crypto)
 - [diagnostics](library-diagnostics)
 - [editor_flow](library-editor_flow)
 - [input](library-input)

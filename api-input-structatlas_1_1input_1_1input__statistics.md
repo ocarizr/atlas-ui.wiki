@@ -2,7 +2,7 @@
 
 [Library index](library-input)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/input/include/atlas/input/input_system.hpp#L114)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/input/include/atlas/input/input_system.hpp#L114)
 
 Observations of the most recently admitted dispatch.
 
@@ -16,7 +16,7 @@ Observations of the most recently admitted dispatch.
 std::uint64_t atlas::input::input_statistics::frame = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/input/include/atlas/input/input_system.hpp#L116)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/input/include/atlas/input/input_system.hpp#L116)
 
 Last admitted dispatch.
 
@@ -28,7 +28,7 @@ Last admitted dispatch.
 std::size_t atlas::input::input_statistics::events = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/input/include/atlas/input/input_system.hpp#L117)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/input/include/atlas/input/input_system.hpp#L117)
 
 Processed normalized packets.
 
@@ -40,7 +40,7 @@ Processed normalized packets.
 std::size_t atlas::input::input_statistics::callbacks = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/input/include/atlas/input/input_system.hpp#L118)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/input/include/atlas/input/input_system.hpp#L118)
 
 Callback attempts in the last dispatch.
 
@@ -52,7 +52,7 @@ Callback attempts in the last dispatch.
 bool atlas::input::input_statistics::failed = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/input/include/atlas/input/input_system.hpp#L119)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/input/include/atlas/input/input_system.hpp#L119)
 
 Dispatch requires explicit reset after callback/processor failure.
 

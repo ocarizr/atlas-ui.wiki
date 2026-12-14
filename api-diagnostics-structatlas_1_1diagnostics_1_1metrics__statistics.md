@@ -2,7 +2,7 @@
 
 [Library index](library-diagnostics)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L70)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L70)
 
 Observational metric admission, rejection, cardinality-loss and export counts.
 
@@ -16,7 +16,7 @@ Observational metric admission, rejection, cardinality-loss and export counts.
 std::size_t atlas::diagnostics::metrics_statistics::series {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L73)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L73)
 
 Current number of retained metric name/dimension combinations.
 
@@ -28,7 +28,7 @@ Current number of retained metric name/dimension combinations.
 std::uint64_t atlas::diagnostics::metrics_statistics::accepted {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L75)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L75)
 
 Total successfully applied observations.
 
@@ -40,7 +40,7 @@ Total successfully applied observations.
 std::uint64_t atlas::diagnostics::metrics_statistics::rejected {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L77)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L77)
 
 Total rejected invalid observations.
 
@@ -52,7 +52,7 @@ Total rejected invalid observations.
 std::uint64_t atlas::diagnostics::metrics_statistics::dropped {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L79)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L79)
 
 Total observations dropped due to capacity limits.
 
@@ -64,7 +64,7 @@ Total observations dropped due to capacity limits.
 std::uint64_t atlas::diagnostics::metrics_statistics::exported {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L81)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L81)
 
 Total successful snapshot reports.
 
@@ -76,7 +76,7 @@ Total successful snapshot reports.
 std::uint64_t atlas::diagnostics::metrics_statistics::export_errors {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L83)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L83)
 
 Total failed snapshot reports.
 

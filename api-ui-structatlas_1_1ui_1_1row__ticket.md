@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/ui/include/atlas/ui/virtual_list.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/ui/include/atlas/ui/virtual_list.hpp#L15)
 
 Validate late completions on the owner before applying any row-specific data.
 
@@ -16,7 +16,7 @@ Validate late completions on the owner before applying any row-specific data.
 item_key atlas::ui::row_ticket::key = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/ui/include/atlas/ui/virtual_list.hpp#L17)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/ui/include/atlas/ui/virtual_list.hpp#L17)
 
 Stable logical identity.
 
@@ -28,7 +28,7 @@ Stable logical identity.
 std::uint64_t atlas::ui::row_ticket::generation = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/ui/include/atlas/ui/virtual_list.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/ui/include/atlas/ui/virtual_list.hpp#L18)
 
 Burned on every attempted binding, including failed attempts.
 
@@ -40,7 +40,7 @@ Burned on every attempted binding, including failed attempts.
 element_handle atlas::ui::row_ticket::root {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/ui/include/atlas/ui/virtual_list.hpp#L19)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/ui/include/atlas/ui/virtual_list.hpp#L19)
 
 Physical identity, never sufficient alone for async validation.
 
@@ -54,7 +54,7 @@ Physical identity, never sufficient alone for async validation.
 bool atlas::ui::row_ticket::operator==(const row_ticket &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/ui/include/atlas/ui/virtual_list.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/ui/include/atlas/ui/virtual_list.hpp#L20)
 
 Compare all binding identity fields.
 

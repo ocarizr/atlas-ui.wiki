@@ -2,11 +2,13 @@
 
 [Library index](library-asset_bundles)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L10)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L12)
 
 
 
 - [atlas::asset_bundles::payload](api-asset_bundles-structatlas_1_1asset__bundles_1_1payload)
+
+- [atlas::asset_bundles::encryption](api-asset_bundles-structatlas_1_1asset__bundles_1_1encryption)
 
 - [atlas::asset_bundles::options](api-asset_bundles-structatlas_1_1asset__bundles_1_1options)
 
@@ -24,7 +26,7 @@
 representation
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L16)
 
 Select original bytes or the type's validated prepared envelope.
 
@@ -48,7 +50,7 @@ Validated typed binary envelope.
 compression
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L31)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L33)
 
 Optional lossless storage profiles.
 
@@ -74,45 +76,45 @@ Store beneficial Zstandard frames before Base64 encoding.
 using atlas::asset_bundles::buffer = std::vector<std::byte>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L12)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L14)
 
 Owned binary output.
 
 ## Func
 
-<a name="writer_8hpp_1acb3c6cacc12924c6239cf1e3b4603a5e"></a>
+<a name="writer_8hpp_1aa19888abfd7e05023678440cdf764b72"></a>
 
 ### `validate_inputs`
 
 ```cpp
-void atlas::asset_bundles::validate_inputs(const assets::catalog &snapshot, std::span< const assets::asset_ref > roots, std::span< const payload > inputs, options profile={})
+void atlas::asset_bundles::validate_inputs(const assets::catalog &snapshot, std::span< const assets::asset_ref > roots, std::span< const payload > inputs, const options &profile={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L62)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L78)
 
 Validate the selected payloads and placement without allocating bundle members.
 
-<a name="writer_8hpp_1ada3e707dedc6d69222fee8d2a9cf2881"></a>
+<a name="writer_8hpp_1a8b4901dcc03ff93d712080ae05262abd"></a>
 
 ### `write`
 
 ```cpp
-package atlas::asset_bundles::write(const assets::catalog &snapshot, std::span< const assets::asset_ref > roots, std::span< const payload > inputs, options profile={})
+package atlas::asset_bundles::write(const assets::catalog &snapshot, std::span< const assets::asset_ref > roots, std::span< const payload > inputs, const options &profile={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L67)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L83)
 
 Construct privately and validate before returning. Reject invalid inputs with invalid_argument.
 
-<a name="writer_8hpp_1a5be965e2c16b089a88f8290b3a7db4a8"></a>
+<a name="writer_8hpp_1aad280937bb08ceab66e13c6c7e96c7e2"></a>
 
 ### `validate`
 
 ```cpp
-void atlas::asset_bundles::validate(const package &candidate, const assets::catalog &snapshot, std::span< const assets::asset_ref > roots, std::span< const payload > inputs, options profile={})
+void atlas::asset_bundles::validate(const package &candidate, const assets::catalog &snapshot, std::span< const assets::asset_ref > roots, std::span< const payload > inputs, const options &profile={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L71)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L87)
 
 Verify exact canonical output against trusted build inputs without trusting file fields.
 

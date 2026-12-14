@@ -2,11 +2,13 @@
 
 [Library index](library-asset_bundles)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L1)
 
-Deterministic offline package construction from one catalog snapshot.
+Offline package construction from one catalog snapshot.
 
 - [atlas::asset_bundles::payload](api-asset_bundles-structatlas_1_1asset__bundles_1_1payload)
+
+- [atlas::asset_bundles::encryption](api-asset_bundles-structatlas_1_1asset__bundles_1_1encryption)
 
 - [atlas::asset_bundles::options](api-asset_bundles-structatlas_1_1asset__bundles_1_1options)
 

@@ -2,7 +2,7 @@
 
 [Library index](library-localization)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/localization/include/atlas/localization/context.hpp#L51)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/localization/include/atlas/localization/context.hpp#L51)
 
 One owner thread selects a language and publishes a validated replacement table.
 
@@ -16,7 +16,7 @@ One owner thread selects a language and publishes a validated replacement table.
 atlas::localization::context::context(definition source, plural_selector selector=select_plural, diagnostics::services sinks={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/localization/include/atlas/localization/context.hpp#L54)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/localization/include/atlas/localization/context.hpp#L54)
 
 Validate before publishing revision one.
 
@@ -28,7 +28,7 @@ Validate before publishing revision one.
 atlas::localization::context::~context()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/localization/include/atlas/localization/context.hpp#L57)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/localization/include/atlas/localization/context.hpp#L57)
 
 Disable registrations without calling subscribers.
 
@@ -40,7 +40,7 @@ Disable registrations without calling subscribers.
 atlas::localization::context::context(const context &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/localization/include/atlas/localization/context.hpp#L58)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/localization/include/atlas/localization/context.hpp#L58)
 
 No process-global mutable locale state.
 
@@ -52,7 +52,7 @@ No process-global mutable locale state.
 context & atlas::localization::context::operator=(const context &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/localization/include/atlas/localization/context.hpp#L59)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/localization/include/atlas/localization/context.hpp#L59)
 
 Use separate editor and preview contexts.
 
@@ -64,7 +64,7 @@ Use separate editor and preview contexts.
 message_key atlas::localization::context::key(std::string_view name) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/localization/include/atlas/localization/context.hpp#L61)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/localization/include/atlas/localization/context.hpp#L61)
 
 Resolve once; unknown keys fail.
 
@@ -76,7 +76,7 @@ Resolve once; unknown keys fail.
 resolved_text atlas::localization::context::resolve(message_key key, std::optional< double > count={}) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/localization/include/atlas/localization/context.hpp#L63)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/localization/include/atlas/localization/context.hpp#L63)
 
 Plurals require an explicit finite count.
 
@@ -88,7 +88,7 @@ Plurals require an explicit finite count.
 std::string atlas::localization::context::selected_language() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/localization/include/atlas/localization/context.hpp#L66)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/localization/include/atlas/localization/context.hpp#L66)
 
 Requested tag, not fallback provenance.
 
@@ -100,7 +100,7 @@ Requested tag, not fallback provenance.
 std::uint64_t atlas::localization::context::revision() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/localization/include/atlas/localization/context.hpp#L67)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/localization/include/atlas/localization/context.hpp#L67)
 
 No-op selection does not increment it.
 
@@ -112,7 +112,7 @@ No-op selection does not increment it.
 void atlas::localization::context::select(std::string_view language)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/localization/include/atlas/localization/context.hpp#L68)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/localization/include/atlas/localization/context.hpp#L68)
 
 Publish on the owner at a caller's frame boundary.
 
@@ -124,7 +124,7 @@ Publish on the owner at a caller's frame boundary.
 void atlas::localization::context::reload(definition source, const std::stop_token &stop={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/localization/include/atlas/localization/context.hpp#L69)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/localization/include/atlas/localization/context.hpp#L69)
 
 Same key schema; atomic failure.
 
@@ -136,7 +136,7 @@ Same key schema; atomic failure.
 subscription atlas::localization::context::observe(std::function< void(std::uint64_t)> callback)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/localization/include/atlas/localization/context.hpp#L72)
+[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/localization/include/atlas/localization/context.hpp#L72)
 
 Subscribe to revisions; callbacks may resolve text but cannot mutate this context.
 
