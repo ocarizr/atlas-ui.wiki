@@ -2,7 +2,7 @@
 
 [Library index](library-renderer_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/renderer_content/include/atlas/renderer_content/images.hpp#L12)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/renderer_content/include/atlas/renderer_content/images.hpp#L12)
 
 Per-image limits checked before allocating decoded pixels.
 
@@ -16,7 +16,7 @@ Per-image limits checked before allocating decoded pixels.
 std::uint32_t atlas::renderer_content::image_limits::max_dimension = 16384
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/renderer_content/include/atlas/renderer_content/images.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/renderer_content/include/atlas/renderer_content/images.hpp#L14)
 
 Maximum supported width or height.
 
@@ -28,7 +28,7 @@ Maximum supported width or height.
 std::size_t atlas::renderer_content::image_limits::max_decoded_bytes = std::size_t{64} * 1024 * 1024
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/renderer_content/include/atlas/renderer_content/images.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/renderer_content/include/atlas/renderer_content/images.hpp#L15)
 
 RGBA8 output ceiling.
 
@@ -42,7 +42,7 @@ RGBA8 output ceiling.
 void atlas::renderer_content::image_limits::validate() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/renderer_content/include/atlas/renderer_content/images.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/renderer_content/include/atlas/renderer_content/images.hpp#L16)
 
 Reject zero or unsupported limits.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-ui_images)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L23)
 
 Native aligned allocations and staging have independent resource_store budgets.
 
@@ -16,7 +16,7 @@ Native aligned allocations and staging have independent resource_store budgets.
 std::size_t atlas::ui_images::residency_limits::max_images = 64
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L25)
 
 Active plus retiring image slots; at most 4096.
 
@@ -29,7 +29,7 @@ std::size_t atlas::ui_images::residency_limits::max_resident_bytes =
 64ULL * 1024 * 1024
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L26)
 
 Logical RGBA payload, including fallback.
 
@@ -41,7 +41,7 @@ Logical RGBA payload, including fallback.
 std::size_t atlas::ui_images::residency_limits::max_uploads_per_frame = 4
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L28)
 
 Bound upload admission on the GPU coordinator.
 

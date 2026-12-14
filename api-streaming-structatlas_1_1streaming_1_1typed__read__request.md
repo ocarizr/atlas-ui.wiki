@@ -2,7 +2,7 @@
 
 [Library index](library-streaming)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L59)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L59)
 
 Exact range relative to a typed asset, independent of physical backing and offset.
 
@@ -16,7 +16,7 @@ Exact range relative to a typed asset, independent of physical backing and offse
 assets::asset_ref atlas::streaming::typed_read_request::reference
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L61)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L61)
 
 Identity and expected type.
 
@@ -28,7 +28,7 @@ Identity and expected type.
 std::uint64_t atlas::streaming::typed_read_request::offset {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L62)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L62)
 
 Asset-relative byte offset.
 
@@ -40,7 +40,7 @@ Asset-relative byte offset.
 std::size_t atlas::streaming::typed_read_request::size {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L63)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L63)
 
 Requested byte count.
 
@@ -52,7 +52,7 @@ Requested byte count.
 std::uint64_t atlas::streaming::typed_read_request::expected_revision {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L64)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L64)
 
 Zero accepts the mounted revision.
 

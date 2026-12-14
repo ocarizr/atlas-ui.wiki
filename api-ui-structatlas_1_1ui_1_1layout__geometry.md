@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/ui/include/atlas/ui/layout_types.hpp#L77)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/ui/include/atlas/ui/layout_types.hpp#L77)
 
 Measured natural size and arranged border rectangle.
 
@@ -16,7 +16,7 @@ Measured natural size and arranged border rectangle.
 layout_extent atlas::ui::layout_geometry::desired
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/ui/include/atlas/ui/layout_types.hpp#L79)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/ui/include/atlas/ui/layout_types.hpp#L79)
 
 Size after requested overrides and own constraints.
 
@@ -28,7 +28,7 @@ Size after requested overrides and own constraints.
 layout_rect atlas::ui::layout_geometry::bounds
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/ui/include/atlas/ui/layout_types.hpp#L80)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/ui/include/atlas/ui/layout_types.hpp#L80)
 
 Final slot-constrained border rectangle.
 
@@ -42,7 +42,7 @@ Final slot-constrained border rectangle.
 bool atlas::ui::layout_geometry::operator==(const layout_geometry &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/ui/include/atlas/ui/layout_types.hpp#L81)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/ui/include/atlas/ui/layout_types.hpp#L81)
 
 Compare computed state.
 

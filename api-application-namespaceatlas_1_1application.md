@@ -2,7 +2,7 @@
 
 [Library index](library-application)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/application/include/atlas/application/entry_point.hpp#L10)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/application/include/atlas/application/entry_point.hpp#L10)
 
 
 
@@ -18,7 +18,7 @@
 application_kind
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/application/include/atlas/application/entry_point.hpp#L13)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/application/include/atlas/application/entry_point.hpp#L13)
 
 Application composition root selected by the executable entry point.
 
@@ -42,7 +42,7 @@ Editor application composition root sharing runtime libraries.
 tool_kind
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/application/include/atlas/application/entry_point.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/application/include/atlas/application/entry_point.hpp#L23)
 
 Content-tool bootstrap selected by its executable entry point.
 
@@ -68,7 +68,7 @@ Content packaging command bootstrap.
 int atlas::application::run_application(application_kind kind, int argc, char **argv)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/application/include/atlas/application/entry_point.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/application/include/atlas/application/entry_point.hpp#L37)
 
 Compose the selected executable's services and return its bootstrap/smoke-test exit status.
 
@@ -86,7 +86,7 @@ Compose the selected executable's services and return its bootstrap/smoke-test e
 int atlas::application::run_tool(tool_kind kind, int argc, char **argv)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/application/include/atlas/application/entry_point.hpp#L44)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/application/include/atlas/application/entry_point.hpp#L44)
 
 Validate tool arguments and report commands not implemented by the content-tool bootstrap.
 
@@ -104,7 +104,7 @@ Validate tool arguments and report commands not implemented by the content-tool 
 std::filesystem::path atlas::application::authorize_project_path(const std::filesystem::path &root, const std::filesystem::path &path)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/application/include/atlas/application/project_descriptor.hpp#L58)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/application/include/atlas/application/project_descriptor.hpp#L58)
 
 Require a descendant and reject traversal, symlinks, and reparse aliases.
 
@@ -116,7 +116,7 @@ Require a descendant and reject traversal, symlinks, and reparse aliases.
 std::filesystem::path atlas::application::authorize_project_source(const project_descriptor &project, std::string_view key, const std::filesystem::path &path)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/application/include/atlas/application/project_descriptor.hpp#L61)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/application/include/atlas/application/project_descriptor.hpp#L61)
 
 Authorize an asset path by its resolved type root, including the path from project root.
 
@@ -128,7 +128,7 @@ Authorize an asset path by its resolved type root, including the path from proje
 project_descriptor atlas::application::parse_project_descriptor(std::string_view source, const std::filesystem::path &descriptor)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/application/include/atlas/application/project_descriptor.hpp#L66)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/application/include/atlas/application/project_descriptor.hpp#L66)
 
 Validate schema, ownership, and the available filesystem metadata without writes.
 
@@ -142,7 +142,7 @@ Allow the parser to populate the layout only after validating its fields.
 project_descriptor atlas::application::load_project_descriptor(const std::filesystem::path &descriptor)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/application/include/atlas/application/project_descriptor.hpp#L69)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/application/include/atlas/application/project_descriptor.hpp#L69)
 
 Read bounded bootstrap metadata from the explicitly selected descriptor.
 

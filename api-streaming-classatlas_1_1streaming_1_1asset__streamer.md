@@ -2,7 +2,7 @@
 
 [Library index](library-streaming)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L176)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L176)
 
 Callbacks run on CPU jobs and must not block. Only the creating coordinator may call shutdown/destruct; keep the job_system alive until shutdown finishes. Stop external callers before destroying the streamer.
 
@@ -16,7 +16,7 @@ Callbacks run on CPU jobs and must not block. Only the creating coordinator may 
 atlas::streaming::asset_streamer::asset_streamer(jobs::job_system &jobs, asset_catalog catalog, streamer_limits limits={}, std::shared_ptr< std::pmr::memory_resource > buffers={}, const diagnostics::services &destinations={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L188)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L188)
 
 Own an immutable catalog and persistent I/O thread while borrowing a pool that must outlive draining.
 
@@ -38,7 +38,7 @@ Own an immutable catalog and persistent I/O thread while borrowing a pool that m
 atlas::streaming::asset_streamer::~asset_streamer()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L193)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L193)
 
 Drain accepted work and release persistent resources; callers must obey the enclosing coordinator/lifetime contract.
 
@@ -50,7 +50,7 @@ Drain accepted work and release persistent resources; callers must obey the encl
 atlas::streaming::asset_streamer::asset_streamer(const asset_streamer &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L196)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L196)
 
 Own an immutable catalog and persistent I/O thread while borrowing a pool that must outlive draining.
 
@@ -62,7 +62,7 @@ Own an immutable catalog and persistent I/O thread while borrowing a pool that m
 asset_streamer & atlas::streaming::asset_streamer::operator=(const asset_streamer &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L198)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L198)
 
 Disable copy construction/assignment to preserve unique lifecycle ownership.
 
@@ -74,7 +74,7 @@ Disable copy construction/assignment to preserve unique lifecycle ownership.
 atlas::streaming::asset_streamer::asset_streamer(asset_streamer &&)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L201)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L201)
 
 Own an immutable catalog and persistent I/O thread while borrowing a pool that must outlive draining.
 
@@ -86,7 +86,7 @@ Own an immutable catalog and persistent I/O thread while borrowing a pool that m
 asset_streamer & atlas::streaming::asset_streamer::operator=(asset_streamer &&)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L203)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L203)
 
 Disable move construction/assignment to preserve unique lifecycle ownership.
 
@@ -98,7 +98,7 @@ Disable move construction/assignment to preserve unique lifecycle ownership.
 std::future< void > atlas::streaming::asset_streamer::read(read_request request, read_completion completion, read_options options={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L207)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L207)
 
 The future observes callback completion/errors; wait only on coordinators. Accepted source/read failures reach the callback as exception_ptr.
 
@@ -110,7 +110,7 @@ The future observes callback completion/errors; wait only on coordinators. Accep
 streamer_statistics atlas::streaming::asset_streamer::statistics() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L210)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L210)
 
 Return thread-safe observational admission, allocation and scheduling counters.
 
@@ -122,7 +122,7 @@ Return thread-safe observational admission, allocation and scheduling counters.
 void atlas::streaming::asset_streamer::shutdown()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L213)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L213)
 
 On the creating coordinator, reject new reads, drain accepted callbacks and join I/O before destroying storage.
 

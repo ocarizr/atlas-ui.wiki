@@ -2,7 +2,7 @@
 
 [Library index](library-streaming)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L20)
 
 Explicit runtime selection of a plain bundle package.
 
@@ -16,7 +16,7 @@ Explicit runtime selection of a plain bundle package.
 std::filesystem::path atlas::streaming::bundle_mount::directory
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L23)
 
 Existing absolute package directory authorized by the host.
 
@@ -28,7 +28,7 @@ Existing absolute package directory authorized by the host.
 std::filesystem::path atlas::streaming::bundle_mount::manifest
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L24)
 
 Manifest path relative to the package directory.
 
@@ -41,7 +41,7 @@ std::size_t atlas::streaming::bundle_mount::max_manifest_bytes {std::size_t{8} *
                                    1024}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/08b97cdc16491ed4afc724ad82df3592e14eb799/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L25)
 
 Maximum acquired manifest extent.
 
