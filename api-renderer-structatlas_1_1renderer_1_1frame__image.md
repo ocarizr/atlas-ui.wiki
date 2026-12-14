@@ -2,7 +2,7 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/renderer/include/atlas/renderer/renderer.hpp#L134)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/renderer/include/atlas/renderer/renderer.hpp#L134)
 
 Diagnostic readback, with tightly packed RGBA8 rows from top to bottom.
 
@@ -16,7 +16,7 @@ Diagnostic readback, with tightly packed RGBA8 rows from top to bottom.
 surface_extent atlas::renderer::frame_image::extent
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/renderer/include/atlas/renderer/renderer.hpp#L136)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/renderer/include/atlas/renderer/renderer.hpp#L136)
 
 Image extent.
 
@@ -28,7 +28,7 @@ Image extent.
 std::vector<std::uint8_t> atlas::renderer::frame_image::rgba
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/renderer/include/atlas/renderer/renderer.hpp#L137)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/renderer/include/atlas/renderer/renderer.hpp#L137)
 
 Owned CPU bytes, copied after GPU completion.
 

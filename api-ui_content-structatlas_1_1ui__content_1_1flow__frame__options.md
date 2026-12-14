@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/ui_content/include/atlas/ui_content/flow_viewport.hpp#L13)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/ui_content/include/atlas/ui_content/flow_viewport.hpp#L13)
 
 Explicit host clock and semantic Back mapping avoid interchangeable scalar arguments.
 
@@ -16,7 +16,7 @@ Explicit host clock and semantic Back mapping avoid interchangeable scalar argum
 float atlas::ui_content::flow_frame_options::delta_seconds = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/ui_content/include/atlas/ui_content/flow_viewport.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/ui_content/include/atlas/ui_content/flow_viewport.hpp#L15)
 
 Finite nonnegative monotonic elapsed time.
 
@@ -28,7 +28,7 @@ Finite nonnegative monotonic elapsed time.
 std::uint32_t atlas::ui_content::flow_frame_options::back_action = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/ui_content/include/atlas/ui_content/flow_viewport.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/ui_content/include/atlas/ui_content/flow_viewport.hpp#L16)
 
 Optional performed semantic action; Escape also works.
 
@@ -41,7 +41,7 @@ ui::accessibility_frame* atlas::ui_content::flow_frame_options::accessibility =
 nullptr
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/ui_content/include/atlas/ui_content/flow_viewport.hpp#L17)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/ui_content/include/atlas/ui_content/flow_viewport.hpp#L17)
 
 Borrow active-window composition this frame.
 
@@ -53,7 +53,7 @@ Borrow active-window composition this frame.
 ui::accessible_text atlas::ui_content::flow_frame_options::accessible_text {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/ui_content/include/atlas/ui_content/flow_viewport.hpp#L19)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/ui_content/include/atlas/ui_content/flow_viewport.hpp#L19)
 
 Owner resolver; no native query invokes it.
 

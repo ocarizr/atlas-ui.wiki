@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L69)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L69)
 
 Internal range adapter borrows scope labels and stages ready children in bounded groups.
 
@@ -16,7 +16,7 @@ Internal range adapter borrows scope labels and stages ready children in bounded
 static std::pair< std::string_view, std::string_view > atlas::jobs::detail::range_access::label(const job_context &context)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L72)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L72)
 
 Borrow immutable labels while the active callback and its descendants live.
 
@@ -28,7 +28,7 @@ Borrow immutable labels while the active callback and its descendants live.
 static void atlas::jobs::detail::range_access::submit(const job_context &context, std::span< ready_task > requests)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L74)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L74)
 
 Prepare/publish at most eight ready children, joining every admitted prefix.
 

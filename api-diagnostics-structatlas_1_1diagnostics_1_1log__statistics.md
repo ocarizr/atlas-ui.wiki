@@ -2,7 +2,7 @@
 
 [Library index](library-diagnostics)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L116)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L116)
 
 Observational logging admission, filtering, output, loss and failure counts.
 
@@ -16,7 +16,7 @@ Observational logging admission, filtering, output, loss and failure counts.
 std::uint64_t atlas::diagnostics::log_statistics::submitted {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L120)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L120)
 
 Messages admitted to the logger backend, including messages later lost to async overflow.
 
@@ -28,7 +28,7 @@ Messages admitted to the logger backend, including messages later lost to async 
 std::uint64_t atlas::diagnostics::log_statistics::filtered {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L122)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L122)
 
 Messages rejected by immutable severity/category configuration.
 
@@ -40,7 +40,7 @@ Messages rejected by immutable severity/category configuration.
 std::uint64_t atlas::diagnostics::log_statistics::written {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L124)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L124)
 
 Records successfully accepted by the injected output.
 
@@ -52,7 +52,7 @@ Records successfully accepted by the injected output.
 std::uint64_t atlas::diagnostics::log_statistics::dropped {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L126)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L126)
 
 Messages lost to bounded async overflow or rejected during administrative flush.
 
@@ -64,7 +64,7 @@ Messages lost to bounded async overflow or rejected during administrative flush.
 std::uint64_t atlas::diagnostics::log_statistics::errors {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L128)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L128)
 
 Contained validation, formatting and output failures.
 

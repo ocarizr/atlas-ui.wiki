@@ -2,7 +2,7 @@
 
 [Library index](library-streaming)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L54)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L54)
 
 A versioned read found a different generation at its registered path.
 
@@ -16,7 +16,7 @@ A versioned read found a different generation at its registered path.
 atlas::streaming::source_changed::source_changed()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L58)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L58)
 
 Report invalidation through the existing acquisition-error channel.
 

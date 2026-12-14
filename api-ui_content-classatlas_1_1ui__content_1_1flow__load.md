@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/ui_content/include/atlas/ui_content/flow.hpp#L121)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/ui_content/include/atlas/ui_content/flow.hpp#L121)
 
 Host seam for ready assets or controlled deterministic tests.
 
@@ -16,7 +16,7 @@ Host seam for ready assets or controlled deterministic tests.
 virtual atlas::ui_content::flow_load::~flow_load()=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/ui_content/include/atlas/ui_content/flow.hpp#L124)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/ui_content/include/atlas/ui_content/flow.hpp#L124)
 
 Cancel or abandon I/O without entering mutable UI.
 
@@ -28,7 +28,7 @@ Cancel or abandon I/O without entering mutable UI.
 virtual std::unique_ptr< instance > atlas::ui_content::flow_load::poll()=0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/ui_content/include/atlas/ui_content/flow.hpp#L126)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/ui_content/include/atlas/ui_content/flow.hpp#L126)
 
 On owner, return null while pending; otherwise return a private screen or throw.
 

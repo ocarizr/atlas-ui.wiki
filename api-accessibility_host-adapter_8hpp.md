@@ -2,7 +2,7 @@
 
 [Library index](library-accessibility_host)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/9c5cbf73e21bb387f863094440f233b2d9dfc881/libs/accessibility_host/include/atlas/accessibility_host/adapter.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b00c40962e316e05a95eb31c4e7722f73e1edb50/libs/accessibility_host/include/atlas/accessibility_host/adapter.hpp#L1)
 
 Platform-selected accessibility endpoint attached to an application window.
 
