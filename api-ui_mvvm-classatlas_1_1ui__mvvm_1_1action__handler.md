@@ -2,7 +2,7 @@
 
 [Library index](library-ui_mvvm)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/ui_mvvm/include/atlas/ui_mvvm/action_handler.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/53820064096eec02bdbd90111246a8b956312013/libs/ui_mvvm/include/atlas/ui_mvvm/action_handler.hpp#L23)
 
 Generic input handler; fields/action mappings require no per-ViewModel native subclass.
 
@@ -16,7 +16,7 @@ Generic input handler; fields/action mappings require no per-ViewModel native su
 atlas::ui_mvvm::action_handler::action_handler(std::shared_ptr< mvvm::view_model > model, std::span< const action_binding_definition > bindings, diagnostics::services destinations={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/ui_mvvm/include/atlas/ui_mvvm/action_handler.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/53820064096eec02bdbd90111246a8b956312013/libs/ui_mvvm/include/atlas/ui_mvvm/action_handler.hpp#L26)
 
 Copy/validate at most 64 authored routes.
 
@@ -28,7 +28,7 @@ Copy/validate at most 64 authored routes.
 atlas::ui_mvvm::action_handler::~action_handler() override
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/ui_mvvm/include/atlas/ui_mvvm/action_handler.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/53820064096eec02bdbd90111246a8b956312013/libs/ui_mvvm/include/atlas/ui_mvvm/action_handler.hpp#L30)
 
 Owner-only cleanup; no model callbacks on destruction.
 
@@ -40,7 +40,7 @@ Owner-only cleanup; no model callbacks on destruction.
 ui::event_response atlas::ui_mvvm::action_handler::on_event(const ui::routed_event &event, ui::command_buffer &commands) override
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/ui_mvvm/include/atlas/ui_mvvm/action_handler.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/53820064096eec02bdbd90111246a8b956312013/libs/ui_mvvm/include/atlas/ui_mvvm/action_handler.hpp#L32)
 
 Enqueue matching action demands at the serial UI callback boundary.
 

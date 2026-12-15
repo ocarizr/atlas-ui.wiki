@@ -2,7 +2,7 @@
 
 [Library index](library-scripting)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/scripting/include/atlas/scripting/domain.hpp#L21)
+[Source](https://github.com/ocarizr/atlas-ui/blob/53820064096eec02bdbd90111246a8b956312013/libs/scripting/include/atlas/scripting/domain.hpp#L21)
 
 Bind a behavior revision to one named model context without a per-model native class.
 
@@ -16,7 +16,7 @@ Bind a behavior revision to one named model context without a per-model native c
 std::string atlas::scripting::behavior_spec::source
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/scripting/include/atlas/scripting/domain.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/53820064096eec02bdbd90111246a8b956312013/libs/scripting/include/atlas/scripting/domain.hpp#L23)
 
 Catalog identity of the behavior entry source.
 
@@ -28,7 +28,7 @@ Catalog identity of the behavior entry source.
 std::string atlas::scripting::behavior_spec::context
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/scripting/include/atlas/scripting/domain.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/53820064096eec02bdbd90111246a8b956312013/libs/scripting/include/atlas/scripting/domain.hpp#L24)
 
 Registered ViewModel name.
 

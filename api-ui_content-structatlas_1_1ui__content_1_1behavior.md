@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/ui_content/include/atlas/ui_content/document.hpp#L56)
+[Source](https://github.com/ocarizr/atlas-ui/blob/53820064096eec02bdbd90111246a8b956312013/libs/ui_content/include/atlas/ui_content/document.hpp#L56)
 
 Isolated handler table in the shared UI Lua domain.
 
@@ -16,7 +16,7 @@ Isolated handler table in the shared UI Lua domain.
 assets::asset_ref atlas::ui_content::behavior::source
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/ui_content/include/atlas/ui_content/document.hpp#L58)
+[Source](https://github.com/ocarizr/atlas-ui/blob/53820064096eec02bdbd90111246a8b956312013/libs/ui_content/include/atlas/ui_content/document.hpp#L58)
 
 Persistent script asset.
 
@@ -28,7 +28,7 @@ Persistent script asset.
 std::string atlas::ui_content::behavior::model
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/ui_content/include/atlas/ui_content/document.hpp#L59)
+[Source](https://github.com/ocarizr/atlas-ui/blob/53820064096eec02bdbd90111246a8b956312013/libs/ui_content/include/atlas/ui_content/document.hpp#L59)
 
 Document-local context exposed to the script.
 

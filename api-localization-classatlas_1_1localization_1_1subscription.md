@@ -2,7 +2,7 @@
 
 [Library index](library-localization)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/localization/include/atlas/localization/context.hpp#L34)
+[Source](https://github.com/ocarizr/atlas-ui/blob/53820064096eec02bdbd90111246a8b956312013/libs/localization/include/atlas/localization/context.hpp#L34)
 
 Move-only cancellation token; destruction never invokes user code.
 
@@ -16,7 +16,7 @@ Move-only cancellation token; destruction never invokes user code.
 atlas::localization::subscription::subscription()=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/localization/include/atlas/localization/context.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/53820064096eec02bdbd90111246a8b956312013/libs/localization/include/atlas/localization/context.hpp#L37)
 
 An empty token owns no registration.
 
@@ -28,7 +28,7 @@ An empty token owns no registration.
 atlas::localization::subscription::~subscription()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/localization/include/atlas/localization/context.hpp#L38)
+[Source](https://github.com/ocarizr/atlas-ui/blob/53820064096eec02bdbd90111246a8b956312013/libs/localization/include/atlas/localization/context.hpp#L38)
 
 Disable delivery even if a notification batch is already captured.
 
@@ -40,7 +40,7 @@ Disable delivery even if a notification batch is already captured.
 atlas::localization::subscription::subscription(subscription &&) noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/localization/include/atlas/localization/context.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/53820064096eec02bdbd90111246a8b956312013/libs/localization/include/atlas/localization/context.hpp#L39)
 
 Transfer cancellation ownership.
 
@@ -52,7 +52,7 @@ Transfer cancellation ownership.
 subscription & atlas::localization::subscription::operator=(subscription &&) noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/localization/include/atlas/localization/context.hpp#L40)
+[Source](https://github.com/ocarizr/atlas-ui/blob/53820064096eec02bdbd90111246a8b956312013/libs/localization/include/atlas/localization/context.hpp#L40)
 
 Cancel the previous registration.
 
@@ -64,7 +64,7 @@ Cancel the previous registration.
 atlas::localization::subscription::subscription(const subscription &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/localization/include/atlas/localization/context.hpp#L41)
+[Source](https://github.com/ocarizr/atlas-ui/blob/53820064096eec02bdbd90111246a8b956312013/libs/localization/include/atlas/localization/context.hpp#L41)
 
 Registrations have one owner.
 
@@ -76,7 +76,7 @@ Registrations have one owner.
 subscription & atlas::localization::subscription::operator=(const subscription &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/localization/include/atlas/localization/context.hpp#L42)
+[Source](https://github.com/ocarizr/atlas-ui/blob/53820064096eec02bdbd90111246a8b956312013/libs/localization/include/atlas/localization/context.hpp#L42)
 
 No aliasing cancellation tokens.
 
@@ -88,7 +88,7 @@ No aliasing cancellation tokens.
 void atlas::localization::subscription::reset() noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/localization/include/atlas/localization/context.hpp#L43)
+[Source](https://github.com/ocarizr/atlas-ui/blob/53820064096eec02bdbd90111246a8b956312013/libs/localization/include/atlas/localization/context.hpp#L43)
 
 Safe after the context has been destroyed.
 

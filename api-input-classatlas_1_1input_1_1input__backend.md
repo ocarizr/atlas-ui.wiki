@@ -2,7 +2,7 @@
 
 [Library index](library-input)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/input/include/atlas/input/events.hpp#L103)
+[Source](https://github.com/ocarizr/atlas-ui/blob/53820064096eec02bdbd90111246a8b956312013/libs/input/include/atlas/input/events.hpp#L103)
 
 Startup/shutdown and SDK ownership belong to the concrete adapter/composition root.
 
@@ -16,7 +16,7 @@ Startup/shutdown and SDK ownership belong to the concrete adapter/composition ro
 virtual atlas::input::input_backend::~input_backend()=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/input/include/atlas/input/events.hpp#L106)
+[Source](https://github.com/ocarizr/atlas-ui/blob/53820064096eec02bdbd90111246a8b956312013/libs/input/include/atlas/input/events.hpp#L106)
 
 Stop native callbacks before releasing dependencies.
 
@@ -28,7 +28,7 @@ Stop native callbacks before releasing dependencies.
 virtual void atlas::input::input_backend::pump(event_queue &destination)=0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/input/include/atlas/input/events.hpp#L108)
+[Source](https://github.com/ocarizr/atlas-ui/blob/53820064096eec02bdbd90111246a8b956312013/libs/input/include/atlas/input/events.hpp#L108)
 
 Collect currently ready events on the owner; never wait or dispatch client callbacks.
 

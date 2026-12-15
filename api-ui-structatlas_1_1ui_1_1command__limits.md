@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/ui/include/atlas/ui/commands.hpp#L111)
+[Source](https://github.com/ocarizr/atlas-ui/blob/53820064096eec02bdbd90111246a8b956312013/libs/ui/include/atlas/ui/commands.hpp#L111)
 
 Explicit work bounds, independent of logger delivery/retention policy.
 
@@ -17,7 +17,7 @@ std::size_t atlas::ui::command_limits::max_commands =
 4096
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/ui/include/atlas/ui/commands.hpp#L113)
+[Source](https://github.com/ocarizr/atlas-ui/blob/53820064096eec02bdbd90111246a8b956312013/libs/ui/include/atlas/ui/commands.hpp#L113)
 
 Total raw writes admitted per frame, including sealed ones.
 
@@ -29,7 +29,7 @@ Total raw writes admitted per frame, including sealed ones.
 std::uint32_t atlas::ui::command_limits::max_batches = 32
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/ui/include/atlas/ui/commands.hpp#L115)
+[Source](https://github.com/ocarizr/atlas-ui/blob/53820064096eec02bdbd90111246a8b956312013/libs/ui/include/atlas/ui/commands.hpp#L115)
 
 Maximum sync-boundary batches per frame.
 
@@ -41,7 +41,7 @@ Maximum sync-boundary batches per frame.
 std::size_t atlas::ui::command_limits::max_warning_details = 4
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/ui/include/atlas/ui/commands.hpp#L116)
+[Source](https://github.com/ocarizr/atlas-ui/blob/53820064096eec02bdbd90111246a8b956312013/libs/ui/include/atlas/ui/commands.hpp#L116)
 
 Per-batch details; zero retains only the summary.
 

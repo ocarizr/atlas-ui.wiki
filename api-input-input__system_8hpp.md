@@ -2,7 +2,7 @@
 
 [Library index](library-input)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/input/include/atlas/input/input_system.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/53820064096eec02bdbd90111246a8b956312013/libs/input/include/atlas/input/input_system.hpp#L1)
 
 Owner-driven action events, prioritized mapping contexts and bounded source processing.
 

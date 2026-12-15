@@ -2,7 +2,7 @@
 
 [Library index](library-renderer_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L19)
+[Source](https://github.com/ocarizr/atlas-ui/blob/53820064096eec02bdbd90111246a8b956312013/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L19)
 
 Coordinator-only ownership; resource_store must outlive this object.
 
@@ -16,7 +16,7 @@ Coordinator-only ownership; resource_store must outlive this object.
 atlas::renderer_content::texture_upload::texture_upload(renderer::resource_store &resources, std::shared_ptr< const image_data > image, diagnostics::services destinations={}, renderer::texture_format format=renderer::texture_format::rgba8_unorm)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/53820064096eec02bdbd90111246a8b956312013/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L23)
 
 Snapshot decoded pixels with explicit encoding and rollback on failure.
 
@@ -28,7 +28,7 @@ Snapshot decoded pixels with explicit encoding and rollback on failure.
 atlas::renderer_content::texture_upload::~texture_upload()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/53820064096eec02bdbd90111246a8b956312013/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L26)
 
 Retire native resources through their last GPU fence without waiting.
 
@@ -40,7 +40,7 @@ Retire native resources through their last GPU fence without waiting.
 atlas::renderer_content::texture_upload::texture_upload(const texture_upload &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/53820064096eec02bdbd90111246a8b956312013/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L27)
 
 One owner retires the binding.
 
@@ -52,7 +52,7 @@ One owner retires the binding.
 texture_upload & atlas::renderer_content::texture_upload::operator=(const texture_upload &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/53820064096eec02bdbd90111246a8b956312013/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L28)
 
 Resource identities are unique.
 
@@ -64,7 +64,7 @@ Resource identities are unique.
 bool atlas::renderer_content::texture_upload::ready()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/53820064096eec02bdbd90111246a8b956312013/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L29)
 
 Poll upload completion and release decoded pixels when the fence completes.
 
@@ -76,7 +76,7 @@ Poll upload completion and release decoded pixels when the fence completes.
 texture_binding atlas::renderer_content::texture_upload::binding()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/53820064096eec02bdbd90111246a8b956312013/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L30)
 
 Reject use before GPU initialization or after cancellation.
 
@@ -88,7 +88,7 @@ Reject use before GPU initialization or after cancellation.
 void atlas::renderer_content::texture_upload::cancel()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/192db3dadfc62b69563d10d524f121241f141b8d/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L31)
+[Source](https://github.com/ocarizr/atlas-ui/blob/53820064096eec02bdbd90111246a8b956312013/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L31)
 
 Invalidate handles and retire staging/resources safely after submission.
 
