@@ -2,7 +2,7 @@
 
 [Library index](library-render_host)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/render_host/include/atlas/render_host/render_loop.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/render_host/include/atlas/render_host/render_loop.hpp#L29)
 
 Render-thread object created, called and destroyed on that same coordinator.
 
@@ -16,7 +16,7 @@ Render-thread object created, called and destroyed on that same coordinator.
 virtual atlas::render_host::frame_handler::~frame_handler()=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/render_host/include/atlas/render_host/render_loop.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/render_host/include/atlas/render_host/render_loop.hpp#L32)
 
 Release graphics before the native window owner exits.
 
@@ -28,7 +28,7 @@ Release graphics before the native window owner exits.
 virtual void atlas::render_host::frame_handler::render(const frame_snapshot &frame)=0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/render_host/include/atlas/render_host/render_loop.hpp#L34)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/render_host/include/atlas/render_host/render_loop.hpp#L34)
 
 Consume one immutable snapshot in FIFO order.
 
@@ -40,7 +40,7 @@ Consume one immutable snapshot in FIFO order.
 virtual void atlas::render_host::frame_handler::shutdown()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/render_host/include/atlas/render_host/render_loop.hpp#L36)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/render_host/include/atlas/render_host/render_loop.hpp#L36)
 
 Drain/validate graphics before handler destruction; may report failure.
 

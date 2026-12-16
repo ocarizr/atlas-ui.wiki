@@ -2,7 +2,7 @@
 
 [Library index](library-editor_flow)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L26)
 
 Structural paths do not prove arbitrary Lua predicates or authored input reachability.
 
@@ -16,7 +16,7 @@ Structural paths do not prove arbitrary Lua predicates or authored input reachab
 std::vector<std::string> atlas::editor_flow::traversal_plan::routes
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L28)
 
 Bounded forward graph route identities.
 
@@ -28,7 +28,7 @@ Bounded forward graph route identities.
 std::vector<std::string> atlas::editor_flow::traversal_plan::conditioned
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L29)
 
 Routes requiring real domain/context evaluation.
 

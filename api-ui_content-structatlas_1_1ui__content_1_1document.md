@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/ui_content/include/atlas/ui_content/document.hpp#L168)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui_content/include/atlas/ui_content/document.hpp#L183)
 
 Ordered authoring data shared by parsed XML and prepared/native sources.
 
@@ -16,7 +16,7 @@ Ordered authoring data shared by parsed XML and prepared/native sources.
 std::vector<model_context> atlas::ui_content::document::models
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/ui_content/include/atlas/ui_content/document.hpp#L170)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui_content/include/atlas/ui_content/document.hpp#L185)
 
 Named ViewModel instances.
 
@@ -28,7 +28,7 @@ Named ViewModel instances.
 std::vector<element> atlas::ui_content::document::elements
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/ui_content/include/atlas/ui_content/document.hpp#L171)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui_content/include/atlas/ui_content/document.hpp#L186)
 
 Parent-before-child order preserves sibling order.
 
@@ -40,7 +40,7 @@ Parent-before-child order preserves sibling order.
 presentation_options atlas::ui_content::document::presentation {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/ui_content/include/atlas/ui_content/document.hpp#L172)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui_content/include/atlas/ui_content/document.hpp#L187)
 
 Stable authored kind and popup defaults.
 
@@ -52,7 +52,7 @@ Stable authored kind and popup defaults.
 std::optional<navigation_input> atlas::ui_content::document::focus_input {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/ui_content/include/atlas/ui_content/document.hpp#L173)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui_content/include/atlas/ui_content/document.hpp#L188)
 
 Device-independent navigation opt-in.
 
@@ -64,7 +64,7 @@ Device-independent navigation opt-in.
 std::vector<entry_template_reference> atlas::ui_content::document::entry_templates {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/ui_content/include/atlas/ui_content/document.hpp#L174)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui_content/include/atlas/ui_content/document.hpp#L189)
 
 Reusable widget aliases.
 
@@ -76,7 +76,19 @@ Reusable widget aliases.
 std::optional<item_context_definition> atlas::ui_content::document::item_context {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/ui_content/include/atlas/ui_content/document.hpp#L175)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui_content/include/atlas/ui_content/document.hpp#L190)
 
 Widget item schema, if required.
+
+<a name="structatlas_1_1ui__content_1_1document_1ad856b675eeadfcfede0bfb73b21f2120"></a>
+
+### `script`
+
+```cpp
+std::optional<widget_behavior> atlas::ui_content::document::script {}
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui_content/include/atlas/ui_content/document.hpp#L191)
+
+Behavior of the complete current widget instance.
 

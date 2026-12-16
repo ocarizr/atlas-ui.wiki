@@ -2,7 +2,7 @@
 
 [Library index](library-scripting)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/scripting/include/atlas/scripting/domain.hpp#L44)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/scripting/include/atlas/scripting/domain.hpp#L53)
 
 Coordinator-to-domain ingress; no Lua object crosses an interpreter boundary.
 
@@ -16,7 +16,7 @@ Coordinator-to-domain ingress; no Lua object crosses an interpreter boundary.
 instance_handle atlas::scripting::domain_message::destination
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/scripting/include/atlas/scripting/domain.hpp#L46)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/scripting/include/atlas/scripting/domain.hpp#L55)
 
 Exact domain, instance and generation.
 
@@ -28,7 +28,7 @@ Exact domain, instance and generation.
 std::uint64_t atlas::scripting::domain_message::sequence = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/scripting/include/atlas/scripting/domain.hpp#L47)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/scripting/include/atlas/scripting/domain.hpp#L56)
 
 Strictly increasing ingress sequence.
 
@@ -40,7 +40,7 @@ Strictly increasing ingress sequence.
 std::uint64_t atlas::scripting::domain_message::frame = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/scripting/include/atlas/scripting/domain.hpp#L48)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/scripting/include/atlas/scripting/domain.hpp#L57)
 
 Exact admitted logical frame.
 
@@ -52,7 +52,7 @@ Exact admitted logical frame.
 std::string atlas::scripting::domain_message::handler
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/scripting/include/atlas/scripting/domain.hpp#L49)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/scripting/include/atlas/scripting/domain.hpp#L58)
 
 Receiver event vocabulary.
 
@@ -64,7 +64,7 @@ Receiver event vocabulary.
 std::vector<mvvm::value> atlas::scripting::domain_message::arguments
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/scripting/include/atlas/scripting/domain.hpp#L50)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/scripting/include/atlas/scripting/domain.hpp#L59)
 
 Owned typed scalars/snapshots.
 

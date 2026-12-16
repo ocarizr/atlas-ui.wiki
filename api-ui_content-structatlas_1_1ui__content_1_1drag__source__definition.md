@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/ui_content/include/atlas/ui_content/document.hpp#L99)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui_content/include/atlas/ui_content/document.hpp#L114)
 
 Serializable source policy; an empty type requests a dynamic Lua prepare offer.
 
@@ -16,7 +16,7 @@ Serializable source policy; an empty type requests a dynamic Lua prepare offer.
 std::string atlas::ui_content::drag_source_definition::type
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/ui_content/include/atlas/ui_content/document.hpp#L101)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui_content/include/atlas/ui_content/document.hpp#L116)
 
 Stable payload type key.
 
@@ -28,7 +28,7 @@ Stable payload type key.
 std::string atlas::ui_content::drag_source_definition::text
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/ui_content/include/atlas/ui_content/document.hpp#L102)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui_content/include/atlas/ui_content/document.hpp#L117)
 
 Owned UTF-8 text, not a file path.
 
@@ -40,7 +40,7 @@ Owned UTF-8 text, not a file path.
 ui::drag_operations atlas::ui_content::drag_source_definition::operations = ui::drag_operations::copy
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/ui_content/include/atlas/ui_content/document.hpp#L103)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui_content/include/atlas/ui_content/document.hpp#L118)
 
 Copy/move capability.
 
@@ -52,7 +52,7 @@ Copy/move capability.
 float atlas::ui_content::drag_source_definition::threshold = 4
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/ui_content/include/atlas/ui_content/document.hpp#L104)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui_content/include/atlas/ui_content/document.hpp#L119)
 
 Logical pointer travel before lifting.
 

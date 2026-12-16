@@ -2,7 +2,7 @@
 
 [Library index](library-ui_images)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L51)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L51)
 
 The budget ledger outlives the cache while accepted work/frames retain leases.
 
@@ -16,7 +16,7 @@ The budget ledger outlives the cache while accepted work/frames retain leases.
 std::size_t atlas::ui_images::image_cache_statistics::images = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L53)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L53)
 
 Current owner-visible request entries.
 
@@ -28,7 +28,7 @@ Current owner-visible request entries.
 std::size_t atlas::ui_images::image_cache_statistics::reserved_bytes = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L54)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L54)
 
 Includes accepted jobs and old snapshots after release.
 
@@ -40,7 +40,7 @@ Includes accepted jobs and old snapshots after release.
 std::size_t atlas::ui_images::image_cache_statistics::peak_reserved_bytes = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L55)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui_images/include/atlas/ui_images/image_cache.hpp#L55)
 
 Requested-byte high-water mark, not process RSS.
 

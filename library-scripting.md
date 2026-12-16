@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/scripting)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/scripting)
 
 - [callables.hpp](api-scripting-callables_8hpp) (file)
 - [atlas::scripting::action_context](api-scripting-classatlas_1_1scripting_1_1action__context) (class)
@@ -34,6 +34,7 @@
 - [atlas::scripting::debugger_options](api-scripting-structatlas_1_1scripting_1_1debugger__options) (struct)
 - [atlas::scripting::domain_message](api-scripting-structatlas_1_1scripting_1_1domain__message) (struct)
 - [atlas::scripting::domain_statistics](api-scripting-structatlas_1_1scripting_1_1domain__statistics) (struct)
+- [atlas::scripting::event_route](api-scripting-structatlas_1_1scripting_1_1event__route) (struct)
 - [atlas::scripting::instance_handle](api-scripting-structatlas_1_1scripting_1_1instance__handle) (struct)
 - [atlas::scripting::instance_work](api-scripting-structatlas_1_1scripting_1_1instance__work) (struct)
 - [atlas::scripting::script_diagnostics_options](api-scripting-structatlas_1_1scripting_1_1script__diagnostics__options) (struct)

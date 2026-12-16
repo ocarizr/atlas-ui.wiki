@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/ui_content/include/atlas/ui_content/document.hpp#L147)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui_content/include/atlas/ui_content/document.hpp#L162)
 
 Popup defaults shared by source assets and optional Flow-instance overrides.
 
@@ -16,7 +16,7 @@ Popup defaults shared by source assets and optional Flow-instance overrides.
 bool atlas::ui_content::popup_policy::modal = true
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/ui_content/include/atlas/ui_content/document.hpp#L149)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui_content/include/atlas/ui_content/document.hpp#L164)
 
 Suspend lower input; modeless pointer routing belongs to the host.
 
@@ -28,7 +28,7 @@ Suspend lower input; modeless pointer routing belongs to the host.
 bool atlas::ui_content::popup_policy::dismiss_outside = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/ui_content/include/atlas/ui_content/document.hpp#L150)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui_content/include/atlas/ui_content/document.hpp#L165)
 
 Outside dismissal must consume the gesture.
 
@@ -40,7 +40,7 @@ Outside dismissal must consume the gesture.
 bool atlas::ui_content::popup_policy::dismiss_back = true
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/ui_content/include/atlas/ui_content/document.hpp#L151)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui_content/include/atlas/ui_content/document.hpp#L166)
 
 Permit the semantic Back action to close this popup.
 
@@ -54,7 +54,7 @@ Permit the semantic Back action to close this popup.
 bool atlas::ui_content::popup_policy::operator==(const popup_policy &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/ui_content/include/atlas/ui_content/document.hpp#L152)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui_content/include/atlas/ui_content/document.hpp#L167)
 
 Exact policy equality.
 

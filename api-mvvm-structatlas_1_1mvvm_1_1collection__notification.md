@@ -2,7 +2,7 @@
 
 [Library index](library-mvvm)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/mvvm/include/atlas/mvvm/collection.hpp#L90)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/mvvm/include/atlas/mvvm/collection.hpp#L90)
 
 One atomic publication; callbacks may retain either snapshot by copying it.
 
@@ -16,7 +16,7 @@ One atomic publication; callbacks may retain either snapshot by copying it.
 collection_view atlas::mvvm::collection_notification::before
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/mvvm/include/atlas/mvvm/collection.hpp#L92)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/mvvm/include/atlas/mvvm/collection.hpp#L92)
 
 Immutable state before the transaction.
 
@@ -28,7 +28,7 @@ Immutable state before the transaction.
 collection_view atlas::mvvm::collection_notification::after
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/mvvm/include/atlas/mvvm/collection.hpp#L93)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/mvvm/include/atlas/mvvm/collection.hpp#L93)
 
 Complete committed state visible before the first callback.
 
@@ -40,7 +40,7 @@ Complete committed state visible before the first callback.
 std::pmr::vector<collection_change> atlas::mvvm::collection_notification::changes
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/mvvm/include/atlas/mvvm/collection.hpp#L103)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/mvvm/include/atlas/mvvm/collection.hpp#L103)
 
 Deterministic edit order, no equal writes.
 
@@ -54,7 +54,7 @@ Deterministic edit order, no equal writes.
 atlas::mvvm::collection_notification::collection_notification(const collection_view &previous, std::pmr::memory_resource *memory, const collection_view &current)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/mvvm/include/atlas/mvvm/collection.hpp#L97)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/mvvm/include/atlas/mvvm/collection.hpp#L97)
 
 Construct allocator storage in place using a throwing size constructor for debug proxies.
 

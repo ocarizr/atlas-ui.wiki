@@ -2,7 +2,7 @@
 
 [Library index](library-application)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/application/include/atlas/application/runtime_literal.hpp#L12)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/application/include/atlas/application/runtime_literal.hpp#L12)
 
 
 
@@ -16,7 +16,7 @@
 std::uint8_t atlas::application::detail::literal_byte(std::uint32_t &state) noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/application/include/atlas/application/runtime_literal.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/application/include/atlas/application/runtime_literal.hpp#L15)
 
 Produce a reversible byte stream for obfuscation, without a secret key.
 
@@ -29,7 +29,7 @@ template <std::size_t size>
 auto atlas::application::detail::encode_literal(const char(&text)[size], std::uint32_t seed)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/application/include/atlas/application/runtime_literal.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/application/include/atlas/application/runtime_literal.hpp#L25)
 
 Store only encoded bytes. The implicit trailing null is excluded.
 
@@ -41,7 +41,7 @@ Store only encoded bytes. The implicit trailing null is excluded.
 std::string atlas::application::detail::decode_literal(std::span< const std::uint8_t > encoded, std::uint32_t seed)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/application/include/atlas/application/runtime_literal.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/application/include/atlas/application/runtime_literal.hpp#L37)
 
 Decode into owned text, preserving embedded nulls and UTF-8 bytes.
 

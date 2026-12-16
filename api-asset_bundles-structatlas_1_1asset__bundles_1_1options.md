@@ -2,7 +2,7 @@
 
 [Library index](library-asset_bundles)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L53)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L53)
 
 Physical placement limits including headers and padding.
 
@@ -16,7 +16,7 @@ Physical placement limits including headers and padding.
 std::uint64_t atlas::asset_bundles::options::chunk_bytes = 65536
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L55)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L55)
 
 Logical bytes per full chunk.
 
@@ -28,7 +28,7 @@ Logical bytes per full chunk.
 std::uint64_t atlas::asset_bundles::options::member_bytes = 67108864
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L56)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L56)
 
 Maximum encoded member length.
 
@@ -40,7 +40,7 @@ Maximum encoded member length.
 compression atlas::asset_bundles::options::codec = compression::none
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L57)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L57)
 
 Optional compression before storage encoding.
 
@@ -52,7 +52,7 @@ Optional compression before storage encoding.
 encryption atlas::asset_bundles::options::protection {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L58)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L58)
 
 Optional authenticated encryption.
 
