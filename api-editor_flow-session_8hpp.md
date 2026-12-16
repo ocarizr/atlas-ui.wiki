@@ -2,7 +2,7 @@
 
 [Library index](library-editor_flow)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/53820064096eec02bdbd90111246a8b956312013/libs/editor_flow/include/atlas/editor_flow/session.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/editor_flow/include/atlas/editor_flow/session.hpp#L1)
 
 Bounded owner-thread graph history and immutable validated runtime candidates.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-application)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/53820064096eec02bdbd90111246a8b956312013/libs/application/include/atlas/application/runtime_literal.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/application/include/atlas/application/runtime_literal.hpp#L1)
 
 Opt-in obfuscation for narrow C++ literals in shipping executables.
 
@@ -16,7 +16,7 @@ Opt-in obfuscation for narrow C++ literals in shipping executables.
 ATLAS_RUNTIME_LITERAL std::string{(text), sizeof(text) - 1}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/53820064096eec02bdbd90111246a8b956312013/libs/application/include/atlas/application/runtime_literal.hpp#L51)
+[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/application/include/atlas/application/runtime_literal.hpp#L51)
 
 Return ordinary owning text for development builds.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/53820064096eec02bdbd90111246a8b956312013/libs/ui/include/atlas/ui/frame_executor.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/71ca0098b518a51deef2ddee2c29d2a96df0ac28/libs/ui/include/atlas/ui/frame_executor.hpp#L1)
 
 Owner-thread named phases with bounded joined jobs and a sequential small-work path.
 
