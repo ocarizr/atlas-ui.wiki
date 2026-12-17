@@ -2,7 +2,7 @@
 
 [Library index](library-mvvm)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/mvvm/include/atlas/mvvm/schema.hpp#L117)
+[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/mvvm/include/atlas/mvvm/schema.hpp#L117)
 
 Event namespace slot.
 
@@ -16,7 +16,7 @@ Event namespace slot.
 std::uint64_t atlas::mvvm::event_handle::schema = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/mvvm/include/atlas/mvvm/schema.hpp#L119)
+[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/mvvm/include/atlas/mvvm/schema.hpp#L119)
 
 Schema generation.
 
@@ -28,7 +28,7 @@ Schema generation.
 std::uint32_t atlas::mvvm::event_handle::index = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/mvvm/include/atlas/mvvm/schema.hpp#L120)
+[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/mvvm/include/atlas/mvvm/schema.hpp#L120)
 
 Event index.
 

@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/ui_content)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/19f5d67de0d532597144a7908d93982feee37331/libs/ui_content)
 
 - [animation.hpp](api-ui_content-animation_8hpp) (file)
 - [atlas::ui_content::entry_context](api-ui_content-classatlas_1_1ui__content_1_1entry__context) (class)
@@ -68,6 +68,7 @@
 - [atlas::ui_content::immutable_collection_source](api-ui_content-structatlas_1_1ui__content_1_1immutable__collection__source) (struct)
 - [atlas::ui_content::item_context_definition](api-ui_content-structatlas_1_1ui__content_1_1item__context__definition) (struct)
 - [atlas::ui_content::item_property_binding](api-ui_content-structatlas_1_1ui__content_1_1item__property__binding) (struct)
+- [atlas::ui_content::material_edit](api-ui_content-structatlas_1_1ui__content_1_1material__edit) (struct)
 - [atlas::ui_content::material_instance](api-ui_content-structatlas_1_1ui__content_1_1material__instance) (struct)
 - [atlas::ui_content::material_shader_source](api-ui_content-structatlas_1_1ui__content_1_1material__shader__source) (struct)
 - [atlas::ui_content::material_template](api-ui_content-structatlas_1_1ui__content_1_1material__template) (struct)

@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L56)
+[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L56)
 
 Aggregate owner admission includes live entries and transient replacement state.
 
@@ -16,7 +16,7 @@ Aggregate owner admission includes live entries and transient replacement state.
 std::size_t atlas::ui_content::generation_limits::max_hosts = 64
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L58)
+[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L58)
 
 Independent collection subscriptions.
 
@@ -28,7 +28,7 @@ Independent collection subscriptions.
 std::size_t atlas::ui_content::generation_limits::max_cells = 256
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L59)
+[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L59)
 
 Across all hosts, including explicit empty cells.
 
@@ -40,7 +40,7 @@ Across all hosts, including explicit empty cells.
 std::size_t atlas::ui_content::generation_limits::max_nodes_per_cell = 32
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L60)
+[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L60)
 
 Nested nodes including each root.
 
@@ -52,7 +52,7 @@ Nested nodes including each root.
 std::size_t atlas::ui_content::generation_limits::max_bindings_per_cell = 32
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L61)
+[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L61)
 
 Input registrations including the default root.
 
@@ -64,7 +64,7 @@ Input registrations including the default root.
 std::size_t atlas::ui_content::generation_limits::max_resources_per_cell = 32
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L62)
+[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L62)
 
 Retained RAII leases per cell.
 
@@ -76,7 +76,7 @@ Retained RAII leases per cell.
 std::size_t atlas::ui_content::generation_limits::max_selected = 256
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L63)
+[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L63)
 
 Logical selections, including temporarily excluded items.
 
@@ -88,7 +88,7 @@ Logical selections, including temporarily excluded items.
 std::size_t atlas::ui_content::generation_limits::max_local_models = 512
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L64)
+[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L64)
 
 Includes staged and pending-retirement entry models.
 
@@ -100,7 +100,7 @@ Includes staged and pending-retirement entry models.
 std::size_t atlas::ui_content::generation_limits::max_events_per_cell = 64
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L65)
+[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L65)
 
 Authored semantic event routes across one template.
 
@@ -112,7 +112,7 @@ Authored semantic event routes across one template.
 std::size_t atlas::ui_content::generation_limits::max_logical_cells = 65536
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L66)
+[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L66)
 
 Aggregate logical cells, separate from realization.
 

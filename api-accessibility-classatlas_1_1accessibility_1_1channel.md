@@ -2,7 +2,7 @@
 
 [Library index](library-accessibility)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/accessibility/include/atlas/accessibility/channel.hpp#L110)
+[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/accessibility/include/atlas/accessibility/channel.hpp#L110)
 
 Thread-safe read/request endpoint; publication/draining belong to its creating thread.
 
@@ -16,7 +16,7 @@ Thread-safe read/request endpoint; publication/draining belong to its creating t
 atlas::accessibility::channel::channel(limits bounds={}, diagnostics::services sinks={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/accessibility/include/atlas/accessibility/channel.hpp#L113)
+[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/accessibility/include/atlas/accessibility/channel.hpp#L113)
 
 Validate budgets.
 
@@ -28,7 +28,7 @@ Validate budgets.
 atlas::accessibility::channel::~channel()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/accessibility/include/atlas/accessibility/channel.hpp#L114)
+[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/accessibility/include/atlas/accessibility/channel.hpp#L114)
 
 Disconnect native clients; no callbacks.
 
@@ -40,7 +40,7 @@ Disconnect native clients; no callbacks.
 atlas::accessibility::channel::channel(const channel &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/accessibility/include/atlas/accessibility/channel.hpp#L115)
+[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/accessibility/include/atlas/accessibility/channel.hpp#L115)
 
 One publication owner.
 
@@ -52,7 +52,7 @@ One publication owner.
 channel & atlas::accessibility::channel::operator=(const channel &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/accessibility/include/atlas/accessibility/channel.hpp#L116)
+[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/accessibility/include/atlas/accessibility/channel.hpp#L116)
 
 One publication owner.
 
@@ -64,7 +64,7 @@ One publication owner.
 void atlas::accessibility::channel::publish(std::vector< node > nodes)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/accessibility/include/atlas/accessibility/channel.hpp#L117)
+[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/accessibility/include/atlas/accessibility/channel.hpp#L117)
 
 Validate then atomically replace current view.
 
@@ -76,7 +76,7 @@ Validate then atomically replace current view.
 std::shared_ptr< const snapshot > atlas::accessibility::channel::read() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/accessibility/include/atlas/accessibility/channel.hpp#L118)
+[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/accessibility/include/atlas/accessibility/channel.hpp#L118)
 
 Any-thread immutable observation.
 
@@ -88,7 +88,7 @@ Any-thread immutable observation.
 bool atlas::accessibility::channel::request(accessibility::request value)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/accessibility/include/atlas/accessibility/channel.hpp#L119)
+[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/accessibility/include/atlas/accessibility/channel.hpp#L119)
 
 Any-thread bounded admission; false if invalid.
 
@@ -100,7 +100,7 @@ Any-thread bounded admission; false if invalid.
 std::vector< accessibility::request > atlas::accessibility::channel::take_requests()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/accessibility/include/atlas/accessibility/channel.hpp#L120)
+[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/accessibility/include/atlas/accessibility/channel.hpp#L120)
 
 Owner drain revalidates latest state.
 
@@ -112,7 +112,7 @@ Owner drain revalidates latest state.
 void atlas::accessibility::channel::close()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/accessibility/include/atlas/accessibility/channel.hpp#L121)
+[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/accessibility/include/atlas/accessibility/channel.hpp#L121)
 
 Owner disconnect cancels queued work and rejects future publication.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-application)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/application/include/atlas/application/project_descriptor.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/application/include/atlas/application/project_descriptor.hpp#L14)
 
 An immutable validated layout. Catalog keys are independent of directory names.
 
@@ -16,7 +16,7 @@ An immutable validated layout. Catalog keys are independent of directory names.
 using atlas::application::project_descriptor::directories = std::map<std::string, std::filesystem::path, std::less<>>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/application/include/atlas/application/project_descriptor.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/application/include/atlas/application/project_descriptor.hpp#L18)
 
 Absolute directories keyed by their schema or catalog names.
 
@@ -30,7 +30,7 @@ Absolute directories keyed by their schema or catalog names.
 atlas::application::project_descriptor::project_descriptor()=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/application/include/atlas/application/project_descriptor.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/application/include/atlas/application/project_descriptor.hpp#L20)
 
 Start with an empty layout.
 
@@ -42,7 +42,7 @@ Start with an empty layout.
 atlas::application::project_descriptor::project_descriptor(const project_descriptor &)=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/application/include/atlas/application/project_descriptor.hpp#L21)
+[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/application/include/atlas/application/project_descriptor.hpp#L21)
 
 Copy the resolved directories.
 
@@ -54,7 +54,7 @@ Copy the resolved directories.
 atlas::application::project_descriptor::project_descriptor(project_descriptor &&) =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/application/include/atlas/application/project_descriptor.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/application/include/atlas/application/project_descriptor.hpp#L23)
 
 Moving the directory maps can allocate on Windows.
 
@@ -66,7 +66,7 @@ Moving the directory maps can allocate on Windows.
 project_descriptor & atlas::application::project_descriptor::operator=(const project_descriptor &)=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/application/include/atlas/application/project_descriptor.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/application/include/atlas/application/project_descriptor.hpp#L24)
 
 Copy the layout.
 
@@ -78,7 +78,7 @@ Copy the layout.
 project_descriptor & atlas::application::project_descriptor::operator=(project_descriptor &&)=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/application/include/atlas/application/project_descriptor.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/application/include/atlas/application/project_descriptor.hpp#L25)
 
 Transfer the layout.
 
@@ -90,7 +90,7 @@ Transfer the layout.
 const std::filesystem::path & atlas::application::project_descriptor::root() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/application/include/atlas/application/project_descriptor.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/application/include/atlas/application/project_descriptor.hpp#L28)
 
 Return the canonical directory that contains the descriptor.
 
@@ -102,7 +102,7 @@ Return the canonical directory that contains the descriptor.
 std::filesystem::path atlas::application::project_descriptor::catalog() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/application/include/atlas/application/project_descriptor.hpp#L34)
+[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/application/include/atlas/application/project_descriptor.hpp#L34)
 
 Resolve the project-owned catalog path.
 
@@ -114,7 +114,7 @@ Resolve the project-owned catalog path.
 const directories & atlas::application::project_descriptor::source_roots() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/application/include/atlas/application/project_descriptor.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/application/include/atlas/application/project_descriptor.hpp#L37)
 
 Return the complete typed source map used to bind a catalog.
 
@@ -126,7 +126,7 @@ Return the complete typed source map used to bind a catalog.
 const std::filesystem::path & atlas::application::project_descriptor::source_root(std::string_view key) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/application/include/atlas/application/project_descriptor.hpp#L43)
+[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/application/include/atlas/application/project_descriptor.hpp#L43)
 
 Find the directory for a stable catalog root key.
 
@@ -138,7 +138,7 @@ Find the directory for a stable catalog root key.
 const std::filesystem::path & atlas::application::project_descriptor::area(std::string_view key) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/application/include/atlas/application/project_descriptor.hpp#L45)
+[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/application/include/atlas/application/project_descriptor.hpp#L45)
 
 Find a project-owned directory by its schema key.
 

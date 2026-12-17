@@ -2,7 +2,7 @@
 
 [Library index](library-asset_bundles)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L1)
 
 Offline package construction from one catalog snapshot.
 

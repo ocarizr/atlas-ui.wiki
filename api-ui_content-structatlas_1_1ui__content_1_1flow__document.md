@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/ui_content/include/atlas/ui_content/flow.hpp#L83)
+[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/ui_content/include/atlas/ui_content/flow.hpp#L83)
 
 Data contract consumed by XML, tooling and the runtime.
 
@@ -16,7 +16,7 @@ Data contract consumed by XML, tooling and the runtime.
 std::vector<flow_region> atlas::ui_content::flow_document::regions
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/ui_content/include/atlas/ui_content/flow.hpp#L85)
+[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/ui_content/include/atlas/ui_content/flow.hpp#L85)
 
 Parent relationships form a rooted tree.
 
@@ -28,7 +28,7 @@ Parent relationships form a rooted tree.
 std::vector<flow_screen> atlas::ui_content::flow_document::screens
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/ui_content/include/atlas/ui_content/flow.hpp#L86)
+[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/ui_content/include/atlas/ui_content/flow.hpp#L86)
 
 Authored screen names and asset references.
 
@@ -40,7 +40,7 @@ Authored screen names and asset references.
 std::vector<flow_parameter> atlas::ui_content::flow_document::parameters
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/ui_content/include/atlas/ui_content/flow.hpp#L87)
+[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/ui_content/include/atlas/ui_content/flow.hpp#L87)
 
 Exact typed defaults.
 
@@ -52,7 +52,7 @@ Exact typed defaults.
 std::vector<flow_transition> atlas::ui_content::flow_document::transitions
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/ui_content/include/atlas/ui_content/flow.hpp#L88)
+[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/ui_content/include/atlas/ui_content/flow.hpp#L88)
 
 Stable declaration order.
 
