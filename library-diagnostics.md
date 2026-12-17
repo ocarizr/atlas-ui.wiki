@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/19f5d67de0d532597144a7908d93982feee37331/libs/diagnostics)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/diagnostics)
 
 - [atlas::diagnostics::log_output](api-diagnostics-classatlas_1_1diagnostics_1_1log__output) (class)
 - [atlas::diagnostics::logger](api-diagnostics-classatlas_1_1diagnostics_1_1logger) (class)

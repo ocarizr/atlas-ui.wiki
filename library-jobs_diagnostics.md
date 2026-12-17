@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/19f5d67de0d532597144a7908d93982feee37331/libs/jobs_diagnostics)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/jobs_diagnostics)
 
 - [causal_trace.hpp](api-jobs_diagnostics-causal__trace_8hpp) (file)
 - [atlas](api-jobs_diagnostics-namespaceatlas) (namespace)

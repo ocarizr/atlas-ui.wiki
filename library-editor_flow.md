@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/19f5d67de0d532597144a7908d93982feee37331/libs/editor_flow)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/editor_flow)
 
 - [canvas.hpp](api-editor_flow-canvas_8hpp) (file)
 - [atlas::editor_flow::canvas](api-editor_flow-classatlas_1_1editor__flow_1_1canvas) (class)
@@ -19,6 +19,7 @@
 - [preview.hpp](api-editor_flow-preview_8hpp) (file)
 - [session.hpp](api-editor_flow-session_8hpp) (file)
 - [atlas::editor_flow::authored_condition](api-editor_flow-structatlas_1_1editor__flow_1_1authored__condition) (struct)
+- [atlas::editor_flow::canvas_colors](api-editor_flow-structatlas_1_1editor__flow_1_1canvas__colors) (struct)
 - [atlas::editor_flow::canvas_label](api-editor_flow-structatlas_1_1editor__flow_1_1canvas__label) (struct)
 - [atlas::editor_flow::document](api-editor_flow-structatlas_1_1editor__flow_1_1document) (struct)
 - [atlas::editor_flow::item_layout](api-editor_flow-structatlas_1_1editor__flow_1_1item__layout) (struct)

@@ -2,7 +2,7 @@
 
 [Library index](library-diagnostics)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L141)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L141)
 
 Explicitly owned structured logger with a private optional async backend and bounded admission.
 
@@ -18,7 +18,7 @@ Async admission can drop old messages or reject producers during flush. Inspect 
 atlas::diagnostics::logger::logger(logging_options options={}, std::shared_ptr< log_output > output={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L149)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L149)
 
 Create an owned logger with explicit limits and an optional injected output.
 
@@ -34,7 +34,7 @@ Create an owned logger with explicit limits and an optional injected output.
 atlas::diagnostics::logger::~logger()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L152)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L152)
 
 Drain accepted work and release persistent resources; callers must obey the enclosing coordinator/lifetime contract.
 
@@ -46,7 +46,7 @@ Drain accepted work and release persistent resources; callers must obey the encl
 atlas::diagnostics::logger::logger(const logger &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L154)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L154)
 
 Create an owned logger with explicit limits and an optional injected output.
 
@@ -58,7 +58,7 @@ Create an owned logger with explicit limits and an optional injected output.
 logger & atlas::diagnostics::logger::operator=(const logger &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L156)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L156)
 
 Disable copy construction/assignment to preserve unique lifecycle ownership.
 
@@ -70,7 +70,7 @@ Disable copy construction/assignment to preserve unique lifecycle ownership.
 bool atlas::diagnostics::logger::enabled(log_level level, std::string_view category) const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L158)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L158)
 
 Configuration-only query; use it before expensive message construction.
 
@@ -82,7 +82,7 @@ Configuration-only query; use it before expensive message construction.
 bool atlas::diagnostics::logger::write(log_level level, std::string_view category, std::string_view message) noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L160)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L160)
 
 True means submitted to the backend; bounded async overflow can still discard it.
 
@@ -94,7 +94,7 @@ True means submitted to the backend; bounded async overflow can still discard it
 bool atlas::diagnostics::logger::flush() noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L162)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L162)
 
 Coordinator operations: flush drains prior admitted messages; shutdown also joins.
 
@@ -106,7 +106,7 @@ Coordinator operations: flush drains prior admitted messages; shutdown also join
 void atlas::diagnostics::logger::shutdown() noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L165)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L165)
 
 Stop accepting new roots, drain accepted work and join owned workers; never call from a job.
 
@@ -118,7 +118,7 @@ Stop accepting new roots, drain accepted work and join owned workers; never call
 log_statistics atlas::diagnostics::logger::statistics() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L167)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/diagnostics/include/atlas/diagnostics/logging.hpp#L167)
 
 Return an observational snapshot of this instance's counters without resetting them.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/renderer/include/atlas/renderer/passes.hpp#L96)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/renderer/include/atlas/renderer/passes.hpp#L96)
 
 Pixel viewport; depth maps to the standard zero-to-one interval.
 
@@ -16,7 +16,7 @@ Pixel viewport; depth maps to the standard zero-to-one interval.
 float atlas::renderer::pixel_viewport::x = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/renderer/include/atlas/renderer/passes.hpp#L98)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/renderer/include/atlas/renderer/passes.hpp#L98)
 
 Left edge.
 
@@ -28,7 +28,7 @@ Left edge.
 float atlas::renderer::pixel_viewport::y = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/renderer/include/atlas/renderer/passes.hpp#L99)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/renderer/include/atlas/renderer/passes.hpp#L99)
 
 Top edge.
 
@@ -40,7 +40,7 @@ Top edge.
 float atlas::renderer::pixel_viewport::width = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/renderer/include/atlas/renderer/passes.hpp#L100)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/renderer/include/atlas/renderer/passes.hpp#L100)
 
 Positive width within the attachment.
 
@@ -52,7 +52,7 @@ Positive width within the attachment.
 float atlas::renderer::pixel_viewport::height = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/renderer/include/atlas/renderer/passes.hpp#L101)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/renderer/include/atlas/renderer/passes.hpp#L101)
 
 Positive height within the attachment.
 

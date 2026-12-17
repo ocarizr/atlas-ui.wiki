@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/ui/include/atlas/ui/accessibility_frame.hpp#L11)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/ui/include/atlas/ui/accessibility_frame.hpp#L11)
 
 Borrow a window channel for one serial frame; no input or native pointers are retained.
 
@@ -16,7 +16,7 @@ Borrow a window channel for one serial frame; no input or native pointers are re
 atlas::ui::accessibility_frame::accessibility_frame(accessibility::channel &channel, accessibility_view coordinates={}, std::uint64_t focus_owner=0)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/ui/include/atlas/ui/accessibility_frame.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/ui/include/atlas/ui/accessibility_frame.hpp#L14)
 
 Drain ready requests on their owner.
 
@@ -28,7 +28,7 @@ Drain ready requests on their owner.
 void atlas::ui::accessibility_frame::route(input_session &input)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/ui/include/atlas/ui/accessibility_frame.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/ui/include/atlas/ui/accessibility_frame.hpp#L16)
 
 Revalidate requests in an already open input phase.
 
@@ -40,7 +40,7 @@ Revalidate requests in an already open input phase.
 void atlas::ui::accessibility_frame::capture(input_session &input, const accessible_text &resolve={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/ui/include/atlas/ui/accessibility_frame.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/ui/include/atlas/ui/accessibility_frame.hpp#L18)
 
 Capture after input and before closing the matching presentation phase.
 
@@ -52,7 +52,7 @@ Capture after input and before closing the matching presentation phase.
 void atlas::ui::accessibility_frame::publish()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/ui/include/atlas/ui/accessibility_frame.hpp#L19)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/ui/include/atlas/ui/accessibility_frame.hpp#L19)
 
 Normalize focus and atomically replace only changed semantic values.
 
@@ -64,7 +64,7 @@ Normalize focus and atomically replace only changed semantic values.
 std::uint64_t atlas::ui::accessibility_frame::focus_owner() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/ui/include/atlas/ui/accessibility_frame.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/ui/include/atlas/ui/accessibility_frame.hpp#L20)
 
 Retain this value between application frames.
 
@@ -76,7 +76,7 @@ Retain this value between application frames.
 void atlas::ui::accessibility_frame::focus_owner(std::uint64_t session) noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/ui/include/atlas/ui/accessibility_frame.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/ui/include/atlas/ui/accessibility_frame.hpp#L22)
 
 Transfer a rebuilt host's focus namespace.
 
@@ -88,7 +88,7 @@ Transfer a rebuilt host's focus namespace.
 std::span< const accessibility::request > atlas::ui::accessibility_frame::requests() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/ui/include/atlas/ui/accessibility_frame.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/ui/include/atlas/ui/accessibility_frame.hpp#L23)
 
 Borrow this frame only.
 
@@ -100,7 +100,7 @@ Borrow this frame only.
 void atlas::ui::accessibility_frame::clear()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/ui/include/atlas/ui/accessibility_frame.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/ui/include/atlas/ui/accessibility_frame.hpp#L24)
 
 Suppress all views when minimized, replaced or unavailable.
 
@@ -112,7 +112,7 @@ Suppress all views when minimized, replaced or unavailable.
 std::size_t atlas::ui::accessibility_frame::checkpoint() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/ui/include/atlas/ui/accessibility_frame.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/ui/include/atlas/ui/accessibility_frame.hpp#L26)
 
 Mark contributions before a replaceable view group.
 
@@ -124,7 +124,7 @@ Mark contributions before a replaceable view group.
 void atlas::ui::accessibility_frame::rollback(std::size_t checkpoint)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/ui/include/atlas/ui/accessibility_frame.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/ui/include/atlas/ui/accessibility_frame.hpp#L27)
 
 Retire a replaced group's captured identities.
 

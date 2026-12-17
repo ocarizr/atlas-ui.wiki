@@ -2,7 +2,7 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/renderer/include/atlas/renderer/passes.hpp#L142)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/renderer/include/atlas/renderer/passes.hpp#L142)
 
 Optional D32 attachment matching the color extent.
 
@@ -16,7 +16,7 @@ Optional D32 attachment matching the color extent.
 texture_handle atlas::renderer::depth_attachment::target
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/renderer/include/atlas/renderer/passes.hpp#L144)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/renderer/include/atlas/renderer/passes.hpp#L144)
 
 Must have depth_target role.
 
@@ -28,7 +28,7 @@ Must have depth_target role.
 load_action atlas::renderer::depth_attachment::load = load_action::clear
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/renderer/include/atlas/renderer/passes.hpp#L145)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/renderer/include/atlas/renderer/passes.hpp#L145)
 
 Initialization policy.
 
@@ -40,7 +40,7 @@ Initialization policy.
 float atlas::renderer::depth_attachment::clear_depth = 1
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/renderer/include/atlas/renderer/passes.hpp#L146)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/renderer/include/atlas/renderer/passes.hpp#L146)
 
 Finite value in [0,1].
 
@@ -52,7 +52,7 @@ Finite value in [0,1].
 store_action atlas::renderer::depth_attachment::store = store_action::store
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/renderer/include/atlas/renderer/passes.hpp#L147)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/renderer/include/atlas/renderer/passes.hpp#L147)
 
 Visibility to subsequent passes.
 

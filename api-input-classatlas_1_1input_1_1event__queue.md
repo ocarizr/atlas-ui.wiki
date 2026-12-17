@@ -2,7 +2,7 @@
 
 [Library index](library-input)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/input/include/atlas/input/events.hpp#L83)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/input/include/atlas/input/events.hpp#L84)
 
 SDK callbacks on other threads require their own bounded ingress adapter.
 
@@ -16,7 +16,7 @@ SDK callbacks on other threads require their own bounded ingress adapter.
 atlas::input::event_queue::event_queue()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/input/include/atlas/input/events.hpp#L86)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/input/include/atlas/input/events.hpp#L87)
 
 Create a unique source on its collecting owner.
 
@@ -28,7 +28,7 @@ Create a unique source on its collecting owner.
 atlas::input::event_queue::event_queue(const event_queue &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/input/include/atlas/input/events.hpp#L87)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/input/include/atlas/input/events.hpp#L88)
 
 One producer/drainer owner, not an MPSC queue.
 
@@ -40,7 +40,7 @@ One producer/drainer owner, not an MPSC queue.
 event_queue & atlas::input::event_queue::operator=(const event_queue &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/input/include/atlas/input/events.hpp#L88)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/input/include/atlas/input/events.hpp#L89)
 
 Preserve source identity.
 
@@ -52,7 +52,7 @@ Preserve source identity.
 bool atlas::input::event_queue::try_push(event value) noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/input/include/atlas/input/events.hpp#L90)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/input/include/atlas/input/events.hpp#L91)
 
 Nonwaiting owner publication; false on wrong thread/full.
 
@@ -64,7 +64,7 @@ Nonwaiting owner publication; false on wrong thread/full.
 event_batch atlas::input::event_queue::drain()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/input/include/atlas/input/events.hpp#L91)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/input/include/atlas/input/events.hpp#L92)
 
 Owner drain without waiting for input or allocating event storage.
 
@@ -76,7 +76,7 @@ Owner drain without waiting for input or allocating event storage.
 std::uint64_t atlas::input::event_queue::source() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/input/include/atlas/input/events.hpp#L93)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/input/include/atlas/input/events.hpp#L94)
 
 Immutable source identity.
 

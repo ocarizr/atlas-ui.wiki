@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/ui/include/atlas/ui/input_session.hpp#L164)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/ui/include/atlas/ui/input_session.hpp#L164)
 
 Optional semantic actions for list navigation; zero leaves an operation unmapped.
 
@@ -16,7 +16,7 @@ Optional semantic actions for list navigation; zero leaves an operation unmapped
 input::action_id atlas::ui::scroll_navigation_actions::previous = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/ui/include/atlas/ui/input_session.hpp#L166)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/ui/include/atlas/ui/input_session.hpp#L166)
 
 Previous eligible item in layout order.
 
@@ -28,7 +28,7 @@ Previous eligible item in layout order.
 input::action_id atlas::ui::scroll_navigation_actions::next = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/ui/include/atlas/ui/input_session.hpp#L167)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/ui/include/atlas/ui/input_session.hpp#L167)
 
 Next eligible item in layout order.
 
@@ -40,7 +40,7 @@ Next eligible item in layout order.
 input::action_id atlas::ui::scroll_navigation_actions::first = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/ui/include/atlas/ui/input_session.hpp#L168)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/ui/include/atlas/ui/input_session.hpp#L168)
 
 First eligible item.
 
@@ -52,7 +52,7 @@ First eligible item.
 input::action_id atlas::ui::scroll_navigation_actions::last = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/19f5d67de0d532597144a7908d93982feee37331/libs/ui/include/atlas/ui/input_session.hpp#L169)
+[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/ui/include/atlas/ui/input_session.hpp#L169)
 
 Last eligible item.
 
