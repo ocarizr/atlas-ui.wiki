@@ -2,7 +2,7 @@
 
 [Library index](library-input)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/input/include/atlas/input/processors.hpp#L57)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/input/include/atlas/input/processors.hpp#L57)
 
 Ordered bounded immutable modifier composition.
 
@@ -18,7 +18,7 @@ Ordered bounded immutable modifier composition.
 atlas::input::modifier_chain::modifier_chain(std::vector< std::shared_ptr< const value_modifier > > modifiers)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/input/include/atlas/input/processors.hpp#L61)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/input/include/atlas/input/processors.hpp#L61)
 
 Retain at most eight nonnull immutable modifiers.
 
@@ -32,7 +32,7 @@ Retain at most eight nonnull processors, applied in authored order.
 input_value atlas::input::modifier_chain::apply(input_value value) const override
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/input/include/atlas/input/processors.hpp#L64)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/input/include/atlas/input/processors.hpp#L64)
 
 Sequential lightweight transformations.
 

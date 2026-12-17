@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui_content/include/atlas/ui_content/palette.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/ui_content/include/atlas/ui_content/palette.hpp#L1)
 
 Strict palette XML, lossless prepared colors and revision-checked storage publication.
 

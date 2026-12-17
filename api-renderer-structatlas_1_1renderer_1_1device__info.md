@@ -2,7 +2,7 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/renderer/include/atlas/renderer/renderer.hpp#L141)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/renderer/include/atlas/renderer/renderer.hpp#L141)
 
 Observable device selection and validation state.
 
@@ -16,7 +16,7 @@ Observable device selection and validation state.
 std::string atlas::renderer::device_info::adapter_name
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/renderer/include/atlas/renderer/renderer.hpp#L143)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/renderer/include/atlas/renderer/renderer.hpp#L143)
 
 UTF-8 adapter name.
 
@@ -28,7 +28,7 @@ UTF-8 adapter name.
 bool atlas::renderer::device_info::software = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/renderer/include/atlas/renderer/renderer.hpp#L144)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/renderer/include/atlas/renderer/renderer.hpp#L144)
 
 Whether the selected adapter is software.
 
@@ -40,7 +40,7 @@ Whether the selected adapter is software.
 bool atlas::renderer::device_info::debug_layer_active = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/renderer/include/atlas/renderer/renderer.hpp#L145)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/renderer/include/atlas/renderer/renderer.hpp#L145)
 
 Whether native validation was actually enabled.
 

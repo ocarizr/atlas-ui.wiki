@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui_content/include/atlas/ui_content/animation.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/ui_content/include/atlas/ui_content/animation.hpp#L1)
 
 Value definitions for viewport UI animation playback.
 
@@ -13,6 +13,8 @@ Value definitions for viewport UI animation playback.
 - [atlas::ui_content::animation_marker](api-ui_content-structatlas_1_1ui__content_1_1animation__marker)
 
 - [atlas::ui_content::animation_clip](api-ui_content-structatlas_1_1ui__content_1_1animation__clip)
+
+- [atlas::ui_content::authored_animation](api-ui_content-structatlas_1_1ui__content_1_1authored__animation)
 
 - [atlas::ui_content::animation_handle](api-ui_content-structatlas_1_1ui__content_1_1animation__handle)
 

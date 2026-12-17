@@ -2,7 +2,7 @@
 
 [Library index](library-editor_flow)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/editor_flow/include/atlas/editor_flow/canvas.hpp#L12)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/editor_flow/include/atlas/editor_flow/canvas.hpp#L12)
 
 Value-only label geometry for host text rendering.
 
@@ -16,7 +16,7 @@ Value-only label geometry for host text rendering.
 item_ref atlas::editor_flow::canvas_label::item
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/editor_flow/include/atlas/editor_flow/canvas.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/editor_flow/include/atlas/editor_flow/canvas.hpp#L14)
 
 Stable node identity.
 
@@ -28,7 +28,7 @@ Stable node identity.
 std::string atlas::editor_flow::canvas_label::text
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/editor_flow/include/atlas/editor_flow/canvas.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/editor_flow/include/atlas/editor_flow/canvas.hpp#L15)
 
 Display caption independent of identity.
 
@@ -40,7 +40,7 @@ Display caption independent of identity.
 ui::layout_rect atlas::editor_flow::canvas_label::bounds
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/editor_flow/include/atlas/editor_flow/canvas.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/editor_flow/include/atlas/editor_flow/canvas.hpp#L16)
 
 Clipped logical view geometry.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui_content/include/atlas/ui_content/generation_document.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/ui_content/include/atlas/ui_content/generation_document.hpp#L20)
 
 Widget-local item schema independent of a particular model instance.
 
@@ -16,7 +16,7 @@ Widget-local item schema independent of a particular model instance.
 std::string atlas::ui_content::item_context_definition::name
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui_content/include/atlas/ui_content/generation_document.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/ui_content/include/atlas/ui_content/generation_document.hpp#L22)
 
 Explicit namespace used by item bindings.
 
@@ -28,7 +28,7 @@ Explicit namespace used by item bindings.
 std::vector<mvvm::parameter_definition> atlas::ui_content::item_context_definition::fields
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui_content/include/atlas/ui_content/generation_document.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/ui_content/include/atlas/ui_content/generation_document.hpp#L23)
 
 Required source field names and types.
 

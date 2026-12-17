@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L150)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L150)
 
 A non-owning client of the application's one worker pool. Obtain by injection. Submission methods share the pool's record budget and throw [job_capacity_exceeded](api-jobs-classatlas_1_1jobs_1_1job__capacity__exceeded) when a complete request does not fit. Rejected input is released without publishing work. Completed result handles and dependency markers can continue to consume capacity.
 
@@ -16,7 +16,7 @@ A non-owning client of the application's one worker pool. Obtain by injection. S
 completion_callbacks atlas::jobs::job_dispatcher::callbacks() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L154)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L154)
 
 Return the origin-thread registration interface for completion notifications.
 
@@ -28,7 +28,7 @@ Return the origin-thread registration interface for completion notifications.
 job_dispatcher atlas::jobs::job_dispatcher::with_options(job_options options) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L159)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L159)
 
 Create a non-owning dispatch view with explicit priority and cooperative cancellation policy.
 
@@ -43,7 +43,7 @@ template <context_function Function>
 task_handle atlas::jobs::job_dispatcher::run(job_label label, Function function) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L166)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L166)
 
 Dispatch an independent root on the shared worker pool; it does not inherit a caller's child lifetime.
 
@@ -60,7 +60,7 @@ template <context_function Function>
 task_handle atlas::jobs::job_dispatcher::after(const task_handle &prerequisite, job_label label, Function function) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L178)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L178)
 
 Dispatch work only after every prerequisite succeeds; failed prerequisites suppress its body.
 
@@ -79,7 +79,7 @@ template <context_function Function>
 task_handle atlas::jobs::job_dispatcher::after(std::span< const task_handle > prerequisites, job_label label, Function function) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L190)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L190)
 
 Dispatch work only after every prerequisite succeeds; failed prerequisites suppress its body.
 
@@ -98,7 +98,7 @@ template <context_function Function>
 task_handle atlas::jobs::job_dispatcher::after(std::initializer_list< task_handle > prerequisites, job_label label, Function function) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L203)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L203)
 
 Dispatch work only after every prerequisite succeeds; failed prerequisites suppress its body.
 
@@ -118,7 +118,7 @@ task_handle atlas::jobs::job_dispatcher::run(job_label label, Data data, Functio
 requires job_function<Function, Data>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L219)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L219)
 
 Dispatch an independent root on the shared worker pool; it does not inherit a caller's child lifetime.
 
@@ -138,7 +138,7 @@ task_handle atlas::jobs::job_dispatcher::after(const task_handle &prerequisite, 
 requires job_function<Function, Data>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L234)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L234)
 
 Dispatch work only after every prerequisite succeeds; failed prerequisites suppress its body.
 
@@ -160,7 +160,7 @@ task_handle atlas::jobs::job_dispatcher::after(std::span< const task_handle > pr
 requires job_function<Function, Data>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L251)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L251)
 
 Dispatch work only after every prerequisite succeeds; failed prerequisites suppress its body.
 
@@ -182,7 +182,7 @@ task_handle atlas::jobs::job_dispatcher::after(std::initializer_list< task_handl
 requires job_function<Function, Data>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L268)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L268)
 
 Dispatch work only after every prerequisite succeeds; failed prerequisites suppress its body.
 
@@ -202,7 +202,7 @@ Dispatch work only after every prerequisite succeeds; failed prerequisites suppr
 task_handle atlas::jobs::job_dispatcher::fence(job_label label, std::span< const task_handle > prerequisites) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L279)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L279)
 
 Create a named fan-in task that completes after its prerequisites succeed.
 
@@ -218,7 +218,7 @@ Create a named fan-in task that completes after its prerequisites succeed.
 task_handle atlas::jobs::job_dispatcher::fence(job_label label, std::initializer_list< task_handle > prerequisites) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L284)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L284)
 
 Create a named fan-in task that completes after its prerequisites succeed.
 
@@ -236,7 +236,7 @@ task_handle atlas::jobs::job_dispatcher::parallel_for(job_label label, std::span
 requires job_function<Function, std::span<T>>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L299)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L299)
 
 Split a borrowed span into disjoint grains and return a handle joining every admitted chunk.
 
@@ -261,7 +261,7 @@ task_handle atlas::jobs::job_dispatcher::parallel_for(job_label label, std::span
 requires job_function<Function, std::span<T>>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L309)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L309)
 
 Schedule a borrowed range using an explicit grain and execution policy.
 

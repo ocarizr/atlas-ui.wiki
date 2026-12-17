@@ -2,7 +2,7 @@
 
 [Library index](library-render_host)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/render_host/include/atlas/render_host/render_loop.hpp#L65)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/render_host/include/atlas/render_host/render_loop.hpp#L65)
 
 Composition-owned persistent thread; no scheduler pool or global render singleton.
 
@@ -16,7 +16,7 @@ Composition-owned persistent thread; no scheduler pool or global render singleto
 atlas::render_host::render_loop::render_loop(frame_factory factory, loop_options options={}, diagnostics::services destinations={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/render_host/include/atlas/render_host/render_loop.hpp#L68)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/render_host/include/atlas/render_host/render_loop.hpp#L68)
 
 Validate limits before starting a persistent dedicated coordinator.
 
@@ -28,7 +28,7 @@ Validate limits before starting a persistent dedicated coordinator.
 atlas::render_host::render_loop::~render_loop()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/render_host/include/atlas/render_host/render_loop.hpp#L72)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/render_host/include/atlas/render_host/render_loop.hpp#L72)
 
 Stop/join fallback; DXGI consumers must first stop_and_join with their message pump.
 
@@ -40,7 +40,7 @@ Stop/join fallback; DXGI consumers must first stop_and_join with their message p
 atlas::render_host::render_loop::render_loop(const render_loop &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/render_host/include/atlas/render_host/render_loop.hpp#L74)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/render_host/include/atlas/render_host/render_loop.hpp#L74)
 
 One main-thread lifecycle owner.
 
@@ -52,7 +52,7 @@ One main-thread lifecycle owner.
 render_loop & atlas::render_host::render_loop::operator=(const render_loop &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/render_host/include/atlas/render_host/render_loop.hpp#L75)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/render_host/include/atlas/render_host/render_loop.hpp#L75)
 
 No implicit thread ownership transfer.
 
@@ -64,7 +64,7 @@ No implicit thread ownership transfer.
 bool atlas::render_host::render_loop::try_submit(frame_snapshot frame)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/render_host/include/atlas/render_host/render_loop.hpp#L76)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/render_host/include/atlas/render_host/render_loop.hpp#L76)
 
 Nonblocking backpressure; never hold a lock across rendering.
 
@@ -76,7 +76,7 @@ Nonblocking backpressure; never hold a lock across rendering.
 void atlas::render_host::render_loop::request_stop()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/render_host/include/atlas/render_host/render_loop.hpp#L78)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/render_host/include/atlas/render_host/render_loop.hpp#L78)
 
 Close admission and drain already accepted frames.
 
@@ -88,7 +88,7 @@ Close admission and drain already accepted frames.
 bool atlas::render_host::render_loop::finished() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/render_host/include/atlas/render_host/render_loop.hpp#L79)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/render_host/include/atlas/render_host/render_loop.hpp#L79)
 
 True only after handler/graphics destruction on the render thread.
 
@@ -100,7 +100,7 @@ True only after handler/graphics destruction on the render thread.
 void atlas::render_host::render_loop::stop_and_join(const std::function< void()> &pump)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/render_host/include/atlas/render_host/render_loop.hpp#L81)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/render_host/include/atlas/render_host/render_loop.hpp#L81)
 
 Keep pumping until completion, join, then rethrow original failure.
 
@@ -112,7 +112,7 @@ Keep pumping until completion, join, then rethrow original failure.
 loop_statistics atlas::render_host::render_loop::statistics() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/render_host/include/atlas/render_host/render_loop.hpp#L83)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/render_host/include/atlas/render_host/render_loop.hpp#L83)
 
 Observe queue bounds and processing outcomes.
 

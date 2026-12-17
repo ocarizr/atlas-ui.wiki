@@ -2,13 +2,15 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/renderer/include/atlas/renderer/passes.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/renderer/include/atlas/renderer/passes.hpp#L1)
 
 Immutable generic draw packets, fixed shader ABI and ordered offscreen passes.
 
 - [atlas::renderer::vertex](api-renderer-structatlas_1_1renderer_1_1vertex)
 
 - [atlas::renderer::pipeline_description](api-renderer-structatlas_1_1renderer_1_1pipeline__description)
+
+- [atlas::renderer::pixel_constant](api-renderer-structatlas_1_1renderer_1_1pixel__constant)
 
 - [atlas::renderer::pixel_rectangle](api-renderer-structatlas_1_1renderer_1_1pixel__rectangle)
 

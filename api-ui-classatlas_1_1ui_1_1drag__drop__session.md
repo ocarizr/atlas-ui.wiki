@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui/include/atlas/ui/drag_drop.hpp#L157)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/ui/include/atlas/ui/drag_drop.hpp#L157)
 
 One owner-thread interaction domain, shared by panels in one native window.
 
@@ -16,7 +16,7 @@ One owner-thread interaction domain, shared by panels in one native window.
 atlas::ui::drag_drop_session::drag_drop_session(drag_limits limits={}, std::shared_ptr< std::pmr::memory_resource > memory={}, diagnostics::services sinks={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui/include/atlas/ui/drag_drop.hpp#L161)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/ui/include/atlas/ui/drag_drop.hpp#L161)
 
 Own one window interaction domain without a private pool or native dependencies.
 
@@ -30,7 +30,7 @@ No scheduler, native SDK or filesystem access.
 atlas::ui::drag_drop_session::~drag_drop_session()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui/include/atlas/ui/drag_drop.hpp#L165)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/ui/include/atlas/ui/drag_drop.hpp#L165)
 
 Release borrowed-frame guards and values; no implicit user callbacks.
 
@@ -42,7 +42,7 @@ Release borrowed-frame guards and values; no implicit user callbacks.
 atlas::ui::drag_drop_session::drag_drop_session(const drag_drop_session &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui/include/atlas/ui/drag_drop.hpp#L166)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/ui/include/atlas/ui/drag_drop.hpp#L166)
 
 One native-window owner.
 
@@ -54,7 +54,7 @@ One native-window owner.
 drag_drop_session & atlas::ui::drag_drop_session::operator=(const drag_drop_session &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui/include/atlas/ui/drag_drop.hpp#L167)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/ui/include/atlas/ui/drag_drop.hpp#L167)
 
 Do not alias a domain.
 
@@ -66,7 +66,7 @@ Do not alias a domain.
 void atlas::ui::drag_drop_session::configure(drag_actions actions={}, bool keyboard=true)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui/include/atlas/ui/drag_drop.hpp#L168)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/ui/include/atlas/ui/drag_drop.hpp#L168)
 
 Between domain frames.
 
@@ -78,7 +78,7 @@ Between domain frames.
 void atlas::ui::drag_drop_session::begin_frame(std::uint64_t frame, std::span< input_session *const > views)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui/include/atlas/ui/drag_drop.hpp#L170)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/ui/include/atlas/ui/drag_drop.hpp#L170)
 
 Lease matching open input phases in explicit back-to-front window order.
 
@@ -92,7 +92,7 @@ All views must have opened and processed their initial input batch; back-to-fron
 bool atlas::ui::drag_drop_session::process(const input_event &event)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui/include/atlas/ui/drag_drop.hpp#L173)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/ui/include/atlas/ui/drag_drop.hpp#L173)
 
 True consumes drag input; false permits normal routing.
 
@@ -104,7 +104,7 @@ True consumes drag input; false permits normal routing.
 bool atlas::ui::drag_drop_session::lift(input_session &owner, element_handle source, drag_operation preferred=drag_operation::none)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui/include/atlas/ui/drag_drop.hpp#L175)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/ui/include/atlas/ui/drag_drop.hpp#L175)
 
 Explicit keyboard/semantic lift.
 
@@ -116,7 +116,7 @@ Explicit keyboard/semantic lift.
 void atlas::ui::drag_drop_session::next_target(bool previous=false)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui/include/atlas/ui/drag_drop.hpp#L177)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/ui/include/atlas/ui/drag_drop.hpp#L177)
 
 Deterministic cross-panel target selection.
 
@@ -128,7 +128,7 @@ Deterministic cross-panel target selection.
 std::optional< drop_request > atlas::ui::drag_drop_session::pending_drop() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui/include/atlas/ui/drag_drop.hpp#L179)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/ui/include/atlas/ui/drag_drop.hpp#L179)
 
 Owned request for the application transaction.
 
@@ -140,7 +140,7 @@ Owned request for the application transaction.
 bool atlas::ui::drag_drop_session::can_commit(std::uint64_t transfer) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui/include/atlas/ui/drag_drop.hpp#L181)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/ui/include/atlas/ui/drag_drop.hpp#L181)
 
 Check immediately before the owner transaction.
 
@@ -152,7 +152,7 @@ Check immediately before the owner transaction.
 void atlas::ui::drag_drop_session::resolve(std::uint64_t transfer, bool committed)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui/include/atlas/ui/drag_drop.hpp#L182)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/ui/include/atlas/ui/drag_drop.hpp#L182)
 
 Confirm only after atomic domain commit.
 
@@ -164,7 +164,7 @@ Confirm only after atomic domain commit.
 void atlas::ui::drag_drop_session::cancel(drag_cancel_reason reason=drag_cancel_reason::explicit_cancel)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui/include/atlas/ui/drag_drop.hpp#L185)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/ui/include/atlas/ui/drag_drop.hpp#L185)
 
 Open frame only.
 
@@ -176,7 +176,7 @@ Open frame only.
 void atlas::ui::drag_drop_session::end_frame()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui/include/atlas/ui/drag_drop.hpp#L186)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/ui/include/atlas/ui/drag_drop.hpp#L186)
 
 End borrowed view access before any participant closes its input frame.
 
@@ -188,7 +188,7 @@ End borrowed view access before any participant closes its input frame.
 drag_feedback atlas::ui::drag_drop_session::feedback() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui/include/atlas/ui/drag_drop.hpp#L187)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/ui/include/atlas/ui/drag_drop.hpp#L187)
 
 Owner-only observational feedback.
 
@@ -200,7 +200,7 @@ Owner-only observational feedback.
 drag_payload atlas::ui::drag_drop_session::offered_payload() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui/include/atlas/ui/drag_drop.hpp#L188)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/ui/include/atlas/ui/drag_drop.hpp#L188)
 
 Retain the active offer for pre-release presentation.
 
@@ -212,7 +212,7 @@ Retain the active offer for pre-release presentation.
 drag_completion atlas::ui::drag_drop_session::completion() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui/include/atlas/ui/drag_drop.hpp#L189)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/ui/include/atlas/ui/drag_drop.hpp#L189)
 
 Last committed/cancelled outcome.
 

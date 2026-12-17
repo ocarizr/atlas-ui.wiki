@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/jobs/include/atlas/jobs/scheduler_profile.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/jobs/include/atlas/jobs/scheduler_profile.hpp#L29)
 
 Fixed log2 nanosecond histogram: bucket 0 covers 0..1, bucket n covers 2^n..2^(n+1)-1.
 
@@ -16,7 +16,7 @@ Fixed log2 nanosecond histogram: bucket 0 covers 0..1, bucket n covers 2^n..2^(n
 std::uint64_t atlas::jobs::duration_distribution::count {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/jobs/include/atlas/jobs/scheduler_profile.hpp#L31)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/jobs/include/atlas/jobs/scheduler_profile.hpp#L31)
 
 Number of observations, including zero-duration intervals.
 
@@ -28,7 +28,7 @@ Number of observations, including zero-duration intervals.
 std::uint64_t atlas::jobs::duration_distribution::total_ns {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/jobs/include/atlas/jobs/scheduler_profile.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/jobs/include/atlas/jobs/scheduler_profile.hpp#L32)
 
 Sum of observed wall durations; may overlap other metrics.
 
@@ -40,7 +40,7 @@ Sum of observed wall durations; may overlap other metrics.
 std::uint64_t atlas::jobs::duration_distribution::maximum_ns {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/jobs/include/atlas/jobs/scheduler_profile.hpp#L33)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/jobs/include/atlas/jobs/scheduler_profile.hpp#L33)
 
 Largest observed interval.
 
@@ -52,7 +52,7 @@ Largest observed interval.
 std::array<std::uint64_t, 64> atlas::jobs::duration_distribution::buckets {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/jobs/include/atlas/jobs/scheduler_profile.hpp#L34)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/jobs/include/atlas/jobs/scheduler_profile.hpp#L34)
 
 Bounded counts; percentiles are bucket intervals.
 

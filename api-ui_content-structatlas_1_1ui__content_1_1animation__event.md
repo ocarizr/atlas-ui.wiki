@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui_content/include/atlas/ui_content/animation.hpp#L149)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/ui_content/include/atlas/ui_content/animation.hpp#L170)
 
 Stable notification ordered by player creation and then traversal.
 
@@ -16,7 +16,7 @@ Stable notification ordered by player creation and then traversal.
 animation_handle atlas::ui_content::animation_event::player
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui_content/include/atlas/ui_content/animation.hpp#L151)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/ui_content/include/atlas/ui_content/animation.hpp#L172)
 
 Source playback identity.
 
@@ -28,7 +28,7 @@ Source playback identity.
 animation_event_kind atlas::ui_content::animation_event::kind
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui_content/include/atlas/ui_content/animation.hpp#L152)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/ui_content/include/atlas/ui_content/animation.hpp#L173)
 
 Marker or lifecycle edge.
 
@@ -40,7 +40,43 @@ Marker or lifecycle edge.
 std::uint32_t atlas::ui_content::animation_event::marker = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/ui_content/include/atlas/ui_content/animation.hpp#L153)
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/ui_content/include/atlas/ui_content/animation.hpp#L174)
 
 Nonzero only for markers.
+
+<a name="structatlas_1_1ui__content_1_1animation__event_1adb70cad1933730a6698944ec92118b52"></a>
+
+### `name`
+
+```cpp
+std::string atlas::ui_content::animation_event::name {}
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/ui_content/include/atlas/ui_content/animation.hpp#L175)
+
+Owned cue/handler for authored markers.
+
+<a name="structatlas_1_1ui__content_1_1animation__event_1a94e11d00cb833658deb3967e718a2c44"></a>
+
+### `target`
+
+```cpp
+animation_event_target atlas::ui_content::animation_event::target = animation_event_target::cue
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/ui_content/include/atlas/ui_content/animation.hpp#L176)
+
+Route selected by the key.
+
+<a name="structatlas_1_1ui__content_1_1animation__event_1adebce9466ca197c73c489162ca1371e3"></a>
+
+### `entry`
+
+```cpp
+std::optional<entry_ticket> atlas::ui_content::animation_event::entry {}
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/ui_content/include/atlas/ui_content/animation.hpp#L177)
+
+Scoped widget placement, if any.
 

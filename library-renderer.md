@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/c4e2ec55c67ceb116b1552be934c9016fe7577f3/libs/renderer)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/a701da20aeffc671d5b15cf53049422e4ac4286c/libs/renderer)
 
 - [atlas::renderer::device](api-renderer-classatlas_1_1renderer_1_1device) (class)
 - [atlas::renderer::device_lost](api-renderer-classatlas_1_1renderer_1_1device__lost) (class)
@@ -35,6 +35,7 @@
 - [atlas::renderer::pass_description](api-renderer-structatlas_1_1renderer_1_1pass__description) (struct)
 - [atlas::renderer::pass_limits](api-renderer-structatlas_1_1renderer_1_1pass__limits) (struct)
 - [atlas::renderer::pipeline_description](api-renderer-structatlas_1_1renderer_1_1pipeline__description) (struct)
+- [atlas::renderer::pixel_constant](api-renderer-structatlas_1_1renderer_1_1pixel__constant) (struct)
 - [atlas::renderer::pixel_rectangle](api-renderer-structatlas_1_1renderer_1_1pixel__rectangle) (struct)
 - [atlas::renderer::pixel_viewport](api-renderer-structatlas_1_1renderer_1_1pixel__viewport) (struct)
 - [atlas::renderer::recording_options](api-renderer-structatlas_1_1renderer_1_1recording__options) (struct)
