@@ -2,7 +2,7 @@
 
 [Library index](library-editor_flow)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/editor_flow/include/atlas/editor_flow/canvas.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/editor_flow/include/atlas/editor_flow/canvas.hpp#L20)
 
 Host chrome colors shared by the graph and its surrounding workspace.
 
@@ -16,7 +16,7 @@ Host chrome colors shared by the graph and its surrounding workspace.
 std::array<float, 4> atlas::editor_flow::canvas_colors::background {0.035F, 0.05F, 0.07F, 1}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/editor_flow/include/atlas/editor_flow/canvas.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/editor_flow/include/atlas/editor_flow/canvas.hpp#L23)
 
 Background of the clipped graph.
 
@@ -28,7 +28,7 @@ Background of the clipped graph.
 std::array<float, 4> atlas::editor_flow::canvas_colors::surface {0.12F, 0.20F, 0.29F, 1}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/editor_flow/include/atlas/editor_flow/canvas.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/editor_flow/include/atlas/editor_flow/canvas.hpp#L25)
 
 Node and route chip fill.
 
@@ -40,7 +40,7 @@ Node and route chip fill.
 std::array<float, 4> atlas::editor_flow::canvas_colors::accent {0.32F, 0.55F, 0.72F, 1}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/editor_flow/include/atlas/editor_flow/canvas.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/editor_flow/include/atlas/editor_flow/canvas.hpp#L27)
 
 Sockets and selected graph items.
 
@@ -52,7 +52,7 @@ Sockets and selected graph items.
 std::array<float, 4> atlas::editor_flow::canvas_colors::muted {0.45F, 0.49F, 0.54F, 1}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/editor_flow/include/atlas/editor_flow/canvas.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/editor_flow/include/atlas/editor_flow/canvas.hpp#L29)
 
 Unselected route strokes.
 

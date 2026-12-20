@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/ui_content/include/atlas/ui_content/document.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/ui_content/include/atlas/ui_content/document.hpp#L15)
 
 One document-local model instance backed by a typed persistent asset.
 
@@ -16,7 +16,7 @@ One document-local model instance backed by a typed persistent asset.
 std::string atlas::ui_content::model_context::name
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/ui_content/include/atlas/ui_content/document.hpp#L17)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/ui_content/include/atlas/ui_content/document.hpp#L17)
 
 Stable local model name.
 
@@ -28,7 +28,7 @@ Stable local model name.
 assets::asset_ref atlas::ui_content::model_context::source
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/ui_content/include/atlas/ui_content/document.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/ui_content/include/atlas/ui_content/document.hpp#L18)
 
 ViewModel definition asset.
 

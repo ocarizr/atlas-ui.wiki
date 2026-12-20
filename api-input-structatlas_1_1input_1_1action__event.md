@@ -2,7 +2,7 @@
 
 [Library index](library-input)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/input/include/atlas/input/input_system.hpp#L33)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/input/include/atlas/input/input_system.hpp#L33)
 
 Independent of physical devices and UI elements.
 
@@ -16,7 +16,7 @@ Independent of physical devices and UI elements.
 action_id atlas::input::action_event::action = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/input/include/atlas/input/input_system.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/input/include/atlas/input/input_system.hpp#L35)
 
 Semantic action identity.
 
@@ -28,7 +28,7 @@ Semantic action identity.
 value_type atlas::input::action_event::type = value_type::button
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/input/include/atlas/input/input_system.hpp#L36)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/input/include/atlas/input/input_system.hpp#L36)
 
 Value interpretation.
 
@@ -40,7 +40,7 @@ Value interpretation.
 action_phase atlas::input::action_event::phase = action_phase::cancelled
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/input/include/atlas/input/input_system.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/input/include/atlas/input/input_system.hpp#L37)
 
 Transition category.
 
@@ -52,7 +52,7 @@ Transition category.
 input_value atlas::input::action_event::value {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/input/include/atlas/input/input_system.hpp#L38)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/input/include/atlas/input/input_system.hpp#L38)
 
 Finite typed value; release/cancellation is neutral.
 
@@ -64,7 +64,7 @@ Finite typed value; release/cancellation is neutral.
 std::uint64_t atlas::input::action_event::frame = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/input/include/atlas/input/input_system.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/input/include/atlas/input/input_system.hpp#L39)
 
 Owner-selected increasing dispatch identity.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-input)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/input/include/atlas/input/processors.hpp#L85)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/input/include/atlas/input/processors.hpp#L85)
 
 Immutable extension contract; per-action timing is owned by the input system.
 
@@ -16,7 +16,7 @@ Immutable extension contract; per-action timing is owned by the input system.
 virtual atlas::input::input_trigger::~input_trigger()=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/input/include/atlas/input/processors.hpp#L88)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/input/include/atlas/input/processors.hpp#L88)
 
 Shared immutable interaction rule.
 
@@ -28,7 +28,7 @@ Shared immutable interaction rule.
 virtual trigger_decision atlas::input::input_trigger::evaluate(trigger_sample sample) const =0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/input/include/atlas/input/processors.hpp#L90)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/input/include/atlas/input/processors.hpp#L90)
 
 Evaluate without waiting or mutating shared interaction state.
 

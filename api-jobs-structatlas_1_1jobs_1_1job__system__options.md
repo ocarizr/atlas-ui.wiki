@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/jobs/include/atlas/jobs/job_system.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/jobs/include/atlas/jobs/job_system.hpp#L23)
 
 Composition-root worker, scratch, admission, access-checking and observation policy.
 
@@ -16,7 +16,7 @@ Composition-root worker, scratch, admission, access-checking and observation pol
 std::size_t atlas::jobs::job_system_options::worker_count {1}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/jobs/include/atlas/jobs/job_system.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/jobs/include/atlas/jobs/job_system.hpp#L26)
 
 Configured persistent worker count; must be positive.
 
@@ -28,7 +28,7 @@ Configured persistent worker count; must be positive.
 job_sanitizer_options atlas::jobs::job_system_options::sanitizer
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/jobs/include/atlas/jobs/job_system.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/jobs/include/atlas/jobs/job_system.hpp#L29)
 
 Declared-access checker configuration/state; disabled checking does not remove basic contracts.
 
@@ -40,7 +40,7 @@ Declared-access checker configuration/state; disabled checking does not remove b
 scratch_options atlas::jobs::job_system_options::scratch
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/jobs/include/atlas/jobs/job_system.hpp#L31)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/jobs/include/atlas/jobs/job_system.hpp#L31)
 
 Per-task scratch block size, byte budget and borrowed upstream allocator.
 
@@ -52,7 +52,7 @@ Per-task scratch block size, byte budget and borrowed upstream allocator.
 std::size_t atlas::jobs::job_system_options::trace_capacity {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/jobs/include/atlas/jobs/job_system.hpp#L34)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/jobs/include/atlas/jobs/job_system.hpp#L34)
 
 Maximum direct-task trace records captured during this runtime; zero disables tracing.
 
@@ -64,7 +64,7 @@ Maximum direct-task trace records captured during this runtime; zero disables tr
 std::shared_ptr<job_observer> atlas::jobs::job_system_options::observer
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/jobs/include/atlas/jobs/job_system.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/jobs/include/atlas/jobs/job_system.hpp#L37)
 
 Optional retained terminal observer; source publication precedes delivery, but idle/shutdown drains it.
 
@@ -76,7 +76,7 @@ Optional retained terminal observer; source publication precedes delivery, but i
 std::size_t atlas::jobs::job_system_options::max_admission_records {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/jobs/include/atlas/jobs/job_system.hpp#L44)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/jobs/include/atlas/jobs/job_system.hpp#L44)
 
 Shared task/result/dependency record limit; zero preserves unlimited admission.
 
@@ -90,7 +90,7 @@ A direct task costs one record, plus one per supplied prerequisite and one for a
 bool atlas::jobs::job_system_options::profile_scheduler {false}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/jobs/include/atlas/jobs/job_system.hpp#L46)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/jobs/include/atlas/jobs/job_system.hpp#L46)
 
 Intrusive fixed-histogram scheduler attribution; disabled by default.
 

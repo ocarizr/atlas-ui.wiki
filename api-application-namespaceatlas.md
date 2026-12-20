@@ -2,7 +2,7 @@
 
 [Library index](library-application)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/application/include/atlas/application/bundle_settings.hpp#L10)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/application/include/atlas/application/bundle_settings.hpp#L10)
 
 
 

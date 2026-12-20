@@ -2,7 +2,7 @@
 
 [Library index](library-scripting)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/scripting/include/atlas/scripting/domain.hpp#L75)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/scripting/include/atlas/scripting/domain.hpp#L75)
 
 Inexpensive synchronous capability implemented by a consuming project/add-on.
 
@@ -16,7 +16,7 @@ Inexpensive synchronous capability implemented by a consuming project/add-on.
 virtual atlas::scripting::synchronous_service::~synchronous_service()=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/scripting/include/atlas/scripting/domain.hpp#L78)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/scripting/include/atlas/scripting/domain.hpp#L78)
 
 Release on the owner after instance retirement.
 
@@ -28,7 +28,7 @@ Release on the owner after instance retirement.
 virtual std::vector< mvvm::value > atlas::scripting::synchronous_service::invoke(std::span< const mvvm::value > arguments)=0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/scripting/include/atlas/scripting/domain.hpp#L80)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/scripting/include/atlas/scripting/domain.hpp#L80)
 
 Return owned scalars; heavy work belongs in requests.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-streaming)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L43)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L43)
 
 Candidate mount data built by loose-source or package bootstrap infrastructure.
 
@@ -16,7 +16,7 @@ Candidate mount data built by loose-source or package bootstrap infrastructure.
 asset_catalog atlas::streaming::storage_mount::sources
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L53)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L53)
 
 Authorized loose sources or pinned immutable memory.
 
@@ -28,7 +28,7 @@ Authorized loose sources or pinned immutable memory.
 std::vector<asset_route> atlas::streaming::storage_mount::routes
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L54)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L54)
 
 Exactly one route per catalog record.
 
@@ -42,7 +42,7 @@ Exactly one route per catalog record.
 atlas::streaming::storage_mount::storage_mount()=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L45)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L45)
 
 Start with no backing sources or routes.
 
@@ -54,7 +54,7 @@ Start with no backing sources or routes.
 atlas::streaming::storage_mount::storage_mount(asset_catalog backing, std::vector< asset_route > entries)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L46)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L46)
 
 Own prepared data.
 
@@ -66,7 +66,7 @@ Own prepared data.
 atlas::streaming::storage_mount::storage_mount(const storage_mount &)=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L47)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L47)
 
 Copy candidate metadata.
 
@@ -78,7 +78,7 @@ Copy candidate metadata.
 atlas::streaming::storage_mount::storage_mount(storage_mount &&) =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L48)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L48)
 
 Transfer candidate metadata.
 
@@ -90,7 +90,7 @@ Transfer candidate metadata.
 storage_mount & atlas::streaming::storage_mount::operator=(const storage_mount &)=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L49)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L49)
 
 Copy candidate metadata.
 
@@ -102,7 +102,7 @@ Copy candidate metadata.
 storage_mount & atlas::streaming::storage_mount::operator=(storage_mount &&) =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L51)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L51)
 
 Transfer candidate data.
 

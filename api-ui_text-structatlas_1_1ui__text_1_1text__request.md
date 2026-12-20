@@ -2,7 +2,7 @@
 
 [Library index](library-ui_text)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L13)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L13)
 
 Layout dimensions are logical DIPs; DPI affects coverage density.
 
@@ -16,7 +16,7 @@ Layout dimensions are logical DIPs; DPI affects coverage density.
 std::string_view atlas::ui_text::text_request::text
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L15)
 
 UTF-8 including line breaks.
 
@@ -28,7 +28,7 @@ UTF-8 including line breaks.
 std::string_view atlas::ui_text::text_request::family = "Segoe UI"
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L16)
 
 Installed font family, with system fallback.
 
@@ -40,7 +40,7 @@ Installed font family, with system fallback.
 std::string_view atlas::ui_text::text_request::locale = "en-US"
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L17)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L17)
 
 DirectWrite locale name.
 
@@ -52,7 +52,7 @@ DirectWrite locale name.
 float atlas::ui_text::text_request::size = 16
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L18)
 
 Font size in DIPs.
 
@@ -64,7 +64,7 @@ Font size in DIPs.
 float atlas::ui_text::text_request::width = 4096
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L19)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L19)
 
 Layout width in DIPs.
 
@@ -76,7 +76,7 @@ Layout width in DIPs.
 float atlas::ui_text::text_request::dpi = 96
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L20)
 
 Physical pixels per logical 96 DIPs.
 
@@ -88,7 +88,7 @@ Physical pixels per logical 96 DIPs.
 bool atlas::ui_text::text_request::wrap = true
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L21)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L21)
 
 Wrap using native line break opportunities.
 
@@ -100,7 +100,19 @@ Wrap using native line break opportunities.
 bool atlas::ui_text::text_request::right_to_left = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L22)
 
 Base paragraph direction; mixed runs are shaped natively.
+
+<a name="structatlas_1_1ui__text_1_1text__request_1ae51ad70d4d5f8b592959631eb6b714fd"></a>
+
+### `ellipsis`
+
+```cpp
+bool atlas::ui_text::text_request::ellipsis = false
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L23)
+
+Mark visually trimmed text at the layout's horizontal boundary.
 

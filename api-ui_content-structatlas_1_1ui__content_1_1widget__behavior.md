@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/ui_content/include/atlas/ui_content/document.hpp#L72)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/ui_content/include/atlas/ui_content/document.hpp#L72)
 
 Behavior metadata independent of every element ID, including the visual root.
 
@@ -16,7 +16,7 @@ Behavior metadata independent of every element ID, including the visual root.
 behavior atlas::ui_content::widget_behavior::script
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/ui_content/include/atlas/ui_content/document.hpp#L74)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/ui_content/include/atlas/ui_content/document.hpp#L74)
 
 Script asset and its primary model context.
 
@@ -28,7 +28,7 @@ Script asset and its primary model context.
 std::vector<widget_event_route> atlas::ui_content::widget_behavior::events {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/ui_content/include/atlas/ui_content/document.hpp#L75)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/ui_content/include/atlas/ui_content/document.hpp#L75)
 
 Ordered typed Event subscriptions.
 

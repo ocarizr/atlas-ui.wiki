@@ -2,7 +2,7 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/renderer/include/atlas/renderer/passes.hpp#L180)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/renderer/include/atlas/renderer/passes.hpp#L180)
 
 Hard limits include retired pipelines and in-flight command batches.
 
@@ -16,7 +16,7 @@ Hard limits include retired pipelines and in-flight command batches.
 std::uint32_t atlas::renderer::pass_limits::max_pipelines = 64
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/renderer/include/atlas/renderer/passes.hpp#L182)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/renderer/include/atlas/renderer/passes.hpp#L182)
 
 Pipeline slots.
 
@@ -28,7 +28,7 @@ Pipeline slots.
 std::uint32_t atlas::renderer::pass_limits::max_passes = 32
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/renderer/include/atlas/renderer/passes.hpp#L183)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/renderer/include/atlas/renderer/passes.hpp#L183)
 
 Passes per submission.
 
@@ -40,7 +40,7 @@ Passes per submission.
 std::uint32_t atlas::renderer::pass_limits::max_draws = 4096
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/renderer/include/atlas/renderer/passes.hpp#L184)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/renderer/include/atlas/renderer/passes.hpp#L184)
 
 Draws across one submission.
 
@@ -52,7 +52,7 @@ Draws across one submission.
 std::uint32_t atlas::renderer::pass_limits::max_frames = 3
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/renderer/include/atlas/renderer/passes.hpp#L185)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/renderer/include/atlas/renderer/passes.hpp#L185)
 
 In-flight submissions, with nonblocking admission.
 
@@ -64,7 +64,7 @@ In-flight submissions, with nonblocking admission.
 std::uint32_t atlas::renderer::pass_limits::max_recording_batches = 8
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/renderer/include/atlas/renderer/passes.hpp#L186)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/renderer/include/atlas/renderer/passes.hpp#L186)
 
 Exclusive contexts per in-flight frame.
 
@@ -78,7 +78,7 @@ Exclusive contexts per in-flight frame.
 void atlas::renderer::pass_limits::validate() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/renderer/include/atlas/renderer/passes.hpp#L187)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/renderer/include/atlas/renderer/passes.hpp#L187)
 
 Reject unbounded or empty capacities.
 

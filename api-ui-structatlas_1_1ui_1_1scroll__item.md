@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/ui/include/atlas/ui/layout_types.hpp#L103)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/ui/include/atlas/ui/layout_types.hpp#L103)
 
 Sparse output allocated only for scroll owners, in ascending live-slot order.
 
@@ -16,7 +16,7 @@ Sparse output allocated only for scroll owners, in ascending live-slot order.
 element_handle atlas::ui::scroll_item::target
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/ui/include/atlas/ui/layout_types.hpp#L105)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/ui/include/atlas/ui/layout_types.hpp#L105)
 
 Generation/session-bearing viewport identity.
 
@@ -28,7 +28,7 @@ Generation/session-bearing viewport identity.
 scroll_geometry atlas::ui::scroll_item::geometry
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/ui/include/atlas/ui/layout_types.hpp#L106)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/ui/include/atlas/ui/layout_types.hpp#L106)
 
 Retained values without live tree references.
 
@@ -42,7 +42,7 @@ Retained values without live tree references.
 bool atlas::ui::scroll_item::operator==(const scroll_item &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/ui/include/atlas/ui/layout_types.hpp#L107)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/ui/include/atlas/ui/layout_types.hpp#L107)
 
 Exact identity and value equality.
 

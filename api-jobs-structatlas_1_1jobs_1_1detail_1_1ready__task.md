@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L62)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L62)
 
 One ready child prepared by the built-in range adapter, without prerequisites.
 
@@ -16,7 +16,7 @@ One ready child prepared by the built-in range adapter, without prerequisites.
 job_label atlas::jobs::detail::ready_task::label {""}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L64)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L64)
 
 Child owns its diagnostic name and category through observation.
 
@@ -28,7 +28,7 @@ Child owns its diagnostic name and category through observation.
 task_body atlas::jobs::detail::ready_task::body
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L65)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L65)
 
 Bound input prepared outside scheduler publication locks.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-asset_crypto)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L14)
 
 
 
@@ -20,7 +20,7 @@
 suite
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L18)
 
 Stable version-one wire suite identifiers.
 
@@ -58,7 +58,7 @@ IETF ChaCha20 with Poly1305 authentication.
 using atlas::asset_crypto::key_id = std::uint32_t
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L30)
 
 Nonzero, immutable project credential version.
 
@@ -70,7 +70,7 @@ Nonzero, immutable project credential version.
 using atlas::asset_crypto::salt = std::array<std::byte, 32>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L31)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L31)
 
 Fresh package derivation salt.
 
@@ -82,7 +82,7 @@ Fresh package derivation salt.
 using atlas::asset_crypto::tag = std::array<std::byte, 16>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L32)
 
 Complete AEAD authentication tag.
 
@@ -94,7 +94,7 @@ Complete AEAD authentication tag.
 using atlas::asset_crypto::key_provider = std::function<std::shared_ptr<const secret>(key_id)>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L56)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L56)
 
 The caller supplies keys from outside the bundle and binds this callback to the project.
 
@@ -108,7 +108,7 @@ The caller supplies keys from outside the bundle and binds this callback to the 
 std::size_t atlas::asset_crypto::tag_bytes = std::tuple_size_v<tag>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L34)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L34)
 
 Full authentication tag length on wire.
 
@@ -120,7 +120,7 @@ Full authentication tag length on wire.
 std::size_t atlas::asset_crypto::trailer_bytes = 8 + std::tuple_size_v<salt> + tag_bytes
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L36)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L36)
 
 Fixed suite, key version, salt and tag trailer extent.
 
@@ -132,7 +132,7 @@ Fixed suite, key version, salt and tag trailer extent.
 std::size_t atlas::asset_crypto::context_budget = std::size_t{64} * 1024
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L38)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L38)
 
 Allowance for one bounded OpenSSL cipher context in a ready job.
 
@@ -146,7 +146,7 @@ Allowance for one bounded OpenSSL cipher context in a ready job.
 bool atlas::asset_crypto::supported(suite algorithm) noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L59)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L59)
 
 Recognize the supported authenticated wire suites.
 
@@ -158,7 +158,7 @@ Recognize the supported authenticated wire suites.
 suite atlas::asset_crypto::parse_suite(std::string_view name)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L61)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L61)
 
 Read the portable policy spelling of an encryption suite.
 
@@ -170,7 +170,7 @@ Read the portable policy spelling of an encryption suite.
 std::string_view atlas::asset_crypto::suite_name(suite algorithm)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L63)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L63)
 
 Format the stable policy spelling of a suite.
 
@@ -182,7 +182,7 @@ Format the stable policy spelling of a suite.
 salt atlas::asset_crypto::fresh_salt()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L65)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L65)
 
 Obtain a fresh random derivation salt.
 

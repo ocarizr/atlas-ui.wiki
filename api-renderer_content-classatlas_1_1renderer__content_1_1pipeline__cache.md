@@ -2,7 +2,7 @@
 
 [Library index](library-renderer_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L41)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L41)
 
 Bounded process-local cache; pass_renderer must outlive it, all calls on its coordinator.
 
@@ -18,7 +18,7 @@ Bounded process-local cache; pass_renderer must outlive it, all calls on its coo
 atlas::renderer_content::pipeline_cache::pipeline_cache(renderer::pass_renderer &renderer, std::size_t capacity=32, diagnostics::services destinations={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L44)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L44)
 
 Bound exact-key reuse within one renderer/device lifetime.
 
@@ -30,7 +30,7 @@ Bound exact-key reuse within one renderer/device lifetime.
 atlas::renderer_content::pipeline_cache::~pipeline_cache()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L47)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L47)
 
 Retire all cached pipelines using renderer fence protection.
 
@@ -42,7 +42,7 @@ Retire all cached pipelines using renderer fence protection.
 atlas::renderer_content::pipeline_cache::pipeline_cache(const pipeline_cache &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L48)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L48)
 
 Cached handles have one retirement owner.
 
@@ -54,7 +54,7 @@ Cached handles have one retirement owner.
 pipeline_cache & atlas::renderer_content::pipeline_cache::operator=(const pipeline_cache &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L49)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L49)
 
 Preserve unique cache ownership.
 
@@ -66,7 +66,7 @@ Preserve unique cache ownership.
 renderer::pipeline_handle atlas::renderer_content::pipeline_cache::get(const renderer::pipeline_description &description)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L50)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L50)
 
 Compile once for exact source/entry/state, never cache failed construction.
 
@@ -78,7 +78,7 @@ Compile once for exact source/entry/state, never cache failed construction.
 void atlas::renderer_content::pipeline_cache::clear()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L53)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L53)
 
 Invalidate cached handles; native objects retire after their last GPU use.
 
@@ -90,7 +90,7 @@ Invalidate cached handles; native objects retire after their last GPU use.
 std::size_t atlas::renderer_content::pipeline_cache::size() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L55)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/renderer_content/include/atlas/renderer_content/gpu_content.hpp#L55)
 
 Number of successful unique descriptions retained; coordinator-only.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-mvvm)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/mvvm/include/atlas/mvvm/collection.hpp#L62)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/mvvm/include/atlas/mvvm/collection.hpp#L62)
 
 Transaction input; static constructors populate the relevant fields.
 
@@ -16,7 +16,7 @@ Transaction input; static constructors populate the relevant fields.
 collection_change_kind atlas::mvvm::collection_edit::kind {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/mvvm/include/atlas/mvvm/collection.hpp#L64)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/mvvm/include/atlas/mvvm/collection.hpp#L64)
 
 Operation discriminator.
 
@@ -28,7 +28,7 @@ Operation discriminator.
 item_handle atlas::mvvm::collection_edit::item {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/mvvm/include/atlas/mvvm/collection.hpp#L65)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/mvvm/include/atlas/mvvm/collection.hpp#L65)
 
 Required live identity except for insertion.
 
@@ -40,7 +40,7 @@ Required live identity except for insertion.
 std::size_t atlas::mvvm::collection_edit::position = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/mvvm/include/atlas/mvvm/collection.hpp#L66)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/mvvm/include/atlas/mvvm/collection.hpp#L66)
 
 Insertion index or final move index.
 
@@ -52,7 +52,7 @@ Insertion index or final move index.
 item_field_handle atlas::mvvm::collection_edit::field {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/mvvm/include/atlas/mvvm/collection.hpp#L67)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/mvvm/include/atlas/mvvm/collection.hpp#L67)
 
 Required for one-field changes.
 
@@ -64,7 +64,7 @@ Required for one-field changes.
 item_record atlas::mvvm::collection_edit::record {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/mvvm/include/atlas/mvvm/collection.hpp#L68)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/mvvm/include/atlas/mvvm/collection.hpp#L68)
 
 Inserted key/values, replacement values or one field value.
 
@@ -78,7 +78,7 @@ Inserted key/values, replacement values or one field value.
 static collection_edit atlas::mvvm::collection_edit::insert(std::size_t position, item_record record)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/mvvm/include/atlas/mvvm/collection.hpp#L69)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/mvvm/include/atlas/mvvm/collection.hpp#L69)
 
 Insert complete record.
 
@@ -90,7 +90,7 @@ Insert complete record.
 static collection_edit atlas::mvvm::collection_edit::remove(item_handle item)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/mvvm/include/atlas/mvvm/collection.hpp#L71)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/mvvm/include/atlas/mvvm/collection.hpp#L71)
 
 Retire a live generation.
 
@@ -102,7 +102,7 @@ Retire a live generation.
 static collection_edit atlas::mvvm::collection_edit::move(item_handle item, std::size_t position)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/mvvm/include/atlas/mvvm/collection.hpp#L72)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/mvvm/include/atlas/mvvm/collection.hpp#L72)
 
 Reorder a live item.
 
@@ -114,7 +114,7 @@ Reorder a live item.
 static collection_edit atlas::mvvm::collection_edit::replace(item_handle item, std::vector< value > fields)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/mvvm/include/atlas/mvvm/collection.hpp#L73)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/mvvm/include/atlas/mvvm/collection.hpp#L73)
 
 Replace values.
 
@@ -126,7 +126,7 @@ Replace values.
 static collection_edit atlas::mvvm::collection_edit::set(item_handle item, item_field_handle field, value data)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/mvvm/include/atlas/mvvm/collection.hpp#L75)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/mvvm/include/atlas/mvvm/collection.hpp#L75)
 
 Typed write.
 

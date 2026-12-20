@@ -2,7 +2,7 @@
 
 [Library index](library-scripting)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/scripting/include/atlas/scripting/domain.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/scripting/include/atlas/scripting/domain.hpp#L1)
 
 Shared owner-thread Lua domains with catalog sources and validated instances.
 

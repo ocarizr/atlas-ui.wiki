@@ -2,7 +2,7 @@
 
 [Library index](library-accessibility)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/accessibility/include/atlas/accessibility/channel.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/accessibility/include/atlas/accessibility/channel.hpp#L15)
 
 Complete opaque identity; slot reuse requires a different generation.
 
@@ -16,7 +16,7 @@ Complete opaque identity; slot reuse requires a different generation.
 std::uint32_t atlas::accessibility::identity::index = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/accessibility/include/atlas/accessibility/channel.hpp#L17)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/accessibility/include/atlas/accessibility/channel.hpp#L17)
 
 Source-local slot.
 
@@ -28,7 +28,7 @@ Source-local slot.
 std::uint32_t atlas::accessibility::identity::generation = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/accessibility/include/atlas/accessibility/channel.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/accessibility/include/atlas/accessibility/channel.hpp#L18)
 
 Zero is invalid.
 
@@ -40,7 +40,7 @@ Zero is invalid.
 std::uint64_t atlas::accessibility::identity::session = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/accessibility/include/atlas/accessibility/channel.hpp#L19)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/accessibility/include/atlas/accessibility/channel.hpp#L19)
 
 Independent owner namespace.
 
@@ -54,7 +54,7 @@ Independent owner namespace.
 bool atlas::accessibility::identity::operator==(const identity &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/accessibility/include/atlas/accessibility/channel.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/accessibility/include/atlas/accessibility/channel.hpp#L20)
 
 Exact identity comparison.
 

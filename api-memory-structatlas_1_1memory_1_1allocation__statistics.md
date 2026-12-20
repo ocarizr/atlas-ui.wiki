@@ -2,7 +2,7 @@
 
 [Library index](library-memory)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/memory/include/atlas/memory/memory_resource.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/memory/include/atlas/memory/memory_resource.hpp#L23)
 
 Independently sampled counters for allocations routed through this resource only.
 
@@ -16,7 +16,7 @@ Independently sampled counters for allocations routed through this resource only
 std::size_t atlas::memory::allocation_statistics::allocation_calls {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/memory/include/atlas/memory/memory_resource.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/memory/include/atlas/memory/memory_resource.hpp#L26)
 
 Successful allocation calls, including zero-byte requests.
 
@@ -28,7 +28,7 @@ Successful allocation calls, including zero-byte requests.
 std::size_t atlas::memory::allocation_statistics::deallocation_calls {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/memory/include/atlas/memory/memory_resource.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/memory/include/atlas/memory/memory_resource.hpp#L28)
 
 Matching deallocations performed through this resource.
 
@@ -40,7 +40,7 @@ Matching deallocations performed through this resource.
 std::size_t atlas::memory::allocation_statistics::live_requested_bytes {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/memory/include/atlas/memory/memory_resource.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/memory/include/atlas/memory/memory_resource.hpp#L30)
 
 Requested bytes still owned by callers.
 
@@ -52,7 +52,7 @@ Requested bytes still owned by callers.
 std::size_t atlas::memory::allocation_statistics::peak_requested_bytes {0}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/ec3e4f24138f3ef6764d8116118b1af512cf05a1/libs/memory/include/atlas/memory/memory_resource.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/memory/include/atlas/memory/memory_resource.hpp#L32)
 
 Maximum observed sum of requested live bytes.
 
