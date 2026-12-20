@@ -2,7 +2,7 @@
 
 [Library index](library-localization)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/localization/include/atlas/localization/catalog.hpp#L49)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3a61340cd7509d2175cb68c56cefc16cfec94ac/libs/localization/include/atlas/localization/catalog.hpp#L49)
 
 Construction data accepted equally from XML or generated native factories.
 
@@ -16,7 +16,7 @@ Construction data accepted equally from XML or generated native factories.
 std::string atlas::localization::definition::fallback
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/localization/include/atlas/localization/catalog.hpp#L51)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3a61340cd7509d2175cb68c56cefc16cfec94ac/libs/localization/include/atlas/localization/catalog.hpp#L51)
 
 Required language containing the complete key schema.
 
@@ -28,7 +28,7 @@ Required language containing the complete key schema.
 std::vector<language> atlas::localization::definition::languages
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/localization/include/atlas/localization/catalog.hpp#L52)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3a61340cd7509d2175cb68c56cefc16cfec94ac/libs/localization/include/atlas/localization/catalog.hpp#L52)
 
 Unique language tags; at most 128.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-mvvm)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/mvvm/include/atlas/mvvm/view_model.hpp#L56)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3a61340cd7509d2175cb68c56cefc16cfec94ac/libs/mvvm/include/atlas/mvvm/view_model.hpp#L56)
 
 Subscription token is instance-bound and never reused.
 
@@ -16,7 +16,7 @@ Subscription token is instance-bound and never reused.
 std::uint64_t atlas::mvvm::subscription::instance = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/mvvm/include/atlas/mvvm/view_model.hpp#L58)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3a61340cd7509d2175cb68c56cefc16cfec94ac/libs/mvvm/include/atlas/mvvm/view_model.hpp#L58)
 
 Model owner identity.
 
@@ -28,7 +28,7 @@ Model owner identity.
 std::uint64_t atlas::mvvm::subscription::sequence = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/mvvm/include/atlas/mvvm/view_model.hpp#L59)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3a61340cd7509d2175cb68c56cefc16cfec94ac/libs/mvvm/include/atlas/mvvm/view_model.hpp#L59)
 
 Nonzero monotonically assigned token.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/ui_content/include/atlas/ui_content/document.hpp#L89)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3a61340cd7509d2175cb68c56cefc16cfec94ac/libs/ui_content/include/atlas/ui_content/document.hpp#L89)
 
 Authored chrome reference resolved to a typed viewport handle during construction.
 
@@ -16,7 +16,7 @@ Authored chrome reference resolved to a typed viewport handle during constructio
 std::string atlas::ui_content::scrollbar_link::viewport
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/ui_content/include/atlas/ui_content/document.hpp#L91)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3a61340cd7509d2175cb68c56cefc16cfec94ac/libs/ui_content/include/atlas/ui_content/document.hpp#L91)
 
 Document-local scroll-owner ID, including forward references.
 
@@ -28,7 +28,7 @@ Document-local scroll-owner ID, including forward references.
 ui::scroll_axis atlas::ui_content::scrollbar_link::axis = ui::scroll_axis::vertical
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/ui_content/include/atlas/ui_content/document.hpp#L92)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3a61340cd7509d2175cb68c56cefc16cfec94ac/libs/ui_content/include/atlas/ui_content/document.hpp#L92)
 
 Controlled axis.
 
@@ -40,7 +40,7 @@ Controlled axis.
 float atlas::ui_content::scrollbar_link::minimum_thumb = 12
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/ui_content/include/atlas/ui_content/document.hpp#L93)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3a61340cd7509d2175cb68c56cefc16cfec94ac/libs/ui_content/include/atlas/ui_content/document.hpp#L93)
 
 Logical minimum thumb length.
 
@@ -52,7 +52,7 @@ Logical minimum thumb length.
 bool atlas::ui_content::scrollbar_link::hide_when_zero = true
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/ui_content/include/atlas/ui_content/document.hpp#L94)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3a61340cd7509d2175cb68c56cefc16cfec94ac/libs/ui_content/include/atlas/ui_content/document.hpp#L94)
 
 Hide chrome when content fits.
 
@@ -64,7 +64,7 @@ Hide chrome when content fits.
 std::array<float, 4> atlas::ui_content::scrollbar_link::color {0.7f, 0.7f, 0.7f, 1}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/ui_content/include/atlas/ui_content/document.hpp#L95)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3a61340cd7509d2175cb68c56cefc16cfec94ac/libs/ui_content/include/atlas/ui_content/document.hpp#L95)
 
 Solid thumb color.
 

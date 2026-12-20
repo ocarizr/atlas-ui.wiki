@@ -2,7 +2,7 @@
 
 [Library index](library-renderer_jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/renderer_jobs/include/atlas/renderer_jobs/executor.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3a61340cd7509d2175cb68c56cefc16cfec94ac/libs/renderer_jobs/include/atlas/renderer_jobs/executor.hpp#L1)
 
 Capture-free recording adapter over an existing application job dispatcher.
 

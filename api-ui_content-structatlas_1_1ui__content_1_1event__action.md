@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/ui_content/include/atlas/ui_content/document.hpp#L44)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3a61340cd7509d2175cb68c56cefc16cfec94ac/libs/ui_content/include/atlas/ui_content/document.hpp#L44)
 
 Stable event/action data owned by the UI asset, resolved by its Flow host.
 
@@ -16,7 +16,7 @@ Stable event/action data owned by the UI asset, resolved by its Flow host.
 authored_event atlas::ui_content::event_action::event = authored_event::click
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/ui_content/include/atlas/ui_content/document.hpp#L46)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3a61340cd7509d2175cb68c56cefc16cfec94ac/libs/ui_content/include/atlas/ui_content/document.hpp#L46)
 
 Supported semantic control event.
 
@@ -28,7 +28,7 @@ Supported semantic control event.
 std::string atlas::ui_content::event_action::action
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/ui_content/include/atlas/ui_content/document.hpp#L47)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3a61340cd7509d2175cb68c56cefc16cfec94ac/libs/ui_content/include/atlas/ui_content/document.hpp#L47)
 
 Built-in atlas action or registered native/Lua descriptor ID.
 
@@ -40,7 +40,7 @@ Built-in atlas action or registered native/Lua descriptor ID.
 std::string atlas::ui_content::event_action::context {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/ui_content/include/atlas/ui_content/document.hpp#L48)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3a61340cd7509d2175cb68c56cefc16cfec94ac/libs/ui_content/include/atlas/ui_content/document.hpp#L48)
 
 Named ViewModel context for a registered action.
 
@@ -52,7 +52,7 @@ Named ViewModel context for a registered action.
 std::string atlas::ui_content::event_action::screen {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/ui_content/include/atlas/ui_content/document.hpp#L49)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3a61340cd7509d2175cb68c56cefc16cfec94ac/libs/ui_content/include/atlas/ui_content/document.hpp#L49)
 
 Explicit Flow screen context; reusable widgets require host binding.
 
@@ -64,7 +64,7 @@ Explicit Flow screen context; reusable widgets require host binding.
 std::string atlas::ui_content::event_action::route {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/ui_content/include/atlas/ui_content/document.hpp#L50)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3a61340cd7509d2175cb68c56cefc16cfec94ac/libs/ui_content/include/atlas/ui_content/document.hpp#L50)
 
 Exact permitted route ID, never a path or display label.
 
@@ -76,7 +76,7 @@ Exact permitted route ID, never a path or display label.
 std::vector<mvvm::value> atlas::ui_content::event_action::arguments {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/ui_content/include/atlas/ui_content/document.hpp#L51)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3a61340cd7509d2175cb68c56cefc16cfec94ac/libs/ui_content/include/atlas/ui_content/document.hpp#L51)
 
 Exact typed scalar constants.
 
@@ -88,7 +88,7 @@ Exact typed scalar constants.
 std::uint32_t atlas::ui_content::event_action::input_action = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/ui_content/include/atlas/ui_content/document.hpp#L52)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3a61340cd7509d2175cb68c56cefc16cfec94ac/libs/ui_content/include/atlas/ui_content/document.hpp#L52)
 
 Optional performed semantic activation identity.
 
@@ -100,7 +100,7 @@ Optional performed semantic activation identity.
 std::string atlas::ui_content::event_action::region {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cc6be3677d19ca86814b05cf182e2fc0c32450f8/libs/ui_content/include/atlas/ui_content/document.hpp#L53)
+[Source](https://github.com/ocarizr/atlas-ui/blob/b3a61340cd7509d2175cb68c56cefc16cfec94ac/libs/ui_content/include/atlas/ui_content/document.hpp#L53)
 
 Optional explicit Tab Group/Submenu Area navigation scope.
 
