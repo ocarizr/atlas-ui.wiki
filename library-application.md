@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/b3a61340cd7509d2175cb68c56cefc16cfec94ac/libs/application)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/c4142edda8f29505f116ab2d2948daf3cb31f4c0/libs/application)
 
 - [bundle_settings.hpp](api-application-bundle__settings_8hpp) (file)
 - [atlas::application::project_descriptor](api-application-classatlas_1_1application_1_1project__descriptor) (class)

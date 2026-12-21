@@ -2,7 +2,7 @@
 
 [Library index](library-scripting)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3a61340cd7509d2175cb68c56cefc16cfec94ac/libs/scripting/include/atlas/scripting/domain.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4142edda8f29505f116ab2d2948daf3cb31f4c0/libs/scripting/include/atlas/scripting/domain.hpp#L29)
 
 Bind a behavior revision to one named model context without a per-model native class.
 
@@ -16,7 +16,7 @@ Bind a behavior revision to one named model context without a per-model native c
 std::string atlas::scripting::behavior_spec::source
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3a61340cd7509d2175cb68c56cefc16cfec94ac/libs/scripting/include/atlas/scripting/domain.hpp#L31)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4142edda8f29505f116ab2d2948daf3cb31f4c0/libs/scripting/include/atlas/scripting/domain.hpp#L31)
 
 Catalog identity of the behavior entry source.
 
@@ -28,7 +28,7 @@ Catalog identity of the behavior entry source.
 std::string atlas::scripting::behavior_spec::context
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3a61340cd7509d2175cb68c56cefc16cfec94ac/libs/scripting/include/atlas/scripting/domain.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4142edda8f29505f116ab2d2948daf3cb31f4c0/libs/scripting/include/atlas/scripting/domain.hpp#L32)
 
 Registered ViewModel name.
 
@@ -40,7 +40,7 @@ Registered ViewModel name.
 std::vector<event_route> atlas::scripting::behavior_spec::events {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3a61340cd7509d2175cb68c56cefc16cfec94ac/libs/scripting/include/atlas/scripting/domain.hpp#L33)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4142edda8f29505f116ab2d2948daf3cb31f4c0/libs/scripting/include/atlas/scripting/domain.hpp#L33)
 
 Ordered authored routes retained across lifecycle edits.
 
@@ -52,7 +52,7 @@ Ordered authored routes retained across lifecycle edits.
 std::vector<std::string> atlas::scripting::behavior_spec::required_handlers {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3a61340cd7509d2175cb68c56cefc16cfec94ac/libs/scripting/include/atlas/scripting/domain.hpp#L34)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4142edda8f29505f116ab2d2948daf3cb31f4c0/libs/scripting/include/atlas/scripting/domain.hpp#L34)
 
 Direct calls admitted on load and reload.
 

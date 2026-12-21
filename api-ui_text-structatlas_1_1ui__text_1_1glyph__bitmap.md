@@ -2,7 +2,7 @@
 
 [Library index](library-ui_text)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3a61340cd7509d2175cb68c56cefc16cfec94ac/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4142edda8f29505f116ab2d2948daf3cb31f4c0/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L27)
 
 One reusable grayscale glyph mask.
 
@@ -16,7 +16,7 @@ One reusable grayscale glyph mask.
 std::uint32_t atlas::ui_text::glyph_bitmap::width = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3a61340cd7509d2175cb68c56cefc16cfec94ac/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4142edda8f29505f116ab2d2948daf3cb31f4c0/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L29)
 
 Physical pixel width.
 
@@ -28,7 +28,7 @@ Physical pixel width.
 std::uint32_t atlas::ui_text::glyph_bitmap::height = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3a61340cd7509d2175cb68c56cefc16cfec94ac/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4142edda8f29505f116ab2d2948daf3cb31f4c0/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L30)
 
 Physical pixel height.
 
@@ -40,7 +40,7 @@ Physical pixel height.
 std::vector<std::uint8_t> atlas::ui_text::glyph_bitmap::coverage
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3a61340cd7509d2175cb68c56cefc16cfec94ac/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L31)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4142edda8f29505f116ab2d2948daf3cb31f4c0/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L31)
 
 Tight rows, 0 transparent to 255 opaque.
 

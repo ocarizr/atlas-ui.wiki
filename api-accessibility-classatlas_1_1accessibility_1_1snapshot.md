@@ -2,7 +2,7 @@
 
 [Library index](library-accessibility)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3a61340cd7509d2175cb68c56cefc16cfec94ac/libs/accessibility/include/atlas/accessibility/channel.hpp#L99)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4142edda8f29505f116ab2d2948daf3cb31f4c0/libs/accessibility/include/atlas/accessibility/channel.hpp#L99)
 
 Owned immutable version safe for concurrent native queries.
 
@@ -16,7 +16,7 @@ Owned immutable version safe for concurrent native queries.
 atlas::accessibility::snapshot::snapshot(std::vector< node > nodes)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3a61340cd7509d2175cb68c56cefc16cfec94ac/libs/accessibility/include/atlas/accessibility/channel.hpp#L102)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4142edda8f29505f116ab2d2948daf3cb31f4c0/libs/accessibility/include/atlas/accessibility/channel.hpp#L102)
 
 Adopt validated owner values.
 
@@ -28,7 +28,7 @@ Adopt validated owner values.
 std::span< const node > atlas::accessibility::snapshot::nodes() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3a61340cd7509d2175cb68c56cefc16cfec94ac/libs/accessibility/include/atlas/accessibility/channel.hpp#L103)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4142edda8f29505f116ab2d2948daf3cb31f4c0/libs/accessibility/include/atlas/accessibility/channel.hpp#L103)
 
 Stable semantic order.
 
@@ -40,7 +40,7 @@ Stable semantic order.
 const node * atlas::accessibility::snapshot::find(identity id) const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/b3a61340cd7509d2175cb68c56cefc16cfec94ac/libs/accessibility/include/atlas/accessibility/channel.hpp#L104)
+[Source](https://github.com/ocarizr/atlas-ui/blob/c4142edda8f29505f116ab2d2948daf3cb31f4c0/libs/accessibility/include/atlas/accessibility/channel.hpp#L104)
 
 Exact identity or null.
 
