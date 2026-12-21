@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/c4142edda8f29505f116ab2d2948daf3cb31f4c0/libs/renderer_jobs)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/0f21f5e4a04da60da97b005e75d550a19c417fdf/libs/renderer_jobs)
 
 - [atlas::renderer_jobs::executor](api-renderer_jobs-classatlas_1_1renderer__jobs_1_1executor) (class)
 - [executor.hpp](api-renderer_jobs-executor_8hpp) (file)

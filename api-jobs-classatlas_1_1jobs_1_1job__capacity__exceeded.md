@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4142edda8f29505f116ab2d2948daf3cb31f4c0/libs/jobs/include/atlas/jobs/job_policy.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0f21f5e4a04da60da97b005e75d550a19c417fdf/libs/jobs/include/atlas/jobs/job_policy.hpp#L37)
 
 Immediate overload result; no work from the rejected submission was published. Earlier accepted children remain joined. If this exception escapes an admitted task body, coordinator waits expose the selected failure through [job_error](api-jobs-namespaceatlas_1_1jobs#task__handle_8hpp_1a676116c9d6bfff5d27ce6a0801dbf70a) rather than throwing it directly.
 
@@ -16,7 +16,7 @@ Immediate overload result; no work from the rejected submission was published. E
 const char * atlas::jobs::job_capacity_exceeded::what() const noexcept override
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4142edda8f29505f116ab2d2948daf3cb31f4c0/libs/jobs/include/atlas/jobs/job_policy.hpp#L41)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0f21f5e4a04da60da97b005e75d550a19c417fdf/libs/jobs/include/atlas/jobs/job_policy.hpp#L41)
 
 Return the stable admission failure description.
 

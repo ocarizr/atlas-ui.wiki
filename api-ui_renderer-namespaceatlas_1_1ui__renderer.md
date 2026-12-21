@@ -2,7 +2,7 @@
 
 [Library index](library-ui_renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4142edda8f29505f116ab2d2948daf3cb31f4c0/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L10)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0f21f5e4a04da60da97b005e75d550a19c417fdf/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L10)
 
 
 
@@ -28,7 +28,7 @@
 std::vector< material_parameter > atlas::ui_renderer::reflect_material_parameters(material_shader source)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/c4142edda8f29505f116ab2d2948daf3cb31f4c0/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L52)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0f21f5e4a04da60da97b005e75d550a19c417fdf/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L52)
 
 Return the float parameters that occupy writable lanes of the selected UI material ABI.
 
