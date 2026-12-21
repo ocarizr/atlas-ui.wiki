@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0f21f5e4a04da60da97b005e75d550a19c417fdf/libs/ui/include/atlas/ui/visual_style.hpp#L10)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui/include/atlas/ui/visual_style.hpp#L10)
 
 Metadata for any element; no rotation or scale is applied by layout.
 
@@ -16,7 +16,7 @@ Metadata for any element; no rotation or scale is applied by layout.
 layout_point atlas::ui::visual_style::origin {0.5f, 0.5f}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0f21f5e4a04da60da97b005e75d550a19c417fdf/libs/ui/include/atlas/ui/visual_style.hpp#L12)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui/include/atlas/ui/visual_style.hpp#L12)
 
 Normalized border-relative origin in [0, 1] on each axis.
 
@@ -30,7 +30,7 @@ Normalized border-relative origin in [0, 1] on each axis.
 bool atlas::ui::visual_style::operator==(const visual_style &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0f21f5e4a04da60da97b005e75d550a19c417fdf/libs/ui/include/atlas/ui/visual_style.hpp#L13)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui/include/atlas/ui/visual_style.hpp#L13)
 
 Exact visual equality.
 

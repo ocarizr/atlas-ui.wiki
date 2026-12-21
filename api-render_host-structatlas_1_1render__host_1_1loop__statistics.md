@@ -2,7 +2,7 @@
 
 [Library index](library-render_host)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0f21f5e4a04da60da97b005e75d550a19c417fdf/libs/render_host/include/atlas/render_host/render_loop.hpp#L54)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/render_host/include/atlas/render_host/render_loop.hpp#L25)
 
 Thread-safe observational handoff counters.
 
@@ -16,7 +16,7 @@ Thread-safe observational handoff counters.
 std::uint64_t atlas::render_host::loop_statistics::accepted = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0f21f5e4a04da60da97b005e75d550a19c417fdf/libs/render_host/include/atlas/render_host/render_loop.hpp#L56)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/render_host/include/atlas/render_host/render_loop.hpp#L27)
 
 Successfully admitted identities.
 
@@ -28,7 +28,7 @@ Successfully admitted identities.
 std::uint64_t atlas::render_host::loop_statistics::completed = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0f21f5e4a04da60da97b005e75d550a19c417fdf/libs/render_host/include/atlas/render_host/render_loop.hpp#L57)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/render_host/include/atlas/render_host/render_loop.hpp#L28)
 
 Successfully processed snapshots.
 
@@ -40,7 +40,7 @@ Successfully processed snapshots.
 std::uint64_t atlas::render_host::loop_statistics::failed = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0f21f5e4a04da60da97b005e75d550a19c417fdf/libs/render_host/include/atlas/render_host/render_loop.hpp#L58)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/render_host/include/atlas/render_host/render_loop.hpp#L29)
 
 Accepted snapshots whose render body failed.
 
@@ -52,7 +52,7 @@ Accepted snapshots whose render body failed.
 std::uint64_t atlas::render_host::loop_statistics::discarded = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0f21f5e4a04da60da97b005e75d550a19c417fdf/libs/render_host/include/atlas/render_host/render_loop.hpp#L59)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/render_host/include/atlas/render_host/render_loop.hpp#L30)
 
 Queued snapshots discarded after a render failure.
 
@@ -64,7 +64,7 @@ Queued snapshots discarded after a render failure.
 std::size_t atlas::render_host::loop_statistics::queued = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0f21f5e4a04da60da97b005e75d550a19c417fdf/libs/render_host/include/atlas/render_host/render_loop.hpp#L60)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/render_host/include/atlas/render_host/render_loop.hpp#L31)
 
 Currently queued snapshots.
 
@@ -76,7 +76,7 @@ Currently queued snapshots.
 std::size_t atlas::render_host::loop_statistics::peak_queued = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0f21f5e4a04da60da97b005e75d550a19c417fdf/libs/render_host/include/atlas/render_host/render_loop.hpp#L61)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/render_host/include/atlas/render_host/render_loop.hpp#L32)
 
 Highest observed pending count.
 

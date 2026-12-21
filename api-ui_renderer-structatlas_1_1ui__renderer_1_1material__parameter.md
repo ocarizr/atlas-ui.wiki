@@ -2,7 +2,7 @@
 
 [Library index](library-ui_renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0f21f5e4a04da60da97b005e75d550a19c417fdf/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L45)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L47)
 
 One reflected shader scalar mapped to a stable Atlas animation channel.
 
@@ -16,7 +16,7 @@ One reflected shader scalar mapped to a stable Atlas animation channel.
 ui::property atlas::ui_renderer::material_parameter::slot
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0f21f5e4a04da60da97b005e75d550a19c417fdf/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L47)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L49)
 
 Portable material command property.
 
@@ -28,7 +28,7 @@ Portable material command property.
 std::string atlas::ui_renderer::material_parameter::name
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0f21f5e4a04da60da97b005e75d550a19c417fdf/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L48)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L50)
 
 HLSL identifier, with a swizzle for vector lanes.
 

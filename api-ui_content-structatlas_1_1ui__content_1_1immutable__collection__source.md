@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0f21f5e4a04da60da97b005e75d550a19c417fdf/libs/ui_content/include/atlas/ui_content/instance.hpp#L53)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui_content/include/atlas/ui_content/instance.hpp#L53)
 
 Native read-only replacement for one named collection route; capture is copied at build.
 
@@ -16,7 +16,7 @@ Native read-only replacement for one named collection route; capture is copied a
 std::string_view atlas::ui_content::immutable_collection_source::model
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0f21f5e4a04da60da97b005e75d550a19c417fdf/libs/ui_content/include/atlas/ui_content/instance.hpp#L55)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui_content/include/atlas/ui_content/instance.hpp#L55)
 
 Document-local model namespace.
 
@@ -28,7 +28,7 @@ Document-local model namespace.
 std::string_view atlas::ui_content::immutable_collection_source::collection
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0f21f5e4a04da60da97b005e75d550a19c417fdf/libs/ui_content/include/atlas/ui_content/instance.hpp#L56)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui_content/include/atlas/ui_content/instance.hpp#L56)
 
 Resolved collection name.
 
@@ -40,7 +40,7 @@ Resolved collection name.
 const mvvm::collection_view* atlas::ui_content::immutable_collection_source::value = nullptr
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0f21f5e4a04da60da97b005e75d550a19c417fdf/libs/ui_content/include/atlas/ui_content/instance.hpp#L57)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui_content/include/atlas/ui_content/instance.hpp#L57)
 
 Borrow only during construction.
 

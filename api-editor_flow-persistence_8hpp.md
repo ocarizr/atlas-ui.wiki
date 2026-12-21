@@ -2,7 +2,7 @@
 
 [Library index](library-editor_flow)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0f21f5e4a04da60da97b005e75d550a19c417fdf/libs/editor_flow/include/atlas/editor_flow/persistence.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/editor_flow/include/atlas/editor_flow/persistence.hpp#L1)
 
 Atomic host persistence and explicit recovery choices for one graph document.
 

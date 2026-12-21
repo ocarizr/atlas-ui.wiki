@@ -2,7 +2,7 @@
 
 [Library index](library-streaming)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0f21f5e4a04da60da97b005e75d550a19c417fdf/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L95)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L95)
 
 Exact asset-relative byte range; oversized or overflowing reads are rejected.
 
@@ -16,7 +16,7 @@ Exact asset-relative byte range; oversized or overflowing reads are rejected.
 std::string atlas::streaming::read_request::asset_id
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0f21f5e4a04da60da97b005e75d550a19c417fdf/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L98)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L98)
 
 Logical catalog key; consumers do not receive a physical file path.
 
@@ -28,7 +28,7 @@ Logical catalog key; consumers do not receive a physical file path.
 std::uint64_t atlas::streaming::read_request::offset
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0f21f5e4a04da60da97b005e75d550a19c417fdf/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L100)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L100)
 
 Asset-relative byte offset validated against source size and integer overflow.
 
@@ -40,7 +40,7 @@ Asset-relative byte offset validated against source size and integer overflow.
 std::size_t atlas::streaming::read_request::size
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0f21f5e4a04da60da97b005e75d550a19c417fdf/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L102)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L102)
 
 Exact byte count requested; partial data is not published.
 

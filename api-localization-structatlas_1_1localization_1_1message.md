@@ -2,7 +2,7 @@
 
 [Library index](library-localization)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0f21f5e4a04da60da97b005e75d550a19c417fdf/libs/localization/include/atlas/localization/catalog.hpp#L33)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/localization/include/atlas/localization/catalog.hpp#L33)
 
 One authored key is either a literal or a complete plural message with an other form.
 
@@ -16,7 +16,7 @@ One authored key is either a literal or a complete plural message with an other 
 std::string atlas::localization::message::key
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0f21f5e4a04da60da97b005e75d550a19c417fdf/libs/localization/include/atlas/localization/catalog.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/localization/include/atlas/localization/catalog.hpp#L35)
 
 Stable case-sensitive content identity.
 
@@ -28,7 +28,7 @@ Stable case-sensitive content identity.
 std::optional<std::string> atlas::localization::message::text
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0f21f5e4a04da60da97b005e75d550a19c417fdf/libs/localization/include/atlas/localization/catalog.hpp#L36)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/localization/include/atlas/localization/catalog.hpp#L36)
 
 Literal, including an intentionally empty string.
 
@@ -40,7 +40,7 @@ Literal, including an intentionally empty string.
 std::array<std::optional<std::string>, 6> atlas::localization::message::forms {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0f21f5e4a04da60da97b005e75d550a19c417fdf/libs/localization/include/atlas/localization/catalog.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/localization/include/atlas/localization/catalog.hpp#L37)
 
 Indexed by [plural_category](api-localization-namespaceatlas_1_1localization#catalog_8hpp_1aafa1748579923b5601019cbf94ae6211).
 

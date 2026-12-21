@@ -2,7 +2,7 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0f21f5e4a04da60da97b005e75d550a19c417fdf/libs/renderer/include/atlas/renderer/passes.hpp#L70)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/renderer/include/atlas/renderer/passes.hpp#L70)
 
 Reflected 32-bit float variable in the opt-in pixel b1 buffer.
 
@@ -16,7 +16,7 @@ Reflected 32-bit float variable in the opt-in pixel b1 buffer.
 std::string atlas::renderer::pixel_constant::name
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0f21f5e4a04da60da97b005e75d550a19c417fdf/libs/renderer/include/atlas/renderer/passes.hpp#L72)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/renderer/include/atlas/renderer/passes.hpp#L72)
 
 Authored HLSL variable.
 
@@ -28,7 +28,7 @@ Authored HLSL variable.
 std::uint32_t atlas::renderer::pixel_constant::byte_offset = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0f21f5e4a04da60da97b005e75d550a19c417fdf/libs/renderer/include/atlas/renderer/passes.hpp#L73)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/renderer/include/atlas/renderer/passes.hpp#L73)
 
 Offset in the packed constant buffer.
 
@@ -40,7 +40,7 @@ Offset in the packed constant buffer.
 std::uint32_t atlas::renderer::pixel_constant::components = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0f21f5e4a04da60da97b005e75d550a19c417fdf/libs/renderer/include/atlas/renderer/passes.hpp#L74)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/renderer/include/atlas/renderer/passes.hpp#L74)
 
 One scalar or up to four vector components.
 
@@ -52,7 +52,7 @@ One scalar or up to four vector components.
 bool atlas::renderer::pixel_constant::vector = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0f21f5e4a04da60da97b005e75d550a19c417fdf/libs/renderer/include/atlas/renderer/passes.hpp#L75)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/renderer/include/atlas/renderer/passes.hpp#L75)
 
 Whether to qualify components with swizzles.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-ui_text)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0f21f5e4a04da60da97b005e75d550a19c417fdf/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L35)
 
 Position of a rasterized glyph after native layout and shaping.
 
@@ -16,7 +16,7 @@ Position of a rasterized glyph after native layout and shaping.
 ui::layout_rect atlas::ui_text::glyph_placement::bounds
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0f21f5e4a04da60da97b005e75d550a19c417fdf/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L37)
 
 Ink bounds relative to the label origin in DIPs.
 
@@ -28,7 +28,7 @@ Ink bounds relative to the label origin in DIPs.
 std::size_t atlas::ui_text::glyph_placement::bitmap = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0f21f5e4a04da60da97b005e75d550a19c417fdf/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L38)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L38)
 
 Index into the layout's reusable masks.
 

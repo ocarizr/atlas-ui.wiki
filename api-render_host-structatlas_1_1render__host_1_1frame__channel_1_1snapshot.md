@@ -1,0 +1,46 @@
+# atlas::render_host::frame_channel::snapshot
+
+[Library index](library-render_host)
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/render_host/include/atlas/render_host/render_loop.hpp#L77)
+
+Main-thread values with optional content safe to destroy on either handoff thread.
+
+## Public Attrib
+
+<a name="structatlas_1_1render__host_1_1frame__channel_1_1snapshot_1a91d0a3f9e4a98f7c41e46b982161b307"></a>
+
+### `id`
+
+```cpp
+std::uint64_t atlas::render_host::frame_channel< packet >::snapshot::id = 0
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/render_host/include/atlas/render_host/render_loop.hpp#L79)
+
+Positive increasing identity.
+
+<a name="structatlas_1_1render__host_1_1frame__channel_1_1snapshot_1ad6f6db393c65d0ba4aaaa2cfc7976f1e"></a>
+
+### `window`
+
+```cpp
+window::window_state atlas::render_host::frame_channel< packet >::snapshot::window
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/render_host/include/atlas/render_host/render_loop.hpp#L80)
+
+Dimensions, visibility and close state.
+
+<a name="structatlas_1_1render__host_1_1frame__channel_1_1snapshot_1ac08ddc35bb1e02f32f7c2878f27095e0"></a>
+
+### `content`
+
+```cpp
+std::shared_ptr<const packet> atlas::render_host::frame_channel< packet >::snapshot::content {}
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/render_host/include/atlas/render_host/render_loop.hpp#L81)
+
+Immutable through consumption or discard.
+

@@ -2,7 +2,7 @@
 
 [Library index](library-streaming)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0f21f5e4a04da60da97b005e75d550a19c417fdf/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L87)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L87)
 
 Read an entire typed asset within an explicit caller budget.
 
@@ -16,7 +16,7 @@ Read an entire typed asset within an explicit caller budget.
 assets::asset_ref atlas::streaming::full_read_request::reference
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0f21f5e4a04da60da97b005e75d550a19c417fdf/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L89)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L89)
 
 Identity and expected type.
 
@@ -28,7 +28,7 @@ Identity and expected type.
 std::size_t atlas::streaming::full_read_request::max_bytes {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0f21f5e4a04da60da97b005e75d550a19c417fdf/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L90)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L90)
 
 Inclusive byte ceiling; zero permits empty assets.
 
@@ -40,7 +40,7 @@ Inclusive byte ceiling; zero permits empty assets.
 std::uint64_t atlas::streaming::full_read_request::expected_revision {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/0f21f5e4a04da60da97b005e75d550a19c417fdf/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L91)
+[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L91)
 
 Zero accepts the mounted revision.
 
