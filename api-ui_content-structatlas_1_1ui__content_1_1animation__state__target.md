@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/ui_content/include/atlas/ui_content/animation.hpp#L148)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui_content/include/atlas/ui_content/animation.hpp#L148)
 
 A destination within a registered state group.
 
@@ -16,7 +16,7 @@ A destination within a registered state group.
 std::string_view atlas::ui_content::animation_state_target::group
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/ui_content/include/atlas/ui_content/animation.hpp#L150)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui_content/include/atlas/ui_content/animation.hpp#L150)
 
 Registered group name.
 
@@ -28,7 +28,7 @@ Registered group name.
 std::string_view atlas::ui_content::animation_state_target::pose
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/ui_content/include/atlas/ui_content/animation.hpp#L151)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui_content/include/atlas/ui_content/animation.hpp#L151)
 
 Destination pose name.
 

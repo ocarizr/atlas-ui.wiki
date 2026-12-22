@@ -2,7 +2,7 @@
 
 [Library index](library-localization)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/localization/include/atlas/localization/context.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/localization/include/atlas/localization/context.hpp#L25)
 
 Owned resolution remains usable after reload, language change or context destruction.
 
@@ -16,7 +16,7 @@ Owned resolution remains usable after reload, language change or context destruc
 std::string atlas::localization::resolved_text::text
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/localization/include/atlas/localization/context.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/localization/include/atlas/localization/context.hpp#L27)
 
 UTF-8 message; plural selection does not interpolate parameters.
 
@@ -28,7 +28,7 @@ UTF-8 message; plural selection does not interpolate parameters.
 std::string atlas::localization::resolved_text::locale
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/localization/include/atlas/localization/context.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/localization/include/atlas/localization/context.hpp#L28)
 
 Translation locale, including when fallback supplied the text.
 
@@ -40,7 +40,7 @@ Translation locale, including when fallback supplied the text.
 text_direction atlas::localization::resolved_text::direction {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/localization/include/atlas/localization/context.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/localization/include/atlas/localization/context.hpp#L29)
 
 Direction of the actual translation.
 
@@ -52,7 +52,7 @@ Direction of the actual translation.
 std::uint64_t atlas::localization::resolved_text::revision = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/localization/include/atlas/localization/context.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/localization/include/atlas/localization/context.hpp#L30)
 
 Published context generation.
 

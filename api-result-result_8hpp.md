@@ -2,7 +2,7 @@
 
 [Library index](library-result)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/result/include/atlas/result/result.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/result/include/atlas/result/result.hpp#L1)
 
 Explicit, single-state C++20 success or failure transport.
 

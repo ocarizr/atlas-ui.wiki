@@ -2,7 +2,7 @@
 
 [Library index](library-diagnostics)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L152)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L152)
 
 RAII duration capture owning its labels and borrowing a profiler that must outlive it.
 
@@ -16,7 +16,7 @@ RAII duration capture owning its labels and borrowing a profiler that must outli
 atlas::diagnostics::profile_scope::profile_scope(profiler &capture, std::string_view name, std::string_view category) noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L156)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L156)
 
 Own enabled labels; the borrowed profiler must outlive the scope.
 
@@ -28,7 +28,7 @@ Own enabled labels; the borrowed profiler must outlive the scope.
 atlas::diagnostics::profile_scope::~profile_scope()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L158)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L158)
 
 Record the elapsed interval only if owned scope-label initialization succeeded.
 
@@ -40,7 +40,7 @@ Record the elapsed interval only if owned scope-label initialization succeeded.
 atlas::diagnostics::profile_scope::profile_scope(const profile_scope &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L160)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L160)
 
 Disable copying so each scope records at most one interval.
 
@@ -52,7 +52,7 @@ Disable copying so each scope records at most one interval.
 profile_scope & atlas::diagnostics::profile_scope::operator=(const profile_scope &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L162)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L162)
 
 Disable assignment to preserve unique scope ownership.
 

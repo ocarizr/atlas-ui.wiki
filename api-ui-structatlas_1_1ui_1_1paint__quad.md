@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/ui/include/atlas/ui/paint_engine.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui/include/atlas/ui/paint_engine.hpp#L18)
 
 Painter order is back-to-front; iterate in reverse for front-to-back candidates.
 
@@ -16,7 +16,7 @@ Painter order is back-to-front; iterate in reverse for front-to-back candidates.
 element_handle atlas::ui::paint_quad::target
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/ui/include/atlas/ui/paint_engine.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui/include/atlas/ui/paint_engine.hpp#L20)
 
 Source identity for diagnostics and future hit testing.
 
@@ -28,7 +28,7 @@ Source identity for diagnostics and future hit testing.
 layout_rect atlas::ui::paint_quad::bounds
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/ui/include/atlas/ui/paint_engine.hpp#L21)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui/include/atlas/ui/paint_engine.hpp#L21)
 
 Axis-aligned viewport hull before clipping.
 
@@ -40,7 +40,7 @@ Axis-aligned viewport hull before clipping.
 layout_rect atlas::ui::paint_quad::clip
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/ui/include/atlas/ui/paint_engine.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui/include/atlas/ui/paint_engine.hpp#L22)
 
 Intersected viewport/ancestor clip in logical coordinates.
 
@@ -52,7 +52,7 @@ Intersected viewport/ancestor clip in logical coordinates.
 std::uint64_t atlas::ui::paint_quad::texture = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/ui/include/atlas/ui/paint_engine.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui/include/atlas/ui/paint_engine.hpp#L23)
 
 Consumer-resolved resident key, not a native descriptor.
 
@@ -64,7 +64,7 @@ Consumer-resolved resident key, not a native descriptor.
 std::array<paint_vertex, 6> atlas::ui::paint_quad::vertices
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/ui/include/atlas/ui/paint_engine.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui/include/atlas/ui/paint_engine.hpp#L24)
 
 Ordered triangle-list geometry.
 
@@ -76,7 +76,7 @@ Ordered triangle-list geometry.
 std::optional<material_style> atlas::ui::paint_quad::material {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/ui/include/atlas/ui/paint_engine.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui/include/atlas/ui/paint_engine.hpp#L25)
 
 Copied per-element shader values.
 
@@ -90,7 +90,7 @@ Copied per-element shader values.
 bool atlas::ui::paint_quad::operator==(const paint_quad &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/ui/include/atlas/ui/paint_engine.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui/include/atlas/ui/paint_engine.hpp#L26)
 
 Exact deterministic output.
 

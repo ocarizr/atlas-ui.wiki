@@ -7,7 +7,7 @@ template <typename T, typename Function>
 struct atlas::jobs::detail::range_payload
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/jobs/include/atlas/jobs/detail/range_jobs.hpp#L42)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/jobs/include/atlas/jobs/detail/range_jobs.hpp#L42)
 
 Owned range-dispatch metadata retained until all chunks join.
 
@@ -21,7 +21,7 @@ Owned range-dispatch metadata retained until all chunks join.
 std::span<T> atlas::jobs::detail::range_payload< T, Function >::values
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/jobs/include/atlas/jobs/detail/range_jobs.hpp#L45)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/jobs/include/atlas/jobs/detail/range_jobs.hpp#L45)
 
 Metric/workload storage owned by this scope or borrowed span input where specified.
 
@@ -33,7 +33,7 @@ Metric/workload storage owned by this scope or borrowed span input where specifi
 range_policy atlas::jobs::detail::range_payload< T, Function >::policy
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/jobs/include/atlas/jobs/detail/range_jobs.hpp#L47)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/jobs/include/atlas/jobs/detail/range_jobs.hpp#L47)
 
 Caller-selected number of elements per dispatched range chunk.
 
@@ -45,7 +45,7 @@ Caller-selected number of elements per dispatched range chunk.
 Function atlas::jobs::detail::range_payload< T, Function >::function
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/jobs/include/atlas/jobs/detail/range_jobs.hpp#L49)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/jobs/include/atlas/jobs/detail/range_jobs.hpp#L49)
 
 Capture-free callable retained with its explicit payload.
 

@@ -2,8 +2,10 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/diagnostics)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/diagnostics)
 
+- [atlas::diagnostics::emergency_log](api-diagnostics-classatlas_1_1diagnostics_1_1emergency__log) (class)
+- [atlas::diagnostics::emergency_output](api-diagnostics-classatlas_1_1diagnostics_1_1emergency__output) (class)
 - [atlas::diagnostics::log_output](api-diagnostics-classatlas_1_1diagnostics_1_1log__output) (class)
 - [atlas::diagnostics::logger](api-diagnostics-classatlas_1_1diagnostics_1_1logger) (class)
 - [atlas::diagnostics::metrics](api-diagnostics-classatlas_1_1diagnostics_1_1metrics) (class)
@@ -11,6 +13,7 @@
 - [atlas::diagnostics::operation_scope](api-diagnostics-classatlas_1_1diagnostics_1_1operation__scope) (class)
 - [atlas::diagnostics::profile_scope](api-diagnostics-classatlas_1_1diagnostics_1_1profile__scope) (class)
 - [atlas::diagnostics::profiler](api-diagnostics-classatlas_1_1diagnostics_1_1profiler) (class)
+- [emergency.hpp](api-diagnostics-emergency_8hpp) (file)
 - [instrumentation.hpp](api-diagnostics-instrumentation_8hpp) (file)
 - [logging.hpp](api-diagnostics-logging_8hpp) (file)
 - [metrics.hpp](api-diagnostics-metrics_8hpp) (file)
@@ -19,10 +22,12 @@
 - [profiling.hpp](api-diagnostics-profiling_8hpp) (file)
 - [settings.hpp](api-diagnostics-settings_8hpp) (file)
 - [atlas::diagnostics::diagnostics_settings](api-diagnostics-structatlas_1_1diagnostics_1_1diagnostics__settings) (struct)
+- [atlas::diagnostics::emergency_statistics](api-diagnostics-structatlas_1_1diagnostics_1_1emergency__statistics) (struct)
 - [atlas::diagnostics::event_context](api-diagnostics-structatlas_1_1diagnostics_1_1event__context) (struct)
 - [atlas::diagnostics::log_record](api-diagnostics-structatlas_1_1diagnostics_1_1log__record) (struct)
 - [atlas::diagnostics::log_statistics](api-diagnostics-structatlas_1_1diagnostics_1_1log__statistics) (struct)
 - [atlas::diagnostics::logging_options](api-diagnostics-structatlas_1_1diagnostics_1_1logging__options) (struct)
+- [atlas::diagnostics::memory_failure](api-diagnostics-structatlas_1_1diagnostics_1_1memory__failure) (struct)
 - [atlas::diagnostics::metric_point](api-diagnostics-structatlas_1_1diagnostics_1_1metric__point) (struct)
 - [atlas::diagnostics::metric_snapshot](api-diagnostics-structatlas_1_1diagnostics_1_1metric__snapshot) (struct)
 - [atlas::diagnostics::metrics_options](api-diagnostics-structatlas_1_1diagnostics_1_1metrics__options) (struct)

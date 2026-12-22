@@ -2,7 +2,7 @@
 
 [Library index](library-input)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/input/include/atlas/input/text_entry.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/input/include/atlas/input/text_entry.hpp#L29)
 
 Bounded UTF-8 draft with a scalar-aligned caret and selection.
 
@@ -16,7 +16,7 @@ Bounded UTF-8 draft with a scalar-aligned caret and selection.
 atlas::input::text_entry::text_entry(std::size_t max_bytes=1024, text_lines lines=text_lines::single)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/input/include/atlas/input/text_entry.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/input/include/atlas/input/text_entry.hpp#L32)
 
 Positive encoded-byte capacity.
 
@@ -28,7 +28,7 @@ Positive encoded-byte capacity.
 void atlas::input::text_entry::begin(std::string_view value)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/input/include/atlas/input/text_entry.hpp#L34)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/input/include/atlas/input/text_entry.hpp#L34)
 
 Validate and copy atomically before starting an edit.
 
@@ -40,7 +40,7 @@ Validate and copy atomically before starting an edit.
 bool atlas::input::text_entry::append(char32_t scalar)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/input/include/atlas/input/text_entry.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/input/include/atlas/input/text_entry.hpp#L35)
 
 Insert at the caret or replace the current selection.
 
@@ -52,7 +52,7 @@ Insert at the caret or replace the current selection.
 void atlas::input::text_entry::backspace()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/input/include/atlas/input/text_entry.hpp#L36)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/input/include/atlas/input/text_entry.hpp#L36)
 
 Delete the selection or preceding scalar.
 
@@ -64,7 +64,7 @@ Delete the selection or preceding scalar.
 void atlas::input::text_entry::erase()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/input/include/atlas/input/text_entry.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/input/include/atlas/input/text_entry.hpp#L37)
 
 Delete the selection or following scalar.
 
@@ -76,7 +76,7 @@ Delete the selection or following scalar.
 void atlas::input::text_entry::move(text_motion motion, bool extend=false) noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/input/include/atlas/input/text_entry.hpp#L38)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/input/include/atlas/input/text_entry.hpp#L38)
 
 Move or extend selection.
 
@@ -88,7 +88,7 @@ Move or extend selection.
 void atlas::input::text_entry::select_all() noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/input/include/atlas/input/text_entry.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/input/include/atlas/input/text_entry.hpp#L39)
 
 Select the entire draft.
 
@@ -100,7 +100,7 @@ Select the entire draft.
 bool atlas::input::text_entry::replace_selection(std::string_view text)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/input/include/atlas/input/text_entry.hpp#L40)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/input/include/atlas/input/text_entry.hpp#L40)
 
 Validate paste before modifying the draft.
 
@@ -112,7 +112,7 @@ Validate paste before modifying the draft.
 std::size_t atlas::input::text_entry::caret() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/input/include/atlas/input/text_entry.hpp#L41)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/input/include/atlas/input/text_entry.hpp#L41)
 
 Scalar-aligned UTF-8 byte offset.
 
@@ -124,7 +124,7 @@ Scalar-aligned UTF-8 byte offset.
 std::string_view atlas::input::text_entry::selection() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/input/include/atlas/input/text_entry.hpp#L42)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/input/include/atlas/input/text_entry.hpp#L42)
 
 Borrow the selected UTF-8 range.
 
@@ -136,7 +136,7 @@ Borrow the selected UTF-8 range.
 std::string_view atlas::input::text_entry::value() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/input/include/atlas/input/text_entry.hpp#L43)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/input/include/atlas/input/text_entry.hpp#L43)
 
 Borrow while no edit operation runs.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-ui_text)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/ui_text/include/atlas/ui_text/glyph_atlas.hpp#L19)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui_text/include/atlas/ui_text/glyph_atlas.hpp#L19)
 
 Shaped geometry mapped to one immutable page.
 
@@ -16,7 +16,7 @@ Shaped geometry mapped to one immutable page.
 ui::layout_rect atlas::ui_text::atlas_glyph::bounds
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/ui_text/include/atlas/ui_text/glyph_atlas.hpp#L21)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui_text/include/atlas/ui_text/glyph_atlas.hpp#L21)
 
 Label-relative DIPs.
 
@@ -28,7 +28,7 @@ Label-relative DIPs.
 ui::layout_rect atlas::ui_text::atlas_glyph::uv
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/ui_text/include/atlas/ui_text/glyph_atlas.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui_text/include/atlas/ui_text/glyph_atlas.hpp#L22)
 
 Normalized source region excluding its transparent border.
 
@@ -40,7 +40,7 @@ Normalized source region excluding its transparent border.
 std::size_t atlas::ui_text::atlas_glyph::page = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/ui_text/include/atlas/ui_text/glyph_atlas.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui_text/include/atlas/ui_text/glyph_atlas.hpp#L23)
 
 Atlas page index.
 

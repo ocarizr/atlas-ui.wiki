@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/ui/include/atlas/ui/virtual_source.hpp#L43)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui/include/atlas/ui/virtual_source.hpp#L43)
 
 Constant-storage source for immutable one-based keys and a nominal uniform height.
 
@@ -18,7 +18,7 @@ Constant-storage source for immutable one-based keys and a nominal uniform heigh
 atlas::ui::fixed_item_source::fixed_item_source(fixed_item_options options)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/ui/include/atlas/ui/virtual_source.hpp#L46)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui/include/atlas/ui/virtual_source.hpp#L46)
 
 Validate numeric precision/range.
 
@@ -30,7 +30,7 @@ Validate numeric precision/range.
 std::size_t atlas::ui::fixed_item_source::count() const noexcept override
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/ui/include/atlas/ui/virtual_source.hpp#L47)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui/include/atlas/ui/virtual_source.hpp#L47)
 
 Return the configured count.
 
@@ -42,7 +42,7 @@ Return the configured count.
 float atlas::ui::fixed_item_source::extent() const noexcept override
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/ui/include/atlas/ui/virtual_source.hpp#L48)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui/include/atlas/ui/virtual_source.hpp#L48)
 
 Count multiplied by exact row height.
 
@@ -54,7 +54,7 @@ Count multiplied by exact row height.
 logical_item atlas::ui::fixed_item_source::item(std::size_t index) const override
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/ui/include/atlas/ui/virtual_source.hpp#L49)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui/include/atlas/ui/virtual_source.hpp#L49)
 
 Arithmetic position and stable key.
 
@@ -66,7 +66,7 @@ Arithmetic position and stable key.
 std::optional< std::size_t > atlas::ui::fixed_item_source::find(item_key key) const override
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/ui/include/atlas/ui/virtual_source.hpp#L51)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui/include/atlas/ui/virtual_source.hpp#L51)
 
 Constant-time identity lookup.
 
@@ -78,7 +78,7 @@ Constant-time identity lookup.
 std::size_t atlas::ui::fixed_item_source::locate(float position) const override
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/ui/include/atlas/ui/virtual_source.hpp#L52)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui/include/atlas/ui/virtual_source.hpp#L52)
 
 Half-open range lookup.
 

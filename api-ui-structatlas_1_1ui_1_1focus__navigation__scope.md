@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/ui/include/atlas/ui/focus_navigation.hpp#L46)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui/include/atlas/ui/focus_navigation.hpp#L46)
 
 Automatic traversal stays inside its nearest configured scope or independent root.
 
@@ -16,7 +16,7 @@ Automatic traversal stays inside its nearest configured scope or independent roo
 focus_navigation_actions atlas::ui::focus_navigation_scope::actions {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/ui/include/atlas/ui/focus_navigation.hpp#L48)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui/include/atlas/ui/focus_navigation.hpp#L48)
 
 Can target this group from elsewhere in the view.
 
@@ -29,7 +29,7 @@ bool atlas::ui::focus_navigation_scope::wrap_horizontal =
 false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/ui/include/atlas/ui/focus_navigation.hpp#L49)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui/include/atlas/ui/focus_navigation.hpp#L49)
 
 Search the opposite horizontal edge when no forward item exists.
 
@@ -41,7 +41,7 @@ Search the opposite horizontal edge when no forward item exists.
 bool atlas::ui::focus_navigation_scope::wrap_vertical = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/ui/include/atlas/ui/focus_navigation.hpp#L51)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui/include/atlas/ui/focus_navigation.hpp#L51)
 
 Search the opposite vertical edge.
 
@@ -53,7 +53,7 @@ Search the opposite vertical edge.
 bool atlas::ui::focus_navigation_scope::wrap_tab = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/ui/include/atlas/ui/focus_navigation.hpp#L52)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui/include/atlas/ui/focus_navigation.hpp#L52)
 
 Cycle ordered traversal at an endpoint.
 

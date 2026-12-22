@@ -2,7 +2,7 @@
 
 [Library index](library-mvvm)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/mvvm/include/atlas/mvvm/collection.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/mvvm/include/atlas/mvvm/collection.hpp#L26)
 
 Copyable immutable capture; safe to publish to workers. Last-release deallocation must obey the injected resource's threading contract.
 
@@ -16,7 +16,7 @@ Copyable immutable capture; safe to publish to workers. Last-release deallocatio
 atlas::mvvm::collection_view::collection_view(const collection_view &)=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/mvvm/include/atlas/mvvm/collection.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/mvvm/include/atlas/mvvm/collection.hpp#L29)
 
 Retain immutable storage.
 
@@ -28,7 +28,7 @@ Retain immutable storage.
 collection_view & atlas::mvvm::collection_view::operator=(const collection_view &)=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/mvvm/include/atlas/mvvm/collection.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/mvvm/include/atlas/mvvm/collection.hpp#L30)
 
 Retain immutable storage.
 
@@ -40,7 +40,7 @@ Retain immutable storage.
 std::size_t atlas::mvvm::collection_view::size() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/mvvm/include/atlas/mvvm/collection.hpp#L31)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/mvvm/include/atlas/mvvm/collection.hpp#L31)
 
 Ordered item count.
 
@@ -52,7 +52,7 @@ Ordered item count.
 collection_handle atlas::mvvm::collection_view::collection() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/mvvm/include/atlas/mvvm/collection.hpp#L33)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/mvvm/include/atlas/mvvm/collection.hpp#L33)
 
 Exact layout identity, including empty captures.
 
@@ -64,7 +64,7 @@ Exact layout identity, including empty captures.
 item_handle atlas::mvvm::collection_view::item(std::size_t position) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/mvvm/include/atlas/mvvm/collection.hpp#L34)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/mvvm/include/atlas/mvvm/collection.hpp#L34)
 
 Checked ordered identity.
 
@@ -76,7 +76,7 @@ Checked ordered identity.
 item_handle atlas::mvvm::collection_view::find(std::uint64_t key) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/mvvm/include/atlas/mvvm/collection.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/mvvm/include/atlas/mvvm/collection.hpp#L35)
 
 Checked key lookup, no string wiring.
 
@@ -88,7 +88,7 @@ Checked key lookup, no string wiring.
 const value & atlas::mvvm::collection_view::read(item_handle item, item_field_handle field) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/mvvm/include/atlas/mvvm/collection.hpp#L36)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/mvvm/include/atlas/mvvm/collection.hpp#L36)
 
 Borrow while view lives.
 
@@ -100,7 +100,7 @@ Borrow while view lives.
 bool atlas::mvvm::collection_view::boolean(item_handle item, item_field_handle field) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/mvvm/include/atlas/mvvm/collection.hpp#L38)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/mvvm/include/atlas/mvvm/collection.hpp#L38)
 
 Checked logical read.
 
@@ -112,7 +112,7 @@ Checked logical read.
 std::int64_t atlas::mvvm::collection_view::integer(item_handle item, item_field_handle field) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/mvvm/include/atlas/mvvm/collection.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/mvvm/include/atlas/mvvm/collection.hpp#L39)
 
 Checked integer read.
 
@@ -124,7 +124,7 @@ Checked integer read.
 double atlas::mvvm::collection_view::number(item_handle item, item_field_handle field) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/mvvm/include/atlas/mvvm/collection.hpp#L41)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/mvvm/include/atlas/mvvm/collection.hpp#L41)
 
 Checked finite number.
 
@@ -136,7 +136,7 @@ Checked finite number.
 std::string_view atlas::mvvm::collection_view::text(item_handle item, item_field_handle field) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/mvvm/include/atlas/mvvm/collection.hpp#L42)
+[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/mvvm/include/atlas/mvvm/collection.hpp#L42)
 
 Immutable text borrow.
 
