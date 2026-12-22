@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui_content/include/atlas/ui_content/animation.hpp#L133)
+[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/ui_content/include/atlas/ui_content/animation.hpp#L133)
 
 A named target pose in channel declaration order.
 
@@ -16,7 +16,7 @@ A named target pose in channel declaration order.
 std::string atlas::ui_content::animation_pose::name
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui_content/include/atlas/ui_content/animation.hpp#L135)
+[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/ui_content/include/atlas/ui_content/animation.hpp#L135)
 
 Unique within the group.
 
@@ -28,7 +28,7 @@ Unique within the group.
 std::vector<float> atlas::ui_content::animation_pose::values
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui_content/include/atlas/ui_content/animation.hpp#L136)
+[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/ui_content/include/atlas/ui_content/animation.hpp#L136)
 
 One endpoint for every channel.
 

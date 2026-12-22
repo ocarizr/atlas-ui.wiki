@@ -2,7 +2,7 @@
 
 [Library index](library-render_host)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/render_host/include/atlas/render_host/render_loop.hpp#L77)
+[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/render_host/include/atlas/render_host/render_loop.hpp#L77)
 
 Main-thread values with optional content safe to destroy on either handoff thread.
 
@@ -16,7 +16,7 @@ Main-thread values with optional content safe to destroy on either handoff threa
 std::uint64_t atlas::render_host::frame_channel< packet >::snapshot::id = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/render_host/include/atlas/render_host/render_loop.hpp#L79)
+[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/render_host/include/atlas/render_host/render_loop.hpp#L79)
 
 Positive increasing identity.
 
@@ -28,7 +28,7 @@ Positive increasing identity.
 window::window_state atlas::render_host::frame_channel< packet >::snapshot::window
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/render_host/include/atlas/render_host/render_loop.hpp#L80)
+[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/render_host/include/atlas/render_host/render_loop.hpp#L80)
 
 Dimensions, visibility and close state.
 
@@ -40,7 +40,7 @@ Dimensions, visibility and close state.
 std::shared_ptr<const packet> atlas::render_host::frame_channel< packet >::snapshot::content {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/render_host/include/atlas/render_host/render_loop.hpp#L81)
+[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/render_host/include/atlas/render_host/render_loop.hpp#L81)
 
 Immutable through consumption or discard.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-ui_renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L31)
+[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L31)
 
 Borrow an ordered list combining regular UI geometry and externally prepared quads.
 
@@ -16,7 +16,7 @@ Borrow an ordered list combining regular UI geometry and externally prepared qua
 ui::layout_rect atlas::ui_renderer::paint_list::viewport
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L33)
+[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L33)
 
 Logical projection and clip extent.
 
@@ -28,7 +28,7 @@ Logical projection and clip extent.
 std::span<const ui::paint_quad> atlas::ui_renderer::paint_list::quads
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L34)
+[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L34)
 
 Back-to-front painter order.
 
@@ -40,7 +40,7 @@ Back-to-front painter order.
 float atlas::ui_renderer::paint_list::cosmetic_phase = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L35)
 
 Shared loop phase supplied by the owner in [0, 1].
 

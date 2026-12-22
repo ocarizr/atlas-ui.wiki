@@ -2,7 +2,7 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/renderer/include/atlas/renderer/recording.hpp#L43)
+[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/renderer/include/atlas/renderer/recording.hpp#L43)
 
 One exclusive operation, borrowed until the executor joins all accepted work.
 
@@ -16,7 +16,7 @@ One exclusive operation, borrowed until the executor joins all accepted work.
 virtual atlas::renderer::recording_task::~recording_task()=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/renderer/include/atlas/renderer/recording.hpp#L46)
+[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/renderer/include/atlas/renderer/recording.hpp#L46)
 
 Release only after every accepted task has joined.
 
@@ -28,7 +28,7 @@ Release only after every accepted task has joined.
 void atlas::renderer::recording_task::run()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/renderer/include/atlas/renderer/recording.hpp#L47)
+[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/renderer/include/atlas/renderer/recording.hpp#L47)
 
 Run exactly once and publish failures for coordinator verification.
 
@@ -40,7 +40,7 @@ Run exactly once and publish failures for coordinator verification.
 void atlas::renderer::recording_task::verify() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/renderer/include/atlas/renderer/recording.hpp#L48)
+[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/renderer/include/atlas/renderer/recording.hpp#L48)
 
 Rethrow failure or reject an omitted task.
 
@@ -54,7 +54,7 @@ Rethrow failure or reject an omitted task.
 virtual void atlas::renderer::recording_task::record()=0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/renderer/include/atlas/renderer/recording.hpp#L50)
+[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/renderer/include/atlas/renderer/recording.hpp#L50)
 
 Record into this task's exclusive native context.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/renderer/include/atlas/renderer/passes.hpp#L133)
+[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/renderer/include/atlas/renderer/passes.hpp#L133)
 
 Single RGBA8 color attachment with explicit load/store semantics.
 
@@ -16,7 +16,7 @@ Single RGBA8 color attachment with explicit load/store semantics.
 texture_handle atlas::renderer::color_attachment::target
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/renderer/include/atlas/renderer/passes.hpp#L135)
+[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/renderer/include/atlas/renderer/passes.hpp#L135)
 
 Must have color_target role.
 
@@ -28,7 +28,7 @@ Must have color_target role.
 load_action atlas::renderer::color_attachment::load = load_action::clear
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/renderer/include/atlas/renderer/passes.hpp#L136)
+[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/renderer/include/atlas/renderer/passes.hpp#L136)
 
 Initialization policy.
 
@@ -40,7 +40,7 @@ Initialization policy.
 std::array<float, 4> atlas::renderer::color_attachment::clear_color {0, 0, 0, 1}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/renderer/include/atlas/renderer/passes.hpp#L137)
+[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/renderer/include/atlas/renderer/passes.hpp#L137)
 
 Finite normalized RGBA.
 
@@ -52,7 +52,7 @@ Finite normalized RGBA.
 store_action atlas::renderer::color_attachment::store = store_action::store
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/renderer/include/atlas/renderer/passes.hpp#L138)
+[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/renderer/include/atlas/renderer/passes.hpp#L138)
 
 Visibility to subsequent passes.
 

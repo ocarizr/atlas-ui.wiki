@@ -2,7 +2,7 @@
 
 [Library index](library-render_host)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/render_host/include/atlas/render_host/render_loop.hpp#L99)
+[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/render_host/include/atlas/render_host/render_loop.hpp#L99)
 
 Main-owned bounded FIFO with one persistent render thread.
 
@@ -18,7 +18,7 @@ Main-owned bounded FIFO with one persistent render thread.
 atlas::render_host::frame_channel< packet >::loop::loop(factory create, loop_options options={}, diagnostics::services destinations={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/render_host/include/atlas/render_host/render_loop.hpp#L102)
+[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/render_host/include/atlas/render_host/render_loop.hpp#L102)
 
 Validate limits and allocate all slots before starting the worker.
 
@@ -30,7 +30,7 @@ Validate limits and allocate all slots before starting the worker.
 atlas::render_host::frame_channel< packet >::loop::loop(const loop &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/render_host/include/atlas/render_host/render_loop.hpp#L111)
+[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/render_host/include/atlas/render_host/render_loop.hpp#L111)
 
 One main-thread lifecycle owner.
 
@@ -42,7 +42,7 @@ One main-thread lifecycle owner.
 loop & atlas::render_host::frame_channel< packet >::loop::operator=(const loop &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/render_host/include/atlas/render_host/render_loop.hpp#L112)
+[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/render_host/include/atlas/render_host/render_loop.hpp#L112)
 
 Storage must stay at a stable address.
 
@@ -54,7 +54,7 @@ Storage must stay at a stable address.
 bool atlas::render_host::frame_channel< packet >::loop::try_submit(snapshot frame)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/render_host/include/atlas/render_host/render_loop.hpp#L114)
+[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/render_host/include/atlas/render_host/render_loop.hpp#L114)
 
 Store synchronously without allocating or retaining a callback on rejection.
 
@@ -66,7 +66,7 @@ Store synchronously without allocating or retaining a callback on rejection.
 void atlas::render_host::frame_channel< packet >::loop::request_stop()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/render_host/include/atlas/render_host/render_loop.hpp#L123)
+[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/render_host/include/atlas/render_host/render_loop.hpp#L123)
 
 Close admission and drain accepted frames.
 
@@ -78,7 +78,7 @@ Close admission and drain accepted frames.
 bool atlas::render_host::frame_channel< packet >::loop::finished() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/render_host/include/atlas/render_host/render_loop.hpp#L128)
+[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/render_host/include/atlas/render_host/render_loop.hpp#L128)
 
 Published after worker cleanup.
 
@@ -90,7 +90,7 @@ Published after worker cleanup.
 void atlas::render_host::frame_channel< packet >::loop::stop_and_join(const std::function< void()> &pump)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/render_host/include/atlas/render_host/render_loop.hpp#L133)
+[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/render_host/include/atlas/render_host/render_loop.hpp#L133)
 
 Keep pumping native events, join and propagate the original failure.
 
@@ -102,7 +102,7 @@ Keep pumping native events, join and propagate the original failure.
 loop_statistics atlas::render_host::frame_channel< packet >::loop::statistics() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/render_host/include/atlas/render_host/render_loop.hpp#L138)
+[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/render_host/include/atlas/render_host/render_loop.hpp#L138)
 
 Observe queue bounds and processing outcomes.
 

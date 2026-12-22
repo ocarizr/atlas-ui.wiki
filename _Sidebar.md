@@ -20,6 +20,7 @@
 - [renderer](library-renderer)
 - [renderer_content](library-renderer_content)
 - [renderer_jobs](library-renderer_jobs)
+- [result](library-result)
 - [scripting](library-scripting)
 - [streaming](library-streaming)
 - [ui](library-ui)

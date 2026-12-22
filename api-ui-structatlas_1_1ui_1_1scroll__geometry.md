@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui/include/atlas/ui/layout_types.hpp#L93)
+[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/ui/include/atlas/ui/layout_types.hpp#L93)
 
 Immutable scroll presentation in untransformed logical layout coordinates.
 
@@ -16,7 +16,7 @@ Immutable scroll presentation in untransformed logical layout coordinates.
 layout_rect atlas::ui::scroll_geometry::viewport {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui/include/atlas/ui/layout_types.hpp#L95)
+[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/ui/include/atlas/ui/layout_types.hpp#L95)
 
 Content clip inside owner padding, before ancestor transforms.
 
@@ -28,7 +28,7 @@ Content clip inside owner padding, before ancestor transforms.
 layout_extent atlas::ui::scroll_geometry::extent {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui/include/atlas/ui/layout_types.hpp#L96)
+[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/ui/include/atlas/ui/layout_types.hpp#L96)
 
 Content outer extent, including margins and its own padding.
 
@@ -40,7 +40,7 @@ Content outer extent, including margins and its own padding.
 layout_point atlas::ui::scroll_geometry::offset {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui/include/atlas/ui/layout_types.hpp#L97)
+[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/ui/include/atlas/ui/layout_types.hpp#L97)
 
 Effective finite clamped position; disabled axes are zero.
 
@@ -52,7 +52,7 @@ Effective finite clamped position; disabled axes are zero.
 layout_point atlas::ui::scroll_geometry::range {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui/include/atlas/ui/layout_types.hpp#L98)
+[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/ui/include/atlas/ui/layout_types.hpp#L98)
 
 Maximum offset on each enabled axis.
 
@@ -66,7 +66,7 @@ Maximum offset on each enabled axis.
 bool atlas::ui::scroll_geometry::operator==(const scroll_geometry &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui/include/atlas/ui/layout_types.hpp#L99)
+[Source](https://github.com/ocarizr/atlas-ui/blob/087c8b43b81cce7a74fc353d43fc7b10bd9fcbc5/libs/ui/include/atlas/ui/layout_types.hpp#L99)
 
 Compare published state.
 
