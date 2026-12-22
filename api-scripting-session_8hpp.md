@@ -2,7 +2,7 @@
 
 [Library index](library-scripting)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/scripting/include/atlas/scripting/session.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/scripting/include/atlas/scripting/session.hpp#L1)
 
 Owner-thread Lua behavior with deferred model commands and bounded native work mailboxes.
 

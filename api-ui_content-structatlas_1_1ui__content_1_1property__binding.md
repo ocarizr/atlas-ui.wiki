@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui_content/include/atlas/ui_content/document.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/ui_content/include/atlas/ui_content/document.hpp#L22)
 
 Named model field connection to the owning element.
 
@@ -16,7 +16,7 @@ Named model field connection to the owning element.
 std::string atlas::ui_content::property_binding::model
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui_content/include/atlas/ui_content/document.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/ui_content/include/atlas/ui_content/document.hpp#L24)
 
 Document-local context.
 
@@ -28,7 +28,7 @@ Document-local context.
 ui_mvvm::binding_definition atlas::ui_content::property_binding::binding
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui_content/include/atlas/ui_content/document.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/ui_content/include/atlas/ui_content/document.hpp#L25)
 
 Typed property and direction.
 

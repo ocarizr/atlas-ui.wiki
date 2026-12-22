@@ -2,7 +2,7 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/renderer/include/atlas/renderer/passes.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/renderer/include/atlas/renderer/passes.hpp#L14)
 
 Fixed interleaved vertex ABI used by generic 2D and 3D geometry.
 
@@ -16,7 +16,7 @@ Fixed interleaved vertex ABI used by generic 2D and 3D geometry.
 std::array<float, 3> atlas::renderer::vertex::position {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/renderer/include/atlas/renderer/passes.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/renderer/include/atlas/renderer/passes.hpp#L16)
 
 Clip-space input before the draw transform.
 
@@ -28,7 +28,7 @@ Clip-space input before the draw transform.
 std::array<float, 4> atlas::renderer::vertex::color {1, 1, 1, 1}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/renderer/include/atlas/renderer/passes.hpp#L17)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/renderer/include/atlas/renderer/passes.hpp#L17)
 
 Linear modulation color.
 
@@ -40,7 +40,7 @@ Linear modulation color.
 std::array<float, 2> atlas::renderer::vertex::uv {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/renderer/include/atlas/renderer/passes.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/renderer/include/atlas/renderer/passes.hpp#L18)
 
 Texture coordinates.
 

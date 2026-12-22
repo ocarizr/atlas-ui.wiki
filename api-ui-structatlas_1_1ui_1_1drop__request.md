@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui/include/atlas/ui/drag_drop.hpp#L100)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/ui/include/atlas/ui/drag_drop.hpp#L100)
 
 An application transaction receives this data after event dispatch, before confirmation.
 
@@ -16,7 +16,7 @@ An application transaction receives this data after event dispatch, before confi
 std::uint64_t atlas::ui::drop_request::transfer = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui/include/atlas/ui/drag_drop.hpp#L102)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/ui/include/atlas/ui/drag_drop.hpp#L102)
 
 Exact ticket required by resolve.
 
@@ -28,7 +28,7 @@ Exact ticket required by resolve.
 element_handle atlas::ui::drop_request::source
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui/include/atlas/ui/drag_drop.hpp#L103)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/ui/include/atlas/ui/drag_drop.hpp#L103)
 
 Stable identity at admission.
 
@@ -40,7 +40,7 @@ Stable identity at admission.
 element_handle atlas::ui::drop_request::target
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui/include/atlas/ui/drag_drop.hpp#L104)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/ui/include/atlas/ui/drag_drop.hpp#L104)
 
 Destination identity at admission.
 
@@ -52,7 +52,7 @@ Destination identity at admission.
 drag_payload atlas::ui::drop_request::payload
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui/include/atlas/ui/drag_drop.hpp#L105)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/ui/include/atlas/ui/drag_drop.hpp#L105)
 
 Keeps values alive through asynchronous preparation.
 
@@ -64,7 +64,7 @@ Keeps values alive through asynchronous preparation.
 drag_operation atlas::ui::drop_request::operation = drag_operation::none
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui/include/atlas/ui/drag_drop.hpp#L106)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/ui/include/atlas/ui/drag_drop.hpp#L106)
 
 Never silently changed on confirmation.
 

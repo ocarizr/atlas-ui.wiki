@@ -2,7 +2,7 @@
 
 [Library index](library-application)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/application/include/atlas/application/bundle_settings.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/application/include/atlas/application/bundle_settings.hpp#L1)
 
 Non-secret project packaging policy and project-scoped credential lookup.
 

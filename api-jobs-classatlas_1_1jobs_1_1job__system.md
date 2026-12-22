@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/jobs/include/atlas/jobs/job_system.hpp#L137)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/jobs/include/atlas/jobs/job_system.hpp#L138)
 
 Jobs must not call wait, wait_idle, shutdown, or destroy a scheduler.
 
@@ -16,7 +16,7 @@ Jobs must not call wait, wait_idle, shutdown, or destroy a scheduler.
 scheduler_profile_report atlas::jobs::job_system::profile_report() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/jobs/include/atlas/jobs/job_system.hpp#L141)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/jobs/include/atlas/jobs/job_system.hpp#L142)
 
 Copy independent diagnostic counters; shutdown makes lock/wakeup samples quiescent.
 
@@ -28,7 +28,7 @@ Copy independent diagnostic counters; shutdown makes lock/wakeup samples quiesce
 atlas::jobs::job_system::job_system(std::size_t worker_count, job_sanitizer_options sanitizer={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/jobs/include/atlas/jobs/job_system.hpp#L147)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/jobs/include/atlas/jobs/job_system.hpp#L148)
 
 Create the configured persistent pool; invalid worker counts/options are rejected before use.
 
@@ -44,7 +44,7 @@ Create the configured persistent pool; invalid worker counts/options are rejecte
 atlas::jobs::job_system::job_system(job_system_options options)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/jobs/include/atlas/jobs/job_system.hpp#L152)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/jobs/include/atlas/jobs/job_system.hpp#L153)
 
 Create the configured persistent pool; invalid worker counts/options are rejected before use.
 
@@ -58,7 +58,7 @@ Create the configured persistent pool; invalid worker counts/options are rejecte
 atlas::jobs::job_system::~job_system()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/jobs/include/atlas/jobs/job_system.hpp#L155)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/jobs/include/atlas/jobs/job_system.hpp#L156)
 
 Drain accepted work and release persistent resources; callers must obey the enclosing coordinator/lifetime contract.
 
@@ -70,7 +70,7 @@ Drain accepted work and release persistent resources; callers must obey the encl
 atlas::jobs::job_system::job_system(const job_system &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/jobs/include/atlas/jobs/job_system.hpp#L157)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/jobs/include/atlas/jobs/job_system.hpp#L158)
 
 Disable copying to preserve unique worker-pool lifecycle ownership.
 
@@ -82,7 +82,7 @@ Disable copying to preserve unique worker-pool lifecycle ownership.
 job_system & atlas::jobs::job_system::operator=(const job_system &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/jobs/include/atlas/jobs/job_system.hpp#L159)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/jobs/include/atlas/jobs/job_system.hpp#L160)
 
 Disable copy construction/assignment to preserve unique lifecycle ownership.
 
@@ -94,7 +94,7 @@ Disable copy construction/assignment to preserve unique lifecycle ownership.
 atlas::jobs::job_system::job_system(job_system &&)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/jobs/include/atlas/jobs/job_system.hpp#L161)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/jobs/include/atlas/jobs/job_system.hpp#L162)
 
 Disable moving; lifecycle ownership stays with the constructed instance.
 
@@ -106,19 +106,19 @@ Disable moving; lifecycle ownership stays with the constructed instance.
 job_system & atlas::jobs::job_system::operator=(job_system &&)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/jobs/include/atlas/jobs/job_system.hpp#L163)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/jobs/include/atlas/jobs/job_system.hpp#L164)
 
 Disable move construction/assignment to preserve unique lifecycle ownership.
 
-<a name="classatlas_1_1jobs_1_1job__system_1af28b970c2e2869e54cd9346fb159a917"></a>
+<a name="classatlas_1_1jobs_1_1job__system_1adfc4c63bd16106db9ef9b1f20efc1bc0"></a>
 
 ### `submit`
 
 ```cpp
-job_handle atlas::jobs::job_system::submit(std::function< void()> job)
+job_handle atlas::jobs::job_system::submit(job_callback job)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/jobs/include/atlas/jobs/job_system.hpp#L170)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/jobs/include/atlas/jobs/job_system.hpp#L171)
 
 Admit a legacy independent callback and retain its completion result for coordinator observation.
 
@@ -135,7 +135,7 @@ Admit a legacy independent callback and retain its completion result for coordin
 job_dispatcher atlas::jobs::job_system::dispatcher() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/jobs/include/atlas/jobs/job_system.hpp#L172)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/jobs/include/atlas/jobs/job_system.hpp#L173)
 
 Return a non-owning client of the existing pool without creating worker threads.
 
@@ -147,7 +147,7 @@ Return a non-owning client of the existing pool without creating worker threads.
 graph_handle atlas::jobs::job_system::submit_graph(const job_graph &graph)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/jobs/include/atlas/jobs/job_system.hpp#L176)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/jobs/include/atlas/jobs/job_system.hpp#L177)
 
 Reserve, validate and snapshot the entire graph before publishing any work.
 
@@ -164,7 +164,7 @@ Reserve, validate and snapshot the entire graph before publishing any work.
 void atlas::jobs::job_system::wait(const job_handle &job) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/jobs/include/atlas/jobs/job_system.hpp#L180)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/jobs/include/atlas/jobs/job_system.hpp#L181)
 
 Wait only from a coordinator, publish task effects and rethrow the recorded failure.
 
@@ -178,11 +178,35 @@ Wait only from a coordinator, publish task effects and rethrow the recorded fail
 void atlas::jobs::job_system::wait(const graph_handle &graph) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/jobs/include/atlas/jobs/job_system.hpp#L184)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/jobs/include/atlas/jobs/job_system.hpp#L185)
 
 Wait only from a coordinator, publish task effects and rethrow the recorded failure.
 
 - **graph**: Coordinator-built topology snapshotted before work publication.
+
+<a name="classatlas_1_1jobs_1_1job__system_1ad06ff739b789582c1bd90c2aefe2c60a"></a>
+
+### `wait_result`
+
+```cpp
+job_result atlas::jobs::job_system::wait_result(const job_handle &job) const
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/jobs/include/atlas/jobs/job_system.hpp#L187)
+
+Wait from a coordinator without rethrowing the independent callback failure.
+
+<a name="classatlas_1_1jobs_1_1job__system_1abd7c9447fd3b10ede2e429a83e8dd496"></a>
+
+### `wait_result`
+
+```cpp
+job_result atlas::jobs::job_system::wait_result(const graph_handle &graph) const
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/jobs/include/atlas/jobs/job_system.hpp#L189)
+
+Wait for every node and return the stable graph cause without rethrowing it.
 
 <a name="classatlas_1_1jobs_1_1job__system_1a54626039a3fff64ff033c8d4b2560e1b"></a>
 
@@ -192,7 +216,7 @@ Wait only from a coordinator, publish task effects and rethrow the recorded fail
 void atlas::jobs::job_system::wait_idle() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/jobs/include/atlas/jobs/job_system.hpp#L189)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/jobs/include/atlas/jobs/job_system.hpp#L194)
 
 Wait for accepted work and observer delivery to drain; concurrent producers may submit afterward. Bounded mode also drains dispatch storage cleanup. Retained result/marker owners can still hold admission records; idle does not guarantee capacity for another submission.
 
@@ -204,7 +228,7 @@ Wait for accepted work and observer delivery to drain; concurrent producers may 
 std::size_t atlas::jobs::job_system::dispatch_callbacks(std::size_t limit=std::numeric_limits< std::size_t >::max())
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/jobs/include/atlas/jobs/job_system.hpp#L193)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/jobs/include/atlas/jobs/job_system.hpp#L198)
 
 Deliver up to the requested number of this coordinator's queued notifications.
 
@@ -218,7 +242,7 @@ Deliver up to the requested number of this coordinator's queued notifications.
 void atlas::jobs::job_system::shutdown()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/jobs/include/atlas/jobs/job_system.hpp#L198)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/jobs/include/atlas/jobs/job_system.hpp#L203)
 
 Stop accepting new roots, drain accepted work and join owned workers; never call from a job. Accepted contexts can still submit children subject to the shared admission limit. Retained handles remain valid and can keep their reservations after shutdown returns.
 
@@ -230,7 +254,7 @@ Stop accepting new roots, drain accepted work and join owned workers; never call
 job_statistics atlas::jobs::job_system::statistics() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/jobs/include/atlas/jobs/job_system.hpp#L200)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/jobs/include/atlas/jobs/job_system.hpp#L205)
 
 Return an observational snapshot of this instance's counters without resetting them.
 
@@ -242,7 +266,7 @@ Return an observational snapshot of this instance's counters without resetting t
 job_sanitizer_report atlas::jobs::job_system::sanitizer_report() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/jobs/include/atlas/jobs/job_system.hpp#L202)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/jobs/include/atlas/jobs/job_system.hpp#L207)
 
 Copy bounded declared-access diagnostics, including dropped-report counts.
 
@@ -254,7 +278,7 @@ Copy bounded declared-access diagnostics, including dropped-report counts.
 job_trace_report atlas::jobs::job_system::trace_report() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/jobs/include/atlas/jobs/job_system.hpp#L205)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/jobs/include/atlas/jobs/job_system.hpp#L210)
 
 Copy the bounded incremental-task trace; pending or dropped entries indicate an incomplete capture.
 

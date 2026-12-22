@@ -5,12 +5,10 @@
 ```cpp
 template<typename Function, typename Data>
 concept atlas::jobs::detail::completion_data_function = 
-    empty_callable<Function> &&
-    std::invocable<Function&, job_context&, const task_handle&, Data&> &&
-    std::same_as<std::invoke_result_t<Function&, job_context&, const task_handle&, Data&>, void>
+    empty_callable<Function> && job_invocable<Function, job_context&, const task_handle&, Data&>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L80)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/jobs/include/atlas/jobs/completion_callbacks.hpp#L79)
 
 Capture-free notification additionally receiving its explicit retained input.
 

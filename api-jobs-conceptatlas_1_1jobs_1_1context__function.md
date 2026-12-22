@@ -5,13 +5,10 @@
 ```cpp
 template<typename Function>
 concept atlas::jobs::context_function = 
-    (std::is_empty_v<Function> ||
-     (std::is_pointer_v<Function> && std::is_function_v<std::remove_pointer_t<Function>>)) &&
-    std::invocable<Function&, job_context&> &&
-    std::same_as<std::invoke_result_t<Function&, job_context&>, void>
+    detail::empty_callable<Function> && detail::job_invocable<Function, job_context&>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L48)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L45)
 
-Capture-free void callback receiving only the executor-created context.
+Stateless job receiving only the executor-created context.
 

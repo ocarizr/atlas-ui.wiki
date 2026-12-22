@@ -5,13 +5,10 @@
 ```cpp
 template<typename Function, typename Data>
 concept atlas::jobs::job_function = 
-    (std::is_empty_v<Function> ||
-     (std::is_pointer_v<Function> && std::is_function_v<std::remove_pointer_t<Function>>)) &&
-    std::invocable<Function&, job_context&, Data&> &&
-    std::same_as<std::invoke_result_t<Function&, job_context&, Data&>, void>
+    detail::empty_callable<Function> && detail::job_invocable<Function, job_context&, Data&>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L40)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/jobs/include/atlas/jobs/job_dispatcher.hpp#L40)
 
-Capture-free void callback receiving the injected context and explicit mutable payload.
+Stateless job receiving its context and an explicit mutable payload.
 

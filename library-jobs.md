@@ -2,12 +2,13 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/jobs)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/e645b366565e5da2d874fe644269752527de69f0/libs/jobs)
 
 - [atlas::jobs::access_guard](api-jobs-classatlas_1_1jobs_1_1access__guard) (class)
 - [atlas::jobs::completion_callbacks](api-jobs-classatlas_1_1jobs_1_1completion__callbacks) (class)
 - [atlas::jobs::graph_error](api-jobs-classatlas_1_1jobs_1_1graph__error) (class)
 - [atlas::jobs::graph_handle](api-jobs-classatlas_1_1jobs_1_1graph__handle) (class)
+- [atlas::jobs::job_callback](api-jobs-classatlas_1_1jobs_1_1job__callback) (class)
 - [atlas::jobs::job_cancelled](api-jobs-classatlas_1_1jobs_1_1job__cancelled) (class)
 - [atlas::jobs::job_capacity_exceeded](api-jobs-classatlas_1_1jobs_1_1job__capacity__exceeded) (class)
 - [atlas::jobs::job_context](api-jobs-classatlas_1_1jobs_1_1job__context) (class)
@@ -24,6 +25,7 @@
 - [atlas::jobs::detail::completion_data_function](api-jobs-conceptatlas_1_1jobs_1_1detail_1_1completion__data__function) (concept)
 - [atlas::jobs::detail::completion_function](api-jobs-conceptatlas_1_1jobs_1_1detail_1_1completion__function) (concept)
 - [atlas::jobs::detail::empty_callable](api-jobs-conceptatlas_1_1jobs_1_1detail_1_1empty__callable) (concept)
+- [atlas::jobs::detail::job_invocable](api-jobs-conceptatlas_1_1jobs_1_1detail_1_1job__invocable) (concept)
 - [atlas::jobs::job_function](api-jobs-conceptatlas_1_1jobs_1_1job__function) (concept)
 - [execution.hpp](api-jobs-execution_8hpp) (file)
 - [job_dispatcher.hpp](api-jobs-job__dispatcher_8hpp) (file)
@@ -31,6 +33,7 @@
 - [job_memory.hpp](api-jobs-job__memory_8hpp) (file)
 - [job_observer.hpp](api-jobs-job__observer_8hpp) (file)
 - [job_policy.hpp](api-jobs-job__policy_8hpp) (file)
+- [job_result.hpp](api-jobs-job__result_8hpp) (file)
 - [job_sanitizer.hpp](api-jobs-job__sanitizer_8hpp) (file)
 - [job_system.hpp](api-jobs-job__system_8hpp) (file)
 - [job_trace.hpp](api-jobs-job__trace_8hpp) (file)
@@ -46,6 +49,7 @@
 - [atlas::jobs::detail::ready_task](api-jobs-structatlas_1_1jobs_1_1detail_1_1ready__task) (struct)
 - [atlas::jobs::duration_distribution](api-jobs-structatlas_1_1jobs_1_1duration__distribution) (struct)
 - [atlas::jobs::job_diagnostic](api-jobs-structatlas_1_1jobs_1_1job__diagnostic) (struct)
+- [atlas::jobs::job_failure](api-jobs-structatlas_1_1jobs_1_1job__failure) (struct)
 - [atlas::jobs::job_label](api-jobs-structatlas_1_1jobs_1_1job__label) (struct)
 - [atlas::jobs::job_options](api-jobs-structatlas_1_1jobs_1_1job__options) (struct)
 - [atlas::jobs::job_sanitizer_options](api-jobs-structatlas_1_1jobs_1_1job__sanitizer__options) (struct)

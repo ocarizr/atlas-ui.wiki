@@ -2,7 +2,7 @@
 
 [Library index](library-scripting)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/scripting/include/atlas/scripting/callables.hpp#L102)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/scripting/include/atlas/scripting/callables.hpp#L102)
 
 Actions stage complete demands and publish only after successful callback return.
 
@@ -18,7 +18,7 @@ Actions stage complete demands and publish only after successful callback return
 friend class detail::lua_vm
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/scripting/include/atlas/scripting/callables.hpp#L114)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/scripting/include/atlas/scripting/callables.hpp#L114)
 
 Protected Lua calls stage through the same transaction.
 
@@ -32,7 +32,7 @@ Protected Lua calls stage through the same transaction.
 void atlas::scripting::action_context::set(std::string_view field, mvvm::value value)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/scripting/include/atlas/scripting/callables.hpp#L105)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/scripting/include/atlas/scripting/callables.hpp#L105)
 
 Queue an exact typed field assignment.
 
@@ -44,7 +44,7 @@ Queue an exact typed field assignment.
 void atlas::scripting::action_context::invoke(std::string_view action, std::span< const mvvm::value > arguments={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/scripting/include/atlas/scripting/callables.hpp#L106)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/scripting/include/atlas/scripting/callables.hpp#L106)
 
 Queue a model action.
 
@@ -56,7 +56,7 @@ Queue a model action.
 void atlas::scripting::action_context::emit(std::string_view event, std::span< const mvvm::value > arguments={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/scripting/include/atlas/scripting/callables.hpp#L108)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/scripting/include/atlas/scripting/callables.hpp#L108)
 
 Queue a model event.
 
@@ -68,7 +68,7 @@ Queue a model event.
 void atlas::scripting::action_context::request(std::string_view operation, std::span< const mvvm::value > arguments={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/scripting/include/atlas/scripting/callables.hpp#L110)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/scripting/include/atlas/scripting/callables.hpp#L110)
 
 Queue owned native work.
 

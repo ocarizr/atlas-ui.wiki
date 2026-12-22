@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L37)
 
 Last successful logical and realized publication, independent from source-model state.
 
@@ -16,7 +16,7 @@ Last successful logical and realized publication, independent from source-model 
 std::size_t atlas::ui_content::generation_statistics::logical = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L39)
 
 Logical capacity including explicit absent cells.
 
@@ -28,7 +28,7 @@ Logical capacity including explicit absent cells.
 std::size_t atlas::ui_content::generation_statistics::first = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L40)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L40)
 
 First realized logical cell, or zero for an empty window.
 
@@ -40,7 +40,7 @@ First realized logical cell, or zero for an empty window.
 std::size_t atlas::ui_content::generation_statistics::realized = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L41)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L41)
 
 Current entry roots, excluding geometry wrappers.
 
@@ -52,7 +52,7 @@ Current entry roots, excluding geometry wrappers.
 float atlas::ui_content::generation_statistics::offset = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L42)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L42)
 
 Published vertical logical scroll offset.
 
@@ -64,7 +64,7 @@ Published vertical logical scroll offset.
 float atlas::ui_content::generation_statistics::extent = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L43)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L43)
 
 Complete vertical logical extent for a virtual host.
 

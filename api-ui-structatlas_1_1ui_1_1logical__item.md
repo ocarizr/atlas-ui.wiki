@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui/include/atlas/ui/virtual_source.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/ui/include/atlas/ui/virtual_source.hpp#L15)
 
 Source-owned exact row geometry and binding revision.
 
@@ -16,7 +16,7 @@ Source-owned exact row geometry and binding revision.
 item_key atlas::ui::logical_item::key = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui/include/atlas/ui/virtual_source.hpp#L17)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/ui/include/atlas/ui/virtual_source.hpp#L17)
 
 Unique within one immutable source.
 
@@ -28,7 +28,7 @@ Unique within one immutable source.
 float atlas::ui::logical_item::offset = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui/include/atlas/ui/virtual_source.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/ui/include/atlas/ui/virtual_source.hpp#L18)
 
 Leading position in the complete logical content.
 
@@ -40,7 +40,7 @@ Leading position in the complete logical content.
 float atlas::ui::logical_item::height = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui/include/atlas/ui/virtual_source.hpp#L19)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/ui/include/atlas/ui/virtual_source.hpp#L19)
 
 Strictly positive exact outer row height.
 
@@ -52,7 +52,7 @@ Strictly positive exact outer row height.
 std::uint64_t atlas::ui::logical_item::revision = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui/include/atlas/ui/virtual_source.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/ui/include/atlas/ui/virtual_source.hpp#L20)
 
 Change when bindings/resources must be recreated.
 

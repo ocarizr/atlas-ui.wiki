@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui_content/include/atlas/ui_content/animation.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/ui_content/include/atlas/ui_content/animation.hpp#L28)
 
 An absolute scalar sample with outgoing interpolation.
 
@@ -16,7 +16,7 @@ An absolute scalar sample with outgoing interpolation.
 animation_time atlas::ui_content::animation_key::time
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui_content/include/atlas/ui_content/animation.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/ui_content/include/atlas/ui_content/animation.hpp#L30)
 
 Time relative to the clip start.
 
@@ -28,7 +28,7 @@ Time relative to the clip start.
 float atlas::ui_content::animation_key::value
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui_content/include/atlas/ui_content/animation.hpp#L31)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/ui_content/include/atlas/ui_content/animation.hpp#L31)
 
 Value in the target property's units.
 
@@ -40,7 +40,7 @@ Value in the target property's units.
 animation_curve atlas::ui_content::animation_key::curve = animation_curve::linear
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui_content/include/atlas/ui_content/animation.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/ui_content/include/atlas/ui_content/animation.hpp#L32)
 
 Segment rule after this key.
 
@@ -52,7 +52,7 @@ Segment rule after this key.
 std::array<float, 2> atlas::ui_content::animation_key::controls {0.33333334f, 0.66666669f}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/fd31eca2f0b4cce4cbc9eb4d0567be06717c8cd3/libs/ui_content/include/atlas/ui_content/animation.hpp#L33)
+[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/ui_content/include/atlas/ui_content/animation.hpp#L33)
 
 Normalized cubic value controls.
 
