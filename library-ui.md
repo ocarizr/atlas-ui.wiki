@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/e645b366565e5da2d874fe644269752527de69f0/libs/ui)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/ui)
 
 - [accessibility.hpp](api-ui-accessibility_8hpp) (file)
 - [accessibility_frame.hpp](api-ui-accessibility__frame_8hpp) (file)

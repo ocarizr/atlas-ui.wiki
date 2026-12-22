@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/e645b366565e5da2d874fe644269752527de69f0/libs/jobs)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/jobs)
 
 - [atlas::jobs::access_guard](api-jobs-classatlas_1_1jobs_1_1access__guard) (class)
 - [atlas::jobs::completion_callbacks](api-jobs-classatlas_1_1jobs_1_1completion__callbacks) (class)
@@ -19,6 +19,7 @@
 - [atlas::jobs::job_observer](api-jobs-classatlas_1_1jobs_1_1job__observer) (class)
 - [atlas::jobs::job_sanitizer_error](api-jobs-classatlas_1_1jobs_1_1job__sanitizer__error) (class)
 - [atlas::jobs::job_system](api-jobs-classatlas_1_1jobs_1_1job__system) (class)
+- [atlas::jobs::nonblocking_scope](api-jobs-classatlas_1_1jobs_1_1nonblocking__scope) (class)
 - [atlas::jobs::task_handle](api-jobs-classatlas_1_1jobs_1_1task__handle) (class)
 - [completion_callbacks.hpp](api-jobs-completion__callbacks_8hpp) (file)
 - [atlas::jobs::context_function](api-jobs-conceptatlas_1_1jobs_1_1context__function) (concept)

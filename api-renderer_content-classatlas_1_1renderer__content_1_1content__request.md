@@ -7,21 +7,21 @@ template <class T>
 class atlas::renderer_content::content_request
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L19)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L21)
 
 Move-only asynchronous request; destroying it neither waits nor cancels accepted work.
 
 ## Public Func
 
-<a name="classatlas_1_1renderer__content_1_1content__request_1afedf1319a6368dcbd9e878e0b7df0446"></a>
+<a name="classatlas_1_1renderer__content_1_1content__request_1aa7e23683aab158428614134bc4c2a247"></a>
 
 ### `content_request`
 
 ```cpp
-atlas::renderer_content::content_request< T >::content_request(std::shared_ptr< content_result< T > > state, std::future< void > completion)
+atlas::renderer_content::content_request< T >::content_request(std::shared_ptr< content_result< T > > state, streaming::read_ticket completion)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L24)
 
 Retain result and callback-completion lifetime.
 
@@ -33,7 +33,7 @@ Retain result and callback-completion lifetime.
 bool atlas::renderer_content::content_request< T >::valid() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L29)
 
 Whether completion can still be consumed.
 
@@ -45,9 +45,21 @@ Whether completion can still be consumed.
 bool atlas::renderer_content::content_request< T >::ready() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L34)
 
 Nonblocking observation; a ready request may still have failed.
+
+<a name="classatlas_1_1renderer__content_1_1content__request_1a527b8ac60ee37fddf55eea7dba2bc0f5"></a>
+
+### `outcome`
+
+```cpp
+std::optional< streaming::read_outcome > atlas::renderer_content::content_request< T >::outcome() const
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L40)
+
+Poll acquisition and decode independently without joining the callback.
 
 <a name="classatlas_1_1renderer__content_1_1content__request_1aaf03cfc3245146555d9a8bb469a36454"></a>
 
@@ -57,7 +69,7 @@ Nonblocking observation; a ready request may still have failed.
 void atlas::renderer_content::content_request< T >::cancel() noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L38)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L45)
 
 Request storage cancellation and cooperative decode cancellation.
 
@@ -69,7 +81,7 @@ Request storage cancellation and cooperative decode cancellation.
 T atlas::renderer_content::content_request< T >::get()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L46)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L53)
 
-Join and consume once on a coordinator; preserves the original failure.
+Consume once on a coordinator. Empty or moved-from requests return an empty value.
 

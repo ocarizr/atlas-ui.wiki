@@ -7,7 +7,7 @@ template <class T>
 struct atlas::renderer_content::content_result
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L12)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L13)
 
 Callback-owned result survives loader/request destruction while accepted work drains.
 
@@ -21,9 +21,21 @@ Callback-owned result survives loader/request destruction while accepted work dr
 std::stop_source atlas::renderer_content::content_result< T >::cancellation
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L15)
 
 Shared cooperative cancellation signal.
+
+<a name="structatlas_1_1renderer__content_1_1content__result_1aa9292c21c4b0ee8904625f2c8b41b45c"></a>
+
+### `failure`
+
+```cpp
+std::optional<streaming::read_failure> atlas::renderer_content::content_result< T >::failure
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L16)
+
+Translate only at the coordinator boundary.
 
 <a name="structatlas_1_1renderer__content_1_1content__result_1ac91051c36bea7b51353d132d3f2218e9"></a>
 
@@ -33,7 +45,7 @@ Shared cooperative cancellation signal.
 T atlas::renderer_content::content_result< T >::value {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L17)
 
-Published before the streamer's completion future becomes ready.
+Published before the streamer's completion ticket becomes ready.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-render_host)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/render_host/include/atlas/render_host/render_loop.hpp#L13)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/render_host/include/atlas/render_host/render_loop.hpp#L13)
 
 
 
@@ -24,7 +24,7 @@
 using atlas::render_host::frame_snapshot = frame_channel<empty_packet>::snapshot
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/render_host/include/atlas/render_host/render_loop.hpp#L196)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/render_host/include/atlas/render_host/render_loop.hpp#L196)
 
 Window-only snapshot.
 
@@ -36,7 +36,7 @@ Window-only snapshot.
 using atlas::render_host::frame_handler = frame_channel<empty_packet>::handler
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/render_host/include/atlas/render_host/render_loop.hpp#L197)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/render_host/include/atlas/render_host/render_loop.hpp#L197)
 
 Window-only handler.
 
@@ -48,7 +48,7 @@ Window-only handler.
 using atlas::render_host::frame_factory = frame_channel<empty_packet>::factory
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/render_host/include/atlas/render_host/render_loop.hpp#L198)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/render_host/include/atlas/render_host/render_loop.hpp#L198)
 
 Window-only factory.
 
@@ -60,7 +60,7 @@ Window-only factory.
 using atlas::render_host::render_loop = frame_channel<empty_packet>::loop
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/render_host/include/atlas/render_host/render_loop.hpp#L199)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/render_host/include/atlas/render_host/render_loop.hpp#L199)
 
 Window-only coordinator.
 

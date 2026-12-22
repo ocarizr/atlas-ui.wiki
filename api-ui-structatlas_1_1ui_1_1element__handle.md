@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/ui/include/atlas/ui/commands.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/ui/include/atlas/ui/commands.hpp#L23)
 
 Owner of session-bound elements and one serial command stream.
 
@@ -18,7 +18,7 @@ Opaque identity; a tree validates its session, slot and generation together.
 std::uint32_t atlas::ui::element_handle::index = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/ui/include/atlas/ui/commands.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/ui/include/atlas/ui/commands.hpp#L25)
 
 Slot zero is usable; generations distinguish reuse.
 
@@ -30,7 +30,7 @@ Slot zero is usable; generations distinguish reuse.
 std::uint32_t atlas::ui::element_handle::generation = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/ui/include/atlas/ui/commands.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/ui/include/atlas/ui/commands.hpp#L26)
 
 Zero denotes an invalid identity.
 
@@ -42,7 +42,7 @@ Zero denotes an invalid identity.
 std::uint64_t atlas::ui::element_handle::session = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/ui/include/atlas/ui/commands.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/ui/include/atlas/ui/commands.hpp#L27)
 
 Zero is reserved for standalone, unbound command production.
 
@@ -56,7 +56,7 @@ Zero is reserved for standalone, unbound command production.
 bool atlas::ui::element_handle::operator==(const element_handle &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/ui/include/atlas/ui/commands.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/ui/include/atlas/ui/commands.hpp#L28)
 
 Compare complete identities.
 

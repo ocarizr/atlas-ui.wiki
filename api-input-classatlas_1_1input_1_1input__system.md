@@ -2,7 +2,7 @@
 
 [Library index](library-input)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/input/include/atlas/input/input_system.hpp#L123)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/input/include/atlas/input/input_system.hpp#L123)
 
 Reusable owner-affine action mapper with explicit capacity and recovery boundaries.
 
@@ -16,7 +16,7 @@ Reusable owner-affine action mapper with explicit capacity and recovery boundari
 atlas::input::input_system::input_system(input_limits limits={}, std::shared_ptr< std::pmr::memory_resource > memory={}, diagnostics::services destinations={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/input/include/atlas/input/input_system.hpp#L126)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/input/include/atlas/input/input_system.hpp#L126)
 
 No window, worker or SDK owner.
 
@@ -28,7 +28,7 @@ No window, worker or SDK owner.
 atlas::input::input_system::~input_system()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/input/include/atlas/input/input_system.hpp#L129)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/input/include/atlas/input/input_system.hpp#L129)
 
 Destroy on owner outside dispatch; no implicit callbacks.
 
@@ -40,7 +40,7 @@ Destroy on owner outside dispatch; no implicit callbacks.
 atlas::input::input_system::input_system(const input_system &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/input/include/atlas/input/input_system.hpp#L130)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/input/include/atlas/input/input_system.hpp#L130)
 
 Unique mutable mapping/state owner.
 
@@ -52,7 +52,7 @@ Unique mutable mapping/state owner.
 input_system & atlas::input::input_system::operator=(const input_system &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/input/include/atlas/input/input_system.hpp#L131)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/input/include/atlas/input/input_system.hpp#L131)
 
 No shared mutable facade.
 
@@ -64,7 +64,7 @@ No shared mutable facade.
 void atlas::input::input_system::define_action(const action_definition &action)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/input/include/atlas/input/input_system.hpp#L132)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/input/include/atlas/input/input_system.hpp#L132)
 
 Checked unique action admission.
 
@@ -76,7 +76,7 @@ Checked unique action admission.
 void atlas::input::input_system::define_context(const context_definition &context)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/input/include/atlas/input/input_system.hpp#L133)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/input/include/atlas/input/input_system.hpp#L133)
 
 Checked copied bindings.
 
@@ -88,7 +88,7 @@ Checked copied bindings.
 void atlas::input::input_system::rebind(context_id context, std::span< const binding > bindings)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/input/include/atlas/input/input_system.hpp#L134)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/input/include/atlas/input/input_system.hpp#L134)
 
 Replace at next dispatch.
 
@@ -100,7 +100,7 @@ Replace at next dispatch.
 void atlas::input::input_system::request_context(context_id context, bool enabled)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/input/include/atlas/input/input_system.hpp#L136)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/input/include/atlas/input/input_system.hpp#L136)
 
 Deferred bounded request; allowed in action callbacks.
 
@@ -112,7 +112,7 @@ Deferred bounded request; allowed in action callbacks.
 void atlas::input::input_system::dispatch(std::uint64_t frame, double time_seconds, std::span< const event > events, input_listener &listener)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/input/include/atlas/input/input_system.hpp#L139)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/input/include/atlas/input/input_system.hpp#L139)
 
 Ready events plus caller clock; no wait for samples.
 
@@ -124,7 +124,7 @@ Ready events plus caller clock; no wait for samples.
 void atlas::input::input_system::reset()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/input/include/atlas/input/input_system.hpp#L142)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/input/include/atlas/input/input_system.hpp#L142)
 
 Explicit failed-dispatch recovery; neutralize state without observer callbacks.
 
@@ -136,7 +136,7 @@ Explicit failed-dispatch recovery; neutralize state without observer callbacks.
 input_statistics atlas::input::input_system::statistics() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/input/include/atlas/input/input_system.hpp#L143)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/input/include/atlas/input/input_system.hpp#L143)
 
 Owner observation outside callbacks.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-mvvm)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/mvvm/include/atlas/mvvm/view_model.hpp#L84)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/mvvm/include/atlas/mvvm/view_model.hpp#L84)
 
 Reusable ViewModel instance; no UI, scripting VM, scheduler or storage ownership.
 
@@ -16,7 +16,7 @@ Reusable ViewModel instance; no UI, scripting VM, scheduler or storage ownership
 atlas::mvvm::view_model::view_model(const schema &description, runtime_limits limits={}, std::shared_ptr< std::pmr::memory_resource > memory={}, const diagnostics::services &destinations={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/mvvm/include/atlas/mvvm/view_model.hpp#L88)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/mvvm/include/atlas/mvvm/view_model.hpp#L88)
 
 Allocate typed instance columns and reserve transport metadata.
 
@@ -30,7 +30,7 @@ Allocate typed storage and reserve bounded command/subscription metadata.
 atlas::mvvm::view_model::~view_model()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/mvvm/include/atlas/mvvm/view_model.hpp#L92)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/mvvm/include/atlas/mvvm/view_model.hpp#L92)
 
 Owner-only destruction outside dispatch; no implicit callbacks.
 
@@ -42,7 +42,7 @@ Owner-only destruction outside dispatch; no implicit callbacks.
 atlas::mvvm::view_model::view_model(const view_model &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/mvvm/include/atlas/mvvm/view_model.hpp#L93)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/mvvm/include/atlas/mvvm/view_model.hpp#L93)
 
 One mutable owner.
 
@@ -54,7 +54,7 @@ One mutable owner.
 view_model & atlas::mvvm::view_model::operator=(const view_model &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/mvvm/include/atlas/mvvm/view_model.hpp#L94)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/mvvm/include/atlas/mvvm/view_model.hpp#L94)
 
 Share immutable schemas, not mutation.
 
@@ -66,7 +66,7 @@ Share immutable schemas, not mutation.
 const schema & atlas::mvvm::view_model::description() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/mvvm/include/atlas/mvvm/view_model.hpp#L95)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/mvvm/include/atlas/mvvm/view_model.hpp#L95)
 
 Owner observation, including inside callbacks.
 
@@ -78,7 +78,7 @@ Owner observation, including inside callbacks.
 bool atlas::mvvm::view_model::boolean(field_handle slot) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/mvvm/include/atlas/mvvm/view_model.hpp#L96)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/mvvm/include/atlas/mvvm/view_model.hpp#L96)
 
 O(1) checked typed read.
 
@@ -90,7 +90,7 @@ O(1) checked typed read.
 std::int64_t atlas::mvvm::view_model::integer(field_handle slot) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/mvvm/include/atlas/mvvm/view_model.hpp#L97)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/mvvm/include/atlas/mvvm/view_model.hpp#L97)
 
 O(1) checked typed read.
 
@@ -102,7 +102,7 @@ O(1) checked typed read.
 double atlas::mvvm::view_model::number(field_handle slot) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/mvvm/include/atlas/mvvm/view_model.hpp#L98)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/mvvm/include/atlas/mvvm/view_model.hpp#L98)
 
 O(1) checked typed read.
 
@@ -114,7 +114,7 @@ O(1) checked typed read.
 std::string_view atlas::mvvm::view_model::text(field_handle slot) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/mvvm/include/atlas/mvvm/view_model.hpp#L99)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/mvvm/include/atlas/mvvm/view_model.hpp#L99)
 
 Borrow until the next committed write.
 
@@ -126,7 +126,7 @@ Borrow until the next committed write.
 value atlas::mvvm::view_model::read(field_handle slot) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/mvvm/include/atlas/mvvm/view_model.hpp#L100)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/mvvm/include/atlas/mvvm/view_model.hpp#L100)
 
 Owned generic value; text copies may allocate.
 
@@ -138,7 +138,7 @@ Owned generic value; text copies may allocate.
 void atlas::mvvm::view_model::begin_frame(std::uint64_t frame)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/mvvm/include/atlas/mvvm/view_model.hpp#L101)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/mvvm/include/atlas/mvvm/view_model.hpp#L101)
 
 Increasing identity; prior queue must be drained.
 
@@ -150,7 +150,7 @@ Increasing identity; prior queue must be drained.
 void atlas::mvvm::view_model::set(field_handle slot, value data)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/mvvm/include/atlas/mvvm/view_model.hpp#L102)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/mvvm/include/atlas/mvvm/view_model.hpp#L102)
 
 Validate then queue; equal pending writes coalesce.
 
@@ -162,7 +162,7 @@ Validate then queue; equal pending writes coalesce.
 void atlas::mvvm::view_model::add_integer(field_handle slot, std::int64_t delta)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/mvvm/include/atlas/mvvm/view_model.hpp#L104)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/mvvm/include/atlas/mvvm/view_model.hpp#L104)
 
 Queue an ordered checked integer delta.
 
@@ -174,7 +174,7 @@ Queue an ordered checked integer delta.
 void atlas::mvvm::view_model::add_number(field_handle slot, double delta)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/mvvm/include/atlas/mvvm/view_model.hpp#L106)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/mvvm/include/atlas/mvvm/view_model.hpp#L106)
 
 Queue an ordered finite numeric delta.
 
@@ -186,7 +186,7 @@ Queue an ordered finite numeric delta.
 void atlas::mvvm::view_model::invoke(action_handle slot, std::span< const value > arguments={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/mvvm/include/atlas/mvvm/view_model.hpp#L107)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/mvvm/include/atlas/mvvm/view_model.hpp#L107)
 
 Queue an action.
 
@@ -198,7 +198,7 @@ Queue an action.
 void atlas::mvvm::view_model::emit(event_handle slot, std::span< const value > arguments={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/mvvm/include/atlas/mvvm/view_model.hpp#L108)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/mvvm/include/atlas/mvvm/view_model.hpp#L108)
 
 Queue an explicit event.
 
@@ -210,7 +210,7 @@ Queue an explicit event.
 subscription atlas::mvvm::view_model::subscribe(field_handle slot, std::shared_ptr< observer > listener)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/mvvm/include/atlas/mvvm/view_model.hpp#L110)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/mvvm/include/atlas/mvvm/view_model.hpp#L110)
 
 Between flushes.
 
@@ -222,7 +222,7 @@ Between flushes.
 subscription atlas::mvvm::view_model::subscribe(action_handle slot, std::shared_ptr< observer > listener)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/mvvm/include/atlas/mvvm/view_model.hpp#L112)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/mvvm/include/atlas/mvvm/view_model.hpp#L112)
 
 Between flushes.
 
@@ -234,7 +234,7 @@ Between flushes.
 subscription atlas::mvvm::view_model::subscribe(event_handle slot, std::shared_ptr< observer > listener)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/mvvm/include/atlas/mvvm/view_model.hpp#L114)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/mvvm/include/atlas/mvvm/view_model.hpp#L114)
 
 Between flushes.
 
@@ -246,7 +246,7 @@ Between flushes.
 void atlas::mvvm::view_model::unsubscribe(subscription token)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/mvvm/include/atlas/mvvm/view_model.hpp#L116)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/mvvm/include/atlas/mvvm/view_model.hpp#L116)
 
 Idempotent; safe from the current callback.
 
@@ -258,7 +258,7 @@ Idempotent; safe from the current callback.
 void atlas::mvvm::view_model::flush()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/mvvm/include/atlas/mvvm/view_model.hpp#L117)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/mvvm/include/atlas/mvvm/view_model.hpp#L117)
 
 Iterative owner dispatch; callback demands append to the same bounded queue.
 
@@ -270,7 +270,7 @@ Iterative owner dispatch; callback demands append to the same bounded queue.
 collection_view atlas::mvvm::view_model::capture(collection_handle slot) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/mvvm/include/atlas/mvvm/view_model.hpp#L118)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/mvvm/include/atlas/mvvm/view_model.hpp#L118)
 
 Retain committed immutable state.
 
@@ -282,7 +282,7 @@ Retain committed immutable state.
 void atlas::mvvm::view_model::submit(collection_handle slot, std::span< const collection_edit > edits)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/mvvm/include/atlas/mvvm/view_model.hpp#L119)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/mvvm/include/atlas/mvvm/view_model.hpp#L119)
 
 Atomic admission/publication.
 
@@ -294,7 +294,7 @@ Atomic admission/publication.
 subscription atlas::mvvm::view_model::subscribe(collection_handle slot, std::shared_ptr< observer > listener)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/mvvm/include/atlas/mvvm/view_model.hpp#L121)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/mvvm/include/atlas/mvvm/view_model.hpp#L121)
 
 Ordered owner delivery.
 
@@ -306,7 +306,7 @@ Ordered owner delivery.
 void atlas::mvvm::view_model::submit(std::span< const command > commands)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/mvvm/include/atlas/mvvm/view_model.hpp#L123)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/mvvm/include/atlas/mvvm/view_model.hpp#L123)
 
 Admit all demands or preserve prior queue.
 
@@ -318,7 +318,7 @@ Admit all demands or preserve prior queue.
 void atlas::mvvm::view_model::reset()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/mvvm/include/atlas/mvvm/view_model.hpp#L124)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/mvvm/include/atlas/mvvm/view_model.hpp#L124)
 
 Discard pending demands/failure; preserve already committed values.
 
@@ -330,7 +330,7 @@ Discard pending demands/failure; preserve already committed values.
 statistics atlas::mvvm::view_model::inspect() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/e645b366565e5da2d874fe644269752527de69f0/libs/mvvm/include/atlas/mvvm/view_model.hpp#L125)
+[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/mvvm/include/atlas/mvvm/view_model.hpp#L125)
 
 Current owner statistics.
 
