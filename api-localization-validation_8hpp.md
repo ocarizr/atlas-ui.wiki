@@ -2,7 +2,7 @@
 
 [Library index](library-localization)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/localization/include/atlas/localization/validation.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/localization/include/atlas/localization/validation.hpp#L1)
 
 Allocation-free validation of authored localization tables.
 

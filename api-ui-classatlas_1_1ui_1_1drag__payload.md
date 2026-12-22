@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/ui/include/atlas/ui/drag_drop.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/ui/include/atlas/ui/drag_drop.hpp#L39)
 
 Shared immutable payload; caller buffers are copied once, not borrowed by a gesture.
 
@@ -16,7 +16,7 @@ Shared immutable payload; caller buffers are copied once, not borrowed by a gest
 atlas::ui::drag_payload::drag_payload()=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/ui/include/atlas/ui/drag_drop.hpp#L42)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/ui/include/atlas/ui/drag_drop.hpp#L42)
 
 No offered data.
 
@@ -28,7 +28,7 @@ No offered data.
 atlas::ui::drag_payload::operator bool() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/ui/include/atlas/ui/drag_drop.hpp#L49)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/ui/include/atlas/ui/drag_drop.hpp#L49)
 
 Whether a typed payload exists.
 
@@ -40,7 +40,7 @@ Whether a typed payload exists.
 std::string_view atlas::ui::drag_payload::type() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/ui/include/atlas/ui/drag_drop.hpp#L50)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/ui/include/atlas/ui/drag_drop.hpp#L50)
 
 Stable type key, not a path or registry pointer.
 
@@ -52,7 +52,7 @@ Stable type key, not a path or registry pointer.
 std::span< const std::byte > atlas::ui::drag_payload::bytes() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/ui/include/atlas/ui/drag_drop.hpp#L51)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/ui/include/atlas/ui/drag_drop.hpp#L51)
 
 Owned values while this handle survives.
 
@@ -64,7 +64,7 @@ Owned values while this handle survives.
 std::string_view atlas::ui::drag_payload::text() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/ui/include/atlas/ui/drag_drop.hpp#L52)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/ui/include/atlas/ui/drag_drop.hpp#L52)
 
 Empty for a binary payload.
 
@@ -76,7 +76,7 @@ Empty for a binary payload.
 bool atlas::ui::drag_payload::is_text() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/ui/include/atlas/ui/drag_drop.hpp#L53)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/ui/include/atlas/ui/drag_drop.hpp#L53)
 
 Distinguish empty text from binary data.
 
@@ -88,7 +88,7 @@ Distinguish empty text from binary data.
 bool atlas::ui::drag_payload::operator==(const drag_payload &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/ui/include/atlas/ui/drag_drop.hpp#L54)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/ui/include/atlas/ui/drag_drop.hpp#L54)
 
 Compare immutable offer identity.
 
@@ -102,7 +102,7 @@ Compare immutable offer identity.
 static drag_payload atlas::ui::drag_payload::binary(std::string_view type, std::span< const std::byte > bytes, std::shared_ptr< std::pmr::memory_resource > memory={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/ui/include/atlas/ui/drag_drop.hpp#L44)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/ui/include/atlas/ui/drag_drop.hpp#L44)
 
 Bounded arbitrary bytes.
 
@@ -114,7 +114,7 @@ Bounded arbitrary bytes.
 static drag_payload atlas::ui::drag_payload::text(std::string_view type, std::string_view text, std::shared_ptr< std::pmr::memory_resource > memory={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/ui/include/atlas/ui/drag_drop.hpp#L47)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/ui/include/atlas/ui/drag_drop.hpp#L47)
 
 Bounded UTF-8 text.
 

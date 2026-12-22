@@ -2,7 +2,7 @@
 
 [Library index](library-render_host)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/render_host/include/atlas/render_host/render_loop.hpp#L145)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/render_host/include/atlas/render_host/render_loop.hpp#L192)
 
 The only storage shared with the worker is the fixed ring of typed snapshots.
 
@@ -16,7 +16,7 @@ The only storage shared with the worker is the fixed ring of typed snapshots.
 factory atlas::render_host::frame_channel< packet >::loop::storage::create
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/render_host/include/atlas/render_host/render_loop.hpp#L180)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/render_host/include/atlas/render_host/render_loop.hpp#L233)
 
 Invoked once.
 
@@ -28,7 +28,7 @@ Invoked once.
 std::unique_ptr<handler> atlas::render_host::frame_channel< packet >::loop::storage::consumer
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/render_host/include/atlas/render_host/render_loop.hpp#L181)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/render_host/include/atlas/render_host/render_loop.hpp#L234)
 
 Worker owned.
 
@@ -40,7 +40,7 @@ Worker owned.
 std::vector<snapshot> atlas::render_host::frame_channel< packet >::loop::storage::queue
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/render_host/include/atlas/render_host/render_loop.hpp#L182)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/render_host/include/atlas/render_host/render_loop.hpp#L235)
 
 Access slots only under the queue lock.
 
@@ -52,7 +52,7 @@ Access slots only under the queue lock.
 snapshot atlas::render_host::frame_channel< packet >::loop::storage::current
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/render_host/include/atlas/render_host/render_loop.hpp#L183)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/render_host/include/atlas/render_host/render_loop.hpp#L236)
 
 Worker-owned executing frame.
 
@@ -66,7 +66,7 @@ Worker-owned executing frame.
 atlas::render_host::frame_channel< packet >::loop::storage::storage(factory make)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/render_host/include/atlas/render_host/render_loop.hpp#L147)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/render_host/include/atlas/render_host/render_loop.hpp#L194)
 
 Bind the matching handler factory.
 
@@ -78,19 +78,19 @@ Bind the matching handler factory.
 bool atlas::render_host::frame_channel< packet >::loop::storage::initialize() override
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/render_host/include/atlas/render_host/render_loop.hpp#L151)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/render_host/include/atlas/render_host/render_loop.hpp#L198)
 
 Retain factory captures through handler destruction.
 
-<a name="structatlas_1_1render__host_1_1frame__channel_1_1loop_1_1storage_1a09566b30fa71732b4dd05ea205ac2047"></a>
+<a name="structatlas_1_1render__host_1_1frame__channel_1_1loop_1_1storage_1a364f19434d0406ec73a8aa157a3ee1f0"></a>
 
 ### `take`
 
 ```cpp
-void atlas::render_host::frame_channel< packet >::loop::storage::take(std::size_t index) noexcept override
+std::uint64_t atlas::render_host::frame_channel< packet >::loop::storage::take(std::size_t index) noexcept override
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/render_host/include/atlas/render_host/render_loop.hpp#L157)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/render_host/include/atlas/render_host/render_loop.hpp#L204)
 
 Free the slot before rendering.
 
@@ -102,9 +102,21 @@ Free the slot before rendering.
 void atlas::render_host::frame_channel< packet >::loop::storage::render() override
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/render_host/include/atlas/render_host/render_loop.hpp#L162)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/render_host/include/atlas/render_host/render_loop.hpp#L210)
 
 Release the packet on return or unwinding.
+
+<a name="structatlas_1_1render__host_1_1frame__channel_1_1loop_1_1storage_1ad250ba551405f8a06fb625755bc456f3"></a>
+
+### `drain`
+
+```cpp
+void atlas::render_host::frame_channel< packet >::loop::storage::drain() override
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/render_host/include/atlas/render_host/render_loop.hpp#L216)
+
+Drain thread-affine work.
 
 <a name="structatlas_1_1render__host_1_1frame__channel_1_1loop_1_1storage_1ae370069884532de5053823a36b9d9cf6"></a>
 
@@ -114,9 +126,9 @@ Release the packet on return or unwinding.
 void atlas::render_host::frame_channel< packet >::loop::storage::shutdown() override
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/render_host/include/atlas/render_host/render_loop.hpp#L168)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/render_host/include/atlas/render_host/render_loop.hpp#L221)
 
-Drain thread-affine work.
+Finalize before handler destruction.
 
 <a name="structatlas_1_1render__host_1_1frame__channel_1_1loop_1_1storage_1a10b77793929dd52a85be34e356650691"></a>
 
@@ -126,7 +138,7 @@ Drain thread-affine work.
 void atlas::render_host::frame_channel< packet >::loop::storage::clear() noexcept override
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/render_host/include/atlas/render_host/render_loop.hpp#L173)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/render_host/include/atlas/render_host/render_loop.hpp#L226)
 
 Called only after admission closes, outside all queue locks.
 

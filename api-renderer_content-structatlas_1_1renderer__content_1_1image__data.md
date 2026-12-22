@@ -2,7 +2,7 @@
 
 [Library index](library-renderer_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/renderer_content/include/atlas/renderer_content/images.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/renderer_content/include/atlas/renderer_content/images.hpp#L32)
 
 Tight straight-alpha RGBA8; allocation policy stays alive until pixels are freed.
 
@@ -16,7 +16,7 @@ Tight straight-alpha RGBA8; allocation policy stays alive until pixels are freed
 std::shared_ptr<std::pmr::memory_resource> atlas::renderer_content::image_data::memory
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/renderer_content/include/atlas/renderer_content/images.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/renderer_content/include/atlas/renderer_content/images.hpp#L40)
 
 Retained thread-safe allocator.
 
@@ -28,7 +28,7 @@ Retained thread-safe allocator.
 std::pmr::vector<std::byte> atlas::renderer_content::image_data::pixels
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/renderer_content/include/atlas/renderer_content/images.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/renderer_content/include/atlas/renderer_content/images.hpp#L41)
 
 Top-to-bottom rows with no padding.
 
@@ -40,7 +40,7 @@ Top-to-bottom rows with no padding.
 std::uint32_t atlas::renderer_content::image_data::width = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/renderer_content/include/atlas/renderer_content/images.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/renderer_content/include/atlas/renderer_content/images.hpp#L42)
 
 Decoded horizontal extent.
 
@@ -52,7 +52,7 @@ Decoded horizontal extent.
 std::uint32_t atlas::renderer_content::image_data::height = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/renderer_content/include/atlas/renderer_content/images.hpp#L31)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/renderer_content/include/atlas/renderer_content/images.hpp#L43)
 
 Decoded vertical extent.
 
@@ -66,7 +66,7 @@ Decoded vertical extent.
 atlas::renderer_content::image_data::image_data(std::shared_ptr< std::pmr::memory_resource > resource={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/renderer_content/include/atlas/renderer_content/images.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/renderer_content/include/atlas/renderer_content/images.hpp#L34)
 
 Retain allocator before constructing pixels.
 
@@ -78,7 +78,7 @@ Retain allocator before constructing pixels.
 atlas::renderer_content::image_data::image_data(const image_data &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/renderer_content/include/atlas/renderer_content/images.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/renderer_content/include/atlas/renderer_content/images.hpp#L36)
 
 Share immutable payload ownership instead of copying.
 
@@ -90,9 +90,21 @@ Share immutable payload ownership instead of copying.
 image_data & atlas::renderer_content::image_data::operator=(const image_data &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/renderer_content/include/atlas/renderer_content/images.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/renderer_content/include/atlas/renderer_content/images.hpp#L39)
 
 Preserve allocator/storage destruction order.
+
+<a name="structatlas_1_1renderer__content_1_1image__data_1a439981470c143d1b365dce34f4c8ac59"></a>
+
+### `try_validate`
+
+```cpp
+image_result atlas::renderer_content::image_data::try_validate(image_limits limits={}) const noexcept
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/renderer_content/include/atlas/renderer_content/images.hpp#L44)
+
+Check tight RGBA8.
 
 <a name="structatlas_1_1renderer__content_1_1image__data_1a7f43b8e2a0e7ee7514696358762422ab"></a>
 
@@ -102,7 +114,7 @@ Preserve allocator/storage destruction order.
 void atlas::renderer_content::image_data::validate(image_limits limits={}) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/renderer_content/include/atlas/renderer_content/images.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/renderer_content/include/atlas/renderer_content/images.hpp#L45)
 
 Require exact bounded RGBA storage.
 

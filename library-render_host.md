@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/render_host)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/render_host)
 
 - [atlas::render_host::detail::coordinator](api-render_host-classatlas_1_1render__host_1_1detail_1_1coordinator) (class)
 - [atlas::render_host::frame_channel::handler](api-render_host-classatlas_1_1render__host_1_1frame__channel_1_1handler) (class)
@@ -16,5 +16,6 @@
 - [atlas::render_host::frame_channel](api-render_host-structatlas_1_1render__host_1_1frame__channel) (struct)
 - [atlas::render_host::frame_channel::loop::storage](api-render_host-structatlas_1_1render__host_1_1frame__channel_1_1loop_1_1storage) (struct)
 - [atlas::render_host::frame_channel::snapshot](api-render_host-structatlas_1_1render__host_1_1frame__channel_1_1snapshot) (struct)
+- [atlas::render_host::loop_error](api-render_host-structatlas_1_1render__host_1_1loop__error) (struct)
 - [atlas::render_host::loop_options](api-render_host-structatlas_1_1render__host_1_1loop__options) (struct)
 - [atlas::render_host::loop_statistics](api-render_host-structatlas_1_1render__host_1_1loop__statistics) (struct)

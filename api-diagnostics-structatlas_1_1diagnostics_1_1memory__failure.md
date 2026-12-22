@@ -2,7 +2,7 @@
 
 [Library index](library-diagnostics)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/diagnostics/include/atlas/diagnostics/emergency.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/diagnostics/include/atlas/diagnostics/emergency.hpp#L14)
 
 Numeric copy of the primary failure. The caller owns the original error.
 
@@ -16,7 +16,7 @@ Numeric copy of the primary failure. The caller owns the original error.
 std::uint32_t atlas::diagnostics::memory_failure::code
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/diagnostics/include/atlas/diagnostics/emergency.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/diagnostics/include/atlas/diagnostics/emergency.hpp#L16)
 
 Caller-defined domain code.
 
@@ -28,7 +28,7 @@ Caller-defined domain code.
 std::size_t atlas::diagnostics::memory_failure::requested_bytes
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/diagnostics/include/atlas/diagnostics/emergency.hpp#L17)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/diagnostics/include/atlas/diagnostics/emergency.hpp#L17)
 
 Original request size.
 
@@ -40,7 +40,7 @@ Original request size.
 std::size_t atlas::diagnostics::memory_failure::alignment
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/diagnostics/include/atlas/diagnostics/emergency.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/diagnostics/include/atlas/diagnostics/emergency.hpp#L18)
 
 Original requested alignment.
 

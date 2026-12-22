@@ -2,7 +2,7 @@
 
 [Library index](library-localization)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/localization/include/atlas/localization/catalog.hpp#L11)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/localization/include/atlas/localization/catalog.hpp#L11)
 
 
 
@@ -34,7 +34,7 @@
 plural_category
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/localization/include/atlas/localization/definition.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/localization/include/atlas/localization/definition.hpp#L15)
 
 Unicode cardinal categories; these are not interchangeable across languages.
 
@@ -82,7 +82,7 @@ Required general fallback form.
 text_direction
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/localization/include/atlas/localization/definition.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/localization/include/atlas/localization/definition.hpp#L25)
 
 Base paragraph direction; mixed runs are shaped by the text backend.
 
@@ -106,7 +106,7 @@ Right-origin paragraph.
 catalog_errc
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/localization/include/atlas/localization/validation.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/localization/include/atlas/localization/validation.hpp#L14)
 
 Stable domain codes, independent of presentation and exception types.
 
@@ -232,7 +232,7 @@ Translation outside the fallback schema.
 catalog_operation
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/localization/include/atlas/localization/validation.hpp#L38)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/localization/include/atlas/localization/validation.hpp#L38)
 
 Validation step that rejected the input.
 
@@ -294,7 +294,7 @@ Plural form bytes.
 using atlas::localization::plural_selector = std::function<plural_category(std::string_view, double)>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/localization/include/atlas/localization/catalog.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/localization/include/atlas/localization/catalog.hpp#L24)
 
 Injectable pure selector for another platform or deterministic tests.
 
@@ -306,7 +306,7 @@ Injectable pure selector for another platform or deterministic tests.
 using atlas::localization::validation_result = result<void, catalog_error>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/localization/include/atlas/localization/validation.hpp#L71)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/localization/include/atlas/localization/validation.hpp#L71)
 
 A completed check or a self-contained domain error.
 
@@ -320,7 +320,7 @@ A completed check or a self-contained domain error.
 std::string atlas::localization::normalize_tag(std::string_view tag)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/localization/include/atlas/localization/catalog.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/localization/include/atlas/localization/catalog.hpp#L14)
 
 Validate and canonicalize a bounded BCP-47-shaped tag; does not guess a locale.
 
@@ -332,7 +332,7 @@ Validate and canonicalize a bounded BCP-47-shaped tag; does not guess a locale.
 definition atlas::localization::parse_xml(std::string_view bytes, const diagnostics::services &sinks={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/localization/include/atlas/localization/catalog.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/localization/include/atlas/localization/catalog.hpp#L16)
 
 Parse at most 8 MiB of XML bytes; never open a file or infer project paths.
 
@@ -344,7 +344,7 @@ Parse at most 8 MiB of XML bytes; never open a file or infer project paths.
 std::string atlas::localization::write_xml(definition source)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/localization/include/atlas/localization/catalog.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/localization/include/atlas/localization/catalog.hpp#L18)
 
 Validate and serialize an authored table without opening a file.
 
@@ -356,7 +356,7 @@ Validate and serialize an authored table without opening a file.
 plural_category atlas::localization::select_plural(std::string_view locale, double number)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/localization/include/atlas/localization/catalog.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/localization/include/atlas/localization/catalog.hpp#L20)
 
 Platform adapter for cardinal selection; throws when no backend is available.
 
@@ -368,7 +368,7 @@ Platform adapter for cardinal selection; throws when no backend is available.
 bool atlas::localization::plural_backend_available() noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/localization/include/atlas/localization/catalog.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/localization/include/atlas/localization/catalog.hpp#L22)
 
 Query whether this build includes native cardinal selection.
 
@@ -380,7 +380,7 @@ Query whether this build includes native cardinal selection.
 validation_result atlas::localization::validate_catalog(const definition &source, std::span< validation_slot > scratch) noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/localization/include/atlas/localization/validation.hpp#L75)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/localization/include/atlas/localization/validation.hpp#L75)
 
 Check without allocating, normalizing in place, or publishing. Scratch may be overwritten.
 

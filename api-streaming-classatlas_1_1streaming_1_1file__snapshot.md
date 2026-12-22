@@ -2,7 +2,7 @@
 
 [Library index](library-streaming)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L66)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L66)
 
 One loose-file generation captured by the storage owner before publication.
 
@@ -16,7 +16,7 @@ One loose-file generation captured by the storage owner before publication.
 friend struct detail::snapshot_access
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L85)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L85)
 
 
 
@@ -30,7 +30,7 @@ friend struct detail::snapshot_access
 atlas::streaming::file_snapshot::file_snapshot(const std::filesystem::path &path)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L70)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L70)
 
 Capture a readable regular file or throw before accepting any work.
 
@@ -42,7 +42,7 @@ Capture a readable regular file or throw before accepting any work.
 atlas::streaming::file_snapshot::file_snapshot(const file_snapshot &)=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L71)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L71)
 
 Share ownership of the captured generation.
 
@@ -54,7 +54,7 @@ Share ownership of the captured generation.
 file_snapshot & atlas::streaming::file_snapshot::operator=(const file_snapshot &)=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L72)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L72)
 
 Retain another generation.
 
@@ -66,7 +66,7 @@ Retain another generation.
 void atlas::streaming::file_snapshot::validate() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L76)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L76)
 
 Recheck the registered path at coordinator publication, throwing on change or I/O failure.
 
@@ -78,7 +78,7 @@ Recheck the registered path at coordinator publication, throwing on change or I/
 std::uint64_t atlas::streaming::file_snapshot::size() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L79)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L79)
 
 Exact extent of the captured generation.
 

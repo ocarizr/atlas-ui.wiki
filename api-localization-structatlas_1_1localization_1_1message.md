@@ -2,7 +2,7 @@
 
 [Library index](library-localization)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/localization/include/atlas/localization/definition.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/localization/include/atlas/localization/definition.hpp#L32)
 
 One authored key is either a literal or a complete plural message with an other form.
 
@@ -16,7 +16,7 @@ One authored key is either a literal or a complete plural message with an other 
 std::string atlas::localization::message::key
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/localization/include/atlas/localization/definition.hpp#L34)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/localization/include/atlas/localization/definition.hpp#L34)
 
 Stable case-sensitive content identity.
 
@@ -28,7 +28,7 @@ Stable case-sensitive content identity.
 std::optional<std::string> atlas::localization::message::text
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/localization/include/atlas/localization/definition.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/localization/include/atlas/localization/definition.hpp#L35)
 
 Literal, including an intentionally empty string.
 
@@ -40,7 +40,7 @@ Literal, including an intentionally empty string.
 std::array<std::optional<std::string>, 6> atlas::localization::message::forms {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/localization/include/atlas/localization/definition.hpp#L36)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/localization/include/atlas/localization/definition.hpp#L36)
 
 Indexed by [plural_category](api-localization-namespaceatlas_1_1localization#definition_8hpp_1aafa1748579923b5601019cbf94ae6211).
 

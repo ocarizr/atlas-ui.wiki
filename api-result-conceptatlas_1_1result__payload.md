@@ -8,7 +8,7 @@ concept atlas::result_payload =  std::is_object_v<T> && std::is_nothrow_move_con
                          std::is_nothrow_destructible_v<T>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/7835cb394208bcf116ec4aa66f5c896ce618cc91/libs/result/include/atlas/result/result.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/result/include/atlas/result/result.hpp#L14)
 
 Stored objects can always be transferred and cleaned up without unwinding.
 
