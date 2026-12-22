@@ -2,7 +2,7 @@
 
 [Library index](library-ui_text)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/ui_text/include/atlas/ui_text/localized_label.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/ui_text/include/atlas/ui_text/localized_label.hpp#L1)
 
 Localized text snapshots and explicit owner-side layout metric publication.
 

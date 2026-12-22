@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L110)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L110)
 
 Create fresh state once; refresh must only prepare values in the supplied draft.
 
@@ -16,7 +16,7 @@ Create fresh state once; refresh must only prepare values in the supplied draft.
 std::function<void(entry_context&)> atlas::ui_content::entry_factory::create {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L112)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L112)
 
 Owner-only nested construction and RAII.
 
@@ -28,7 +28,7 @@ Owner-only nested construction and RAII.
 std::function<void(entry_context&)> atlas::ui_content::entry_factory::refresh {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L113)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L113)
 
 Pure captured-data to draft-tree update.
 

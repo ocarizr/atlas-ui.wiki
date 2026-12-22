@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/ui_content/include/atlas/ui_content/instance.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/ui_content/include/atlas/ui_content/instance.hpp#L29)
 
 Prepared replacement for parsing a ViewModel asset at a specific revision.
 
@@ -16,7 +16,7 @@ Prepared replacement for parsing a ViewModel asset at a specific revision.
 assets::asset_ref atlas::ui_content::prepared_model::source
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/ui_content/include/atlas/ui_content/instance.hpp#L31)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/ui_content/include/atlas/ui_content/instance.hpp#L31)
 
 Catalog ViewModel identity.
 
@@ -28,7 +28,7 @@ Catalog ViewModel identity.
 std::uint64_t atlas::ui_content::prepared_model::revision
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/ui_content/include/atlas/ui_content/instance.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/ui_content/include/atlas/ui_content/instance.hpp#L32)
 
 Authored revision compiled into the factory.
 
@@ -40,7 +40,7 @@ Authored revision compiled into the factory.
 model_factory atlas::ui_content::prepared_model::make
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/ui_content/include/atlas/ui_content/instance.hpp#L33)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/ui_content/include/atlas/ui_content/instance.hpp#L33)
 
 Construct a fresh instance per named context.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-streaming)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L80)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L80)
 
 Logical metadata for one immutable mount, independent of its backing storage.
 
@@ -16,7 +16,7 @@ Logical metadata for one immutable mount, independent of its backing storage.
 read_stamp atlas::streaming::asset_metadata::stamp
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L82)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L82)
 
 Typed persistent identity, revision and mount generation.
 
@@ -28,7 +28,7 @@ Typed persistent identity, revision and mount generation.
 std::uint64_t atlas::streaming::asset_metadata::byte_size {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L83)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L83)
 
 Logical payload length in bytes.
 

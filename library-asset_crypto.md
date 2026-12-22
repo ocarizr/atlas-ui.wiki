@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/asset_crypto)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/asset_crypto)
 
 - [bundle_cipher.hpp](api-asset_crypto-bundle__cipher_8hpp) (file)
 - [atlas::asset_crypto::bundle_cipher](api-asset_crypto-classatlas_1_1asset__crypto_1_1bundle__cipher) (class)

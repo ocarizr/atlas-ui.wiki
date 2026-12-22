@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/jobs/include/atlas/jobs/job_result.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/jobs/include/atlas/jobs/job_result.hpp#L29)
 
 Numeric cause copied without allocating or retaining a callback.
 
@@ -16,7 +16,7 @@ Numeric cause copied without allocating or retaining a callback.
 job_errc atlas::jobs::job_failure::code
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/jobs/include/atlas/jobs/job_result.hpp#L31)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/jobs/include/atlas/jobs/job_result.hpp#L31)
 
 Failure category.
 
@@ -28,7 +28,7 @@ Failure category.
 std::uint32_t atlas::jobs::job_failure::detail {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/jobs/include/atlas/jobs/job_result.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/jobs/include/atlas/jobs/job_result.hpp#L32)
 
 Domain-specific detail supplied by the callback.
 
@@ -40,7 +40,7 @@ Domain-specific detail supplied by the callback.
 std::uint64_t atlas::jobs::job_failure::origin {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/jobs/include/atlas/jobs/job_result.hpp#L33)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/jobs/include/atlas/jobs/job_result.hpp#L33)
 
 Scheduler-assigned task ID or one-based graph node ID.
 

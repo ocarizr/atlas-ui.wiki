@@ -2,7 +2,7 @@
 
 [Library index](library-scripting)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/scripting/include/atlas/scripting/callables.hpp#L9)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/scripting/include/atlas/scripting/callables.hpp#L9)
 
 
 
@@ -52,6 +52,8 @@
 
 - [atlas::scripting::script_diagnostics_options](api-scripting-structatlas_1_1scripting_1_1script__diagnostics__options)
 
+- [atlas::scripting::script_failure](api-scripting-structatlas_1_1scripting_1_1script__failure)
+
 - [atlas::scripting::service_definition](api-scripting-structatlas_1_1scripting_1_1service__definition)
 
 - [atlas::scripting::session](api-scripting-classatlas_1_1scripting_1_1session)
@@ -76,7 +78,7 @@
 callable_origin_kind
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/scripting/include/atlas/scripting/callables.hpp#L19)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/scripting/include/atlas/scripting/callables.hpp#L19)
 
 Registry and interpreter owner.
 
@@ -108,7 +110,7 @@ Optional extension contribution.
 callable_kind
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/scripting/include/atlas/scripting/callables.hpp#L34)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/scripting/include/atlas/scripting/callables.hpp#L34)
 
 Registered actions produce demands; conditions return exactly one boolean.
 
@@ -132,7 +134,7 @@ Read-only boolean predicate.
 condition_status
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/scripting/include/atlas/scripting/callables.hpp#L132)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/scripting/include/atlas/scripting/callables.hpp#L132)
 
 Invalid bindings and execution failures remain distinct from a legitimate false result.
 
@@ -160,6 +162,84 @@ Unresolved or malformed expression.
 
 Implementation or execution-budget failure.
 
+<a name="session_8hpp_1aedb5ac9065e6a8c9a120496cbc1b3233"></a>
+
+### `service_error`
+
+```cpp
+service_error
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/scripting/include/atlas/scripting/session.hpp#L17)
+
+Stable application errors without borrowed diagnostic text or VM references.
+
+<a name="session_8hpp_1aedb5ac9065e6a8c9a120496cbc1b3233ac7537d6d48ecf261749c09a9f284bd45"></a>
+
+#### `rejected`
+
+Invalid operation or missing authority.
+
+<a name="session_8hpp_1aedb5ac9065e6a8c9a120496cbc1b3233a7060e0481896e00b3f7d20f1e8e2749a"></a>
+
+#### `unavailable`
+
+Required application capability is offline.
+
+<a name="session_8hpp_1aedb5ac9065e6a8c9a120496cbc1b3233a7bd14a231864e618e1840c7e117e59c1"></a>
+
+#### `capacity`
+
+The bounded application mailbox cannot accept another operation.
+
+<a name="session_8hpp_1aedb5ac9065e6a8c9a120496cbc1b3233a26934eb377001f66e37289a5c93fe284"></a>
+
+#### `failed`
+
+Unexpected implementation failure.
+
+<a name="session_8hpp_1aaa2f436895e4a62e1ff7f120b782f33f"></a>
+
+### `script_error`
+
+```cpp
+script_error
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/scripting/include/atlas/scripting/session.hpp#L26)
+
+Distinct causes selected by the protected boundary, independent of Lua error text.
+
+<a name="session_8hpp_1aaa2f436895e4a62e1ff7f120b782f33fa67b3dba8bc6778101892eb77249db32e"></a>
+
+#### `host`
+
+Invalid input, owner, lifecycle, binding or admission failure.
+
+<a name="session_8hpp_1aaa2f436895e4a62e1ff7f120b782f33faf8dbbbdb3b80b4f170a8272978f579eb"></a>
+
+#### `lua`
+
+Script compilation or execution failed.
+
+<a name="session_8hpp_1aaa2f436895e4a62e1ff7f120b782f33fa09f044376fe9b92b1f36618864e961be"></a>
+
+#### `instruction_limit`
+
+The owned instruction hook exhausted the budget.
+
+<a name="session_8hpp_1aaa2f436895e4a62e1ff7f120b782f33facd69b4957f06cd818d7bf3d61980e291"></a>
+
+#### `memory`
+
+Lua could not allocate interpreter storage.
+
+<a name="session_8hpp_1aaa2f436895e4a62e1ff7f120b782f33faaaabf0d39951f3e6c3e8a7911df524c2"></a>
+
+#### `service`
+
+A synchronous project capability failed.
+
 ## Typedef
 
 <a name="callables_8hpp_1adc61b80023c4cd8bad100a47aad7574f"></a>
@@ -171,7 +251,7 @@ using atlas::scripting::native_action = std::function<void(
    action_context&, std::span<const mvvm::value>)>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/scripting/include/atlas/scripting/callables.hpp#L118)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/scripting/include/atlas/scripting/callables.hpp#L118)
 
 Cooperative bounded producer.
 
@@ -184,9 +264,34 @@ using atlas::scripting::native_condition = std::function<bool(
    const condition_context&, std::span<const mvvm::value>)>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/scripting/include/atlas/scripting/callables.hpp#L120)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/scripting/include/atlas/scripting/callables.hpp#L120)
 
 Read-only predicate.
+
+<a name="session_8hpp_1a7fdfbbca6a2f30cdfb27dc267f32f65e"></a>
+
+### `script_result`
+
+```cpp
+template <class T>
+using atlas::scripting::script_result = atlas::result<T, script_failure>
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/scripting/include/atlas/scripting/session.hpp#L43)
+
+Checked owner operations own their successful payload or a bounded failure.
+
+<a name="session_8hpp_1ae1bf462a4a113e13d2809d480a2c8244"></a>
+
+### `service_result`
+
+```cpp
+using atlas::scripting::service_result = atlas::result<std::vector<mvvm::value>, service_error>
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/scripting/include/atlas/scripting/session.hpp#L45)
+
+A service returns only owned scalar values or an explicit application error.
 
 <a name="session_8hpp_1a7b2000a6715f54df8cec282d02eff19d"></a>
 
@@ -196,7 +301,7 @@ Read-only predicate.
 using atlas::scripting::result_validator = std::function<void(std::span<const mvvm::value>)>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/scripting/include/atlas/scripting/session.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/scripting/include/atlas/scripting/session.hpp#L49)
 
 Validate returned protocol values before any script demands are admitted; throw to reject.
 
@@ -210,7 +315,7 @@ Validate returned protocol values before any script demands are admitted; throw 
 std::string atlas::scripting::generate_callable_category(std::span< const callable_descriptor > definitions)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/scripting/include/atlas/scripting/callables.hpp#L171)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/scripting/include/atlas/scripting/callables.hpp#L171)
 
 Generate a category module with typed descriptors and contributor annotations.
 
@@ -222,7 +327,7 @@ Generate a category module with typed descriptors and contributor annotations.
 std::string atlas::scripting::generate_callable_entrypoint(std::span< const std::string > sources)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/scripting/include/atlas/scripting/callables.hpp#L173)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/scripting/include/atlas/scripting/callables.hpp#L173)
 
 Generate a deterministic entrypoint importing registered catalog source identities.
 
@@ -234,7 +339,7 @@ Generate a deterministic entrypoint importing registered catalog source identiti
 std::vector< std::string > atlas::scripting::declared_event_handlers(std::string_view source)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/scripting/include/atlas/scripting/session.hpp#L19)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/scripting/include/atlas/scripting/session.hpp#L52)
 
 Compile Lua without running it and read leading `---@atlas-handler` declarations.
 

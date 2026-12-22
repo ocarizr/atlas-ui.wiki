@@ -2,7 +2,7 @@
 
 [Library index](library-mvvm)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/mvvm/include/atlas/mvvm/schema.hpp#L57)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/mvvm/include/atlas/mvvm/schema.hpp#L60)
 
 Independent collection namespace with a fixed typed item layout.
 
@@ -16,7 +16,7 @@ Independent collection namespace with a fixed typed item layout.
 std::string atlas::mvvm::collection_definition::name
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/mvvm/include/atlas/mvvm/schema.hpp#L59)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/mvvm/include/atlas/mvvm/schema.hpp#L62)
 
 Resolved once during wiring.
 
@@ -28,7 +28,7 @@ Resolved once during wiring.
 std::vector<field_definition> atlas::mvvm::collection_definition::fields {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/mvvm/include/atlas/mvvm/schema.hpp#L60)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/mvvm/include/atlas/mvvm/schema.hpp#L63)
 
 Item defaults also declare field types.
 
@@ -40,7 +40,7 @@ Item defaults also declare field types.
 std::vector<item_record> atlas::mvvm::collection_definition::items {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/mvvm/include/atlas/mvvm/schema.hpp#L61)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/mvvm/include/atlas/mvvm/schema.hpp#L64)
 
 Initial ordered records, possibly empty.
 

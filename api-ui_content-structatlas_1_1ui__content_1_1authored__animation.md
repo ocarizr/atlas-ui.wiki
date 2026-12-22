@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/ui_content/include/atlas/ui_content/animation.hpp#L78)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/ui_content/include/atlas/ui_content/animation.hpp#L78)
 
 Reusable clip owned by the containing widget document.
 
@@ -16,7 +16,7 @@ Reusable clip owned by the containing widget document.
 std::string atlas::ui_content::authored_animation::id
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/ui_content/include/atlas/ui_content/animation.hpp#L80)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/ui_content/include/atlas/ui_content/animation.hpp#L80)
 
 Stable local playback identity.
 
@@ -28,7 +28,7 @@ Stable local playback identity.
 std::string atlas::ui_content::authored_animation::name {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/ui_content/include/atlas/ui_content/animation.hpp#L81)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/ui_content/include/atlas/ui_content/animation.hpp#L81)
 
 Optional display name.
 
@@ -40,7 +40,7 @@ Optional display name.
 animation_clip atlas::ui_content::authored_animation::clip {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/ui_content/include/atlas/ui_content/animation.hpp#L82)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/ui_content/include/atlas/ui_content/animation.hpp#L82)
 
 Shared runtime curve and marker representation.
 
@@ -52,7 +52,7 @@ Shared runtime curve and marker representation.
 std::string atlas::ui_content::authored_animation::trigger_model {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/ui_content/include/atlas/ui_content/animation.hpp#L83)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/ui_content/include/atlas/ui_content/animation.hpp#L83)
 
 Optional local ViewModel context.
 
@@ -64,7 +64,7 @@ Optional local ViewModel context.
 std::string atlas::ui_content::authored_animation::trigger_action {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/ui_content/include/atlas/ui_content/animation.hpp#L84)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/ui_content/include/atlas/ui_content/animation.hpp#L84)
 
 Action that starts the clip.
 

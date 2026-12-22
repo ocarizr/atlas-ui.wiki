@@ -2,7 +2,7 @@
 
 [Library index](library-asset_crypto)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L68)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L68)
 
 Immutable package-local key. Each operation creates its own EVP context.
 
@@ -16,7 +16,7 @@ Immutable package-local key. Each operation creates its own EVP context.
 atlas::asset_crypto::bundle_cipher::bundle_cipher(suite algorithm, const secret &key, const salt &package_salt, key_id id)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L72)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L72)
 
 Derive a package-local subkey from a provisioned version.
 
@@ -28,7 +28,7 @@ Derive a package-local subkey from a provisioned version.
 atlas::asset_crypto::bundle_cipher::~bundle_cipher()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L74)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L74)
 
 Erase the owned derived key.
 
@@ -40,7 +40,7 @@ Erase the owned derived key.
 atlas::asset_crypto::bundle_cipher::bundle_cipher(const bundle_cipher &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L76)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L76)
 
 Keep each cipher object tied to one owner.
 
@@ -52,7 +52,7 @@ Keep each cipher object tied to one owner.
 bundle_cipher & atlas::asset_crypto::bundle_cipher::operator=(const bundle_cipher &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L78)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L78)
 
 Prevent replacing the sensitive state through assignment.
 
@@ -64,7 +64,7 @@ Prevent replacing the sensitive state through assignment.
 tag atlas::asset_crypto::bundle_cipher::seal(std::uint64_t counter, std::span< const std::byte > metadata, std::span< std::byte > payload) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L81)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L81)
 
 Encrypt a private buffer with a counter never previously used by this derived key.
 
@@ -76,7 +76,7 @@ Encrypt a private buffer with a counter never previously used by this derived ke
 void atlas::asset_crypto::bundle_cipher::open(std::uint64_t counter, std::span< const std::byte > metadata, std::span< std::byte > payload, tag proof) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L85)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L85)
 
 Authenticate and decrypt a private buffer. Erase it on failure.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/jobs/include/atlas/jobs/execution.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/jobs/include/atlas/jobs/execution.hpp#L14)
 
 Mark an inline notification as unable to wait, pump or drain work.
 
@@ -18,7 +18,7 @@ Nest on the calling thread. Destroy on that same thread before returning.
 atlas::jobs::nonblocking_scope::nonblocking_scope() noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/jobs/include/atlas/jobs/execution.hpp#L17)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/jobs/include/atlas/jobs/execution.hpp#L17)
 
 Save the enclosing thread restriction.
 
@@ -30,7 +30,7 @@ Save the enclosing thread restriction.
 atlas::jobs::nonblocking_scope::~nonblocking_scope()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/jobs/include/atlas/jobs/execution.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/jobs/include/atlas/jobs/execution.hpp#L18)
 
 Restore it even when a callback exits early.
 
@@ -42,7 +42,7 @@ Restore it even when a callback exits early.
 atlas::jobs::nonblocking_scope::nonblocking_scope(const nonblocking_scope &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/jobs/include/atlas/jobs/execution.hpp#L19)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/jobs/include/atlas/jobs/execution.hpp#L19)
 
 Thread-local ownership.
 
@@ -54,7 +54,7 @@ Thread-local ownership.
 nonblocking_scope & atlas::jobs::nonblocking_scope::operator=(const nonblocking_scope &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/jobs/include/atlas/jobs/execution.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/jobs/include/atlas/jobs/execution.hpp#L20)
 
 No transfer.
 

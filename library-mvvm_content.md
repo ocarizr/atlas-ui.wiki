@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/cbd03b6caab2a11a75801751140d20e0d3652a63/libs/mvvm_content)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/mvvm_content)
 
 - [atlas::mvvm_content::detail::binary](api-mvvm_content-classatlas_1_1mvvm__content_1_1detail_1_1binary) (class)
 - [document.hpp](api-mvvm_content-document_8hpp) (file)
@@ -14,3 +14,5 @@
 - [prepared_definition.hpp](api-mvvm_content-prepared__definition_8hpp) (file)
 - [prepared_envelope.hpp](api-mvvm_content-prepared__envelope_8hpp) (file)
 - [atlas::mvvm_content::content_limits](api-mvvm_content-structatlas_1_1mvvm__content_1_1content__limits) (struct)
+- [atlas::mvvm_content::detail::prepared_body](api-mvvm_content-structatlas_1_1mvvm__content_1_1detail_1_1prepared__body) (struct)
+- [atlas::mvvm_content::prepared_error](api-mvvm_content-structatlas_1_1mvvm__content_1_1prepared__error) (struct)
