@@ -2,7 +2,7 @@
 
 [Library index](library-asset_bundles)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L62)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L62)
 
 One relocatable member.
 
@@ -16,7 +16,7 @@ One relocatable member.
 std::string atlas::asset_bundles::member::name
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L64)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L64)
 
 Portable filename.
 
@@ -28,7 +28,7 @@ Portable filename.
 buffer atlas::asset_bundles::member::bytes
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L65)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L65)
 
 Header and encoded payload.
 
@@ -42,7 +42,7 @@ Header and encoded payload.
 bool atlas::asset_bundles::member::operator==(const member &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L66)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L66)
 
 Exact physical equality.
 

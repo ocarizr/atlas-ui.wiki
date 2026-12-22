@@ -2,7 +2,7 @@
 
 [Library index](library-mvvm)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/mvvm/include/atlas/mvvm/schema.hpp#L102)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/mvvm/include/atlas/mvvm/schema.hpp#L102)
 
 Checked slot identity shared by instances of one immutable schema.
 
@@ -16,7 +16,7 @@ Checked slot identity shared by instances of one immutable schema.
 std::uint64_t atlas::mvvm::field_handle::schema = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/mvvm/include/atlas/mvvm/schema.hpp#L104)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/mvvm/include/atlas/mvvm/schema.hpp#L104)
 
 In-process schema generation, never a serialized asset ID.
 
@@ -28,7 +28,7 @@ In-process schema generation, never a serialized asset ID.
 std::uint32_t atlas::mvvm::field_handle::index = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/mvvm/include/atlas/mvvm/schema.hpp#L105)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/mvvm/include/atlas/mvvm/schema.hpp#L105)
 
 Definition-order field index.
 
@@ -42,7 +42,7 @@ Definition-order field index.
 bool atlas::mvvm::field_handle::operator==(const field_handle &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/mvvm/include/atlas/mvvm/schema.hpp#L106)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/mvvm/include/atlas/mvvm/schema.hpp#L106)
 
 Compare full slot identity.
 

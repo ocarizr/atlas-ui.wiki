@@ -2,7 +2,7 @@
 
 [Library index](library-scripting)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/scripting/include/atlas/scripting/domain.hpp#L47)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/scripting/include/atlas/scripting/domain.hpp#L47)
 
 Owned native work retains its original instance identity and weak result transport.
 
@@ -16,7 +16,7 @@ Owned native work retains its original instance identity and weak result transpo
 instance_handle atlas::scripting::instance_work::instance
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/scripting/include/atlas/scripting/domain.hpp#L49)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/scripting/include/atlas/scripting/domain.hpp#L49)
 
 Original instance/generation; never a Lua reference.
 
@@ -28,7 +28,7 @@ Original instance/generation; never a Lua reference.
 work_request atlas::scripting::instance_work::work
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/scripting/include/atlas/scripting/domain.hpp#L50)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/scripting/include/atlas/scripting/domain.hpp#L50)
 
 Worker-safe values and cancellation from the originating instance.
 

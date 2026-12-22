@@ -2,7 +2,7 @@
 
 [Library index](library-scripting)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/scripting/include/atlas/scripting/domain.hpp#L38)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/scripting/include/atlas/scripting/domain.hpp#L38)
 
 Nonreused domain/registration identity and generation checked before Lua access.
 
@@ -16,7 +16,7 @@ Nonreused domain/registration identity and generation checked before Lua access.
 std::uint64_t atlas::scripting::instance_handle::domain = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/scripting/include/atlas/scripting/domain.hpp#L40)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/scripting/include/atlas/scripting/domain.hpp#L40)
 
 Nonzero domain lifetime identity.
 
@@ -28,7 +28,7 @@ Nonzero domain lifetime identity.
 std::uint64_t atlas::scripting::instance_handle::sequence = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/scripting/include/atlas/scripting/domain.hpp#L41)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/scripting/include/atlas/scripting/domain.hpp#L41)
 
 Nonreused registration identity.
 
@@ -40,7 +40,7 @@ Nonreused registration identity.
 std::uint64_t atlas::scripting::instance_handle::generation = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/scripting/include/atlas/scripting/domain.hpp#L42)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/scripting/include/atlas/scripting/domain.hpp#L42)
 
 Reload generation; zero is never live.
 
@@ -54,7 +54,7 @@ Reload generation; zero is never live.
 bool atlas::scripting::instance_handle::operator==(const instance_handle &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/scripting/include/atlas/scripting/domain.hpp#L43)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/scripting/include/atlas/scripting/domain.hpp#L43)
 
 All identity components matter.
 

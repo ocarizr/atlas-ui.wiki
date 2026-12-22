@@ -2,7 +2,7 @@
 
 [Library index](library-asset_bundles)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L40)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L40)
 
 Project policy. Key bytes are provided separately for each immutable credential ID.
 
@@ -16,7 +16,7 @@ Project policy. Key bytes are provided separately for each immutable credential 
 asset_crypto::suite atlas::asset_bundles::encryption::algorithm = asset_crypto::suite::none
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L43)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L43)
 
 Suite shared by this package's index and payloads.
 
@@ -28,7 +28,7 @@ Suite shared by this package's index and payloads.
 asset_crypto::key_id atlas::asset_bundles::encryption::default_key {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L45)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L45)
 
 Credential version used for the manifest and unmatched assets.
 
@@ -40,7 +40,7 @@ Credential version used for the manifest and unmatched assets.
 std::map<assets::asset_type, asset_crypto::key_id> atlas::asset_bundles::encryption::type_keys {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L47)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L47)
 
 Credential overrides keyed by authored asset type.
 
@@ -52,7 +52,7 @@ Credential overrides keyed by authored asset type.
 asset_crypto::key_provider atlas::asset_bundles::encryption::keys {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L49)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/asset_bundles/include/atlas/asset_bundles/writer.hpp#L49)
 
 External lookup owned by the host.
 

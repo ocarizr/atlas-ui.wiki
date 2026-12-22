@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui/include/atlas/ui/material.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui/include/atlas/ui/material.hpp#L18)
 
 Validated material defaults or resolved per-element values.
 
@@ -16,7 +16,7 @@ Validated material defaults or resolved per-element values.
 material_kind atlas::ui::material_style::kind = material_kind::texture
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui/include/atlas/ui/material.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui/include/atlas/ui/material.hpp#L20)
 
 Pixel program identity.
 
@@ -28,7 +28,7 @@ Pixel program identity.
 std::array<float, 4> atlas::ui::material_style::tint {1, 1, 1, 1}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui/include/atlas/ui/material.hpp#L21)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui/include/atlas/ui/material.hpp#L21)
 
 Straight-alpha linear RGBA multiplier.
 
@@ -40,7 +40,7 @@ Straight-alpha linear RGBA multiplier.
 std::array<float, 4> atlas::ui::material_style::radius {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui/include/atlas/ui/material.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui/include/atlas/ui/material.hpp#L22)
 
 Top-left, top-right, bottom-left, bottom-right.
 
@@ -52,7 +52,7 @@ Top-left, top-right, bottom-left, bottom-right.
 float atlas::ui::material_style::bevel = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui/include/atlas/ui/material.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui/include/atlas/ui/material.hpp#L23)
 
 Mix each rounded corner into its chamfer.
 
@@ -64,7 +64,7 @@ Mix each rounded corner into its chamfer.
 float atlas::ui::material_style::scale = 1
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui/include/atlas/ui/material.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui/include/atlas/ui/material.hpp#L24)
 
 Shape-local scale about its center, up to two.
 
@@ -76,7 +76,7 @@ Shape-local scale about its center, up to two.
 float atlas::ui::material_style::morph = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui/include/atlas/ui/material.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui/include/atlas/ui/material.hpp#L25)
 
 Interpolate rectangle and ellipse distances.
 
@@ -88,7 +88,7 @@ Interpolate rectangle and ellipse distances.
 float atlas::ui::material_style::outline = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui/include/atlas/ui/material.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui/include/atlas/ui/material.hpp#L26)
 
 Inner outline width in normalized shape coordinates.
 
@@ -100,7 +100,7 @@ Inner outline width in normalized shape coordinates.
 float atlas::ui::material_style::glow = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui/include/atlas/ui/material.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui/include/atlas/ui/material.hpp#L27)
 
 Outside falloff strength.
 
@@ -112,7 +112,7 @@ Outside falloff strength.
 float atlas::ui::material_style::reveal = 1
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui/include/atlas/ui/material.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui/include/atlas/ui/material.hpp#L28)
 
 Left-to-right coverage inside the quad.
 
@@ -124,7 +124,7 @@ Left-to-right coverage inside the quad.
 float atlas::ui::material_style::gradient = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui/include/atlas/ui/material.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui/include/atlas/ui/material.hpp#L29)
 
 Darken the bottom of the fill.
 
@@ -136,7 +136,7 @@ Darken the bottom of the fill.
 float atlas::ui::material_style::phase = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui/include/atlas/ui/material.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui/include/atlas/ui/material.hpp#L30)
 
 Explicit normalized cosmetic loop time.
 
@@ -148,7 +148,7 @@ Explicit normalized cosmetic loop time.
 std::array<float, 2> atlas::ui::material_style::uv_offset {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui/include/atlas/ui/material.hpp#L31)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui/include/atlas/ui/material.hpp#L31)
 
 Signed texture-coordinate offsets.
 
@@ -160,7 +160,7 @@ Signed texture-coordinate offsets.
 std::array<float, 2> atlas::ui::material_style::uv_scale {1, 1}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui/include/atlas/ui/material.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui/include/atlas/ui/material.hpp#L32)
 
 Texture-coordinate multipliers.
 
@@ -172,7 +172,7 @@ Texture-coordinate multipliers.
 float atlas::ui::material_style::unite = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui/include/atlas/ui/material.hpp#L33)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui/include/atlas/ui/material.hpp#L33)
 
 Blend toward the union of the rectangle and an offset ellipse.
 
@@ -184,7 +184,7 @@ Blend toward the union of the rectangle and an offset ellipse.
 std::uint64_t atlas::ui::material_style::shader = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui/include/atlas/ui/material.hpp#L34)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui/include/atlas/ui/material.hpp#L34)
 
 Resident custom shader key; zero selects the built-in program.
 
@@ -196,7 +196,7 @@ Resident custom shader key; zero selects the built-in program.
 std::shared_ptr<const std::string> atlas::ui::material_style::shader_source {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui/include/atlas/ui/material.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui/include/atlas/ui/material.hpp#L35)
 
 Immutable stream-resolved HLSL.
 
@@ -210,7 +210,7 @@ Immutable stream-resolved HLSL.
 bool atlas::ui::material_style::operator==(const material_style &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui/include/atlas/ui/material.hpp#L36)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui/include/atlas/ui/material.hpp#L36)
 
 Compare complete instance data.
 

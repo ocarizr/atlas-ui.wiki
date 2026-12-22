@@ -2,7 +2,7 @@
 
 [Library index](library-editor_flow)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L11)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L11)
 
 Finite graph/view coordinates independent of platform pixels.
 
@@ -16,7 +16,7 @@ Finite graph/view coordinates independent of platform pixels.
 double atlas::editor_flow::point::x = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L13)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L13)
 
 Horizontal coordinate.
 
@@ -28,7 +28,7 @@ Horizontal coordinate.
 double atlas::editor_flow::point::y = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L14)
 
 Vertical coordinate.
 
@@ -42,7 +42,7 @@ Vertical coordinate.
 bool atlas::editor_flow::point::operator==(const point &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L15)
 
 Exact transform comparison.
 

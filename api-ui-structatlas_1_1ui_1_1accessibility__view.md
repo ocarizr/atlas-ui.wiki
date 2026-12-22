@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui/include/atlas/ui/accessibility.hpp#L33)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui/include/atlas/ui/accessibility.hpp#L33)
 
 Client-to-screen conversion supplied by the window owner for one publication.
 
@@ -16,7 +16,7 @@ Client-to-screen conversion supplied by the window owner for one publication.
 double atlas::ui::accessibility_view::x = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui/include/atlas/ui/accessibility.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui/include/atlas/ui/accessibility.hpp#L35)
 
 Client origin in physical screen pixels.
 
@@ -28,7 +28,7 @@ Client origin in physical screen pixels.
 double atlas::ui::accessibility_view::y = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui/include/atlas/ui/accessibility.hpp#L36)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui/include/atlas/ui/accessibility.hpp#L36)
 
 Client origin in physical screen pixels.
 
@@ -40,7 +40,7 @@ Client origin in physical screen pixels.
 double atlas::ui::accessibility_view::scale = 1
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui/include/atlas/ui/accessibility.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui/include/atlas/ui/accessibility.hpp#L37)
 
 Logical viewport units to physical screen pixels.
 
@@ -52,7 +52,7 @@ Logical viewport units to physical screen pixels.
 element_handle atlas::ui::accessibility_view::modal_root {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui/include/atlas/ui/accessibility.hpp#L38)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui/include/atlas/ui/accessibility.hpp#L38)
 
 When set, expose only this subtree.
 

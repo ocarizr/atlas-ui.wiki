@@ -2,7 +2,7 @@
 
 [Library index](library-ui_mvvm)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui_mvvm/include/atlas/ui_mvvm/binding_session.hpp#L34)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui_mvvm/include/atlas/ui_mvvm/binding_session.hpp#L34)
 
 Bounded per-adapter state; no scheduler or private worker pool.
 
@@ -16,7 +16,7 @@ Bounded per-adapter state; no scheduler or private worker pool.
 std::size_t atlas::ui_mvvm::binding_limits::max_bindings = 256
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui_mvvm/include/atlas/ui_mvvm/binding_session.hpp#L36)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui_mvvm/include/atlas/ui_mvvm/binding_session.hpp#L36)
 
 At most 65536 distinct active property bindings.
 

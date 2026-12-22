@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui_content/include/atlas/ui_content/animation.hpp#L88)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui_content/include/atlas/ui_content/animation.hpp#L88)
 
 Instance-local player identity, never reused by that instance.
 
@@ -16,7 +16,7 @@ Instance-local player identity, never reused by that instance.
 std::uint64_t atlas::ui_content::animation_handle::value = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui_content/include/atlas/ui_content/animation.hpp#L90)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui_content/include/atlas/ui_content/animation.hpp#L90)
 
 Monotonic player sequence; zero is invalid.
 
@@ -28,7 +28,7 @@ Monotonic player sequence; zero is invalid.
 std::uint64_t atlas::ui_content::animation_handle::owner = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui_content/include/atlas/ui_content/animation.hpp#L91)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui_content/include/atlas/ui_content/animation.hpp#L91)
 
 Tree session identity.
 
@@ -42,7 +42,7 @@ Tree session identity.
 bool atlas::ui_content::animation_handle::operator==(const animation_handle &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui_content/include/atlas/ui_content/animation.hpp#L92)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui_content/include/atlas/ui_content/animation.hpp#L92)
 
 Compare full identity.
 

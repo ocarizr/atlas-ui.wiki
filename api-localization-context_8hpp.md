@@ -2,7 +2,7 @@
 
 [Library index](library-localization)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/localization/include/atlas/localization/context.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/localization/include/atlas/localization/context.hpp#L1)
 
 Owner-affine locale publication and cleanup-safe change subscriptions.
 

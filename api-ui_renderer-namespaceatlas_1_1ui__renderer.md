@@ -2,7 +2,7 @@
 
 [Library index](library-ui_renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L10)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L10)
 
 
 
@@ -28,7 +28,7 @@
 using atlas::ui_renderer::paint_frames = render_host::frame_channel<frame_payload>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L22)
 
 Immutable paint handoff.
 
@@ -42,7 +42,7 @@ Immutable paint handoff.
 std::vector< material_parameter > atlas::ui_renderer::reflect_material_parameters(material_shader source)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L54)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L54)
 
 Return the float parameters that occupy writable lanes of the selected UI material ABI.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-mvvm)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/mvvm/include/atlas/mvvm/view_model.hpp#L63)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/mvvm/include/atlas/mvvm/view_model.hpp#L63)
 
 Frame-wide budgets include callback-produced and coalesced demands.
 
@@ -16,7 +16,7 @@ Frame-wide budgets include callback-produced and coalesced demands.
 std::size_t atlas::mvvm::runtime_limits::max_commands = 256
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/mvvm/include/atlas/mvvm/view_model.hpp#L65)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/mvvm/include/atlas/mvvm/view_model.hpp#L65)
 
 Total admitted demands per frame, at most 65536.
 
@@ -28,7 +28,7 @@ Total admitted demands per frame, at most 65536.
 std::size_t atlas::mvvm::runtime_limits::max_arguments = 1024
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/mvvm/include/atlas/mvvm/view_model.hpp#L66)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/mvvm/include/atlas/mvvm/view_model.hpp#L66)
 
 Retained queue values, at most 1048576.
 
@@ -40,7 +40,7 @@ Retained queue values, at most 1048576.
 std::size_t atlas::mvvm::runtime_limits::max_payload_bytes = 262144
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/mvvm/include/atlas/mvvm/view_model.hpp#L67)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/mvvm/include/atlas/mvvm/view_model.hpp#L67)
 
 Text bytes admitted per frame, at most 16777216.
 
@@ -52,7 +52,7 @@ Text bytes admitted per frame, at most 16777216.
 std::size_t atlas::mvvm::runtime_limits::max_subscriptions = 256
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/mvvm/include/atlas/mvvm/view_model.hpp#L68)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/mvvm/include/atlas/mvvm/view_model.hpp#L68)
 
 At most 65536 retained observers.
 
@@ -64,7 +64,7 @@ At most 65536 retained observers.
 std::size_t atlas::mvvm::runtime_limits::max_callbacks = 4096
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/mvvm/include/atlas/mvvm/view_model.hpp#L69)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/mvvm/include/atlas/mvvm/view_model.hpp#L69)
 
 At most 1048576 attempts; bounds feedback cycles.
 
@@ -76,7 +76,7 @@ At most 1048576 attempts; bounds feedback cycles.
 std::size_t atlas::mvvm::runtime_limits::max_warning_details = 4
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/mvvm/include/atlas/mvvm/view_model.hpp#L70)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/mvvm/include/atlas/mvvm/view_model.hpp#L70)
 
 Coalescing conflict diagnostics per frame.
 

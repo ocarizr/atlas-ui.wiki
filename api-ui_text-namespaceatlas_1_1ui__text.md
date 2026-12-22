@@ -2,7 +2,7 @@
 
 [Library index](library-ui_text)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui_text/include/atlas/ui_text/glyph_atlas.hpp#L9)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui_text/include/atlas/ui_text/glyph_atlas.hpp#L9)
 
 
 
@@ -40,7 +40,7 @@
 std::vector< ui::paint_quad > atlas::ui_text::glyph_quads(const glyph_atlas &atlas, const paint_label &label)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui_text/include/atlas/ui_text/paint.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui_text/include/atlas/ui_text/paint.hpp#L22)
 
 Emit ordered textured quads that can be interleaved with other UI paint.
 
@@ -52,7 +52,7 @@ Emit ordered textured quads that can be interleaved with other UI paint.
 bool atlas::ui_text::available() noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L54)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L54)
 
 Report whether this build includes the native shaping backend.
 
@@ -64,7 +64,7 @@ Report whether this build includes the native shaping backend.
 text_layout atlas::ui_text::shape(const text_request &request, const diagnostics::services &sinks={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/2d763ff7edf50f3be99db6e5d6d1026299b6cc26/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L56)
+[Source](https://github.com/ocarizr/atlas-ui/blob/55feba90698698f386e781d1de484023a2aa6a62/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L56)
 
 Shape and rasterize one bounded label synchronously using the installed font collection.
 
