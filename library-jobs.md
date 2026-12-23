@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/jobs)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/jobs)
 
 - [atlas::jobs::access_guard](api-jobs-classatlas_1_1jobs_1_1access__guard) (class)
 - [atlas::jobs::completion_callbacks](api-jobs-classatlas_1_1jobs_1_1completion__callbacks) (class)

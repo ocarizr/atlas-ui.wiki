@@ -2,7 +2,7 @@
 
 [Library index](library-memory)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/memory/include/atlas/memory/memory_resource.hpp#L12)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/memory/include/atlas/memory/memory_resource.hpp#L12)
 
 
 
@@ -28,7 +28,7 @@
 reservation_errc
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/memory/include/atlas/memory/reservation.hpp#L19)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/memory/include/atlas/memory/reservation.hpp#L19)
 
 Distinguish malformed requests, insufficient capacity and temporary contention.
 
@@ -66,7 +66,7 @@ Another reservation still owns this buffer.
 std::shared_ptr< memory_resource > atlas::memory::make_resource(resource_options options={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/memory/include/atlas/memory/memory_resource.hpp#L70)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/memory/include/atlas/memory/memory_resource.hpp#L70)
 
 Create a shared allocator owner usable by any PMR-aware subsystem.
 

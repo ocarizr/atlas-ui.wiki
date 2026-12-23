@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/ui/include/atlas/ui/palette.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/ui/include/atlas/ui/palette.hpp#L39)
 
 Validated immutable snapshot; safe to retain on readers without a context lock.
 
@@ -16,7 +16,7 @@ Validated immutable snapshot; safe to retain on readers without a context lock.
 static std::shared_ptr< const palette > atlas::ui::palette::compile(palette_definition source)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/ui/include/atlas/ui/palette.hpp#L43)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/ui/include/atlas/ui/palette.hpp#L43)
 
 Reject duplicates, nonfinite values and limits.
 
@@ -30,7 +30,7 @@ Reject duplicates, nonfinite values and limits.
 palette_slot atlas::ui::palette::find(std::string_view key) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/ui/include/atlas/ui/palette.hpp#L44)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/ui/include/atlas/ui/palette.hpp#L44)
 
 Resolve once or throw.
 
@@ -42,7 +42,7 @@ Resolve once or throw.
 const rgba & atlas::ui::palette::color(palette_slot slot) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/ui/include/atlas/ui/palette.hpp#L45)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/ui/include/atlas/ui/palette.hpp#L45)
 
 Checked constant-time lookup.
 
@@ -54,7 +54,7 @@ Checked constant-time lookup.
 const palette_definition & atlas::ui::palette::definition() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/ui/include/atlas/ui/palette.hpp#L46)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/ui/include/atlas/ui/palette.hpp#L46)
 
 Sorted native data.
 
@@ -66,7 +66,7 @@ Sorted native data.
 bool atlas::ui::palette::compatible(const palette &other) const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/ui/include/atlas/ui/palette.hpp#L47)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/ui/include/atlas/ui/palette.hpp#L47)
 
 Exact name/key set.
 

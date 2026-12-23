@@ -2,7 +2,7 @@
 
 [Library index](library-streaming)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/streaming/include/atlas/streaming/read_ticket.hpp#L38)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/streaming/include/atlas/streaming/read_ticket.hpp#L38)
 
 Bounded ticket snapshot. A delivered read may carry an acquisition error.
 
@@ -16,7 +16,7 @@ Bounded ticket snapshot. A delivered read may carry an acquisition error.
 delivery_status atlas::streaming::read_outcome::delivery {delivery_status::invalid_ticket}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/streaming/include/atlas/streaming/read_ticket.hpp#L40)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/streaming/include/atlas/streaming/read_ticket.hpp#L40)
 
 Independent delivery status.
 
@@ -28,7 +28,7 @@ Independent delivery status.
 std::optional<read_errc> atlas::streaming::read_outcome::failure {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/streaming/include/atlas/streaming/read_ticket.hpp#L41)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/streaming/include/atlas/streaming/read_ticket.hpp#L41)
 
 Acquisition error, if known.
 
@@ -40,7 +40,7 @@ Acquisition error, if known.
 std::optional<jobs::job_failure> atlas::streaming::read_outcome::delivery_error {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/streaming/include/atlas/streaming/read_ticket.hpp#L42)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/streaming/include/atlas/streaming/read_ticket.hpp#L42)
 
 Callback or dispatch cause.
 
@@ -54,7 +54,7 @@ Callback or dispatch cause.
 bool atlas::streaming::read_outcome::delivered() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/streaming/include/atlas/streaming/read_ticket.hpp#L45)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/streaming/include/atlas/streaming/read_ticket.hpp#L45)
 
 True when the consumer completed normally, including on acquisition failure.
 

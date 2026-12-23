@@ -2,7 +2,7 @@
 
 [Library index](library-asset_catalog)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/asset_catalog/include/atlas/assets/catalog.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/asset_catalog/include/atlas/assets/catalog.hpp#L1)
 
 Persistent typed asset identities and validated, read-only catalog snapshots.
 

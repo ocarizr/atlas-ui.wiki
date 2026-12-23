@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/ui/include/atlas/ui/virtual_source.hpp#L36)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/ui/include/atlas/ui/virtual_source.hpp#L36)
 
 Arithmetic source configuration with constant metadata storage.
 
@@ -16,7 +16,7 @@ Arithmetic source configuration with constant metadata storage.
 std::size_t atlas::ui::fixed_item_options::count = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/ui/include/atlas/ui/virtual_source.hpp#L38)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/ui/include/atlas/ui/virtual_source.hpp#L38)
 
 Keys are one-based logical indices.
 
@@ -28,7 +28,7 @@ Keys are one-based logical indices.
 float atlas::ui::fixed_item_options::height = 20
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/ui/include/atlas/ui/virtual_source.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/ui/include/atlas/ui/virtual_source.hpp#L39)
 
 Positive nominal height; effective endpoints use float coordinates.
 

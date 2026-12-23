@@ -2,7 +2,7 @@
 
 [Library index](library-editor_flow)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/editor_flow/include/atlas/editor_flow/canvas.hpp#L33)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/editor_flow/include/atlas/editor_flow/canvas.hpp#L33)
 
 Persistent Atlas input registrations survive repaint and viewport changes.
 
@@ -16,7 +16,7 @@ Persistent Atlas input registrations survive repaint and viewport changes.
 atlas::editor_flow::canvas::canvas(workspace &tool, diagnostics::services sinks={}, std::shared_ptr< std::pmr::memory_resource > memory={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/editor_flow/include/atlas/editor_flow/canvas.hpp#L36)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/editor_flow/include/atlas/editor_flow/canvas.hpp#L36)
 
 Borrow one history tool.
 
@@ -28,7 +28,7 @@ Borrow one history tool.
 atlas::editor_flow::canvas::~canvas()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/editor_flow/include/atlas/editor_flow/canvas.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/editor_flow/include/atlas/editor_flow/canvas.hpp#L39)
 
 Release handlers before the borrowed workspace.
 
@@ -40,7 +40,7 @@ Release handlers before the borrowed workspace.
 atlas::editor_flow::canvas::canvas(const canvas &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/editor_flow/include/atlas/editor_flow/canvas.hpp#L40)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/editor_flow/include/atlas/editor_flow/canvas.hpp#L40)
 
 Unique capture owner.
 
@@ -52,7 +52,7 @@ Unique capture owner.
 canvas & atlas::editor_flow::canvas::operator=(const canvas &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/editor_flow/include/atlas/editor_flow/canvas.hpp#L41)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/editor_flow/include/atlas/editor_flow/canvas.hpp#L41)
 
 No shared mutable input state.
 
@@ -64,7 +64,7 @@ No shared mutable input state.
 ui::paint_snapshot atlas::editor_flow::canvas::arrange(ui::layout_rect bounds, ui::layout_engine &layout, ui::paint_engine &paint, const canvas_colors &colors={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/editor_flow/include/atlas/editor_flow/canvas.hpp#L43)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/editor_flow/include/atlas/editor_flow/canvas.hpp#L43)
 
 Repaint using the host layout and paint services.
 
@@ -76,7 +76,7 @@ Repaint using the host layout and paint services.
 bool atlas::editor_flow::canvas::process(std::span< const ui::input_event > events, bool extend=false, bool pan=false)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/editor_flow/include/atlas/editor_flow/canvas.hpp#L47)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/editor_flow/include/atlas/editor_flow/canvas.hpp#L47)
 
 Dispatch then apply gesture commands outside Atlas callbacks.
 
@@ -88,7 +88,7 @@ Dispatch then apply gesture commands outside Atlas callbacks.
 std::span< const canvas_label > atlas::editor_flow::canvas::labels() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/editor_flow/include/atlas/editor_flow/canvas.hpp#L49)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/editor_flow/include/atlas/editor_flow/canvas.hpp#L49)
 
 Current clipped labels.
 
@@ -100,7 +100,7 @@ Current clipped labels.
 void atlas::editor_flow::canvas::cancel_gesture()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/editor_flow/include/atlas/editor_flow/canvas.hpp#L50)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/editor_flow/include/atlas/editor_flow/canvas.hpp#L50)
 
 Retire a captured edit on Escape or workspace deactivation.
 

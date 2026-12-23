@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/ui/include/atlas/ui/grid_layout.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/ui/include/atlas/ui/grid_layout.hpp#L29)
 
 At most one implicit axis; both explicit axes describe a fixed cell topology.
 
@@ -16,7 +16,7 @@ At most one implicit axis; both explicit axes describe a fixed cell topology.
 std::vector<grid_track> atlas::ui::grid_definition::columns {{grid_unit::fraction, 1}}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/ui/include/atlas/ui/grid_layout.hpp#L31)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/ui/include/atlas/ui/grid_layout.hpp#L31)
 
 Empty means implicit columns.
 
@@ -28,7 +28,7 @@ Empty means implicit columns.
 std::vector<grid_track> atlas::ui::grid_definition::rows {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/ui/include/atlas/ui/grid_layout.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/ui/include/atlas/ui/grid_layout.hpp#L32)
 
 Empty means implicit automatic rows.
 
@@ -40,7 +40,7 @@ Empty means implicit automatic rows.
 float atlas::ui::grid_definition::column_gap = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/ui/include/atlas/ui/grid_layout.hpp#L33)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/ui/include/atlas/ui/grid_layout.hpp#L33)
 
 Finite nonnegative spacing, including internal span gaps.
 
@@ -52,7 +52,7 @@ Finite nonnegative spacing, including internal span gaps.
 float atlas::ui::grid_definition::row_gap = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/ui/include/atlas/ui/grid_layout.hpp#L34)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/ui/include/atlas/ui/grid_layout.hpp#L34)
 
 Finite nonnegative spacing.
 
@@ -66,7 +66,7 @@ Finite nonnegative spacing.
 bool atlas::ui::grid_definition::operator==(const grid_definition &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/ui/include/atlas/ui/grid_layout.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/ui/include/atlas/ui/grid_layout.hpp#L35)
 
 Compare actual track values.
 

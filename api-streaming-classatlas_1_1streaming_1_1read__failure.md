@@ -2,7 +2,7 @@
 
 [Library index](library-streaming)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L175)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L175)
 
 Typed acquisition failure with a private compatibility cause for legacy consumers.
 
@@ -16,7 +16,7 @@ Typed acquisition failure with a private compatibility cause for legacy consumer
 read_errc atlas::streaming::read_failure::code
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L178)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L178)
 
 Acquisition category.
 
@@ -30,7 +30,7 @@ Acquisition category.
 friend struct detail::backend_access
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L183)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L183)
 
 
 
@@ -42,7 +42,7 @@ friend struct detail::backend_access
 friend struct detail::streamer_state
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L184)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L184)
 
 
 
@@ -56,7 +56,7 @@ friend struct detail::streamer_state
 void atlas::streaming::read_failure::rethrow() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L180)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L180)
 
 Preserve the original error for callers still translating via exceptions.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-mvvm_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_binary.hpp#L17)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_binary.hpp#L17)
 
 
 
@@ -20,7 +20,7 @@
 prepared_errc
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/mvvm_content/include/atlas/mvvm_content/prepared.hpp#L13)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/mvvm_content/include/atlas/mvvm_content/prepared.hpp#L13)
 
 Structural errors reported before semantic schema compilation.
 
@@ -106,7 +106,7 @@ Unconsumed bytes after the final field.
 using atlas::mvvm_content::prepared_read = result<mvvm::definition, prepared_error>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/mvvm_content/include/atlas/mvvm_content/prepared.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/mvvm_content/include/atlas/mvvm_content/prepared.hpp#L37)
 
 Only complete wire records.
 
@@ -120,7 +120,7 @@ Only complete wire records.
 mvvm::definition atlas::mvvm_content::parse_xml(std::string_view bytes, content_limits limits={}, const diagnostics::services &destinations={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/mvvm_content/include/atlas/mvvm_content/document.hpp#L17)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/mvvm_content/include/atlas/mvvm_content/document.hpp#L17)
 
 Parse borrowed UTF-8 bytes supplied by the caller/streamer; never open a path.
 
@@ -132,7 +132,7 @@ Parse borrowed UTF-8 bytes supplied by the caller/streamer; never open a path.
 std::string atlas::mvvm_content::write_xml(const mvvm::definition &source, content_limits limits={}, const diagnostics::services &destinations={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/mvvm_content/include/atlas/mvvm_content/document.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/mvvm_content/include/atlas/mvvm_content/document.hpp#L20)
 
 Return canonical authored XML for the editor persistence boundary.
 
@@ -144,7 +144,7 @@ Return canonical authored XML for the editor persistence boundary.
 std::string atlas::mvvm_content::generate_factory_cpp(const mvvm::definition &source, std::string_view function_name, content_limits limits={}, const diagnostics::services &destinations={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/mvvm_content/include/atlas/mvvm_content/document.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/mvvm_content/include/atlas/mvvm_content/document.hpp#L23)
 
 Generate a C++20 factory in atlas::generated; function name must start with make_.
 
@@ -156,7 +156,7 @@ Generate a C++20 factory in atlas::generated; function name must start with make
 prepared_read atlas::mvvm_content::try_read_prepared(std::span< const std::byte > bytes)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/mvvm_content/include/atlas/mvvm_content/prepared.hpp#L40)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/mvvm_content/include/atlas/mvvm_content/prepared.hpp#L40)
 
 Read a complete definition without publishing a schema. Allocation may still fail.
 
@@ -168,7 +168,7 @@ Read a complete definition without publishing a schema. Allocation may still fai
 std::vector< std::byte > atlas::mvvm_content::encode_prepared(const mvvm::definition &source)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/mvvm_content/include/atlas/mvvm_content/prepared.hpp#L43)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/mvvm_content/include/atlas/mvvm_content/prepared.hpp#L43)
 
 Validate and write a bounded prepared ViewModel definition.
 
@@ -180,7 +180,7 @@ Validate and write a bounded prepared ViewModel definition.
 mvvm::schema atlas::mvvm_content::decode_prepared(std::span< const std::byte > bytes)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/mvvm_content/include/atlas/mvvm_content/prepared.hpp#L45)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/mvvm_content/include/atlas/mvvm_content/prepared.hpp#L45)
 
 Decode and compile immutable ViewModel schema metadata without XML parsing.
 

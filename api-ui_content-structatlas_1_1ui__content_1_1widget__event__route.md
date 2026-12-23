@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/ui_content/include/atlas/ui_content/document.hpp#L64)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/ui_content/include/atlas/ui_content/document.hpp#L64)
 
 Model Event delivered to the Lua instance owned by the current widget document.
 
@@ -16,7 +16,7 @@ Model Event delivered to the Lua instance owned by the current widget document.
 std::string atlas::ui_content::widget_event_route::model
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/ui_content/include/atlas/ui_content/document.hpp#L66)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/ui_content/include/atlas/ui_content/document.hpp#L66)
 
 Local context that publishes the Event.
 
@@ -28,7 +28,7 @@ Local context that publishes the Event.
 std::string atlas::ui_content::widget_event_route::event
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/ui_content/include/atlas/ui_content/document.hpp#L67)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/ui_content/include/atlas/ui_content/document.hpp#L67)
 
 Declared Event on the context's schema.
 
@@ -40,7 +40,7 @@ Declared Event on the context's schema.
 std::string atlas::ui_content::widget_event_route::handler
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/ui_content/include/atlas/ui_content/document.hpp#L68)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/ui_content/include/atlas/ui_content/document.hpp#L68)
 
 Named function in the widget behavior's handler table.
 

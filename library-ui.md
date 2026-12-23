@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/ui)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/ui)
 
 - [accessibility.hpp](api-ui-accessibility_8hpp) (file)
 - [accessibility_frame.hpp](api-ui-accessibility__frame_8hpp) (file)
@@ -151,6 +151,7 @@
 - [atlas::ui::visual_style](api-ui-structatlas_1_1ui_1_1visual__style) (struct)
 - [subtree_transaction.hpp](api-ui-subtree__transaction_8hpp) (file)
 - [virtual_list.hpp](api-ui-virtual__list_8hpp) (file)
+- [virtual_navigation.hpp](api-ui-virtual__navigation_8hpp) (file)
 - [virtual_range.hpp](api-ui-virtual__range_8hpp) (file)
 - [virtual_source.hpp](api-ui-virtual__source_8hpp) (file)
 - [visual_style.hpp](api-ui-visual__style_8hpp) (file)

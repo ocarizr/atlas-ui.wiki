@@ -2,7 +2,7 @@
 
 [Library index](library-editor_flow)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/editor_flow/include/atlas/editor_flow/persistence.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/editor_flow/include/atlas/editor_flow/persistence.hpp#L27)
 
 Own one persistent graph; the editor workspace can retain multiple independent owners.
 
@@ -16,7 +16,7 @@ Own one persistent graph; the editor workspace can retain multiple independent o
 atlas::editor_flow::persistence::persistence(std::filesystem::path path, storage files, bool restore=false, diagnostics::services sinks={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/editor_flow/include/atlas/editor_flow/persistence.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/editor_flow/include/atlas/editor_flow/persistence.hpp#L32)
 
 Open source without consuming a preexisting checkpoint; restore bypasses malformed source.
 
@@ -28,7 +28,7 @@ Open source without consuming a preexisting checkpoint; restore bypasses malform
 atlas::editor_flow::persistence::persistence(std::filesystem::path path, document initial, storage files, diagnostics::services sinks={}, bool preserve_recovery=false)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/editor_flow/include/atlas/editor_flow/persistence.hpp#L36)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/editor_flow/include/atlas/editor_flow/persistence.hpp#L36)
 
 Create an unsaved owner. Explicit protected-open mode retains an orphan checkpoint for a restore/discard decision, without restoring its graph implicitly.
 
@@ -40,7 +40,7 @@ Create an unsaved owner. Explicit protected-open mode retains an orphan checkpoi
 session & atlas::editor_flow::persistence::edit()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/editor_flow/include/atlas/editor_flow/persistence.hpp#L38)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/editor_flow/include/atlas/editor_flow/persistence.hpp#L38)
 
 Mutable authoring remains on the opening thread.
 
@@ -52,7 +52,7 @@ Mutable authoring remains on the opening thread.
 bool atlas::editor_flow::persistence::pristine_creation() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/editor_flow/include/atlas/editor_flow/persistence.hpp#L40)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/editor_flow/include/atlas/editor_flow/persistence.hpp#L40)
 
 An unchanged newly created revision with no unresolved recovery decision.
 
@@ -64,7 +64,7 @@ An unchanged newly created revision with no unresolved recovery decision.
 bool atlas::editor_flow::persistence::recovery_pending() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/editor_flow/include/atlas/editor_flow/persistence.hpp#L42)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/editor_flow/include/atlas/editor_flow/persistence.hpp#L42)
 
 Existing checkpoint awaits an explicit decision.
 
@@ -76,7 +76,7 @@ Existing checkpoint awaits an explicit decision.
 void atlas::editor_flow::persistence::save()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/editor_flow/include/atlas/editor_flow/persistence.hpp#L43)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/editor_flow/include/atlas/editor_flow/persistence.hpp#L43)
 
 Save even incomplete drafts; mark clean only after complete cleanup.
 
@@ -88,7 +88,7 @@ Save even incomplete drafts; mark clean only after complete cleanup.
 void atlas::editor_flow::persistence::checkpoint()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/editor_flow/include/atlas/editor_flow/persistence.hpp#L44)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/editor_flow/include/atlas/editor_flow/persistence.hpp#L44)
 
 Preserve pending old recovery and skip an unchanged authored revision.
 
@@ -100,7 +100,7 @@ Preserve pending old recovery and skip an unchanged authored revision.
 bool atlas::editor_flow::persistence::recover()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/editor_flow/include/atlas/editor_flow/persistence.hpp#L45)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/editor_flow/include/atlas/editor_flow/persistence.hpp#L45)
 
 Restore as an undoable dirty edit; source remains untouched.
 
@@ -112,7 +112,7 @@ Restore as an undoable dirty edit; source remains untouched.
 void atlas::editor_flow::persistence::discard_recovery()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/editor_flow/include/atlas/editor_flow/persistence.hpp#L46)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/editor_flow/include/atlas/editor_flow/persistence.hpp#L46)
 
 Explicitly remove old recovery before starting fresh checkpoints.
 
@@ -124,7 +124,7 @@ Explicitly remove old recovery before starting fresh checkpoints.
 void atlas::editor_flow::persistence::close(bool discard)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/editor_flow/include/atlas/editor_flow/persistence.hpp#L47)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/editor_flow/include/atlas/editor_flow/persistence.hpp#L47)
 
 Preserve unsaved edits, or explicitly retire their checkpoint.
 

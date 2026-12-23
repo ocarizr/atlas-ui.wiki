@@ -2,7 +2,7 @@
 
 [Library index](library-render_host)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/render_host/include/atlas/render_host/render_loop.hpp#L75)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/render_host/include/atlas/render_host/render_loop.hpp#L75)
 
 Worker operations on typed storage. No packet crosses this interface.
 
@@ -16,7 +16,7 @@ Worker operations on typed storage. No packet crosses this interface.
 virtual bool atlas::render_host::detail::coordinator::transport::initialize()=0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/render_host/include/atlas/render_host/render_loop.hpp#L77)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/render_host/include/atlas/render_host/render_loop.hpp#L77)
 
 Construct the handler on the worker.
 
@@ -28,7 +28,7 @@ Construct the handler on the worker.
 virtual std::uint64_t atlas::render_host::detail::coordinator::transport::take(std::size_t index) noexcept=0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/render_host/include/atlas/render_host/render_loop.hpp#L79)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/render_host/include/atlas/render_host/render_loop.hpp#L79)
 
 Take and identify one frame.
 
@@ -40,7 +40,7 @@ Take and identify one frame.
 virtual void atlas::render_host::detail::coordinator::transport::render()=0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/render_host/include/atlas/render_host/render_loop.hpp#L80)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/render_host/include/atlas/render_host/render_loop.hpp#L80)
 
 Consume and release the current frame outside the lock.
 
@@ -52,7 +52,7 @@ Consume and release the current frame outside the lock.
 virtual void atlas::render_host::detail::coordinator::transport::drain()=0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/render_host/include/atlas/render_host/render_loop.hpp#L81)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/render_host/include/atlas/render_host/render_loop.hpp#L81)
 
 Finish graphics work on the worker.
 
@@ -64,7 +64,7 @@ Finish graphics work on the worker.
 virtual void atlas::render_host::detail::coordinator::transport::shutdown()=0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/render_host/include/atlas/render_host/render_loop.hpp#L82)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/render_host/include/atlas/render_host/render_loop.hpp#L82)
 
 Final cleanup even after a failed drain.
 
@@ -76,7 +76,7 @@ Final cleanup even after a failed drain.
 virtual void atlas::render_host::detail::coordinator::transport::clear() noexcept=0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/render_host/include/atlas/render_host/render_loop.hpp#L83)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/render_host/include/atlas/render_host/render_loop.hpp#L83)
 
 Destroy handler and abandoned packets before done.
 
@@ -90,7 +90,7 @@ Destroy handler and abandoned packets before done.
 atlas::render_host::detail::coordinator::transport::~transport()=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/render_host/include/atlas/render_host/render_loop.hpp#L85)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/render_host/include/atlas/render_host/render_loop.hpp#L85)
 
 Owned directly by the typed loop.
 

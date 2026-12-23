@@ -2,7 +2,7 @@
 
 [Library index](library-mvvm_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/mvvm_content/include/atlas/mvvm_content/prepared.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/mvvm_content/include/atlas/mvvm_content/prepared.hpp#L30)
 
 First wire failure with its absolute position and applicable bound.
 
@@ -16,7 +16,7 @@ First wire failure with its absolute position and applicable bound.
 prepared_errc atlas::mvvm_content::prepared_error::code
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/mvvm_content/include/atlas/mvvm_content/prepared.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/mvvm_content/include/atlas/mvvm_content/prepared.hpp#L32)
 
 Structural cause.
 
@@ -28,7 +28,7 @@ Structural cause.
 std::size_t atlas::mvvm_content::prepared_error::offset
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/mvvm_content/include/atlas/mvvm_content/prepared.hpp#L33)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/mvvm_content/include/atlas/mvvm_content/prepared.hpp#L33)
 
 Zero-based byte in the complete envelope.
 
@@ -40,7 +40,7 @@ Zero-based byte in the complete envelope.
 std::size_t atlas::mvvm_content::prepared_error::limit
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/f851d3ff3b46e6619001b4cf0945ef368be1c99c/libs/mvvm_content/include/atlas/mvvm_content/prepared.hpp#L34)
+[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/mvvm_content/include/atlas/mvvm_content/prepared.hpp#L34)
 
 Available bytes or allowed field maximum.
 
