@@ -2,7 +2,7 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/renderer/include/atlas/renderer/resources.hpp#L36)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/renderer/include/atlas/renderer/resources.hpp#L36)
 
 Borrowed full payload; copied before upload returns, in caller order.
 
@@ -16,7 +16,7 @@ Borrowed full payload; copied before upload returns, in caller order.
 std::variant<buffer_handle, texture_handle> atlas::renderer::resource_upload::destination
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/renderer/include/atlas/renderer/resources.hpp#L38)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/renderer/include/atlas/renderer/resources.hpp#L38)
 
 Store-local target.
 
@@ -28,7 +28,7 @@ Store-local target.
 std::span<const std::byte> atlas::renderer::resource_upload::bytes
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/renderer/include/atlas/renderer/resources.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/renderer/include/atlas/renderer/resources.hpp#L39)
 
 Exact tight payload, including all texture mips.
 

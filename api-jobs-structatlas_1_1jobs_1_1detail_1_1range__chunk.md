@@ -7,7 +7,7 @@ template <typename T, typename Function>
 struct atlas::jobs::detail::range_chunk
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/jobs/include/atlas/jobs/detail/range_jobs.hpp#L11)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/jobs/include/atlas/jobs/detail/range_jobs.hpp#L11)
 
 One disjoint borrowed span chunk and its copied capture-free range function.
 
@@ -21,7 +21,7 @@ One disjoint borrowed span chunk and its copied capture-free range function.
 std::span<T> atlas::jobs::detail::range_chunk< T, Function >::values
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/jobs/include/atlas/jobs/detail/range_jobs.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/jobs/include/atlas/jobs/detail/range_jobs.hpp#L14)
 
 Metric/workload storage owned by this scope or borrowed span input where specified.
 
@@ -33,7 +33,7 @@ Metric/workload storage owned by this scope or borrowed span input where specifi
 Function atlas::jobs::detail::range_chunk< T, Function >::function
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/jobs/include/atlas/jobs/detail/range_jobs.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/jobs/include/atlas/jobs/detail/range_jobs.hpp#L16)
 
 Capture-free callable retained with its explicit payload.
 

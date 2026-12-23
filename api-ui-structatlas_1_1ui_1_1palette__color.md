@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/ui/include/atlas/ui/palette.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui/include/atlas/ui/palette.hpp#L25)
 
 A stable ASCII semantic key and its compiled linear color.
 
@@ -16,7 +16,7 @@ A stable ASCII semantic key and its compiled linear color.
 std::string atlas::ui::palette_color::key
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/ui/include/atlas/ui/palette.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui/include/atlas/ui/palette.hpp#L27)
 
 Case-sensitive identifier, at most 64 characters.
 
@@ -28,7 +28,7 @@ Case-sensitive identifier, at most 64 characters.
 rgba atlas::ui::palette_color::value
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/ui/include/atlas/ui/palette.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui/include/atlas/ui/palette.hpp#L28)
 
 Linear RGB and straight alpha; no implicit color conversion.
 

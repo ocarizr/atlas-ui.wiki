@@ -2,7 +2,7 @@
 
 [Library index](library-accessibility)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/accessibility/include/atlas/accessibility/channel.hpp#L12)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/accessibility/include/atlas/accessibility/channel.hpp#L12)
 
 
 
@@ -30,7 +30,7 @@
 role
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/accessibility/include/atlas/accessibility/channel.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/accessibility/include/atlas/accessibility/channel.hpp#L23)
 
 Semantic meaning, independent of geometry, painting and physical input.
 
@@ -108,7 +108,7 @@ Scrollable viewport.
 action
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/accessibility/include/atlas/accessibility/channel.hpp#L75)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/accessibility/include/atlas/accessibility/channel.hpp#L75)
 
 Only advertised actions can enter the owner queue.
 
@@ -146,7 +146,7 @@ Request existing scroll ensure-visible behavior.
 void atlas::accessibility::validate(std::span< const node > nodes, limits bounds)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/accessibility/include/atlas/accessibility/channel.hpp#L127)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/accessibility/include/atlas/accessibility/channel.hpp#L127)
 
 Hierarchy, numeric and text checks.
 
@@ -158,7 +158,7 @@ Hierarchy, numeric and text checks.
 bool atlas::accessibility::supports(const node &source, action operation) noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/accessibility/include/atlas/accessibility/channel.hpp#L128)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/accessibility/include/atlas/accessibility/channel.hpp#L128)
 
 State-aware capability check.
 

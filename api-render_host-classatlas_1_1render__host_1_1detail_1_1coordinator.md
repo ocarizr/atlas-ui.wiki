@@ -2,7 +2,7 @@
 
 [Library index](library-render_host)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/render_host/include/atlas/render_host/render_loop.hpp#L70)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/render_host/include/atlas/render_host/render_loop.hpp#L70)
 
 Shared thread lifecycle and ring indices. Only a matching channel can start or feed it.
 
@@ -19,7 +19,7 @@ template <class>
 friend struct render_host::frame_channel
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/render_host/include/atlas/render_host/render_loop.hpp#L72)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/render_host/include/atlas/render_host/render_loop.hpp#L72)
 
 
 

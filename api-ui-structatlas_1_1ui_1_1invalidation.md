@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/ui/include/atlas/ui/element_state.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui/include/atlas/ui/element_state.hpp#L26)
 
 Conservative pending work flags; acknowledgment is explicit and owner-only.
 
@@ -16,7 +16,7 @@ Conservative pending work flags; acknowledgment is explicit and owner-only.
 bool atlas::ui::invalidation::layout = true
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/ui/include/atlas/ui/element_state.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui/include/atlas/ui/element_state.hpp#L28)
 
 Geometry-affecting state or hierarchy has changed.
 
@@ -28,7 +28,7 @@ Geometry-affecting state or hierarchy has changed.
 bool atlas::ui::invalidation::paint = true
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/ui/include/atlas/ui/element_state.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui/include/atlas/ui/element_state.hpp#L29)
 
 Visual state or hierarchy has changed.
 

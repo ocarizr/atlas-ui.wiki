@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/ui_content/include/atlas/ui_content/flow.hpp#L33)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui_content/include/atlas/ui_content/flow.hpp#L33)
 
 Stable menu identity paired with a typed viewport asset.
 
@@ -16,7 +16,7 @@ Stable menu identity paired with a typed viewport asset.
 std::string atlas::ui_content::flow_screen::id
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/ui_content/include/atlas/ui_content/flow.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui_content/include/atlas/ui_content/flow.hpp#L35)
 
 Stable screen name.
 
@@ -28,7 +28,7 @@ Stable screen name.
 std::string atlas::ui_content::flow_screen::region
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/ui_content/include/atlas/ui_content/flow.hpp#L36)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui_content/include/atlas/ui_content/flow.hpp#L36)
 
 Owning region.
 
@@ -40,7 +40,7 @@ Owning region.
 assets::asset_ref atlas::ui_content::flow_screen::asset
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/ui_content/include/atlas/ui_content/flow.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui_content/include/atlas/ui_content/flow.hpp#L37)
 
 Composed UI asset.
 
@@ -52,7 +52,7 @@ Composed UI asset.
 std::string atlas::ui_content::flow_screen::focus {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/ui_content/include/atlas/ui_content/flow.hpp#L38)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui_content/include/atlas/ui_content/flow.hpp#L38)
 
 Optional authored default focus element.
 
@@ -64,7 +64,7 @@ Optional authored default focus element.
 popup_overrides atlas::ui_content::flow_screen::popup {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/ui_content/include/atlas/ui_content/flow.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui_content/include/atlas/ui_content/flow.hpp#L39)
 
 Valid only for explicit popup assets.
 

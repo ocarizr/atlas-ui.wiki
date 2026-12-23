@@ -2,7 +2,7 @@
 
 [Library index](library-ui_text)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/ui_text/include/atlas/ui_text/glyph_atlas.hpp#L33)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui_text/include/atlas/ui_text/glyph_atlas.hpp#L33)
 
 A successful atlas owns every input label's glyph mapping and page pixels.
 
@@ -16,7 +16,7 @@ A successful atlas owns every input label's glyph mapping and page pixels.
 static glyph_atlas atlas::ui_text::glyph_atlas::pack(std::span< const text_layout > labels, atlas_limits limits={}, const diagnostics::services &sinks={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/ui_text/include/atlas/ui_text/glyph_atlas.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui_text/include/atlas/ui_text/glyph_atlas.hpp#L37)
 
 Pack in input order, deduplicate masks, and fail atomically at the page budget.
 
@@ -30,7 +30,7 @@ Pack in input order, deduplicate masks, and fail atomically at the page budget.
 std::uint32_t atlas::ui_text::glyph_atlas::side() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/ui_text/include/atlas/ui_text/glyph_atlas.hpp#L40)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui_text/include/atlas/ui_text/glyph_atlas.hpp#L40)
 
 Shared square page size.
 
@@ -42,7 +42,7 @@ Shared square page size.
 std::span< const atlas_page > atlas::ui_text::glyph_atlas::pages() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/ui_text/include/atlas/ui_text/glyph_atlas.hpp#L41)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui_text/include/atlas/ui_text/glyph_atlas.hpp#L41)
 
 Borrow immutable pixels.
 
@@ -54,7 +54,7 @@ Borrow immutable pixels.
 std::span< const atlas_glyph > atlas::ui_text::glyph_atlas::label(std::size_t index) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/ui_text/include/atlas/ui_text/glyph_atlas.hpp#L43)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui_text/include/atlas/ui_text/glyph_atlas.hpp#L43)
 
 Borrow one label.
 

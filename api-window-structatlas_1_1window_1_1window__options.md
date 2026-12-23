@@ -2,7 +2,7 @@
 
 [Library index](library-window)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/window/include/atlas/window/window.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/window/include/atlas/window/window.hpp#L22)
 
 Initial client-area configuration; dimensions are physical pixels.
 
@@ -16,7 +16,7 @@ Initial client-area configuration; dimensions are physical pixels.
 std::string atlas::window::window_options::title = "Atlas"
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/window/include/atlas/window/window.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/window/include/atlas/window/window.hpp#L24)
 
 UTF-8 window title.
 
@@ -28,7 +28,7 @@ UTF-8 window title.
 std::uint32_t atlas::window::window_options::width = 960
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/window/include/atlas/window/window.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/window/include/atlas/window/window.hpp#L25)
 
 Initial client width.
 
@@ -40,7 +40,7 @@ Initial client width.
 std::uint32_t atlas::window::window_options::height = 540
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/window/include/atlas/window/window.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/window/include/atlas/window/window.hpp#L26)
 
 Initial client height.
 
@@ -52,7 +52,7 @@ Initial client height.
 bool atlas::window::window_options::visible = true
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/window/include/atlas/window/window.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/window/include/atlas/window/window.hpp#L27)
 
 Show the window after creation.
 
@@ -66,7 +66,7 @@ Show the window after creation.
 void atlas::window::window_options::validate() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/window/include/atlas/window/window.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/window/include/atlas/window/window.hpp#L28)
 
 Reject invalid sizes and ambiguous titles.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-editor_flow)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/editor_flow/include/atlas/editor_flow/document.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/editor_flow/include/atlas/editor_flow/document.hpp#L20)
 
 Stable graph item identity, never a vector offset or displayed name.
 
@@ -16,7 +16,7 @@ Stable graph item identity, never a vector offset or displayed name.
 item_kind atlas::editor_flow::item_ref::kind = item_kind::none
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/editor_flow/include/atlas/editor_flow/document.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/editor_flow/include/atlas/editor_flow/document.hpp#L22)
 
 Explicit identity namespace.
 
@@ -28,7 +28,7 @@ Explicit identity namespace.
 std::string atlas::editor_flow::item_ref::id {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/editor_flow/include/atlas/editor_flow/document.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/editor_flow/include/atlas/editor_flow/document.hpp#L23)
 
 Empty only for no selection.
 
@@ -42,7 +42,7 @@ Empty only for no selection.
 bool atlas::editor_flow::item_ref::operator==(const item_ref &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/editor_flow/include/atlas/editor_flow/document.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/editor_flow/include/atlas/editor_flow/document.hpp#L24)
 
 Compare the complete identity.
 

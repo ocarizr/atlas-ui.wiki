@@ -2,7 +2,7 @@
 
 [Library index](library-ui_text)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L42)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L42)
 
 Owned value-only measurement and coverage, safe to pass between owner phases.
 
@@ -16,7 +16,7 @@ Owned value-only measurement and coverage, safe to pass between owner phases.
 ui::layout_extent atlas::ui_text::text_layout::size
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L44)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L44)
 
 Logical content size including trailing whitespace.
 
@@ -28,7 +28,7 @@ Logical content size including trailing whitespace.
 std::uint32_t atlas::ui_text::text_layout::lines = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L45)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L45)
 
 Native line count.
 
@@ -40,7 +40,7 @@ Native line count.
 std::size_t atlas::ui_text::text_layout::faces = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L46)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L46)
 
 Distinct native faces used for visible and invisible glyphs.
 
@@ -52,7 +52,7 @@ Distinct native faces used for visible and invisible glyphs.
 std::size_t atlas::ui_text::text_layout::missing_glyphs = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L47)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L47)
 
 Unmapped glyphs emitted by native fallback.
 
@@ -64,7 +64,7 @@ Unmapped glyphs emitted by native fallback.
 bool atlas::ui_text::text_layout::family_substituted = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L48)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L48)
 
 Requested family was absent from the system collection.
 
@@ -76,7 +76,7 @@ Requested family was absent from the system collection.
 std::vector<glyph_bitmap> atlas::ui_text::text_layout::bitmaps
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L49)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L49)
 
 Rasterized masks reused within this layout.
 
@@ -88,7 +88,7 @@ Rasterized masks reused within this layout.
 std::vector<glyph_placement> atlas::ui_text::text_layout::glyphs
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L50)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui_text/include/atlas/ui_text/text_layout.hpp#L50)
 
 Native run order, with empty masks omitted.
 

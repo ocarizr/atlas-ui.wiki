@@ -7,7 +7,7 @@ template <class... Args>
 class atlas::streaming::completion_callback
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/streaming/include/atlas/streaming/read_ticket.hpp#L108)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/streaming/include/atlas/streaming/read_ticket.hpp#L108)
 
 Adapt legacy void consumers and explicit job failures without losing typed outcomes.
 
@@ -21,7 +21,7 @@ Adapt legacy void consumers and explicit job failures without losing typed outco
 atlas::streaming::completion_callback< Args >::completion_callback()=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/streaming/include/atlas/streaming/read_ticket.hpp#L111)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/streaming/include/atlas/streaming/read_ticket.hpp#L111)
 
 An empty callback fails admission.
 
@@ -35,7 +35,7 @@ atlas::streaming::completion_callback< Args >::completion_callback(Function func
 requires (!std::same_as<std::decay_t<Function>, completion_callback> && std::invocable<Function&, Args...> && (std::same_as<std::invoke_result_t<Function&, Args...>, void> || (std::same_as<std::invoke_result_t<Function&, Args...>, jobs::job_result> && std::is_nothrow_invocable_v<Function&, Args...>)))
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/streaming/include/atlas/streaming/read_ticket.hpp#L120)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/streaming/include/atlas/streaming/read_ticket.hpp#L120)
 
 Preserve explicit results across type erasure and catalog forwarding.
 
@@ -47,7 +47,7 @@ Preserve explicit results across type erasure and catalog forwarding.
 atlas::streaming::completion_callback< Args >::operator bool() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/streaming/include/atlas/streaming/read_ticket.hpp#L146)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/streaming/include/atlas/streaming/read_ticket.hpp#L146)
 
 Check for an empty consumer before reserving bytes.
 
@@ -59,7 +59,7 @@ Check for an empty consumer before reserving bytes.
 jobs::job_result atlas::streaming::completion_callback< Args >::operator()(Args... args) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/streaming/include/atlas/streaming/read_ticket.hpp#L152)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/streaming/include/atlas/streaming/read_ticket.hpp#L152)
 
 Deliver the result exactly once.
 

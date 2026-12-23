@@ -2,7 +2,7 @@
 
 [Library index](library-editor_flow)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L16)
 
 Owned diagnostics do not expose runtime pointers across an editor frame.
 
@@ -16,7 +16,7 @@ Owned diagnostics do not expose runtime pointers across an editor frame.
 std::string atlas::editor_flow::preview_screen::region
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L18)
 
 Active region identity.
 
@@ -28,7 +28,7 @@ Active region identity.
 std::string atlas::editor_flow::preview_screen::screen
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L19)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L19)
 
 Active graph instance.
 
@@ -40,7 +40,7 @@ Active graph instance.
 std::string atlas::editor_flow::preview_screen::focus
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L20)
 
 Current authored focus, empty when another layer owns keyboard input.
 
@@ -52,7 +52,7 @@ Current authored focus, empty when another layer owns keyboard input.
 bool atlas::editor_flow::preview_screen::input = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L21)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L21)
 
 Pointer/navigation eligibility, not simultaneous keyboard focus.
 
@@ -64,7 +64,7 @@ Pointer/navigation eligibility, not simultaneous keyboard focus.
 bool atlas::editor_flow::preview_screen::popup = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/editor_flow/include/atlas/editor_flow/preview.hpp#L22)
 
 Explicit or legacy overlay presentation.
 

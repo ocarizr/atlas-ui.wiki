@@ -2,7 +2,7 @@
 
 [Library index](library-diagnostics)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/diagnostics/include/atlas/diagnostics/emergency.hpp#L40)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/diagnostics/include/atlas/diagnostics/emergency.hpp#L40)
 
 Concurrent best-effort admission. Caller-provided storage is exclusively borrowed until all operations finish. Drain explicitly before destruction.
 
@@ -16,7 +16,7 @@ Concurrent best-effort admission. Caller-provided storage is exclusively borrowe
 atlas::diagnostics::emergency_log::emergency_log(std::span< memory_failure > records={}) noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/diagnostics/include/atlas/diagnostics/emergency.hpp#L51)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/diagnostics/include/atlas/diagnostics/emergency.hpp#L51)
 
 Bind fixed storage without creating a backend.
 
@@ -28,7 +28,7 @@ Bind fixed storage without creating a backend.
 bool atlas::diagnostics::emergency_log::report(memory_failure failure) noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/diagnostics/include/atlas/diagnostics/emergency.hpp#L56)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/diagnostics/include/atlas/diagnostics/emergency.hpp#L56)
 
 Attempt one bounded copy without invoking an output, formatter or allocator.
 
@@ -40,7 +40,7 @@ Attempt one bounded copy without invoking an output, formatter or allocator.
 bool atlas::diagnostics::emergency_log::drain(emergency_output &output) noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/diagnostics/include/atlas/diagnostics/emergency.hpp#L80)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/diagnostics/include/atlas/diagnostics/emergency.hpp#L80)
 
 Retire a batch in admission order. Return false on contention or any output failure. New reports during drain are dropped, including those from the output itself.
 
@@ -52,7 +52,7 @@ Retire a batch in admission order. Return false on contention or any output fail
 void atlas::diagnostics::emergency_log::shutdown() noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/diagnostics/include/atlas/diagnostics/emergency.hpp#L103)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/diagnostics/include/atlas/diagnostics/emergency.hpp#L103)
 
 Close admission. Join producers before the final drain and destruction.
 
@@ -64,7 +64,7 @@ Close admission. Join producers before the final drain and destruction.
 emergency_statistics atlas::diagnostics::emergency_log::statistics() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/diagnostics/include/atlas/diagnostics/emergency.hpp#L109)
+[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/diagnostics/include/atlas/diagnostics/emergency.hpp#L109)
 
 Observe loss without acquiring the output guard.
 
