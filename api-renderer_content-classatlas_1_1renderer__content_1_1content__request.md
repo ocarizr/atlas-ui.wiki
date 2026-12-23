@@ -7,7 +7,7 @@ template <class T>
 class atlas::renderer_content::content_request
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L21)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L21)
 
 Move-only asynchronous request; destroying it neither waits nor cancels accepted work.
 
@@ -21,7 +21,7 @@ Move-only asynchronous request; destroying it neither waits nor cancels accepted
 atlas::renderer_content::content_request< T >::content_request(std::shared_ptr< content_result< T > > state, streaming::read_ticket completion)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L24)
 
 Retain result and callback-completion lifetime.
 
@@ -33,7 +33,7 @@ Retain result and callback-completion lifetime.
 bool atlas::renderer_content::content_request< T >::valid() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L29)
 
 Whether completion can still be consumed.
 
@@ -45,7 +45,7 @@ Whether completion can still be consumed.
 bool atlas::renderer_content::content_request< T >::ready() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L34)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L34)
 
 Nonblocking observation; a ready request may still have failed.
 
@@ -57,7 +57,7 @@ Nonblocking observation; a ready request may still have failed.
 std::optional< streaming::read_outcome > atlas::renderer_content::content_request< T >::outcome() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L40)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L40)
 
 Poll acquisition and decode independently without joining the callback.
 
@@ -69,7 +69,7 @@ Poll acquisition and decode independently without joining the callback.
 void atlas::renderer_content::content_request< T >::cancel() noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L45)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L45)
 
 Request storage cancellation and cooperative decode cancellation.
 
@@ -81,7 +81,7 @@ Request storage cancellation and cooperative decode cancellation.
 T atlas::renderer_content::content_request< T >::get()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L53)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L53)
 
 Consume once on a coordinator. Empty or moved-from requests return an empty value.
 

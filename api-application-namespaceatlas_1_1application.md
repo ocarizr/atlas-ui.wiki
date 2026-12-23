@@ -2,7 +2,7 @@
 
 [Library index](library-application)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/application/include/atlas/application/bundle_settings.hpp#L10)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/application/include/atlas/application/bundle_settings.hpp#L10)
 
 
 
@@ -20,7 +20,7 @@
 application_kind
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/application/include/atlas/application/entry_point.hpp#L13)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/application/include/atlas/application/entry_point.hpp#L13)
 
 Application composition root selected by the executable entry point.
 
@@ -44,7 +44,7 @@ Editor application composition root sharing runtime libraries.
 tool_kind
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/application/include/atlas/application/entry_point.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/application/include/atlas/application/entry_point.hpp#L23)
 
 Content-tool bootstrap selected by its executable entry point.
 
@@ -70,7 +70,7 @@ Content packaging command bootstrap.
 std::filesystem::path atlas::application::bundle_settings_path(const project_descriptor &project)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/application/include/atlas/application/bundle_settings.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/application/include/atlas/application/bundle_settings.hpp#L26)
 
 Resolve the reserved settings path through project authorization.
 
@@ -82,7 +82,7 @@ Resolve the reserved settings path through project authorization.
 bundle_settings atlas::application::parse_bundle_settings(std::string_view yaml)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/application/include/atlas/application/bundle_settings.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/application/include/atlas/application/bundle_settings.hpp#L28)
 
 Parse the versioned policy without accepting secret material.
 
@@ -94,7 +94,7 @@ Parse the versioned policy without accepting secret material.
 std::string atlas::application::write_bundle_settings(const bundle_settings &settings)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/application/include/atlas/application/bundle_settings.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/application/include/atlas/application/bundle_settings.hpp#L30)
 
 Serialize a validated policy for editor publication.
 
@@ -106,7 +106,7 @@ Serialize a validated policy for editor publication.
 bundle_settings atlas::application::load_bundle_settings(const project_descriptor &project)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/application/include/atlas/application/bundle_settings.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/application/include/atlas/application/bundle_settings.hpp#L32)
 
 Read the public policy or return the disabled default.
 
@@ -118,7 +118,7 @@ Read the public policy or return the disabled default.
 asset_crypto::key_provider atlas::application::project_bundle_keys(assets::namespace_id space)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/application/include/atlas/application/bundle_settings.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/application/include/atlas/application/bundle_settings.hpp#L35)
 
 Resolve credentials provisioned for this project by the process host or OS vault.
 
@@ -130,7 +130,7 @@ Resolve credentials provisioned for this project by the process host or OS vault
 void atlas::application::provision_bundle_key(assets::namespace_id space, asset_crypto::key_id id, const asset_crypto::secret &key)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/application/include/atlas/application/bundle_settings.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/application/include/atlas/application/bundle_settings.hpp#L37)
 
 Provision a new version in the OS vault. Existing IDs cannot be overwritten.
 
@@ -142,7 +142,7 @@ Provision a new version in the OS vault. Existing IDs cannot be overwritten.
 void atlas::application::decode_bundle_key(std::string_view hex, asset_crypto::secret &key)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/application/include/atlas/application/bundle_settings.hpp#L40)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/application/include/atlas/application/bundle_settings.hpp#L40)
 
 Parse exactly 64 hex digits from a masked or externally provisioned credential.
 
@@ -154,7 +154,7 @@ Parse exactly 64 hex digits from a masked or externally provisioned credential.
 asset_crypto::key_id atlas::application::parse_key_id(std::string_view text)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/application/include/atlas/application/bundle_settings.hpp#L42)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/application/include/atlas/application/bundle_settings.hpp#L42)
 
 Parse a strictly positive unsigned 32-bit credential version.
 
@@ -166,7 +166,7 @@ Parse a strictly positive unsigned 32-bit credential version.
 int atlas::application::run_application(application_kind kind, int argc, char **argv)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/application/include/atlas/application/entry_point.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/application/include/atlas/application/entry_point.hpp#L37)
 
 Compose the selected executable's services and return its bootstrap/smoke-test exit status.
 
@@ -184,7 +184,7 @@ Compose the selected executable's services and return its bootstrap/smoke-test e
 int atlas::application::run_tool(tool_kind kind, int argc, char **argv)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/application/include/atlas/application/entry_point.hpp#L44)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/application/include/atlas/application/entry_point.hpp#L44)
 
 Validate tool arguments and report commands not implemented by the content-tool bootstrap.
 
@@ -202,7 +202,7 @@ Validate tool arguments and report commands not implemented by the content-tool 
 std::filesystem::path atlas::application::authorize_project_path(const std::filesystem::path &root, const std::filesystem::path &path)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/application/include/atlas/application/project_descriptor.hpp#L58)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/application/include/atlas/application/project_descriptor.hpp#L58)
 
 Require a descendant and reject traversal, symlinks, and reparse aliases.
 
@@ -214,7 +214,7 @@ Require a descendant and reject traversal, symlinks, and reparse aliases.
 std::filesystem::path atlas::application::authorize_project_source(const project_descriptor &project, std::string_view key, const std::filesystem::path &path)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/application/include/atlas/application/project_descriptor.hpp#L61)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/application/include/atlas/application/project_descriptor.hpp#L61)
 
 Authorize an asset path by its resolved type root, including the path from project root.
 
@@ -226,7 +226,7 @@ Authorize an asset path by its resolved type root, including the path from proje
 project_descriptor atlas::application::parse_project_descriptor(std::string_view source, const std::filesystem::path &descriptor)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/application/include/atlas/application/project_descriptor.hpp#L66)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/application/include/atlas/application/project_descriptor.hpp#L66)
 
 Validate schema, ownership, and the available filesystem metadata without writes.
 
@@ -240,7 +240,7 @@ Allow the parser to populate the layout only after validating its fields.
 project_descriptor atlas::application::load_project_descriptor(const std::filesystem::path &descriptor)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/application/include/atlas/application/project_descriptor.hpp#L69)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/application/include/atlas/application/project_descriptor.hpp#L69)
 
 Read bounded bootstrap metadata from the explicitly selected descriptor.
 

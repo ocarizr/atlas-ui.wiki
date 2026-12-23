@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/window)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/window)
 
 - [atlas::window::presentation_target](api-window-classatlas_1_1window_1_1presentation__target) (class)
 - [atlas::window::window](api-window-classatlas_1_1window_1_1window) (class)

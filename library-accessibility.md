@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/accessibility)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/accessibility)
 
 - [channel.hpp](api-accessibility-channel_8hpp) (file)
 - [atlas::accessibility::channel](api-accessibility-classatlas_1_1accessibility_1_1channel) (class)

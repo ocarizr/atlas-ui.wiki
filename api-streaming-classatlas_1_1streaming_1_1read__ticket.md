@@ -2,7 +2,7 @@
 
 [Library index](library-streaming)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/streaming/include/atlas/streaming/read_ticket.hpp#L58)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/streaming/include/atlas/streaming/read_ticket.hpp#L58)
 
 Movable observation of one accepted read. Destruction neither cancels nor waits.
 
@@ -16,7 +16,7 @@ Movable observation of one accepted read. Destruction neither cancels nor waits.
 friend struct detail::read_operation
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/streaming/include/atlas/streaming/read_ticket.hpp#L95)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/streaming/include/atlas/streaming/read_ticket.hpp#L95)
 
 
 
@@ -30,7 +30,7 @@ friend struct detail::read_operation
 atlas::streaming::read_ticket::read_ticket()=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/streaming/include/atlas/streaming/read_ticket.hpp#L61)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/streaming/include/atlas/streaming/read_ticket.hpp#L61)
 
 No associated read.
 
@@ -42,7 +42,7 @@ No associated read.
 atlas::streaming::read_ticket::read_ticket(read_ticket &&) noexcept=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/streaming/include/atlas/streaming/read_ticket.hpp#L62)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/streaming/include/atlas/streaming/read_ticket.hpp#L62)
 
 Transfer observation.
 
@@ -54,7 +54,7 @@ Transfer observation.
 read_ticket & atlas::streaming::read_ticket::operator=(read_ticket &&) noexcept=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/streaming/include/atlas/streaming/read_ticket.hpp#L63)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/streaming/include/atlas/streaming/read_ticket.hpp#L63)
 
 Replace observation.
 
@@ -66,7 +66,7 @@ Replace observation.
 atlas::streaming::read_ticket::read_ticket(const read_ticket &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/streaming/include/atlas/streaming/read_ticket.hpp#L64)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/streaming/include/atlas/streaming/read_ticket.hpp#L64)
 
 Single consumer of legacy get.
 
@@ -78,7 +78,7 @@ Single consumer of legacy get.
 read_ticket & atlas::streaming::read_ticket::operator=(const read_ticket &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/streaming/include/atlas/streaming/read_ticket.hpp#L65)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/streaming/include/atlas/streaming/read_ticket.hpp#L65)
 
 Transfer explicitly.
 
@@ -90,7 +90,7 @@ Transfer explicitly.
 bool atlas::streaming::read_ticket::valid() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/streaming/include/atlas/streaming/read_ticket.hpp#L68)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/streaming/include/atlas/streaming/read_ticket.hpp#L68)
 
 Whether this ticket refers to an accepted read.
 
@@ -102,7 +102,7 @@ Whether this ticket refers to an accepted read.
 bool atlas::streaming::read_ticket::ready() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/streaming/include/atlas/streaming/read_ticket.hpp#L74)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/streaming/include/atlas/streaming/read_ticket.hpp#L74)
 
 Observe completion without waiting, including from workers.
 
@@ -114,7 +114,7 @@ Observe completion without waiting, including from workers.
 std::optional< read_outcome > atlas::streaming::read_ticket::poll() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/streaming/include/atlas/streaming/read_ticket.hpp#L76)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/streaming/include/atlas/streaming/read_ticket.hpp#L76)
 
 Observe the published outcome without blocking. Empty while pending or invalid.
 
@@ -126,7 +126,7 @@ Observe the published outcome without blocking. Empty while pending or invalid.
 read_outcome atlas::streaming::read_ticket::wait() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/streaming/include/atlas/streaming/read_ticket.hpp#L78)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/streaming/include/atlas/streaming/read_ticket.hpp#L78)
 
 Coordinator-only repeatable observation. Rejects job contexts even if ready.
 
@@ -138,7 +138,7 @@ Coordinator-only repeatable observation. Rejects job contexts even if ready.
 bool atlas::streaming::read_ticket::wait_for(std::chrono::milliseconds timeout) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/streaming/include/atlas/streaming/read_ticket.hpp#L80)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/streaming/include/atlas/streaming/read_ticket.hpp#L80)
 
 Coordinator-only bounded wait. False for timeout or an empty ticket.
 
@@ -150,7 +150,7 @@ Coordinator-only bounded wait. False for timeout or an empty ticket.
 read_outcome atlas::streaming::read_ticket::get()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/streaming/include/atlas/streaming/read_ticket.hpp#L82)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/streaming/include/atlas/streaming/read_ticket.hpp#L82)
 
 Consume the ticket on a coordinator, propagating legacy delivery exceptions only.
 
@@ -164,7 +164,7 @@ bool atlas::streaming::read_ticket::then(Observer observer) const
 requires (std::is_nothrow_invocable_v<Observer&, read_outcome> && std::same_as<std::invoke_result_t<Observer&, read_outcome>, void>)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/streaming/include/atlas/streaming/read_ticket.hpp#L89)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/streaming/include/atlas/streaming/read_ticket.hpp#L89)
 
 Register one nonblocking notification, invoked inline if already retired.
 

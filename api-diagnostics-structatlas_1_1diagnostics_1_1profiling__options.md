@@ -2,7 +2,7 @@
 
 [Library index](library-diagnostics)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L22)
 
 Capture enablement, event/string capacity and exported process identity.
 
@@ -16,7 +16,7 @@ Capture enablement, event/string capacity and exported process identity.
 bool atlas::diagnostics::profiling_options::enabled {true}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L25)
 
 Whether explicitly invoked profiling operations retain events.
 
@@ -28,7 +28,7 @@ Whether explicitly invoked profiling operations retain events.
 std::size_t atlas::diagnostics::profiling_options::max_events {65536}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L27)
 
 Maximum retained profiling events; new events beyond it are counted as dropped.
 
@@ -40,7 +40,7 @@ Maximum retained profiling events; new events beyond it are counted as dropped.
 std::size_t atlas::diagnostics::profiling_options::max_string_bytes {std::size_t{8} * 1024 * 1024}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L29)
 
 Maximum retained profiling label/result bytes across admitted events.
 
@@ -52,7 +52,7 @@ Maximum retained profiling label/result bytes across admitted events.
 std::uint32_t atlas::diagnostics::profiling_options::process_id {1}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L31)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L31)
 
 Explicit process identity written into Chrome trace events.
 

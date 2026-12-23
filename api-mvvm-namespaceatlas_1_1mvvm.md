@@ -2,7 +2,7 @@
 
 [Library index](library-mvvm)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/mvvm/include/atlas/mvvm/collection.hpp#L7)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/mvvm/include/atlas/mvvm/collection.hpp#L7)
 
 
 
@@ -66,7 +66,7 @@
 collection_change_kind
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/mvvm/include/atlas/mvvm/collection.hpp#L52)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/mvvm/include/atlas/mvvm/collection.hpp#L52)
 
 Ordered structural and typed item change events.
 
@@ -108,7 +108,7 @@ One typed field changed; equal writes are suppressed.
 value_type
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/mvvm/include/atlas/mvvm/schema.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/mvvm/include/atlas/mvvm/schema.hpp#L18)
 
 Closed scalar vocabulary with explicit serialization and binding conversions.
 
@@ -144,7 +144,7 @@ Owned UTF-8 text.
 notification_kind
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/mvvm/include/atlas/mvvm/view_model.hpp#L10)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/mvvm/include/atlas/mvvm/view_model.hpp#L10)
 
 Notifications use independent action/event namespaces.
 
@@ -180,7 +180,7 @@ Atomic ordered collection transaction.
 update_kind
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/mvvm/include/atlas/mvvm/view_model.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/mvvm/include/atlas/mvvm/view_model.hpp#L30)
 
 Unique serial mutation owner.
 
@@ -214,7 +214,7 @@ Checked finite numeric delta.
 using atlas::mvvm::value = std::variant<bool, std::int64_t, double, std::string>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/mvvm/include/atlas/mvvm/schema.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/mvvm/include/atlas/mvvm/schema.hpp#L25)
 
 Owned boundary value.
 
@@ -228,7 +228,7 @@ Owned boundary value.
 std::optional< std::size_t > atlas::mvvm::invalid_text_byte(std::string_view text) noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/mvvm/include/atlas/mvvm/schema.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/mvvm/include/atlas/mvvm/schema.hpp#L27)
 
 Locate the first malformed UTF-8 or XML-forbidden byte without allocating.
 
@@ -240,7 +240,7 @@ Locate the first malformed UTF-8 or XML-forbidden byte without allocating.
 void atlas::mvvm::validate_text(std::string_view text, std::size_t max_bytes)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/mvvm/include/atlas/mvvm/schema.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/mvvm/include/atlas/mvvm/schema.hpp#L28)
 
 Checked UTF-8/XML text.
 
@@ -252,7 +252,7 @@ Checked UTF-8/XML text.
 value_type atlas::mvvm::type_of(const value &data) noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/mvvm/include/atlas/mvvm/schema.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/mvvm/include/atlas/mvvm/schema.hpp#L29)
 
 Stable variant-to-schema type mapping.
 
@@ -264,7 +264,7 @@ Stable variant-to-schema type mapping.
 schema atlas::mvvm::compile(const definition &source, schema_limits limits={}, const diagnostics::services &destinations={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/mvvm/include/atlas/mvvm/schema.hpp#L165)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/mvvm/include/atlas/mvvm/schema.hpp#L165)
 
 Copy and validate authored/generated definitions into immutable metadata.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-application)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/application/include/atlas/application/bundle_settings.hpp#L13)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/application/include/atlas/application/bundle_settings.hpp#L13)
 
 Public packaging policy associated with a project.
 
@@ -16,7 +16,7 @@ Public packaging policy associated with a project.
 asset_crypto::suite atlas::application::bundle_settings::algorithm = asset_crypto::suite::none
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/application/include/atlas/application/bundle_settings.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/application/include/atlas/application/bundle_settings.hpp#L16)
 
 Required package-wide authenticated encryption suite.
 
@@ -28,7 +28,7 @@ Required package-wide authenticated encryption suite.
 asset_crypto::key_id atlas::application::bundle_settings::default_key {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/application/include/atlas/application/bundle_settings.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/application/include/atlas/application/bundle_settings.hpp#L18)
 
 Default immutable credential version.
 
@@ -40,7 +40,7 @@ Default immutable credential version.
 std::map<assets::asset_type, asset_crypto::key_id> atlas::application::bundle_settings::type_keys {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/application/include/atlas/application/bundle_settings.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/application/include/atlas/application/bundle_settings.hpp#L20)
 
 Optional credential version overrides by authored asset type.
 
@@ -54,7 +54,7 @@ Optional credential version overrides by authored asset type.
 bool atlas::application::bundle_settings::operator==(const bundle_settings &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/application/include/atlas/application/bundle_settings.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/application/include/atlas/application/bundle_settings.hpp#L22)
 
 Compare all persisted policy fields.
 

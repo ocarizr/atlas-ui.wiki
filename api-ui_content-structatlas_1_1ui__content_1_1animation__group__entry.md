@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/ui_content/include/atlas/ui_content/animation.hpp#L112)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/ui_content/include/atlas/ui_content/animation.hpp#L112)
 
 One reusable clip with its own options within a timed group.
 
@@ -16,7 +16,7 @@ One reusable clip with its own options within a timed group.
 const animation_clip& atlas::ui_content::animation_group_entry::clip
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/ui_content/include/atlas/ui_content/animation.hpp#L114)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/ui_content/include/atlas/ui_content/animation.hpp#L114)
 
 Borrowed during group admission.
 
@@ -28,7 +28,7 @@ Borrowed during group admission.
 animation_options atlas::ui_content::animation_group_entry::options {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/ui_content/include/atlas/ui_content/animation.hpp#L115)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/ui_content/include/atlas/ui_content/animation.hpp#L115)
 
 In parallel groups the delay can stagger entry.
 

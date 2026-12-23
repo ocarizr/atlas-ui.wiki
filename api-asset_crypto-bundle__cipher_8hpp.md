@@ -2,7 +2,7 @@
 
 [Library index](library-asset_crypto)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L1)
 
 Portable authenticated encryption for independent bundle extents.
 

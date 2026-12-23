@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/ui/include/atlas/ui/layout_slot.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/ui/include/atlas/ui/layout_slot.hpp#L29)
 
 Placement belongs to the parent-child relationship, not the child's panel type.
 
@@ -16,7 +16,7 @@ Placement belongs to the parent-child relationship, not the child's panel type.
 canvas_axis atlas::ui::canvas_slot::horizontal {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/ui/include/atlas/ui/layout_slot.hpp#L31)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/ui/include/atlas/ui/layout_slot.hpp#L31)
 
 Defaults to desired size at the content's left edge.
 
@@ -28,7 +28,7 @@ Defaults to desired size at the content's left edge.
 canvas_axis atlas::ui::canvas_slot::vertical {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/ui/include/atlas/ui/layout_slot.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/ui/include/atlas/ui/layout_slot.hpp#L32)
 
 Defaults to desired size at the content's top edge.
 
@@ -42,7 +42,7 @@ Defaults to desired size at the content's top edge.
 bool atlas::ui::canvas_slot::operator==(const canvas_slot &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/ui/include/atlas/ui/layout_slot.hpp#L33)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/ui/include/atlas/ui/layout_slot.hpp#L33)
 
 Compare both axes.
 

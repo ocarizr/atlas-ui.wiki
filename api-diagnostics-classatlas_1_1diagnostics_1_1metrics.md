@@ -2,7 +2,7 @@
 
 [Library index](library-diagnostics)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L108)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L108)
 
 Explicit thread-safe counter/gauge registry; no sampling or telemetry transport starts automatically.
 
@@ -18,7 +18,7 @@ No metrics are sampled or transmitted automatically. Snapshots are cumulative an
 atlas::diagnostics::metrics::metrics(metrics_options options={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L115)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L115)
 
 Create an empty bounded numeric registry; observations and reporting are explicit caller operations.
 
@@ -32,7 +32,7 @@ Create an empty bounded numeric registry; observations and reporting are explici
 atlas::diagnostics::metrics::~metrics()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L117)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L117)
 
 Release metrics resources and complete its scoped cleanup.
 
@@ -44,7 +44,7 @@ Release metrics resources and complete its scoped cleanup.
 atlas::diagnostics::metrics::metrics(const metrics &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L120)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L120)
 
 Create an empty bounded numeric registry; observations and reporting are explicit caller operations.
 
@@ -56,7 +56,7 @@ Create an empty bounded numeric registry; observations and reporting are explici
 metrics & atlas::diagnostics::metrics::operator=(const metrics &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L122)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L122)
 
 Disable copy construction/assignment to preserve unique lifecycle ownership.
 
@@ -68,7 +68,7 @@ Disable copy construction/assignment to preserve unique lifecycle ownership.
 bool atlas::diagnostics::metrics::increment(std::string_view name, double amount=1, const metric_attributes &attributes={}) noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L124)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L124)
 
 Counter increments must be finite and nonnegative; gauges accept finite values.
 
@@ -80,7 +80,7 @@ Counter increments must be finite and nonnegative; gauges accept finite values.
 bool atlas::diagnostics::metrics::set(std::string_view name, double value, const metric_attributes &attributes={}) noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L132)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L132)
 
 Replace a gauge with a finite value while preserving stable instrument kind per name.
 
@@ -98,7 +98,7 @@ Replace a gauge with a finite value while preserving stable instrument kind per 
 metric_snapshot atlas::diagnostics::metrics::snapshot() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L135)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L135)
 
 Owning, cumulative snapshot; may throw on allocation failure. Does not reset values.
 
@@ -110,7 +110,7 @@ Owning, cumulative snapshot; may throw on allocation failure. Does not reset val
 metrics_statistics atlas::diagnostics::metrics::statistics() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L137)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L137)
 
 Return an observational snapshot of this instance's counters without resetting them.
 
@@ -122,7 +122,7 @@ Return an observational snapshot of this instance's counters without resetting t
 bool atlas::diagnostics::metrics::report(metrics_output &output) noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L139)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/diagnostics/include/atlas/diagnostics/metrics.hpp#L139)
 
 Synchronous explicit delivery outside collection locks, on the calling thread.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/ui_content/include/atlas/ui_content/prepared.hpp#L63)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/ui_content/include/atlas/ui_content/prepared.hpp#L63)
 
 Dependency contract for one distinct separately prepared screen.
 
@@ -16,7 +16,7 @@ Dependency contract for one distinct separately prepared screen.
 assets::asset_ref atlas::ui_content::prepared_flow_screen::source
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/ui_content/include/atlas/ui_content/prepared.hpp#L65)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/ui_content/include/atlas/ui_content/prepared.hpp#L65)
 
 Stable UI asset identity.
 
@@ -28,7 +28,7 @@ Stable UI asset identity.
 std::vector<prepared_dependency> atlas::ui_content::prepared_flow_screen::dependencies
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/ui_content/include/atlas/ui_content/prepared.hpp#L66)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/ui_content/include/atlas/ui_content/prepared.hpp#L66)
 
 Exact closure of its prepared UI record.
 

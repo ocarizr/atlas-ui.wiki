@@ -7,7 +7,7 @@ template <class packet>
 struct atlas::render_host::frame_channel
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/render_host/include/atlas/render_host/render_loop.hpp#L107)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/render_host/include/atlas/render_host/render_loop.hpp#L107)
 
 One immutable CPU packet type per queue, factory and handler.
 
@@ -29,7 +29,7 @@ Producers and consumers agree on the packet before any frame is admitted.
 using atlas::render_host::frame_channel< packet >::factory = std::function<std::unique_ptr<handler>()>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/render_host/include/atlas/render_host/render_loop.hpp#L133)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/render_host/include/atlas/render_host/render_loop.hpp#L133)
 
 Runs on the render thread.
 

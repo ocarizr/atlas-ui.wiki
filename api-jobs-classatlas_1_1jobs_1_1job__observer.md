@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/jobs/include/atlas/jobs/job_observer.hpp#L56)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/jobs/include/atlas/jobs/job_observer.hpp#L56)
 
 Borrowed metadata is valid for this call only. Implementations must not throw, block on external work, wait on jobs, or retain borrowed views.
 
@@ -16,7 +16,7 @@ Borrowed metadata is valid for this call only. Implementations must not throw, b
 virtual atlas::jobs::job_observer::~job_observer()=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/jobs/include/atlas/jobs/job_observer.hpp#L60)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/jobs/include/atlas/jobs/job_observer.hpp#L60)
 
 Release job observer resources and complete its scoped cleanup.
 
@@ -28,7 +28,7 @@ Release job observer resources and complete its scoped cleanup.
 virtual void atlas::jobs::job_observer::completed(const task_event &event) noexcept=0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/jobs/include/atlas/jobs/job_observer.hpp#L65)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/jobs/include/atlas/jobs/job_observer.hpp#L65)
 
 Observe terminal direct-task metadata; never wait on the scheduler or perform external I/O here.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/jobs/include/atlas/jobs/job_observer.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/jobs/include/atlas/jobs/job_observer.hpp#L20)
 
 Borrowed immutable terminal metadata delivered after source completion publication.
 
@@ -16,7 +16,7 @@ Borrowed immutable terminal metadata delivered after source completion publicati
 std::uint64_t atlas::jobs::task_event::id
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/jobs/include/atlas/jobs/job_observer.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/jobs/include/atlas/jobs/job_observer.hpp#L23)
 
 Runtime-local task identity used for diagnostic correlation.
 
@@ -28,7 +28,7 @@ Runtime-local task identity used for diagnostic correlation.
 std::uint64_t atlas::jobs::task_event::parent_id
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/jobs/include/atlas/jobs/job_observer.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/jobs/include/atlas/jobs/job_observer.hpp#L25)
 
 Runtime-local parent identity; zero identifies an independent root.
 
@@ -40,7 +40,7 @@ Runtime-local parent identity; zero identifies an independent root.
 std::string_view atlas::jobs::task_event::name
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/jobs/include/atlas/jobs/job_observer.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/jobs/include/atlas/jobs/job_observer.hpp#L27)
 
 Borrowed task name valid only during the observer call.
 
@@ -52,7 +52,7 @@ Borrowed task name valid only during the observer call.
 std::string_view atlas::jobs::task_event::category
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/jobs/include/atlas/jobs/job_observer.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/jobs/include/atlas/jobs/job_observer.hpp#L29)
 
 Borrowed diagnostic category valid only during the observer call.
 
@@ -64,7 +64,7 @@ Borrowed diagnostic category valid only during the observer call.
 job_status atlas::jobs::task_event::status
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/jobs/include/atlas/jobs/job_observer.hpp#L31)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/jobs/include/atlas/jobs/job_observer.hpp#L31)
 
 Immutable terminal source result, already published before observation begins.
 
@@ -76,7 +76,7 @@ Immutable terminal source result, already published before observation begins.
 job_priority atlas::jobs::task_event::priority
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/jobs/include/atlas/jobs/job_observer.hpp#L33)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/jobs/include/atlas/jobs/job_observer.hpp#L33)
 
 Effective weighted dispatch class; it does not imply callback preemption.
 
@@ -88,7 +88,7 @@ Effective weighted dispatch class; it does not imply callback preemption.
 std::thread::id atlas::jobs::task_event::execution_thread
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/jobs/include/atlas/jobs/job_observer.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/jobs/include/atlas/jobs/job_observer.hpp#L35)
 
 Original callback execution thread, even when another worker finishes its join.
 
@@ -100,7 +100,7 @@ Original callback execution thread, even when another worker finishes its join.
 bool atlas::jobs::task_event::body_executed
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/jobs/include/atlas/jobs/job_observer.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/jobs/include/atlas/jobs/job_observer.hpp#L37)
 
 False for skipped, undispatched cancelled or abandoned notification bodies.
 
@@ -112,7 +112,7 @@ False for skipped, undispatched cancelled or abandoned notification bodies.
 std::chrono::steady_clock::time_point atlas::jobs::task_event::submitted
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/jobs/include/atlas/jobs/job_observer.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/jobs/include/atlas/jobs/job_observer.hpp#L39)
 
 Steady-clock admission timestamp used for latency metadata.
 
@@ -124,7 +124,7 @@ Steady-clock admission timestamp used for latency metadata.
 std::chrono::steady_clock::time_point atlas::jobs::task_event::queued
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/jobs/include/atlas/jobs/job_observer.hpp#L41)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/jobs/include/atlas/jobs/job_observer.hpp#L41)
 
 Time the task became eligible for dispatch.
 
@@ -136,7 +136,7 @@ Time the task became eligible for dispatch.
 std::chrono::steady_clock::time_point atlas::jobs::task_event::started
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/jobs/include/atlas/jobs/job_observer.hpp#L43)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/jobs/include/atlas/jobs/job_observer.hpp#L43)
 
 Time its body began executing, if dispatched.
 
@@ -148,7 +148,7 @@ Time its body began executing, if dispatched.
 std::chrono::steady_clock::time_point atlas::jobs::task_event::body_finished
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/jobs/include/atlas/jobs/job_observer.hpp#L45)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/jobs/include/atlas/jobs/job_observer.hpp#L45)
 
 Time its body returned, before joining any remaining children.
 
@@ -160,7 +160,7 @@ Time its body returned, before joining any remaining children.
 std::chrono::steady_clock::time_point atlas::jobs::task_event::completed
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/jobs/include/atlas/jobs/job_observer.hpp#L47)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/jobs/include/atlas/jobs/job_observer.hpp#L47)
 
 Time the terminal task result was published.
 
@@ -172,7 +172,7 @@ Time the terminal task result was published.
 std::exception_ptr atlas::jobs::task_event::exception
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/jobs/include/atlas/jobs/job_observer.hpp#L49)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/jobs/include/atlas/jobs/job_observer.hpp#L49)
 
 Original immutable failure carried by terminal task observation.
 
@@ -184,7 +184,7 @@ Original immutable failure carried by terminal task observation.
 std::optional<job_failure> atlas::jobs::task_event::failure {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/jobs/include/atlas/jobs/job_observer.hpp#L51)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/jobs/include/atlas/jobs/job_observer.hpp#L51)
 
 Numeric source cause, independent of legacy exceptions.
 

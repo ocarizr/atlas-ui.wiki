@@ -2,7 +2,7 @@
 
 [Library index](library-diagnostics)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/diagnostics/include/atlas/diagnostics/emergency.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/diagnostics/include/atlas/diagnostics/emergency.hpp#L32)
 
 Independently sampled lifetime losses.
 
@@ -16,7 +16,7 @@ Independently sampled lifetime losses.
 std::uint64_t atlas::diagnostics::emergency_statistics::dropped
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/diagnostics/include/atlas/diagnostics/emergency.hpp#L34)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/diagnostics/include/atlas/diagnostics/emergency.hpp#L34)
 
 Disabled, busy, full or closed at admission.
 
@@ -28,7 +28,7 @@ Disabled, busy, full or closed at admission.
 std::uint64_t atlas::diagnostics::emergency_statistics::sink_failures
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/diagnostics/include/atlas/diagnostics/emergency.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/diagnostics/include/atlas/diagnostics/emergency.hpp#L35)
 
 Admitted records declined by the output.
 

@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/ui_content)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/ui_content)
 
 - [animation.hpp](api-ui_content-animation_8hpp) (file)
 - [atlas::ui_content::entry_context](api-ui_content-classatlas_1_1ui__content_1_1entry__context) (class)
@@ -18,6 +18,7 @@
 - [generation_document.hpp](api-ui_content-generation__document_8hpp) (file)
 - [instance.hpp](api-ui_content-instance_8hpp) (file)
 - [item_generation.hpp](api-ui_content-item__generation_8hpp) (file)
+- [link_validation.hpp](api-ui_content-link__validation_8hpp) (file)
 - [material.hpp](api-ui_content-material_8hpp) (file)
 - [atlas](api-ui_content-namespaceatlas) (namespace)
 - [atlas::ui_content](api-ui_content-namespaceatlas_1_1ui__content) (namespace)
@@ -68,6 +69,7 @@
 - [atlas::ui_content::immutable_collection_source](api-ui_content-structatlas_1_1ui__content_1_1immutable__collection__source) (struct)
 - [atlas::ui_content::item_context_definition](api-ui_content-structatlas_1_1ui__content_1_1item__context__definition) (struct)
 - [atlas::ui_content::item_property_binding](api-ui_content-structatlas_1_1ui__content_1_1item__property__binding) (struct)
+- [atlas::ui_content::link_error](api-ui_content-structatlas_1_1ui__content_1_1link__error) (struct)
 - [atlas::ui_content::material_edit](api-ui_content-structatlas_1_1ui__content_1_1material__edit) (struct)
 - [atlas::ui_content::material_instance](api-ui_content-structatlas_1_1ui__content_1_1material__instance) (struct)
 - [atlas::ui_content::material_shader_source](api-ui_content-structatlas_1_1ui__content_1_1material__shader__source) (struct)

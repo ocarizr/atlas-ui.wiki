@@ -2,7 +2,7 @@
 
 [Library index](library-streaming)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L27)
 
 
 
@@ -60,7 +60,7 @@
 storage_errc
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/streaming/include/atlas/streaming/bootstrap.hpp#L21)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/streaming/include/atlas/streaming/bootstrap.hpp#L21)
 
 Storage errors reported before parsing any application metadata.
 
@@ -120,7 +120,7 @@ A filesystem operation failed.
 read_errc
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/streaming/include/atlas/streaming/read_ticket.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/streaming/include/atlas/streaming/read_ticket.hpp#L15)
 
 Acquisition failures, independent of whether the consumer accepted the result.
 
@@ -186,7 +186,7 @@ Unexpected copy failure.
 delivery_status
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/streaming/include/atlas/streaming/read_ticket.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/streaming/include/atlas/streaming/read_ticket.hpp#L29)
 
 Terminal state of the accepted delivery.
 
@@ -224,7 +224,7 @@ No accepted read is associated with this handle.
 using atlas::streaming::asset_bytes = std::pmr::vector<std::uint8_t>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L30)
 
 Owned contiguous bytes delivered immutably by the streamer.
 
@@ -236,7 +236,7 @@ Owned contiguous bytes delivered immutably by the streamer.
 using atlas::streaming::asset_source = std::variant<memory_asset, loose_file_asset, file_snapshot>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L92)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L92)
 
 Registered memory, live path or captured file generation.
 
@@ -248,7 +248,7 @@ Registered memory, live path or captured file generation.
 using atlas::streaming::asset_catalog = std::unordered_map<std::string, asset_source>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L94)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L94)
 
 Immutable logical asset-ID to registered source mapping.
 
@@ -260,7 +260,7 @@ Immutable logical asset-ID to registered source mapping.
 using atlas::streaming::read_result = std::variant<std::shared_ptr<const asset_bytes>, read_failure>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L198)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L198)
 
 Owned immutable exact bytes or the acquisition failure.
 
@@ -272,7 +272,7 @@ Owned immutable exact bytes or the acquisition failure.
 using atlas::streaming::read_completion = completion_callback<read_result>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L200)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/streaming/include/atlas/streaming/asset_streamer.hpp#L200)
 
 Ready-result callback executed as CPU work; it must not block on another read.
 
@@ -284,7 +284,7 @@ Ready-result callback executed as CPU work; it must not block on another read.
 using atlas::streaming::typed_read_completion = completion_callback<read_stamp, read_result>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L95)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L95)
 
 Ready callback owns its result and carries the generation to the publication owner.
 
@@ -298,7 +298,7 @@ Ready callback owns its result and carries the generation to the publication own
 result< std::string, storage_errc > atlas::streaming::read_bootstrap(const std::filesystem::path &path, std::size_t limit)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/streaming/include/atlas/streaming/bootstrap.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/streaming/include/atlas/streaming/bootstrap.hpp#L35)
 
 Read a pre-authorized descriptor before a mount exists, capped at 64 KiB.
 
@@ -312,7 +312,7 @@ The composition root owns path authorization and optional-file policy.
 std::shared_ptr< const asset_bytes > atlas::streaming::read_for_setup(asset_streamer &storage, read_request request)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/streaming/include/atlas/streaming/bootstrap.hpp#L40)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/streaming/include/atlas/streaming/bootstrap.hpp#L40)
 
 Join a registered read during setup, before any consumer can borrow a worker stack.
 
@@ -326,7 +326,7 @@ Retain the charged bytes on success. Propagate legacy errors on the coordinator.
 result< void, storage_errc > atlas::streaming::export_profile(const std::filesystem::path &path, const diagnostics::profiler &profile, const std::stop_token &cancellation={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/streaming/include/atlas/streaming/bootstrap.hpp#L45)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/streaming/include/atlas/streaming/bootstrap.hpp#L45)
 
 Export one drained capture. Cancellation is honored until the destination is opened.
 
@@ -340,7 +340,7 @@ Success includes closing the stream. No durable flush or rotation is implied.
 storage_mount atlas::streaming::prepare_loose_mount(const assets::catalog &catalog, std::span< const source_root > roots, const diagnostics::services &sinks={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L58)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/streaming/include/atlas/streaming/catalog_streamer.hpp#L58)
 
 Validate canonical containment and logical lengths before registering loose files.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/ui/include/atlas/ui/virtual_source.hpp#L58)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/ui/include/atlas/ui/virtual_source.hpp#L58)
 
 Authoritative data supplied after measuring or loading application metadata.
 
@@ -16,7 +16,7 @@ Authoritative data supplied after measuring or loading application metadata.
 item_key atlas::ui::item_description::key = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/ui/include/atlas/ui/virtual_source.hpp#L60)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/ui/include/atlas/ui/virtual_source.hpp#L60)
 
 Unique nonzero identity, retained across insertion/reorder.
 
@@ -28,7 +28,7 @@ Unique nonzero identity, retained across insertion/reorder.
 float atlas::ui::item_description::height = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/ui/include/atlas/ui/virtual_source.hpp#L61)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/ui/include/atlas/ui/virtual_source.hpp#L61)
 
 Exact positive height, including row decoration.
 
@@ -40,7 +40,7 @@ Exact positive height, including row decoration.
 std::uint64_t atlas::ui::item_description::revision = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/ui/include/atlas/ui/virtual_source.hpp#L62)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/ui/include/atlas/ui/virtual_source.hpp#L62)
 
 Binding revision, independent of position.
 

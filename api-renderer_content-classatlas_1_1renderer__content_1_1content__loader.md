@@ -2,7 +2,7 @@
 
 [Library index](library-renderer_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L85)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L85)
 
 Stateless consumer orchestration; streamer and its application pool outlive accepted work.
 
@@ -16,7 +16,7 @@ Stateless consumer orchestration; streamer and its application pool outlive acce
 atlas::renderer_content::content_loader::content_loader(streaming::asset_streamer &streamer, std::shared_ptr< const image_decoder > decoder, std::shared_ptr< std::pmr::memory_resource > memory={}, diagnostics::services destinations={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L88)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L88)
 
 Borrow storage and retain reentrant decode/allocator services.
 
@@ -28,7 +28,7 @@ Borrow storage and retain reentrant decode/allocator services.
 image_request atlas::renderer_content::content_loader::read_image(streaming::read_request request, image_limits limits={}, jobs::job_priority priority=jobs::job_priority::background)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L93)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L93)
 
 Admit one bounded image decode on ready delivery.
 
@@ -40,7 +40,7 @@ Admit one bounded image decode on ready delivery.
 shader_request atlas::renderer_content::content_loader::read_shader(streaming::read_request request, jobs::job_priority priority=jobs::job_priority::background)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L98)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L98)
 
 Read at most 1 MiB of trusted HLSL without resolving file includes.
 

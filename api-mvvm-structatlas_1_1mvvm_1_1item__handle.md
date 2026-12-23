@@ -2,7 +2,7 @@
 
 [Library index](library-mvvm)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/mvvm/include/atlas/mvvm/collection.hpp#L10)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/mvvm/include/atlas/mvvm/collection.hpp#L10)
 
 Instance-bound item identity; removal and reinsertion never reuse a generation.
 
@@ -16,7 +16,7 @@ Instance-bound item identity; removal and reinsertion never reuse a generation.
 std::uint64_t atlas::mvvm::item_handle::instance = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/mvvm/include/atlas/mvvm/collection.hpp#L12)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/mvvm/include/atlas/mvvm/collection.hpp#L12)
 
 Unique mutable model owner.
 
@@ -28,7 +28,7 @@ Unique mutable model owner.
 collection_handle atlas::mvvm::item_handle::collection {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/mvvm/include/atlas/mvvm/collection.hpp#L13)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/mvvm/include/atlas/mvvm/collection.hpp#L13)
 
 Fixed item layout.
 
@@ -40,7 +40,7 @@ Fixed item layout.
 std::uint64_t atlas::mvvm::item_handle::key = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/mvvm/include/atlas/mvvm/collection.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/mvvm/include/atlas/mvvm/collection.hpp#L14)
 
 Application key, independent of ordered position.
 
@@ -52,7 +52,7 @@ Application key, independent of ordered position.
 std::uint64_t atlas::mvvm::item_handle::generation = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/mvvm/include/atlas/mvvm/collection.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/mvvm/include/atlas/mvvm/collection.hpp#L15)
 
 Nonreused insertion generation.
 
@@ -66,7 +66,7 @@ Nonreused insertion generation.
 bool atlas::mvvm::item_handle::operator==(const item_handle &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/mvvm/include/atlas/mvvm/collection.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/mvvm/include/atlas/mvvm/collection.hpp#L16)
 
 Full identity.
 

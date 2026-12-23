@@ -2,7 +2,7 @@
 
 [Library index](library-memory)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/memory/include/atlas/memory/reservation.hpp#L36)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/memory/include/atlas/memory/reservation.hpp#L36)
 
 Exclusive access to raw bytes until destruction, transferable across threads.
 
@@ -16,7 +16,7 @@ Exclusive access to raw bytes until destruction, transferable across threads.
 atlas::memory::reservation::reservation(reservation &&other) noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/memory/include/atlas/memory/reservation.hpp#L50)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/memory/include/atlas/memory/reservation.hpp#L50)
 
 Leave the source empty and unable to release a subsequent admission.
 
@@ -28,7 +28,7 @@ Leave the source empty and unable to release a subsequent admission.
 atlas::memory::reservation::~reservation()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/memory/include/atlas/memory/reservation.hpp#L56)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/memory/include/atlas/memory/reservation.hpp#L56)
 
 Return the entire buffer after its last use.
 
@@ -40,7 +40,7 @@ Return the entire buffer after its last use.
 std::span< std::byte > atlas::memory::reservation::bytes() &noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/aca1b5f574197b2fb43279e005b9ce14d2e00c93/libs/memory/include/atlas/memory/reservation.hpp#L65)
+[Source](https://github.com/ocarizr/atlas-ui/blob/bb41a24acfd6404bda3564e9be620c2fd1287f38/libs/memory/include/atlas/memory/reservation.hpp#L65)
 
 Borrow bytes only while the owning reservation is alive.
 
