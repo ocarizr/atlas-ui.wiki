@@ -2,7 +2,7 @@
 
 [Library index](library-editor_flow)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/editor_flow/include/atlas/editor_flow/session.hpp#L66)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/editor_flow/include/atlas/editor_flow/session.hpp#L66)
 
 One immutable authored revision supports cheap history transfer.
 
@@ -16,7 +16,7 @@ One immutable authored revision supports cheap history transfer.
 std::shared_ptr<const document> atlas::editor_flow::session::revision_state::source
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/editor_flow/include/atlas/editor_flow/session.hpp#L68)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/editor_flow/include/atlas/editor_flow/session.hpp#L68)
 
 Never shared mutably with a caller.
 
@@ -28,7 +28,7 @@ Never shared mutably with a caller.
 std::uint64_t atlas::editor_flow::session::revision_state::id
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/editor_flow/include/atlas/editor_flow/session.hpp#L69)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/editor_flow/include/atlas/editor_flow/session.hpp#L69)
 
 Monotonic allocation, never reused by divergent edits.
 

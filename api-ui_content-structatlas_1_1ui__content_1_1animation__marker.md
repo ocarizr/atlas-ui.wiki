@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui_content/include/atlas/ui_content/animation.hpp#L53)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui_content/include/atlas/ui_content/animation.hpp#L53)
 
 A typed notification key relative to the clip start.
 
@@ -16,7 +16,7 @@ A typed notification key relative to the clip start.
 animation_time atlas::ui_content::animation_marker::time
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui_content/include/atlas/ui_content/animation.hpp#L55)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui_content/include/atlas/ui_content/animation.hpp#L55)
 
 Crossed during playback, silent during seek.
 
@@ -28,7 +28,7 @@ Crossed during playback, silent during seek.
 std::uint32_t atlas::ui_content::animation_marker::id
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui_content/include/atlas/ui_content/animation.hpp#L56)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui_content/include/atlas/ui_content/animation.hpp#L56)
 
 Nonzero application-defined marker identity.
 
@@ -40,7 +40,7 @@ Nonzero application-defined marker identity.
 std::string atlas::ui_content::animation_marker::name {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui_content/include/atlas/ui_content/animation.hpp#L57)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui_content/include/atlas/ui_content/animation.hpp#L57)
 
 Authored cue or handler name.
 
@@ -52,7 +52,7 @@ Authored cue or handler name.
 animation_event_target atlas::ui_content::animation_marker::target = animation_event_target::cue
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui_content/include/atlas/ui_content/animation.hpp#L58)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui_content/include/atlas/ui_content/animation.hpp#L58)
 
 Owner routing policy.
 

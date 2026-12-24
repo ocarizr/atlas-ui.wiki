@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui/include/atlas/ui/input_session.hpp#L126)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/input_session.hpp#L126)
 
 Retained adapter for native behavior and future Lua dispatch.
 
@@ -16,7 +16,7 @@ Retained adapter for native behavior and future Lua dispatch.
 virtual atlas::ui::input_handler::~input_handler()=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui/include/atlas/ui/input_session.hpp#L129)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/input_session.hpp#L129)
 
 Retained through callback/cleanup delivery.
 
@@ -28,7 +28,7 @@ Retained through callback/cleanup delivery.
 virtual event_response atlas::ui::input_handler::on_event(const routed_event &event, command_buffer &commands)=0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui/include/atlas/ui/input_session.hpp#L131)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/input_session.hpp#L131)
 
 Produce bounded commands; heavy work belongs to later joined phases.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-input)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/input/include/atlas/input/events.hpp#L51)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/input/include/atlas/input/events.hpp#L51)
 
 
 
@@ -16,7 +16,7 @@
 std::uint32_t atlas::input::pointer_control::primary = 1
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/input/include/atlas/input/events.hpp#L53)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/input/include/atlas/input/events.hpp#L53)
 
 Primary button control.
 
@@ -28,7 +28,7 @@ Primary button control.
 std::uint32_t atlas::input::pointer_control::position = 2
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/input/include/atlas/input/events.hpp#L54)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/input/include/atlas/input/events.hpp#L54)
 
 Absolute position vector.
 
@@ -40,7 +40,7 @@ Absolute position vector.
 std::uint32_t atlas::input::pointer_control::wheel = 3
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/input/include/atlas/input/events.hpp#L55)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/input/include/atlas/input/events.hpp#L55)
 
 Transient two-axis wheel, never a held control.
 
@@ -52,7 +52,7 @@ Transient two-axis wheel, never a held control.
 std::uint32_t atlas::input::pointer_control::secondary = 4
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/input/include/atlas/input/events.hpp#L56)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/input/include/atlas/input/events.hpp#L56)
 
 Secondary button for context actions.
 

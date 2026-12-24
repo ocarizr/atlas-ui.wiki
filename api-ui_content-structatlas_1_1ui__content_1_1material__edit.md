@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui_content/include/atlas/ui_content/material.hpp#L31)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui_content/include/atlas/ui_content/material.hpp#L31)
 
 Sparse shared-template authoring state, including incomplete sampled materials.
 
@@ -16,7 +16,7 @@ Sparse shared-template authoring state, including incomplete sampled materials.
 ui::material_kind atlas::ui_content::material_edit::kind = ui::material_kind::texture
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui_content/include/atlas/ui_content/material.hpp#L33)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui_content/include/atlas/ui_content/material.hpp#L33)
 
 Fixed pixel binding family.
 
@@ -28,7 +28,7 @@ Fixed pixel binding family.
 std::optional<assets::asset_ref> atlas::ui_content::material_edit::shader {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui_content/include/atlas/ui_content/material.hpp#L34)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui_content/include/atlas/ui_content/material.hpp#L34)
 
 Absence selects the built-in shader.
 
@@ -40,7 +40,7 @@ Absence selects the built-in shader.
 std::optional<assets::asset_ref> atlas::ui_content::material_edit::texture {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui_content/include/atlas/ui_content/material.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui_content/include/atlas/ui_content/material.hpp#L35)
 
 Required before a sampled template can publish.
 
@@ -52,7 +52,7 @@ Required before a sampled template can publish.
 std::vector<ui::material_override> atlas::ui_content::material_edit::parameters {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui_content/include/atlas/ui_content/material.hpp#L36)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui_content/include/atlas/ui_content/material.hpp#L36)
 
 Explicit assignments, including defaults.
 

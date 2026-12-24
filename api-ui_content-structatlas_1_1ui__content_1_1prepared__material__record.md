@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui_content/include/atlas/ui_content/prepared.hpp#L19)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui_content/include/atlas/ui_content/prepared.hpp#L19)
 
 Owned material descriptor included in a prepared view.
 
@@ -16,7 +16,7 @@ Owned material descriptor included in a prepared view.
 assets::asset_ref atlas::ui_content::prepared_material_record::source
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui_content/include/atlas/ui_content/prepared.hpp#L21)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui_content/include/atlas/ui_content/prepared.hpp#L21)
 
 Material identity also present in the dependency table.
 
@@ -28,7 +28,7 @@ Material identity also present in the dependency table.
 material_document atlas::ui_content::prepared_material_record::value
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui_content/include/atlas/ui_content/prepared.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui_content/include/atlas/ui_content/prepared.hpp#L22)
 
 Validated template or sparse override.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui_content/include/atlas/ui_content/document.hpp#L172)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui_content/include/atlas/ui_content/document.hpp#L172)
 
 Authored presentation type independent of transient views or graph node identities.
 
@@ -16,7 +16,7 @@ Authored presentation type independent of transient views or graph node identiti
 assets::asset_type atlas::ui_content::presentation_options::type = assets::asset_type::ui
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui_content/include/atlas/ui_content/document.hpp#L174)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui_content/include/atlas/ui_content/document.hpp#L174)
 
 Legacy UI remains valid and unchanged.
 
@@ -28,7 +28,7 @@ Legacy UI remains valid and unchanged.
 popup_policy atlas::ui_content::presentation_options::popup {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui_content/include/atlas/ui_content/document.hpp#L175)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui_content/include/atlas/ui_content/document.hpp#L175)
 
 Meaningful only for explicit popup assets.
 
@@ -42,7 +42,7 @@ Meaningful only for explicit popup assets.
 bool atlas::ui_content::presentation_options::operator==(const presentation_options &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui_content/include/atlas/ui_content/document.hpp#L176)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui_content/include/atlas/ui_content/document.hpp#L176)
 
 Source/prepared equivalence.
 

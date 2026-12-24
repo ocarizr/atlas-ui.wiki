@@ -2,7 +2,7 @@
 
 [Library index](library-ui_renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L24)
 
 Consumer owns texture/view lifetime until submission; renderer then fence-retains it.
 
@@ -16,7 +16,7 @@ Consumer owns texture/view lifetime until submission; renderer then fence-retain
 std::uint64_t atlas::ui_renderer::texture_binding::key
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L26)
 
 Positive application-assigned key from paint_style.
 
@@ -28,7 +28,7 @@ Positive application-assigned key from paint_style.
 renderer::descriptor_handle atlas::ui_renderer::texture_binding::view
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L27)
 
 Resident store-local SRV; never loaded here.
 

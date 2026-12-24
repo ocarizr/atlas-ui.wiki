@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui_content/include/atlas/ui_content/animation.hpp#L62)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui_content/include/atlas/ui_content/animation.hpp#L62)
 
 A host-supplied clip resolved to runtime handles when started.
 
@@ -16,7 +16,7 @@ A host-supplied clip resolved to runtime handles when started.
 animation_time atlas::ui_content::animation_clip::duration
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui_content/include/atlas/ui_content/animation.hpp#L64)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui_content/include/atlas/ui_content/animation.hpp#L64)
 
 Strictly positive playback duration.
 
@@ -28,7 +28,7 @@ Strictly positive playback duration.
 std::vector<animation_track> atlas::ui_content::animation_clip::tracks
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui_content/include/atlas/ui_content/animation.hpp#L65)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui_content/include/atlas/ui_content/animation.hpp#L65)
 
 One track per element/property.
 
@@ -40,7 +40,7 @@ One track per element/property.
 std::vector<animation_marker> atlas::ui_content::animation_clip::markers {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui_content/include/atlas/ui_content/animation.hpp#L66)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui_content/include/atlas/ui_content/animation.hpp#L66)
 
 Sorted by time, ties preserve declaration order.
 

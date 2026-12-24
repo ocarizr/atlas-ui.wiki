@@ -7,7 +7,7 @@ template <class Tag>
 struct atlas::renderer::resource_handle
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/renderer/include/atlas/renderer/resources.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/renderer/include/atlas/renderer/resources.hpp#L23)
 
 Generational resource identity declaration.
 
@@ -23,7 +23,7 @@ Opaque store-local identity; stale generations and foreign owners are rejected.
 std::uint64_t atlas::renderer::resource_handle< Tag >::owner = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/renderer/include/atlas/renderer/resources.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/renderer/include/atlas/renderer/resources.hpp#L25)
 
 Resource-store provenance.
 
@@ -35,7 +35,7 @@ Resource-store provenance.
 std::uint32_t atlas::renderer::resource_handle< Tag >::index = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/renderer/include/atlas/renderer/resources.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/renderer/include/atlas/renderer/resources.hpp#L26)
 
 Internal slot, not a native descriptor address.
 
@@ -47,7 +47,7 @@ Internal slot, not a native descriptor address.
 std::uint64_t atlas::renderer::resource_handle< Tag >::generation = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/renderer/include/atlas/renderer/resources.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/renderer/include/atlas/renderer/resources.hpp#L27)
 
 Slot lifetime, advanced only after safe reclamation.
 
@@ -61,7 +61,7 @@ Slot lifetime, advanced only after safe reclamation.
 bool atlas::renderer::resource_handle< Tag >::operator==(const resource_handle &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/renderer/include/atlas/renderer/resources.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/renderer/include/atlas/renderer/resources.hpp#L28)
 
 Compare complete identity.
 

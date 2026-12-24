@@ -1,0 +1,8 @@
+# atlas::jobs
+
+[Library index](library-jobs_diagnostics)
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/jobs_diagnostics/include/atlas/jobs_diagnostics/causal_trace.hpp#L10)
+
+
+

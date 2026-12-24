@@ -10,7 +10,7 @@ concept atlas::jobs::detail::job_invocable =  std::invocable<Function&, Args...>
                           std::is_nothrow_invocable_v<Function&, Args...>))
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/jobs/include/atlas/jobs/job_result.hpp#L43)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/jobs/include/atlas/jobs/job_result.hpp#L43)
 
 Legacy callbacks return exactly void. Explicit callbacks cannot unwind.
 

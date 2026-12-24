@@ -2,7 +2,7 @@
 
 [Library index](library-accessibility)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/accessibility/include/atlas/accessibility/channel.hpp#L49)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/accessibility/include/atlas/accessibility/channel.hpp#L49)
 
 Immutable publication value; no callbacks or native handles.
 
@@ -16,7 +16,7 @@ Immutable publication value; no callbacks or native handles.
 identity atlas::accessibility::node::id
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/accessibility/include/atlas/accessibility/channel.hpp#L51)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/accessibility/include/atlas/accessibility/channel.hpp#L51)
 
 Stable generation-safe identity.
 
@@ -28,7 +28,7 @@ Stable generation-safe identity.
 identity atlas::accessibility::node::parent
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/accessibility/include/atlas/accessibility/channel.hpp#L52)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/accessibility/include/atlas/accessibility/channel.hpp#L52)
 
 Empty for a semantic root.
 
@@ -40,7 +40,7 @@ Empty for a semantic root.
 role atlas::accessibility::node::kind = role::group
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/accessibility/include/atlas/accessibility/channel.hpp#L53)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/accessibility/include/atlas/accessibility/channel.hpp#L53)
 
 Exposed meaning.
 
@@ -52,7 +52,7 @@ Exposed meaning.
 std::string atlas::accessibility::node::name
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/accessibility/include/atlas/accessibility/channel.hpp#L54)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/accessibility/include/atlas/accessibility/channel.hpp#L54)
 
 Resolved accessible name in UTF-8.
 
@@ -64,7 +64,7 @@ Resolved accessible name in UTF-8.
 std::string atlas::accessibility::node::description {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/accessibility/include/atlas/accessibility/channel.hpp#L55)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/accessibility/include/atlas/accessibility/channel.hpp#L55)
 
 Additional help, not repeated caption.
 
@@ -76,7 +76,7 @@ Additional help, not repeated caption.
 std::string atlas::accessibility::node::value {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/accessibility/include/atlas/accessibility/channel.hpp#L56)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/accessibility/include/atlas/accessibility/channel.hpp#L56)
 
 Resolved read-only value.
 
@@ -88,7 +88,7 @@ Resolved read-only value.
 rectangle atlas::accessibility::node::bounds {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/accessibility/include/atlas/accessibility/channel.hpp#L57)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/accessibility/include/atlas/accessibility/channel.hpp#L57)
 
 Physical screen bounds.
 
@@ -100,7 +100,7 @@ Physical screen bounds.
 bool atlas::accessibility::node::enabled = true
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/accessibility/include/atlas/accessibility/channel.hpp#L58)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/accessibility/include/atlas/accessibility/channel.hpp#L58)
 
 Disabled elements remain discoverable.
 
@@ -112,7 +112,7 @@ Disabled elements remain discoverable.
 bool atlas::accessibility::node::offscreen = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/accessibility/include/atlas/accessibility/channel.hpp#L59)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/accessibility/include/atlas/accessibility/channel.hpp#L59)
 
 Fully clipped or outside viewport.
 
@@ -124,7 +124,7 @@ Fully clipped or outside viewport.
 bool atlas::accessibility::node::focusable = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/accessibility/include/atlas/accessibility/channel.hpp#L60)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/accessibility/include/atlas/accessibility/channel.hpp#L60)
 
 Supports focus requests.
 
@@ -136,7 +136,7 @@ Supports focus requests.
 bool atlas::accessibility::node::focused = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/accessibility/include/atlas/accessibility/channel.hpp#L61)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/accessibility/include/atlas/accessibility/channel.hpp#L61)
 
 Actual owner input focus.
 
@@ -148,7 +148,7 @@ Actual owner input focus.
 bool atlas::accessibility::node::selected = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/accessibility/include/atlas/accessibility/channel.hpp#L62)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/accessibility/include/atlas/accessibility/channel.hpp#L62)
 
 Selection independent of focus.
 
@@ -160,7 +160,7 @@ Selection independent of focus.
 bool atlas::accessibility::node::checked = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/accessibility/include/atlas/accessibility/channel.hpp#L63)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/accessibility/include/atlas/accessibility/channel.hpp#L63)
 
 Checkbox state.
 
@@ -172,7 +172,7 @@ Checkbox state.
 bool atlas::accessibility::node::invoke = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/accessibility/include/atlas/accessibility/channel.hpp#L64)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/accessibility/include/atlas/accessibility/channel.hpp#L64)
 
 Supports semantic activation.
 
@@ -184,7 +184,7 @@ Supports semantic activation.
 bool atlas::accessibility::node::select = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/accessibility/include/atlas/accessibility/channel.hpp#L65)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/accessibility/include/atlas/accessibility/channel.hpp#L65)
 
 Supports selection requests.
 
@@ -196,7 +196,7 @@ Supports selection requests.
 bool atlas::accessibility::node::reveal = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/accessibility/include/atlas/accessibility/channel.hpp#L66)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/accessibility/include/atlas/accessibility/channel.hpp#L66)
 
 Supports ensure-visible requests.
 
@@ -208,7 +208,7 @@ Supports ensure-visible requests.
 double atlas::accessibility::node::number = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/accessibility/include/atlas/accessibility/channel.hpp#L67)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/accessibility/include/atlas/accessibility/channel.hpp#L67)
 
 Read-only numeric value for a slider.
 
@@ -220,7 +220,7 @@ Read-only numeric value for a slider.
 double atlas::accessibility::node::minimum = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/accessibility/include/atlas/accessibility/channel.hpp#L68)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/accessibility/include/atlas/accessibility/channel.hpp#L68)
 
 Finite lower bound.
 
@@ -232,7 +232,7 @@ Finite lower bound.
 double atlas::accessibility::node::maximum = 1
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/accessibility/include/atlas/accessibility/channel.hpp#L69)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/accessibility/include/atlas/accessibility/channel.hpp#L69)
 
 Finite upper bound.
 
@@ -244,7 +244,7 @@ Finite upper bound.
 rectangle atlas::accessibility::node::clip {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/accessibility/include/atlas/accessibility/channel.hpp#L70)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/accessibility/include/atlas/accessibility/channel.hpp#L70)
 
 Optional physical clip for point queries.
 
@@ -256,7 +256,7 @@ Optional physical clip for point queries.
 bool atlas::accessibility::node::clipped = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/accessibility/include/atlas/accessibility/channel.hpp#L71)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/accessibility/include/atlas/accessibility/channel.hpp#L71)
 
 Whether a clipping rectangle is supplied.
 
@@ -270,7 +270,7 @@ Whether a clipping rectangle is supplied.
 bool atlas::accessibility::node::operator==(const node &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/accessibility/include/atlas/accessibility/channel.hpp#L72)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/accessibility/include/atlas/accessibility/channel.hpp#L72)
 
 Complete change detection.
 

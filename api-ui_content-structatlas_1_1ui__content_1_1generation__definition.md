@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui_content/include/atlas/ui_content/generation_document.hpp#L36)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui_content/include/atlas/ui_content/generation_document.hpp#L36)
 
 Homogeneous source selection is independent of the host's geometric panel policy.
 
@@ -16,7 +16,7 @@ Homogeneous source selection is independent of the host's geometric panel policy
 std::string atlas::ui_content::generation_definition::entry_template
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui_content/include/atlas/ui_content/generation_document.hpp#L38)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui_content/include/atlas/ui_content/generation_document.hpp#L38)
 
 Document-local widget alias.
 
@@ -28,7 +28,7 @@ Document-local widget alias.
 std::string atlas::ui_content::generation_definition::model
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui_content/include/atlas/ui_content/generation_document.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui_content/include/atlas/ui_content/generation_document.hpp#L39)
 
 Document-local source model.
 
@@ -40,7 +40,7 @@ Document-local source model.
 std::string atlas::ui_content::generation_definition::collection
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui_content/include/atlas/ui_content/generation_document.hpp#L40)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui_content/include/atlas/ui_content/generation_document.hpp#L40)
 
 Typed source collection name.
 
@@ -52,7 +52,7 @@ Typed source collection name.
 generation_policy atlas::ui_content::generation_definition::policy
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui_content/include/atlas/ui_content/generation_document.hpp#L41)
+[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui_content/include/atlas/ui_content/generation_document.hpp#L41)
 
 Dynamic/fixed capacity and explicit empty behavior.
 
