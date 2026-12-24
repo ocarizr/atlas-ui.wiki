@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/palette.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/palette.hpp#L32)
 
 Native/prepared source, validated by the same compiler as XML-derived definitions.
 
@@ -16,7 +16,7 @@ Native/prepared source, validated by the same compiler as XML-derived definition
 std::string atlas::ui::palette_definition::contract
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/palette.hpp#L34)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/palette.hpp#L34)
 
 Nonempty contract identifier, at most 64 characters.
 
@@ -28,7 +28,7 @@ Nonempty contract identifier, at most 64 characters.
 std::vector<palette_color> atlas::ui::palette_definition::colors
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/palette.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/palette.hpp#L35)
 
 Complete set, never a sparse theme instance.
 

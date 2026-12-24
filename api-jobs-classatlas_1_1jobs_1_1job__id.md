@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/jobs/include/atlas/jobs/job_graph.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/jobs/include/atlas/jobs/job_graph.hpp#L30)
 
 Graph-builder-local identity; default and foreign IDs cannot name accepted nodes.
 
@@ -16,7 +16,7 @@ Graph-builder-local identity; default and foreign IDs cannot name accepted nodes
 atlas::jobs::job_id::job_id()=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/jobs/include/atlas/jobs/job_graph.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/jobs/include/atlas/jobs/job_graph.hpp#L35)
 
 Create an empty builder-local node ID; graph operations reject it until assigned by add.
 
@@ -28,7 +28,7 @@ Create an empty builder-local node ID; graph operations reject it until assigned
 std::uint64_t atlas::jobs::job_id::id() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/jobs/include/atlas/jobs/job_graph.hpp#L38)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/jobs/include/atlas/jobs/job_graph.hpp#L38)
 
 One-based identity within the graph builder, or zero for an empty ID.
 

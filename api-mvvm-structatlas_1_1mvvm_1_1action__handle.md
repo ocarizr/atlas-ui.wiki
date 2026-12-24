@@ -2,7 +2,7 @@
 
 [Library index](library-mvvm)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/mvvm/include/atlas/mvvm/schema.hpp#L113)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/mvvm/include/atlas/mvvm/schema.hpp#L113)
 
 Action namespace slot; cannot be passed as a field/event handle accidentally.
 
@@ -16,7 +16,7 @@ Action namespace slot; cannot be passed as a field/event handle accidentally.
 std::uint64_t atlas::mvvm::action_handle::schema = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/mvvm/include/atlas/mvvm/schema.hpp#L115)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/mvvm/include/atlas/mvvm/schema.hpp#L115)
 
 Schema generation.
 
@@ -28,7 +28,7 @@ Schema generation.
 std::uint32_t atlas::mvvm::action_handle::index = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/mvvm/include/atlas/mvvm/schema.hpp#L116)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/mvvm/include/atlas/mvvm/schema.hpp#L116)
 
 Action index.
 

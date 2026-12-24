@@ -2,7 +2,7 @@
 
 [Library index](library-ui_renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L12)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L12)
 
 Both handoff threads may safely destroy this packet.
 
@@ -16,7 +16,7 @@ Both handoff threads may safely destroy this packet.
 const ui::paint_snapshot atlas::ui_renderer::frame_payload::paint
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L19)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L19)
 
 Owns no thread-affine graphics objects.
 
@@ -30,7 +30,7 @@ Owns no thread-affine graphics objects.
 atlas::ui_renderer::frame_payload::frame_payload(ui::paint_snapshot value)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui_renderer/include/atlas/ui_renderer/paint_renderer.hpp#L15)
 
 Retain immutable CPU geometry across the main/render handoff.
 

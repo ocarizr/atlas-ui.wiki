@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/accessibility.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/accessibility.hpp#L14)
 
 Sparse authoring metadata; default images and generic elements are not exposed.
 
@@ -16,7 +16,7 @@ Sparse authoring metadata; default images and generic elements are not exposed.
 accessibility::role atlas::ui::accessible_element::role = accessibility::role::group
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/accessibility.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/accessibility.hpp#L16)
 
 Explicit known control semantics.
 
@@ -28,7 +28,7 @@ Explicit known control semantics.
 std::string atlas::ui::accessible_element::name {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/accessibility.hpp#L17)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/accessibility.hpp#L17)
 
 Literal accessible name.
 
@@ -40,7 +40,7 @@ Literal accessible name.
 std::string atlas::ui::accessible_element::description {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/accessibility.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/accessibility.hpp#L18)
 
 Literal additional help.
 
@@ -52,7 +52,7 @@ Literal additional help.
 std::string atlas::ui::accessible_element::name_key {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/accessibility.hpp#L19)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/accessibility.hpp#L19)
 
 Optional localization key, replaces literal at publication.
 
@@ -64,7 +64,7 @@ Optional localization key, replaces literal at publication.
 std::string atlas::ui::accessible_element::description_key {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/accessibility.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/accessibility.hpp#L20)
 
 Optional localization key for help.
 
@@ -76,7 +76,7 @@ Optional localization key for help.
 std::string atlas::ui::accessible_element::value {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/accessibility.hpp#L21)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/accessibility.hpp#L21)
 
 Current read-only textual value.
 
@@ -88,7 +88,7 @@ Current read-only textual value.
 std::uint32_t atlas::ui::accessible_element::invoke_action = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/accessibility.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/accessibility.hpp#L22)
 
 Existing semantic activation input action.
 
@@ -100,7 +100,7 @@ Existing semantic activation input action.
 std::uint32_t atlas::ui::accessible_element::select_action = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/accessibility.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/accessibility.hpp#L23)
 
 Existing semantic selection input action.
 
@@ -112,7 +112,7 @@ Existing semantic selection input action.
 bool atlas::ui::accessible_element::selected = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/accessibility.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/accessibility.hpp#L24)
 
 Selection comes from application state, never inferred from focus.
 
@@ -124,7 +124,7 @@ Selection comes from application state, never inferred from focus.
 double atlas::ui::accessible_element::number = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/accessibility.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/accessibility.hpp#L25)
 
 Read-only numeric current value.
 
@@ -136,7 +136,7 @@ Read-only numeric current value.
 double atlas::ui::accessible_element::minimum = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/accessibility.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/accessibility.hpp#L26)
 
 Numeric lower bound.
 
@@ -148,7 +148,7 @@ Numeric lower bound.
 double atlas::ui::accessible_element::maximum = 1
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/accessibility.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/accessibility.hpp#L27)
 
 Numeric upper bound.
 
@@ -160,7 +160,7 @@ Numeric upper bound.
 bool atlas::ui::accessible_element::checked = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/accessibility.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/accessibility.hpp#L28)
 
 Current application checkbox state.
 
@@ -174,7 +174,7 @@ Current application checkbox state.
 bool atlas::ui::accessible_element::operator==(const accessible_element &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/accessibility.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/accessibility.hpp#L29)
 
 Authored value equality.
 

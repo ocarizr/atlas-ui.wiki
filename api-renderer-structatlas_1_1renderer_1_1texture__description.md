@@ -2,7 +2,7 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/renderer/include/atlas/renderer/resources.hpp#L87)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/renderer/include/atlas/renderer/resources.hpp#L87)
 
 2D allocation with a contiguous mip chain starting at the base extent.
 
@@ -16,7 +16,7 @@
 std::uint32_t atlas::renderer::texture_description::width = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/renderer/include/atlas/renderer/resources.hpp#L89)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/renderer/include/atlas/renderer/resources.hpp#L89)
 
 Pixel width in [1, 16384].
 
@@ -28,7 +28,7 @@ Pixel width in [1, 16384].
 std::uint32_t atlas::renderer::texture_description::height = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/renderer/include/atlas/renderer/resources.hpp#L90)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/renderer/include/atlas/renderer/resources.hpp#L90)
 
 Pixel height in [1, 16384].
 
@@ -40,7 +40,7 @@ Pixel height in [1, 16384].
 texture_role atlas::renderer::texture_description::role = texture_role::sampled
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/renderer/include/atlas/renderer/resources.hpp#L91)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/renderer/include/atlas/renderer/resources.hpp#L91)
 
 Immutable attachment capability.
 
@@ -52,7 +52,7 @@ Immutable attachment capability.
 texture_format atlas::renderer::texture_description::format = texture_format::automatic
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/renderer/include/atlas/renderer/resources.hpp#L92)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/renderer/include/atlas/renderer/resources.hpp#L92)
 
 Defaults follow the resource role.
 
@@ -64,7 +64,7 @@ Defaults follow the resource role.
 std::uint16_t atlas::renderer::texture_description::mip_levels = 1
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/renderer/include/atlas/renderer/resources.hpp#L93)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/renderer/include/atlas/renderer/resources.hpp#L93)
 
 Sampled textures may include more than one level.
 
@@ -78,7 +78,7 @@ Sampled textures may include more than one level.
 void atlas::renderer::texture_description::validate() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/renderer/include/atlas/renderer/resources.hpp#L94)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/renderer/include/atlas/renderer/resources.hpp#L94)
 
 Check extent, format/role compatibility and chain length.
 
@@ -90,7 +90,7 @@ Check extent, format/role compatibility and chain length.
 texture_format atlas::renderer::texture_description::resolved_format() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/renderer/include/atlas/renderer/resources.hpp#L95)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/renderer/include/atlas/renderer/resources.hpp#L95)
 
 Resolve the role-dependent default.
 
@@ -102,7 +102,7 @@ Resolve the role-dependent default.
 std::size_t atlas::renderer::texture_description::payload_size() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/renderer/include/atlas/renderer/resources.hpp#L96)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/renderer/include/atlas/renderer/resources.hpp#L96)
 
 Tight bytes across all mip levels, after validation.
 

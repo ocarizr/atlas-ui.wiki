@@ -2,7 +2,7 @@
 
 [Library index](library-scripting)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/scripting/include/atlas/scripting/domain.hpp#L21)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/scripting/include/atlas/scripting/domain.hpp#L21)
 
 Route one typed Event to a named handler on the owning behavior instance.
 
@@ -16,7 +16,7 @@ Route one typed Event to a named handler on the owning behavior instance.
 std::string atlas::scripting::event_route::context
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/scripting/include/atlas/scripting/domain.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/scripting/include/atlas/scripting/domain.hpp#L23)
 
 Registered model context that emits the Event.
 
@@ -28,7 +28,7 @@ Registered model context that emits the Event.
 std::string atlas::scripting::event_route::event
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/scripting/include/atlas/scripting/domain.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/scripting/include/atlas/scripting/domain.hpp#L24)
 
 Schema Event name.
 
@@ -40,7 +40,7 @@ Schema Event name.
 std::string atlas::scripting::event_route::handler
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/scripting/include/atlas/scripting/domain.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/scripting/include/atlas/scripting/domain.hpp#L25)
 
 Function in the loaded behavior's handler table.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-mvvm_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_binary.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_binary.hpp#L1)
 
 Internal little-endian scalars and sequences shared by prepared content codecs.
 

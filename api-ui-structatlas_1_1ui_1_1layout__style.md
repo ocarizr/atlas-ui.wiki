@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/layout_types.hpp#L65)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/layout_types.hpp#L65)
 
 Geometry-affecting properties; width/height requests remain in command state.
 
@@ -16,7 +16,7 @@ Geometry-affecting properties; width/height requests remain in command state.
 layout_extent atlas::ui::layout_style::intrinsic {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/layout_types.hpp#L67)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/layout_types.hpp#L67)
 
 Minimum natural content hint before padding and constraints.
 
@@ -28,7 +28,7 @@ Minimum natural content hint before padding and constraints.
 layout_insets atlas::ui::layout_style::padding {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/layout_types.hpp#L68)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/layout_types.hpp#L68)
 
 Inside-border content insets.
 
@@ -40,7 +40,7 @@ Inside-border content insets.
 layout_insets atlas::ui::layout_style::margin {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/layout_types.hpp#L69)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/layout_types.hpp#L69)
 
 Outside-border space within a parent slot.
 
@@ -52,7 +52,7 @@ Outside-border space within a parent slot.
 layout_constraints atlas::ui::layout_style::constraints {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/layout_types.hpp#L70)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/layout_types.hpp#L70)
 
 Bounds on border size.
 
@@ -64,7 +64,7 @@ Bounds on border size.
 layout_alignment atlas::ui::layout_style::horizontal = layout_alignment::stretch
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/layout_types.hpp#L71)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/layout_types.hpp#L71)
 
 Own horizontal alignment.
 
@@ -76,7 +76,7 @@ Own horizontal alignment.
 layout_alignment atlas::ui::layout_style::vertical = layout_alignment::stretch
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/layout_types.hpp#L72)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/layout_types.hpp#L72)
 
 Own vertical alignment.
 
@@ -90,7 +90,7 @@ Own vertical alignment.
 bool atlas::ui::layout_style::operator==(const layout_style &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/layout_types.hpp#L73)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/layout_types.hpp#L73)
 
 Exact cache input comparison.
 

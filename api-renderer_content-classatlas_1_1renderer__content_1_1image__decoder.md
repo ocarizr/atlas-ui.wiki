@@ -2,7 +2,7 @@
 
 [Library index](library-renderer_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/renderer_content/include/atlas/renderer_content/images.hpp#L49)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/renderer_content/include/atlas/renderer_content/images.hpp#L49)
 
 Reentrant decoder interface; implementations may not open storage or retain input spans.
 
@@ -16,7 +16,7 @@ Reentrant decoder interface; implementations may not open storage or retain inpu
 virtual atlas::renderer_content::image_decoder::~image_decoder()=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/renderer_content/include/atlas/renderer_content/images.hpp#L52)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/renderer_content/include/atlas/renderer_content/images.hpp#L52)
 
 Release after all accepted decodes finish.
 
@@ -28,7 +28,7 @@ Release after all accepted decodes finish.
 virtual std::shared_ptr< const image_data > atlas::renderer_content::image_decoder::decode(std::span< const std::uint8_t > encoded, image_limits limits, std::shared_ptr< std::pmr::memory_resource > memory, std::stop_token stop) const =0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/renderer_content/include/atlas/renderer_content/images.hpp#L54)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/renderer_content/include/atlas/renderer_content/images.hpp#L54)
 
 Check caps before output allocation and cooperate with cancellation.
 

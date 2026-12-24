@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/panel_layout.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/panel_layout.hpp#L15)
 
 One content subtree; enabled axes measure independently of its natural extent.
 
@@ -16,7 +16,7 @@ One content subtree; enabled axes measure independently of its natural extent.
 bool atlas::ui::scroll_layout::horizontal = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/panel_layout.hpp#L17)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/panel_layout.hpp#L17)
 
 Allow horizontal overflow; otherwise use normal slot sizing.
 
@@ -28,7 +28,7 @@ Allow horizontal overflow; otherwise use normal slot sizing.
 bool atlas::ui::scroll_layout::vertical = true
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/panel_layout.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/panel_layout.hpp#L18)
 
 Allow vertical overflow.
 
@@ -40,7 +40,7 @@ Allow vertical overflow.
 layout_point atlas::ui::scroll_layout::offset {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/panel_layout.hpp#L19)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/panel_layout.hpp#L19)
 
 Finite requested logical position, clamped in the published result.
 
@@ -54,7 +54,7 @@ Finite requested logical position, clamped in the published result.
 bool atlas::ui::scroll_layout::operator==(const scroll_layout &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/panel_layout.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/panel_layout.hpp#L20)
 
 Exact authored state equality.
 

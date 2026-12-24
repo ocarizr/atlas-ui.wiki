@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/focus_navigation.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/focus_navigation.hpp#L23)
 
 Nonzero semantic IDs are unique across navigation mappings in one input session.
 
@@ -16,7 +16,7 @@ Nonzero semantic IDs are unique across navigation mappings in one input session.
 input::action_id atlas::ui::focus_navigation_actions::left = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/focus_navigation.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/focus_navigation.hpp#L25)
 
 Optional semantic left request.
 
@@ -28,7 +28,7 @@ Optional semantic left request.
 input::action_id atlas::ui::focus_navigation_actions::right = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/focus_navigation.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/focus_navigation.hpp#L26)
 
 Optional semantic right request.
 
@@ -40,7 +40,7 @@ Optional semantic right request.
 input::action_id atlas::ui::focus_navigation_actions::up = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/focus_navigation.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/focus_navigation.hpp#L27)
 
 Optional semantic up request.
 
@@ -52,7 +52,7 @@ Optional semantic up request.
 input::action_id atlas::ui::focus_navigation_actions::down = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/focus_navigation.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/focus_navigation.hpp#L28)
 
 Optional semantic down request.
 
@@ -64,7 +64,7 @@ Optional semantic down request.
 input::action_id atlas::ui::focus_navigation_actions::next = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/focus_navigation.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/focus_navigation.hpp#L29)
 
 Optional ordered/tab-next request.
 
@@ -76,7 +76,7 @@ Optional ordered/tab-next request.
 input::action_id atlas::ui::focus_navigation_actions::previous = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/focus_navigation.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/focus_navigation.hpp#L30)
 
 Optional ordered/tab-previous request.
 
@@ -90,7 +90,7 @@ Optional ordered/tab-previous request.
 bool atlas::ui::focus_navigation_actions::operator==(const focus_navigation_actions &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/focus_navigation.hpp#L31)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/focus_navigation.hpp#L31)
 
 Exact configuration.
 

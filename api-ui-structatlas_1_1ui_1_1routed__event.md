@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/input_session.hpp#L92)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/input_session.hpp#L92)
 
 Borrowed only for callback duration; copying this value is safe.
 
@@ -16,7 +16,7 @@ Borrowed only for callback duration; copying this value is safe.
 event_kind atlas::ui::routed_event::kind
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/input_session.hpp#L94)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/input_session.hpp#L94)
 
 Semantic notification.
 
@@ -28,7 +28,7 @@ Semantic notification.
 route_phase atlas::ui::routed_event::phase
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/input_session.hpp#L95)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/input_session.hpp#L95)
 
 Delivery stage.
 
@@ -40,7 +40,7 @@ Delivery stage.
 element_handle atlas::ui::routed_event::target
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/input_session.hpp#L96)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/input_session.hpp#L96)
 
 Original destination, including generation/session.
 
@@ -52,7 +52,7 @@ Original destination, including generation/session.
 element_handle atlas::ui::routed_event::current
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/input_session.hpp#L97)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/input_session.hpp#L97)
 
 Handler receiving this delivery.
 
@@ -64,7 +64,7 @@ Handler receiving this delivery.
 layout_point atlas::ui::routed_event::position
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/input_session.hpp#L98)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/input_session.hpp#L98)
 
 Logical viewport coordinates.
 
@@ -76,7 +76,7 @@ Logical viewport coordinates.
 layout_point atlas::ui::routed_event::local
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/input_session.hpp#L99)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/input_session.hpp#L99)
 
 Inverse-transformed position relative to the original border.
 
@@ -88,7 +88,7 @@ Inverse-transformed position relative to the original border.
 layout_rect atlas::ui::routed_event::target_bounds
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/input_session.hpp#L100)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/input_session.hpp#L100)
 
 Frozen viewport hull of the target for focus reveal.
 
@@ -100,7 +100,7 @@ Frozen viewport hull of the target for focus reveal.
 layout_rect atlas::ui::routed_event::current_bounds
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/input_session.hpp#L101)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/input_session.hpp#L101)
 
 Frozen viewport hull of the receiving element.
 
@@ -112,7 +112,7 @@ Frozen viewport hull of the receiving element.
 layout_rect atlas::ui::routed_event::clip
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/input_session.hpp#L102)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/input_session.hpp#L102)
 
 Receiving element's intersected ancestor clip.
 
@@ -124,7 +124,7 @@ Receiving element's intersected ancestor clip.
 std::uint32_t atlas::ui::routed_event::key = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/input_session.hpp#L103)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/input_session.hpp#L103)
 
 Semantic key identifier from the input packet.
 
@@ -136,7 +136,7 @@ Semantic key identifier from the input packet.
 std::uint64_t atlas::ui::routed_event::frame = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/input_session.hpp#L104)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/input_session.hpp#L104)
 
 Increasing owner-selected frame identity.
 
@@ -148,7 +148,7 @@ Increasing owner-selected frame identity.
 float atlas::ui::routed_event::delta_seconds = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/input_session.hpp#L105)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/input_session.hpp#L105)
 
 Finite nonnegative frame delta.
 
@@ -160,7 +160,7 @@ Finite nonnegative frame delta.
 bool atlas::ui::routed_event::target_alive = false
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/input_session.hpp#L106)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/input_session.hpp#L106)
 
 Cleanup can refer to an already removed identity.
 
@@ -172,7 +172,7 @@ Cleanup can refer to an already removed identity.
 std::optional<input::action_event> atlas::ui::routed_event::action {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/input_session.hpp#L108)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/input_session.hpp#L108)
 
 Copied semantic payload, independent of devices.
 
@@ -184,7 +184,7 @@ Copied semantic payload, independent of devices.
 layout_point atlas::ui::routed_event::scroll {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/input_session.hpp#L109)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/input_session.hpp#L109)
 
 Copied signed wheel notches.
 
@@ -196,7 +196,7 @@ Copied signed wheel notches.
 std::optional<drag_event> atlas::ui::routed_event::drag {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui/include/atlas/ui/input_session.hpp#L110)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/input_session.hpp#L110)
 
 Owned drag metadata, present only on drag notifications.
 

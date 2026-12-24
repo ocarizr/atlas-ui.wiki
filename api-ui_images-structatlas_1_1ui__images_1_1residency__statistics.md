@@ -2,7 +2,7 @@
 
 [Library index](library-ui_images)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L50)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L50)
 
 Never a GPU heap-reservation or process-memory measurement.
 
@@ -16,7 +16,7 @@ Never a GPU heap-reservation or process-memory measurement.
 std::size_t atlas::ui_images::residency_statistics::images = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L52)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L52)
 
 Active and retiring upload owners.
 
@@ -28,7 +28,7 @@ Active and retiring upload owners.
 std::size_t atlas::ui_images::residency_statistics::resident_bytes = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L53)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L53)
 
 Charged logical payload, including in-flight retirement.
 
@@ -40,7 +40,7 @@ Charged logical payload, including in-flight retirement.
 std::size_t atlas::ui_images::residency_statistics::peak_resident_bytes = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L54)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L54)
 
 Highest logical payload charge.
 
@@ -52,7 +52,7 @@ Highest logical payload charge.
 std::size_t atlas::ui_images::residency_statistics::deferred = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L55)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L55)
 
 Current frame images waiting for quota/admission.
 
@@ -64,7 +64,7 @@ Current frame images waiting for quota/admission.
 std::size_t atlas::ui_images::residency_statistics::failed = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L56)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L56)
 
 Current retained upload failures, rendered with the fallback.
 
@@ -76,7 +76,7 @@ Current retained upload failures, rendered with the fallback.
 std::size_t atlas::ui_images::residency_statistics::drawn_images = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/3656b046d6b2b6e6a8741e85094d4f74ba2d22ab/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L57)
+[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L57)
 
 Resident image bindings used by the last successful submit.
 
