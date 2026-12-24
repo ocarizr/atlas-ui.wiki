@@ -2,7 +2,7 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/renderer/include/atlas/renderer/recording.hpp#L53)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/renderer/include/atlas/renderer/recording.hpp#L53)
 
 One exclusive operation, borrowed until the executor joins all accepted work.
 
@@ -16,7 +16,7 @@ One exclusive operation, borrowed until the executor joins all accepted work.
 virtual atlas::renderer::recording_task::~recording_task()=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/renderer/include/atlas/renderer/recording.hpp#L56)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/renderer/include/atlas/renderer/recording.hpp#L56)
 
 Release only after every accepted task has joined.
 
@@ -28,7 +28,7 @@ Release only after every accepted task has joined.
 recording_result atlas::renderer::recording_task::try_run() noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/renderer/include/atlas/renderer/recording.hpp#L57)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/renderer/include/atlas/renderer/recording.hpp#L57)
 
 Publish one terminal outcome.
 
@@ -40,7 +40,7 @@ Publish one terminal outcome.
 recording_result atlas::renderer::recording_task::outcome() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/renderer/include/atlas/renderer/recording.hpp#L58)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/renderer/include/atlas/renderer/recording.hpp#L58)
 
 Observe without waiting or retrying.
 
@@ -52,7 +52,7 @@ Observe without waiting or retrying.
 void atlas::renderer::recording_task::run()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/renderer/include/atlas/renderer/recording.hpp#L59)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/renderer/include/atlas/renderer/recording.hpp#L59)
 
 Run exactly once and publish failures for coordinator verification.
 
@@ -64,7 +64,7 @@ Run exactly once and publish failures for coordinator verification.
 void atlas::renderer::recording_task::verify() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/renderer/include/atlas/renderer/recording.hpp#L60)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/renderer/include/atlas/renderer/recording.hpp#L60)
 
 Rethrow failure or reject an omitted task.
 
@@ -78,7 +78,7 @@ Rethrow failure or reject an omitted task.
 virtual void atlas::renderer::recording_task::record()=0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/renderer/include/atlas/renderer/recording.hpp#L62)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/renderer/include/atlas/renderer/recording.hpp#L62)
 
 Record into this task's exclusive native context.
 

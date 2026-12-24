@@ -2,7 +2,7 @@
 
 [Library index](library-renderer)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/renderer/include/atlas/renderer/resources.hpp#L70)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/renderer/include/atlas/renderer/resources.hpp#L70)
 
 Byte-addressed default-heap GPU buffer, fully initialized by one exact upload.
 
@@ -16,7 +16,7 @@ Byte-addressed default-heap GPU buffer, fully initialized by one exact upload.
 std::size_t atlas::renderer::buffer_description::size = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/renderer/include/atlas/renderer/resources.hpp#L72)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/renderer/include/atlas/renderer/resources.hpp#L72)
 
 Requested byte count, excluding native allocation alignment.
 
@@ -30,7 +30,7 @@ Requested byte count, excluding native allocation alignment.
 void atlas::renderer::buffer_description::validate() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/renderer/include/atlas/renderer/resources.hpp#L73)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/renderer/include/atlas/renderer/resources.hpp#L73)
 
 Reject empty resources.
 

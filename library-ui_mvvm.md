@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui_mvvm)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui_mvvm)
 
 - [action_handler.hpp](api-ui_mvvm-action__handler_8hpp) (file)
 - [binding_session.hpp](api-ui_mvvm-binding__session_8hpp) (file)

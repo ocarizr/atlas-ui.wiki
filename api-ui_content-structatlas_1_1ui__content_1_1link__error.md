@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui_content/include/atlas/ui_content/link_validation.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui_content/include/atlas/ui_content/link_validation.hpp#L29)
 
 A stable first failure, independent of candidate lifetime.
 
@@ -16,7 +16,7 @@ A stable first failure, independent of candidate lifetime.
 link_errc atlas::ui_content::link_error::code
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui_content/include/atlas/ui_content/link_validation.hpp#L31)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui_content/include/atlas/ui_content/link_validation.hpp#L31)
 
 Reason for rejection.
 
@@ -28,7 +28,7 @@ Reason for rejection.
 std::string atlas::ui_content::link_error::id
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui_content/include/atlas/ui_content/link_validation.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui_content/include/atlas/ui_content/link_validation.hpp#L32)
 
 Declaration ID, bounded to 64 bytes. Empty for document limits.
 
@@ -40,7 +40,7 @@ Declaration ID, bounded to 64 bytes. Empty for document limits.
 std::string_view atlas::ui_content::link_error::field
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui_content/include/atlas/ui_content/link_validation.hpp#L33)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui_content/include/atlas/ui_content/link_validation.hpp#L33)
 
 Static field name within the declaration.
 
@@ -52,7 +52,7 @@ Static field name within the declaration.
 std::size_t atlas::ui_content::link_error::index
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui_content/include/atlas/ui_content/link_validation.hpp#L34)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui_content/include/atlas/ui_content/link_validation.hpp#L34)
 
 Zero-based declaration position within its collection.
 

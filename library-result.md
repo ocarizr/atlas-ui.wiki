@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/440d44c02b795a45db4387a871ddfe18e99f3def/libs/result)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/result)
 
 - [atlas::result](api-result-classatlas_1_1result) (class)
 - [atlas::result_payload](api-result-conceptatlas_1_1result__payload) (concept)

@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui/include/atlas/ui/layout_snapshot.hpp#L18)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui/include/atlas/ui/layout_snapshot.hpp#L18)
 
 Owned result; other threads require synchronized publication before const reads.
 
@@ -16,7 +16,7 @@ Owned result; other threads require synchronized publication before const reads.
 atlas::ui::layout_snapshot::layout_snapshot()=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui/include/atlas/ui/layout_snapshot.hpp#L21)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui/include/atlas/ui/layout_snapshot.hpp#L21)
 
 Empty session/revision-zero result.
 
@@ -28,7 +28,7 @@ Empty session/revision-zero result.
 std::uint64_t atlas::ui::layout_snapshot::session() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui/include/atlas/ui/layout_snapshot.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui/include/atlas/ui/layout_snapshot.hpp#L22)
 
 Captured tree identity.
 
@@ -40,7 +40,7 @@ Captured tree identity.
 std::uint64_t atlas::ui::layout_snapshot::revision() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui/include/atlas/ui/layout_snapshot.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui/include/atlas/ui/layout_snapshot.hpp#L23)
 
 Captured geometry-input revision.
 
@@ -52,7 +52,7 @@ Captured geometry-input revision.
 layout_rect atlas::ui::layout_snapshot::viewport() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui/include/atlas/ui/layout_snapshot.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui/include/atlas/ui/layout_snapshot.hpp#L24)
 
 Captured logical viewport.
 
@@ -64,7 +64,7 @@ Captured logical viewport.
 std::span< const layout_item > atlas::ui::layout_snapshot::items() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui/include/atlas/ui/layout_snapshot.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui/include/atlas/ui/layout_snapshot.hpp#L25)
 
 Ascending live slot order.
 
@@ -76,7 +76,7 @@ Ascending live slot order.
 std::span< const scroll_item > atlas::ui::layout_snapshot::scrolls() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui/include/atlas/ui/layout_snapshot.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui/include/atlas/ui/layout_snapshot.hpp#L26)
 
 Sparse scroll-owner metadata.
 
@@ -88,7 +88,7 @@ Sparse scroll-owner metadata.
 std::optional< scroll_geometry > atlas::ui::layout_snapshot::find_scroll(element_handle target) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui/include/atlas/ui/layout_snapshot.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui/include/atlas/ui/layout_snapshot.hpp#L28)
 
 Reject stale, foreign or non-scroll identities.
 
@@ -100,7 +100,7 @@ Reject stale, foreign or non-scroll identities.
 std::span< const scrollbar_item > atlas::ui::layout_snapshot::scrollbars() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui/include/atlas/ui/layout_snapshot.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui/include/atlas/ui/layout_snapshot.hpp#L29)
 
 Sparse derived track/thumbs.
 
@@ -112,7 +112,7 @@ Sparse derived track/thumbs.
 std::optional< scrollbar_geometry > atlas::ui::layout_snapshot::find_scrollbar(element_handle target) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui/include/atlas/ui/layout_snapshot.hpp#L31)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui/include/atlas/ui/layout_snapshot.hpp#L31)
 
 Exact chrome identity.
 
@@ -124,7 +124,7 @@ Exact chrome identity.
 std::optional< layout_geometry > atlas::ui::layout_snapshot::find(element_handle target) const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui/include/atlas/ui/layout_snapshot.hpp#L33)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui/include/atlas/ui/layout_snapshot.hpp#L33)
 
 Reject stale/foreign identities.
 

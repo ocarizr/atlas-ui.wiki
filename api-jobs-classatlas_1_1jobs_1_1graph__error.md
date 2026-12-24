@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/jobs/include/atlas/jobs/job_graph.hpp#L74)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/jobs/include/atlas/jobs/job_graph.hpp#L74)
 
 Named execution failure retaining the original exception as its cause.
 
@@ -16,7 +16,7 @@ Named execution failure retaining the original exception as its cause.
 atlas::jobs::graph_error::graph_error(std::string job_name, const std::exception_ptr &cause)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/jobs/include/atlas/jobs/job_graph.hpp#L81)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/jobs/include/atlas/jobs/job_graph.hpp#L81)
 
 Initialize named execution failure retaining the original exception as its cause.
 
@@ -32,7 +32,7 @@ Initialize named execution failure retaining the original exception as its cause
 atlas::jobs::graph_error::graph_error(std::string job_name, const detail::job_cause &cause)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/jobs/include/atlas/jobs/job_graph.hpp#L83)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/jobs/include/atlas/jobs/job_graph.hpp#L83)
 
 Translate a terminal cause for an exception-based coordinator.
 
@@ -44,7 +44,7 @@ Translate a terminal cause for an exception-based coordinator.
 const job_failure & atlas::jobs::graph_error::failure() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/jobs/include/atlas/jobs/job_graph.hpp#L86)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/jobs/include/atlas/jobs/job_graph.hpp#L86)
 
 The original typed failure, including its scheduler-assigned identity.
 
@@ -56,7 +56,7 @@ The original typed failure, including its scheduler-assigned identity.
 const std::string & atlas::jobs::graph_error::job_name() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/jobs/include/atlas/jobs/job_graph.hpp#L92)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/jobs/include/atlas/jobs/job_graph.hpp#L92)
 
 Return the stable job name associated with this failure wrapper.
 
@@ -68,7 +68,7 @@ Return the stable job name associated with this failure wrapper.
 std::exception_ptr atlas::jobs::graph_error::cause() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/jobs/include/atlas/jobs/job_graph.hpp#L94)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/jobs/include/atlas/jobs/job_graph.hpp#L94)
 
 Return the original exception retained by the named failure wrapper.
 

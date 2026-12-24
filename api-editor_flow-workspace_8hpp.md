@@ -2,7 +2,7 @@
 
 [Library index](library-editor_flow)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/editor_flow/include/atlas/editor_flow/workspace.hpp#L1)
 
 Transactional graph editing and transient viewport gestures on one owner.
 

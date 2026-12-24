@@ -2,7 +2,7 @@
 
 [Library index](library-scripting)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/scripting/include/atlas/scripting/debugger.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/scripting/include/atlas/scripting/debugger.hpp#L39)
 
 Verified LuaPanda source is supplied by tools/caller, never opened by the runtime.
 
@@ -16,7 +16,7 @@ Verified LuaPanda source is supplied by tools/caller, never opened by the runtim
 std::string atlas::scripting::debugger_options::agent_source
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/scripting/include/atlas/scripting/debugger.hpp#L41)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/scripting/include/atlas/scripting/debugger.hpp#L41)
 
 Pinned debugger source, at most 512 KiB.
 
@@ -28,7 +28,7 @@ Pinned debugger source, at most 512 KiB.
 std::shared_ptr<debug_transport> atlas::scripting::debugger_options::transport
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/scripting/include/atlas/scripting/debugger.hpp#L42)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/scripting/include/atlas/scripting/debugger.hpp#L42)
 
 Retained owner transport.
 
@@ -40,7 +40,7 @@ Retained owner transport.
 std::uint16_t atlas::scripting::debugger_options::port = 8818
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/scripting/include/atlas/scripting/debugger.hpp#L43)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/scripting/include/atlas/scripting/debugger.hpp#L43)
 
 Explicit per-VM endpoint; loopback is enforced by the adapter.
 

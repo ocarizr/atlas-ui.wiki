@@ -2,7 +2,7 @@
 
 [Library index](library-memory)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/memory/include/atlas/memory/reservation.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/memory/include/atlas/memory/reservation.hpp#L28)
 
 Preserve request details without retaining storage or formatting an error.
 
@@ -16,7 +16,7 @@ Preserve request details without retaining storage or formatting an error.
 reservation_errc atlas::memory::reservation_error::code
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/memory/include/atlas/memory/reservation.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/memory/include/atlas/memory/reservation.hpp#L30)
 
 Reason for refusal.
 
@@ -28,7 +28,7 @@ Reason for refusal.
 std::size_t atlas::memory::reservation_error::requested_bytes
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/memory/include/atlas/memory/reservation.hpp#L31)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/memory/include/atlas/memory/reservation.hpp#L31)
 
 Unmodified request size.
 
@@ -40,7 +40,7 @@ Unmodified request size.
 std::size_t atlas::memory::reservation_error::alignment
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/memory/include/atlas/memory/reservation.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/memory/include/atlas/memory/reservation.hpp#L32)
 
 Unmodified alignment.
 

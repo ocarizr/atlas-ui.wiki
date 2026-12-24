@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/jobs/include/atlas/jobs/job_trace.hpp#L21)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/jobs/include/atlas/jobs/job_trace.hpp#L21)
 
 Owned task name/category; categories describe observations and do not select priority.
 
@@ -16,7 +16,7 @@ Owned task name/category; categories describe observations and do not select pri
 std::string atlas::jobs::job_label::name
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/jobs/include/atlas/jobs/job_trace.hpp#L42)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/jobs/include/atlas/jobs/job_trace.hpp#L42)
 
 Owned diagnostic task name, copied from temporary caller labels.
 
@@ -28,7 +28,7 @@ Owned diagnostic task name, copied from temporary caller labels.
 std::string atlas::jobs::job_label::category
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/jobs/include/atlas/jobs/job_trace.hpp#L44)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/jobs/include/atlas/jobs/job_trace.hpp#L44)
 
 Owned diagnostic category; an empty child category inherits from its parent.
 
@@ -42,7 +42,7 @@ Owned diagnostic category; an empty child category inherits from its parent.
 atlas::jobs::job_label::job_label(std::string value, std::string group={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/jobs/include/atlas/jobs/job_trace.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/jobs/include/atlas/jobs/job_trace.hpp#L28)
 
 Initialize owned task name/category; categories describe observations and do not select priority.
 
@@ -58,7 +58,7 @@ Initialize owned task name/category; categories describe observations and do not
 atlas::jobs::job_label::job_label(const char *value)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/jobs/include/atlas/jobs/job_trace.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/jobs/include/atlas/jobs/job_trace.hpp#L37)
 
 Initialize owned task name/category; categories describe observations and do not select priority.
 

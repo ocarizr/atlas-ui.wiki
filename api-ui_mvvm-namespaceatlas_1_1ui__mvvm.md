@@ -2,7 +2,7 @@
 
 [Library index](library-ui_mvvm)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui_mvvm/include/atlas/ui_mvvm/action_handler.hpp#L8)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui_mvvm/include/atlas/ui_mvvm/action_handler.hpp#L8)
 
 
 
@@ -30,7 +30,7 @@
 binding_mode
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui_mvvm/include/atlas/ui_mvvm/binding_session.hpp#L12)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui_mvvm/include/atlas/ui_mvvm/binding_session.hpp#L12)
 
 Reverse updates are explicit UI event-handler demands, never hidden state polling.
 
@@ -56,7 +56,7 @@ Allow explicit write_back to the model.
 ui::property_value atlas::ui_mvvm::convert_property(const mvvm::value &value, ui::property property)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui_mvvm/include/atlas/ui_mvvm/item_binding.hpp#L12)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui_mvvm/include/atlas/ui_mvvm/item_binding.hpp#L12)
 
 Convert a captured scalar to the same checked UI property domain as ordinary bindings.
 
@@ -68,7 +68,7 @@ Convert a captured scalar to the same checked UI property domain as ordinary bin
 mvvm::value atlas::ui_mvvm::convert_value(ui::property_value value, mvvm::value_type type, ui::property property)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui_mvvm/include/atlas/ui_mvvm/item_binding.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui_mvvm/include/atlas/ui_mvvm/item_binding.hpp#L14)
 
 Convert an explicit reverse demand without silent type coercion or integer truncation.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-ui_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L27)
 
 Explicit outer cell extents; no uniform size is inferred from a shared template.
 
@@ -16,7 +16,7 @@ Explicit outer cell extents; no uniform size is inferred from a shared template.
 float atlas::ui_content::generation_virtualization::height = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L29)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L29)
 
 Positive fixed cell height, exclusive with height_field.
 
@@ -28,7 +28,7 @@ Positive fixed cell height, exclusive with height_field.
 std::string atlas::ui_content::generation_virtualization::height_field {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L30)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L30)
 
 Numeric collection field supplying exact outer cell heights.
 
@@ -40,7 +40,7 @@ Numeric collection field supplying exact outer cell heights.
 float atlas::ui_content::generation_virtualization::empty_height = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L31)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L31)
 
 Absent-cell height; zero inherits a positive fixed height.
 
@@ -52,7 +52,7 @@ Absent-cell height; zero inherits a positive fixed height.
 std::size_t atlas::ui_content::generation_virtualization::overscan = 2
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L32)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L32)
 
 Extra admitted cells on each edge of a nonempty viewport.
 
@@ -66,7 +66,7 @@ Extra admitted cells on each edge of a nonempty viewport.
 bool atlas::ui_content::generation_virtualization::operator==(const generation_virtualization &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L33)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui_content/include/atlas/ui_content/item_generation.hpp#L33)
 
 Descriptor equality.
 

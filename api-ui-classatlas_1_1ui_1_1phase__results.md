@@ -7,7 +7,7 @@ template <typename T>
 class atlas::ui::phase_results
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui/include/atlas/ui/phase_results.hpp#L45)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui/include/atlas/ui/phase_results.hpp#L45)
 
 Copies retain immutable values; publication to another thread still needs synchronization.
 
@@ -21,7 +21,7 @@ Copies retain immutable values; publication to another thread still needs synchr
 atlas::ui::phase_results< T >::phase_results()=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui/include/atlas/ui/phase_results.hpp#L48)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui/include/atlas/ui/phase_results.hpp#L48)
 
 Empty identity-zero result, never a failed partial publication.
 
@@ -33,7 +33,7 @@ Empty identity-zero result, never a failed partial publication.
 phase_identity atlas::ui::phase_results< T >::identity() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui/include/atlas/ui/phase_results.hpp#L50)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui/include/atlas/ui/phase_results.hpp#L50)
 
 Identify this joined phase without inspecting worker completion order.
 
@@ -45,7 +45,7 @@ Identify this joined phase without inspecting worker completion order.
 std::span< const T > atlas::ui::phase_results< T >::values() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/440d44c02b795a45db4387a871ddfe18e99f3def/libs/ui/include/atlas/ui/phase_results.hpp#L55)
+[Source](https://github.com/ocarizr/atlas-ui/blob/8f029e34cb9df6e669b0c83cef6f91ea03ba0b7d/libs/ui/include/atlas/ui/phase_results.hpp#L55)
 
 Borrow only while at least one result copy remains alive.
 
