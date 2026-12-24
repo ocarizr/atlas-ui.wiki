@@ -7,7 +7,7 @@ template <class T, result_payload E>
 class atlas::result
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/result/include/atlas/result/result.hpp#L20)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/result/include/atlas/result/result.hpp#L20)
 
 Move construction preserves the source branch. Assignment cannot replace a live branch.
 
@@ -21,7 +21,7 @@ Move construction preserves the source branch. Assignment cannot replace a live 
 atlas::result< T, E >::result(const result &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/result/include/atlas/result/result.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/result/include/atlas/result/result.hpp#L35)
 
 Keep ownership explicit even for copyable payloads.
 
@@ -33,7 +33,7 @@ Keep ownership explicit even for copyable payloads.
 result & atlas::result< T, E >::operator=(const result &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/result/include/atlas/result/result.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/result/include/atlas/result/result.hpp#L37)
 
 Forbid replacement by copy.
 
@@ -45,7 +45,7 @@ Forbid replacement by copy.
 atlas::result< T, E >::result(result &&) noexcept=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/result/include/atlas/result/result.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/result/include/atlas/result/result.hpp#L39)
 
 Transfer the active payload without changing either discriminator.
 
@@ -57,7 +57,7 @@ Transfer the active payload without changing either discriminator.
 result & atlas::result< T, E >::operator=(result &&)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/result/include/atlas/result/result.hpp#L41)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/result/include/atlas/result/result.hpp#L41)
 
 Forbid replacement by move.
 
@@ -69,7 +69,7 @@ Forbid replacement by move.
 atlas::result< T, E >::~result()=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/result/include/atlas/result/result.hpp#L43)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/result/include/atlas/result/result.hpp#L43)
 
 Destroy just the active alternative.
 
@@ -81,7 +81,7 @@ Destroy just the active alternative.
 bool atlas::result< T, E >::has_value() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/result/include/atlas/result/result.hpp#L63)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/result/include/atlas/result/result.hpp#L63)
 
 True for success, including void completion.
 
@@ -94,7 +94,7 @@ T * atlas::result< T, E >::value_if() &noexcept
 requires (!std::is_void_v<T>)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/result/include/atlas/result/result.hpp#L69)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/result/include/atlas/result/result.hpp#L69)
 
 Borrow the value while this result lives, or return null on failure.
 
@@ -107,7 +107,7 @@ const T * atlas::result< T, E >::value_if() const &noexcept
 requires (!std::is_void_v<T>)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/result/include/atlas/result/result.hpp#L76)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/result/include/atlas/result/result.hpp#L76)
 
 Read the stored value on success.
 
@@ -119,7 +119,7 @@ Read the stored value on success.
 E * atlas::result< T, E >::error_if() &noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/result/include/atlas/result/result.hpp#L83)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/result/include/atlas/result/result.hpp#L83)
 
 Borrow the error while this result lives, or return null on success.
 
@@ -131,7 +131,7 @@ Borrow the error while this result lives, or return null on success.
 const E * atlas::result< T, E >::error_if() const &noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/result/include/atlas/result/result.hpp#L89)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/result/include/atlas/result/result.hpp#L89)
 
 Read the stored error on failure.
 
@@ -143,7 +143,7 @@ Read the stored error on failure.
 const T * atlas::result< T, E >::value_if() const &&=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/result/include/atlas/result/result.hpp#L95)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/result/include/atlas/result/result.hpp#L95)
 
 Never borrow a value from a temporary.
 
@@ -155,7 +155,7 @@ Never borrow a value from a temporary.
 const E * atlas::result< T, E >::error_if() const &&=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/result/include/atlas/result/result.hpp#L97)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/result/include/atlas/result/result.hpp#L97)
 
 Never borrow an error from a temporary.
 
@@ -171,7 +171,7 @@ static constexpr result atlas::result< T, E >::success(Args &&... args) noexcept
 requires (std::is_void_v<T> ? sizeof...(Args) == 0 : std::is_nothrow_constructible_v<T, Args...>)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/result/include/atlas/result/result.hpp#L49)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/result/include/atlas/result/result.hpp#L49)
 
 Construct the value in place, or complete without a value for void.
 
@@ -185,7 +185,7 @@ static constexpr result atlas::result< T, E >::failure(Args &&... args) noexcept
 requires std::is_nothrow_constructible_v<E, Args...>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/result/include/atlas/result/result.hpp#L57)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/result/include/atlas/result/result.hpp#L57)
 
 Construct a domain error in place.
 

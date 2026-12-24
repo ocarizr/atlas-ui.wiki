@@ -2,7 +2,7 @@
 
 [Library index](library-accessibility_host)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/accessibility_host/include/atlas/accessibility_host/adapter.hpp#L9)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/accessibility_host/include/atlas/accessibility_host/adapter.hpp#L9)
 
 
 

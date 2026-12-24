@@ -2,7 +2,7 @@
 
 [Library index](library-render_host)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/render_host/include/atlas/render_host/render_loop.hpp#L118)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/render_host/include/atlas/render_host/render_loop.hpp#L118)
 
 Created, called and destroyed on the dedicated render thread.
 
@@ -16,7 +16,7 @@ Created, called and destroyed on the dedicated render thread.
 virtual atlas::render_host::frame_channel< packet >::handler::~handler()=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/render_host/include/atlas/render_host/render_loop.hpp#L121)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/render_host/include/atlas/render_host/render_loop.hpp#L121)
 
 Release graphics before the native window owner exits.
 
@@ -28,7 +28,7 @@ Release graphics before the native window owner exits.
 virtual void atlas::render_host::frame_channel< packet >::handler::render(const snapshot &frame)=0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/render_host/include/atlas/render_host/render_loop.hpp#L122)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/render_host/include/atlas/render_host/render_loop.hpp#L122)
 
 Consume one immutable snapshot.
 
@@ -40,7 +40,7 @@ Consume one immutable snapshot.
 virtual void atlas::render_host::frame_channel< packet >::handler::drain()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/render_host/include/atlas/render_host/render_loop.hpp#L124)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/render_host/include/atlas/render_host/render_loop.hpp#L124)
 
 Wait for GPU work after the last frame, including after render failure.
 
@@ -52,7 +52,7 @@ Wait for GPU work after the last frame, including after render failure.
 virtual void atlas::render_host::frame_channel< packet >::handler::shutdown()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/render_host/include/atlas/render_host/render_loop.hpp#L128)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/render_host/include/atlas/render_host/render_loop.hpp#L128)
 
 Final checks and cleanup even if drain failed. Never assume GPU completion here.
 

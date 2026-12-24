@@ -2,7 +2,7 @@
 
 [Library index](library-ui)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/layout_engine.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/ui/include/atlas/ui/layout_engine.hpp#L37)
 
 Owner-only coordinator borrowing the application's persistent pool.
 
@@ -16,7 +16,7 @@ Owner-only coordinator borrowing the application's persistent pool.
 atlas::ui::layout_engine::layout_engine(jobs::job_dispatcher dispatcher, layout_limits limits={}, std::shared_ptr< std::pmr::memory_resource > memory={}, diagnostics::services destinations={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/layout_engine.hpp#L40)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/ui/include/atlas/ui/layout_engine.hpp#L40)
 
 Reserve metadata.
 
@@ -28,7 +28,7 @@ Reserve metadata.
 atlas::ui::layout_engine::~layout_engine()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/layout_engine.hpp#L43)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/ui/include/atlas/ui/layout_engine.hpp#L43)
 
 Destroy on the owner outside callbacks.
 
@@ -40,7 +40,7 @@ Destroy on the owner outside callbacks.
 atlas::ui::layout_engine::layout_engine(const layout_engine &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/layout_engine.hpp#L44)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/ui/include/atlas/ui/layout_engine.hpp#L44)
 
 One cache owner.
 
@@ -52,7 +52,7 @@ One cache owner.
 layout_engine & atlas::ui::layout_engine::operator=(const layout_engine &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/layout_engine.hpp#L45)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/ui/include/atlas/ui/layout_engine.hpp#L45)
 
 Never alias cache mutation.
 
@@ -64,7 +64,7 @@ Never alias cache mutation.
 layout_snapshot atlas::ui::layout_engine::calculate(const element_snapshot &snapshot, const jobs::job_options &options={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/layout_engine.hpp#L47)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/ui/include/atlas/ui/layout_engine.hpp#L47)
 
 Return complete immutable geometry.
 
@@ -76,7 +76,7 @@ Return complete immutable geometry.
 layout_snapshot atlas::ui::layout_engine::update(element_tree &tree, layout_rect viewport, const jobs::job_options &options={})
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/layout_engine.hpp#L50)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/ui/include/atlas/ui/layout_engine.hpp#L50)
 
 Capture, calculate and publish.
 
@@ -88,7 +88,7 @@ Capture, calculate and publish.
 layout_statistics atlas::ui::layout_engine::statistics() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui/include/atlas/ui/layout_engine.hpp#L52)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/ui/include/atlas/ui/layout_engine.hpp#L52)
 
 Owner-only, non-reentrant observations.
 

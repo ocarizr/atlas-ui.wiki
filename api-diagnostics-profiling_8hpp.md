@@ -2,7 +2,7 @@
 
 [Library index](library-diagnostics)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/diagnostics/include/atlas/diagnostics/profiling.hpp#L1)
 
 Bounded steady-clock capture and owned RAII duration labels.
 

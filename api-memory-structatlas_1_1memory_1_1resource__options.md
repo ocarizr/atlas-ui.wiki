@@ -2,7 +2,7 @@
 
 [Library index](library-memory)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/memory/include/atlas/memory/memory_resource.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/memory/include/atlas/memory/memory_resource.hpp#L54)
 
 Optional observation policy; disabled counters avoid shared atomic updates per allocation.
 
@@ -16,7 +16,7 @@ Optional observation policy; disabled counters avoid shared atomic updates per a
 bool atlas::memory::resource_options::collect_statistics {false}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/memory/include/atlas/memory/memory_resource.hpp#L19)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/memory/include/atlas/memory/memory_resource.hpp#L57)
 
 Record requested-byte ownership, not allocator caches or process working set.
 

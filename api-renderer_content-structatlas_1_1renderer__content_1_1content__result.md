@@ -7,7 +7,7 @@ template <class T>
 struct atlas::renderer_content::content_result
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L13)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L13)
 
 Callback-owned result survives loader/request destruction while accepted work drains.
 
@@ -21,7 +21,7 @@ Callback-owned result survives loader/request destruction while accepted work dr
 std::stop_source atlas::renderer_content::content_result< T >::cancellation
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L15)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L15)
 
 Shared cooperative cancellation signal.
 
@@ -33,7 +33,7 @@ Shared cooperative cancellation signal.
 std::optional<streaming::read_failure> atlas::renderer_content::content_result< T >::failure
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L16)
 
 Translate only at the coordinator boundary.
 
@@ -45,7 +45,7 @@ Translate only at the coordinator boundary.
 T atlas::renderer_content::content_result< T >::value {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L17)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/renderer_content/include/atlas/renderer_content/loader.hpp#L17)
 
 Published before the streamer's completion ticket becomes ready.
 

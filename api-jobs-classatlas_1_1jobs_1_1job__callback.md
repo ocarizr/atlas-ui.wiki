@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/jobs/include/atlas/jobs/job_result.hpp#L68)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/jobs/include/atlas/jobs/job_result.hpp#L68)
 
 Copyable context-free work for graph snapshots and independent submissions.
 
@@ -16,7 +16,7 @@ Copyable context-free work for graph snapshots and independent submissions.
 atlas::jobs::job_callback::job_callback()=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/jobs/include/atlas/jobs/job_result.hpp#L74)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/jobs/include/atlas/jobs/job_result.hpp#L74)
 
 An empty callback is rejected before admission.
 
@@ -30,7 +30,7 @@ atlas::jobs::job_callback::job_callback(Function &&function)
 requires (!std::same_as<std::decay_t<Function>, job_callback> && detail::job_invocable<std::decay_t<Function>> && std::is_copy_constructible_v<std::decay_t<Function>>)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/jobs/include/atlas/jobs/job_result.hpp#L81)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/jobs/include/atlas/jobs/job_result.hpp#L81)
 
 Adapt legacy void or nonthrowing [job_result](api-jobs-namespaceatlas_1_1jobs#job__result_8hpp_1aaf5c268d045157a002db4cf884b7b550) callbacks before type erasure.
 
@@ -42,7 +42,7 @@ Adapt legacy void or nonthrowing [job_result](api-jobs-namespaceatlas_1_1jobs#jo
 atlas::jobs::job_callback::operator bool() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/jobs/include/atlas/jobs/job_result.hpp#L99)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/jobs/include/atlas/jobs/job_result.hpp#L99)
 
 Check for a callable before admitting it to the pool.
 
@@ -54,7 +54,7 @@ Check for a callable before admitting it to the pool.
 job_result atlas::jobs::job_callback::operator()() const
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/jobs/include/atlas/jobs/job_result.hpp#L105)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/jobs/include/atlas/jobs/job_result.hpp#L105)
 
 Invoke the validated callback. Legacy invocations may unwind to the worker boundary.
 

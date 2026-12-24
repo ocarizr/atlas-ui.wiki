@@ -2,7 +2,7 @@
 
 [Library index](library-render_host)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/render_host/include/atlas/render_host/render_loop.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/render_host/include/atlas/render_host/render_loop.hpp#L35)
 
 Stable failure identity, copied only after completed cleanup.
 
@@ -16,7 +16,7 @@ Stable failure identity, copied only after completed cleanup.
 loop_phase atlas::render_host::loop_error::phase = loop_phase::pending
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/render_host/include/atlas/render_host/render_loop.hpp#L37)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/render_host/include/atlas/render_host/render_loop.hpp#L37)
 
 Original worker operation.
 
@@ -28,7 +28,7 @@ Original worker operation.
 loop_errc atlas::render_host::loop_error::code = loop_errc::not_ready
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/render_host/include/atlas/render_host/render_loop.hpp#L38)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/render_host/include/atlas/render_host/render_loop.hpp#L38)
 
 Failure classification.
 
@@ -40,7 +40,7 @@ Failure classification.
 std::uint64_t atlas::render_host::loop_error::frame_id = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/render_host/include/atlas/render_host/render_loop.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/render_host/include/atlas/render_host/render_loop.hpp#L39)
 
 Accepted frame ID for render failures only.
 

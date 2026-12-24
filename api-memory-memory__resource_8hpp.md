@@ -2,9 +2,11 @@
 
 [Library index](library-memory)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/memory/include/atlas/memory/memory_resource.hpp#L1)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/memory/include/atlas/memory/memory_resource.hpp#L1)
 
 Application-owned, concurrent PMR allocation shared by reusable libraries.
+
+- [atlas::memory::allocation](api-memory-classatlas_1_1memory_1_1allocation)
 
 - [atlas::memory::resource_options](api-memory-structatlas_1_1memory_1_1resource__options)
 

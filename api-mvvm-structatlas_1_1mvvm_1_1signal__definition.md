@@ -2,7 +2,7 @@
 
 [Library index](library-mvvm)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/mvvm/include/atlas/mvvm/schema.hpp#L46)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/mvvm/include/atlas/mvvm/schema.hpp#L46)
 
 Action or event protocol; behavior is supplied by observers or future scripting.
 
@@ -16,7 +16,7 @@ Action or event protocol; behavior is supplied by observers or future scripting.
 std::string atlas::mvvm::signal_definition::name
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/mvvm/include/atlas/mvvm/schema.hpp#L48)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/mvvm/include/atlas/mvvm/schema.hpp#L48)
 
 Unique in its action/event namespace.
 
@@ -28,7 +28,7 @@ Unique in its action/event namespace.
 std::vector<parameter_definition> atlas::mvvm::signal_definition::parameters {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/mvvm/include/atlas/mvvm/schema.hpp#L49)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/mvvm/include/atlas/mvvm/schema.hpp#L49)
 
 Ordered arguments.
 

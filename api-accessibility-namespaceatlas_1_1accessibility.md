@@ -2,7 +2,7 @@
 
 [Library index](library-accessibility)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/accessibility/include/atlas/accessibility/channel.hpp#L12)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/accessibility/include/atlas/accessibility/channel.hpp#L15)
 
 
 
@@ -30,7 +30,7 @@
 role
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/accessibility/include/atlas/accessibility/channel.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/accessibility/include/atlas/accessibility/channel.hpp#L26)
 
 Semantic meaning, independent of geometry, painting and physical input.
 
@@ -108,7 +108,7 @@ Scrollable viewport.
 action
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/accessibility/include/atlas/accessibility/channel.hpp#L75)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/accessibility/include/atlas/accessibility/channel.hpp#L78)
 
 Only advertised actions can enter the owner queue.
 
@@ -136,19 +136,112 @@ Select a tab/item through its authored action.
 
 Request existing scroll ensure-visible behavior.
 
+<a name="channel_8hpp_1a9373356eb1f5ff1ee47c24ac75f9b216"></a>
+
+### `channel_error`
+
+```cpp
+channel_error
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/accessibility/include/atlas/accessibility/channel.hpp#L102)
+
+Recoverable failures of channel creation, validation and owner operations.
+
+<a name="channel_8hpp_1a9373356eb1f5ff1ee47c24ac75f9b216a2bdb4928901265f0714645f615a5e0fb"></a>
+
+#### `invalid_limits`
+
+A configured budget falls outside the supported interval.
+
+<a name="channel_8hpp_1a9373356eb1f5ff1ee47c24ac75f9b216aa9607257980de2468d8c9c234316ecf4"></a>
+
+#### `wrong_thread`
+
+Only the creating thread may publish, drain or close.
+
+<a name="channel_8hpp_1a9373356eb1f5ff1ee47c24ac75f9b216a349e686330723975502e9ef4f939a5ac"></a>
+
+#### `closed`
+
+Publication attempted after disconnection.
+
+<a name="channel_8hpp_1a9373356eb1f5ff1ee47c24ac75f9b216abb91344eb565430a8ef0e7430b2f1d95"></a>
+
+#### `node_limit`
+
+Too many entries in the publication.
+
+<a name="channel_8hpp_1a9373356eb1f5ff1ee47c24ac75f9b216a08ba7680bdc2af907c05c768e556eeed"></a>
+
+#### `text_limit`
+
+Combined text payload exceeds the byte budget.
+
+<a name="channel_8hpp_1a9373356eb1f5ff1ee47c24ac75f9b216a8aa46f485bd902a62b4277f16a1b4057"></a>
+
+#### `duplicate_identity`
+
+The same identity occurs more than once.
+
+<a name="channel_8hpp_1a9373356eb1f5ff1ee47c24ac75f9b216ad77960ebcd8feb21135cdadd9a5e6383"></a>
+
+#### `invalid_hierarchy`
+
+Invalid identity, role or parent order.
+
+<a name="channel_8hpp_1a9373356eb1f5ff1ee47c24ac75f9b216a431e74d12ab4662241314ccc2649ea5e"></a>
+
+#### `invalid_bounds`
+
+Invalid screen bounds or clipping rectangle.
+
+<a name="channel_8hpp_1a9373356eb1f5ff1ee47c24ac75f9b216a6fd9ef698e6e7d43c6537e23ac089d94"></a>
+
+#### `invalid_range`
+
+Non-finite or inconsistent numeric range.
+
+<a name="channel_8hpp_1a9373356eb1f5ff1ee47c24ac75f9b216afa5c42135790f6b719725ca5edb2f196"></a>
+
+#### `invalid_text`
+
+Malformed UTF-8 or embedded NUL.
+
+<a name="channel_8hpp_1a9373356eb1f5ff1ee47c24ac75f9b216a733b95bece46e103c057b3a3136729e9"></a>
+
+#### `invalid_focus`
+
+Focus is ambiguous, disabled or unsupported.
+
+## Typedef
+
+<a name="channel_8hpp_1a668288b6a57ad9fd9059ecb06433ce4f"></a>
+
+### `channel_result`
+
+```cpp
+template <class T>
+using atlas::accessibility::channel_result = atlas::result<T, channel_error>
+```
+
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/accessibility/include/atlas/accessibility/channel.hpp#L118)
+
+Checked outcome of a semantic operation.
+
 ## Func
 
-<a name="channel_8hpp_1aacf56fab51462d250ac86a593965f51b"></a>
+<a name="channel_8hpp_1a5b0191a9b6898d59a39b1164b1b45575"></a>
 
 ### `validate`
 
 ```cpp
-void atlas::accessibility::validate(std::span< const node > nodes, limits bounds)
+channel_result< void > atlas::accessibility::validate(std::span< const node > nodes, limits bounds)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/accessibility/include/atlas/accessibility/channel.hpp#L127)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/accessibility/include/atlas/accessibility/channel.hpp#L158)
 
-Hierarchy, numeric and text checks.
+Check hierarchy, numeric data, text and focus against the supplied budgets.
 
 <a name="channel_8hpp_1ad0e738c54c360e81634942986ccfa9d9"></a>
 
@@ -158,7 +251,7 @@ Hierarchy, numeric and text checks.
 bool atlas::accessibility::supports(const node &source, action operation) noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/accessibility/include/atlas/accessibility/channel.hpp#L128)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/accessibility/include/atlas/accessibility/channel.hpp#L159)
 
 State-aware capability check.
 

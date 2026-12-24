@@ -2,7 +2,7 @@
 
 [Library index](library-localization)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/localization/include/atlas/localization/validation.hpp#L64)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/localization/include/atlas/localization/validation.hpp#L64)
 
 Disposable caller storage, one slot per fallback key.
 
@@ -16,7 +16,7 @@ Disposable caller storage, one slot per fallback key.
 std::uint16_t atlas::localization::validation_slot::index
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/localization/include/atlas/localization/validation.hpp#L66)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/localization/include/atlas/localization/validation.hpp#L66)
 
 Original position in the fallback table.
 
@@ -28,7 +28,7 @@ Original position in the fallback table.
 std::uint8_t atlas::localization::validation_slot::seen
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/localization/include/atlas/localization/validation.hpp#L67)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/localization/include/atlas/localization/validation.hpp#L67)
 
 Last translation table using this key.
 

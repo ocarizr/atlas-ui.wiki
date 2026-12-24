@@ -2,9 +2,9 @@
 
 [Library index](library-diagnostics)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L50)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L12)
 
-Borrow stable labels and destinations for one CPU interval; no file or global capture.
+Observe unwinding in legacy callers. Checked callers use [operation_measurement](api-diagnostics-classatlas_1_1diagnostics_1_1operation__measurement) directly.
 
 ## Public Func
 
@@ -16,7 +16,7 @@ Borrow stable labels and destinations for one CPU interval; no file or global ca
 atlas::diagnostics::operation_scope::operation_scope(const services &destinations, operation_label label, event_context context={}) noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L54)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L16)
 
 Destinations and label storage must outlive the measured operation.
 
@@ -28,9 +28,9 @@ Destinations and label storage must outlive the measured operation.
 atlas::diagnostics::operation_scope::~operation_scope()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L74)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L35)
 
-Record CPU wall duration and exception unwinding only when probes are compiled in.
+Report only failures originating inside this scope.
 
 <a name="classatlas_1_1diagnostics_1_1operation__scope_1ae0cecbf05901ce4e82b94e5fa790430d"></a>
 
@@ -40,7 +40,7 @@ Record CPU wall duration and exception unwinding only when probes are compiled i
 atlas::diagnostics::operation_scope::operation_scope(const operation_scope &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L92)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L48)
 
 One scope emits at most one interval.
 
@@ -52,7 +52,7 @@ One scope emits at most one interval.
 operation_scope & atlas::diagnostics::operation_scope::operator=(const operation_scope &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L93)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/diagnostics/include/atlas/diagnostics/instrumentation.hpp#L49)
 
 Scope ownership is unique.
 

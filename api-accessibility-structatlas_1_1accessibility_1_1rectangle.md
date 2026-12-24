@@ -2,7 +2,7 @@
 
 [Library index](library-accessibility)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/accessibility/include/atlas/accessibility/channel.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/accessibility/include/atlas/accessibility/channel.hpp#L42)
 
 Physical screen-pixel bounds, including negative monitor coordinates.
 
@@ -16,7 +16,7 @@ Physical screen-pixel bounds, including negative monitor coordinates.
 double atlas::accessibility::rectangle::x = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/accessibility/include/atlas/accessibility/channel.hpp#L41)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/accessibility/include/atlas/accessibility/channel.hpp#L44)
 
 Left screen coordinate.
 
@@ -28,7 +28,7 @@ Left screen coordinate.
 double atlas::accessibility::rectangle::y = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/accessibility/include/atlas/accessibility/channel.hpp#L42)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/accessibility/include/atlas/accessibility/channel.hpp#L45)
 
 Top screen coordinate.
 
@@ -40,7 +40,7 @@ Top screen coordinate.
 double atlas::accessibility::rectangle::width = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/accessibility/include/atlas/accessibility/channel.hpp#L43)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/accessibility/include/atlas/accessibility/channel.hpp#L46)
 
 Nonnegative extent.
 
@@ -52,7 +52,7 @@ Nonnegative extent.
 double atlas::accessibility::rectangle::height = 0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/accessibility/include/atlas/accessibility/channel.hpp#L44)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/accessibility/include/atlas/accessibility/channel.hpp#L47)
 
 Nonnegative extent.
 
@@ -66,7 +66,7 @@ Nonnegative extent.
 bool atlas::accessibility::rectangle::operator==(const rectangle &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/accessibility/include/atlas/accessibility/channel.hpp#L45)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/accessibility/include/atlas/accessibility/channel.hpp#L48)
 
 Exact published geometry.
 

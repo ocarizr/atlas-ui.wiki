@@ -2,7 +2,7 @@
 
 [Library index](library-diagnostics)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/diagnostics/include/atlas/diagnostics/emergency.hpp#L22)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/diagnostics/include/atlas/diagnostics/emergency.hpp#L22)
 
 Coordinator-only output. Decline a record by returning false.
 
@@ -16,7 +16,7 @@ Coordinator-only output. Decline a record by returning false.
 virtual atlas::diagnostics::emergency_output::~emergency_output()=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/diagnostics/include/atlas/diagnostics/emergency.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/diagnostics/include/atlas/diagnostics/emergency.hpp#L26)
 
 Release the caller's output independently of the log.
 
@@ -28,7 +28,7 @@ Release the caller's output independently of the log.
 virtual bool atlas::diagnostics::emergency_output::write(memory_failure failure) noexcept=0
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/diagnostics/include/atlas/diagnostics/emergency.hpp#L28)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/diagnostics/include/atlas/diagnostics/emergency.hpp#L28)
 
 Consume a copy during drain, never on admission.
 

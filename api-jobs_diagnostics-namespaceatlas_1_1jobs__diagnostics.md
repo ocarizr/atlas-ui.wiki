@@ -2,7 +2,7 @@
 
 [Library index](library-jobs_diagnostics)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/jobs_diagnostics/include/atlas/jobs_diagnostics/causal_trace.hpp#L16)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/jobs_diagnostics/include/atlas/jobs_diagnostics/causal_trace.hpp#L16)
 
 
 
@@ -18,7 +18,7 @@
 void atlas::jobs_diagnostics::write_causal_trace(std::ostream &output, std::span< const causal_capture > captures, std::uint32_t process_id=1)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/jobs_diagnostics/include/atlas/jobs_diagnostics/causal_trace.hpp#L34)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/jobs_diagnostics/include/atlas/jobs_diagnostics/causal_trace.hpp#L34)
 
 Export body/queue/join intervals, dependencies, spawn and joins on a common timeline.
 
@@ -36,7 +36,7 @@ Runtime IDs distinguish task namespaces within one process. Each runtime may app
 std::shared_ptr< jobs::job_observer > atlas::jobs_diagnostics::make_observer(std::shared_ptr< diagnostics::logger > log, std::shared_ptr< diagnostics::profiler > profile)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/jobs_diagnostics/include/atlas/jobs_diagnostics/observer.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/jobs_diagnostics/include/atlas/jobs_diagnostics/observer.hpp#L27)
 
 At least one destination is required. Destinations outlive all accepted observations. Returns null when immutable capture/logging policy makes all terminal delivery unnecessary.
 

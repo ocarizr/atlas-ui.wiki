@@ -2,7 +2,7 @@
 
 [Library index](library-mvvm_content)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_binary.hpp#L23)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_binary.hpp#L23)
 
 An intact borrowed body with its verified encoding revision.
 
@@ -16,7 +16,7 @@ An intact borrowed body with its verified encoding revision.
 std::span<const std::byte> atlas::mvvm_content::detail::prepared_body::bytes
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_binary.hpp#L25)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_binary.hpp#L25)
 
 Suffix of the original envelope.
 
@@ -28,7 +28,7 @@ Suffix of the original envelope.
 std::uint16_t atlas::mvvm_content::detail::prepared_body::version
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_binary.hpp#L26)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/mvvm_content/include/atlas/mvvm_content/detail/prepared_binary.hpp#L26)
 
 Confirmed supported wire version.
 

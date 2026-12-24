@@ -2,7 +2,7 @@
 
 [Library index](library-asset_crypto)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L42)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L42)
 
 Project-scoped input key material. Destroying it erases the owned bytes.
 
@@ -16,7 +16,7 @@ Project-scoped input key material. Destroying it erases the owned bytes.
 std::array<std::byte, 32> atlas::asset_crypto::secret::bytes {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L45)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L45)
 
 Random project-scoped bytes supplied by the host.
 
@@ -30,7 +30,7 @@ Random project-scoped bytes supplied by the host.
 atlas::asset_crypto::secret::secret()=default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L47)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L47)
 
 Start with an empty buffer for external provisioning.
 
@@ -42,7 +42,7 @@ Start with an empty buffer for external provisioning.
 atlas::asset_crypto::secret::~secret()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L49)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L49)
 
 Erase owned bytes when the last owner releases the secret.
 
@@ -54,7 +54,7 @@ Erase owned bytes when the last owner releases the secret.
 atlas::asset_crypto::secret::secret(const secret &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L51)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L51)
 
 Require explicit ownership of sensitive bytes.
 
@@ -66,7 +66,7 @@ Require explicit ownership of sensitive bytes.
 secret & atlas::asset_crypto::secret::operator=(const secret &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L53)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/asset_crypto/include/atlas/asset_crypto/bundle_cipher.hpp#L53)
 
 Prevent implicit duplication of sensitive bytes.
 

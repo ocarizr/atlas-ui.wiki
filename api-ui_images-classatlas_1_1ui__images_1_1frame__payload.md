@@ -2,7 +2,7 @@
 
 [Library index](library-ui_images)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L11)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L11)
 
 No native objects are destroyed on the handoff thread.
 
@@ -16,7 +16,7 @@ No native objects are destroyed on the handoff thread.
 const ui::paint_snapshot atlas::ui_images::frame_payload::paint
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L34)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L34)
 
 Ordered geometry.
 
@@ -28,7 +28,7 @@ Ordered geometry.
 const image_frame atlas::ui_images::frame_payload::images
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L35)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L35)
 
 Image states corresponding to the submitted UI.
 
@@ -42,7 +42,7 @@ Image states corresponding to the submitted UI.
 atlas::ui_images::frame_payload::frame_payload(ui::paint_snapshot paint, image_frame images)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L14)
 
 Retain immutable CPU values and decoded leases through render consumption.
 
@@ -54,7 +54,7 @@ Retain immutable CPU values and decoded leases through render consumption.
 atlas::ui_images::frame_payload::frame_payload(ui::layout_rect viewport, std::vector< ui::paint_quad > quads)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L19)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L19)
 
 Retain geometry composed across several Flow regions.
 
@@ -66,7 +66,7 @@ Retain geometry composed across several Flow regions.
 ui_renderer::paint_list atlas::ui_images::frame_payload::geometry() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L24)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/ui_images/include/atlas/ui_images/image_renderer.hpp#L24)
 
 Borrow immutable geometry for one GPU submission.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-render_host)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/render_host/include/atlas/render_host/render_loop.hpp#L14)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/render_host/include/atlas/render_host/render_loop.hpp#L14)
 
 
 
@@ -26,7 +26,7 @@
 loop_phase
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/render_host/include/atlas/render_host/render_loop.hpp#L17)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/render_host/include/atlas/render_host/render_loop.hpp#L17)
 
 Worker boundary at which the first failure originated.
 
@@ -68,7 +68,7 @@ Final handler checks and teardown.
 loop_errc
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/render_host/include/atlas/render_host/render_loop.hpp#L27)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/render_host/include/atlas/render_host/render_loop.hpp#L27)
 
 Bounded render-host cause, independent of any retained legacy exception.
 
@@ -100,7 +100,7 @@ A callback unwound at the indicated phase.
 using atlas::render_host::loop_result = atlas::result<void, loop_error>
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/render_host/include/atlas/render_host/render_loop.hpp#L42)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/render_host/include/atlas/render_host/render_loop.hpp#L42)
 
 Repeatable coordinator observation.
 
@@ -112,7 +112,7 @@ Repeatable coordinator observation.
 using atlas::render_host::frame_snapshot = frame_channel<empty_packet>::snapshot
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/render_host/include/atlas/render_host/render_loop.hpp#L249)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/render_host/include/atlas/render_host/render_loop.hpp#L249)
 
 Window-only snapshot.
 
@@ -124,7 +124,7 @@ Window-only snapshot.
 using atlas::render_host::frame_handler = frame_channel<empty_packet>::handler
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/render_host/include/atlas/render_host/render_loop.hpp#L250)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/render_host/include/atlas/render_host/render_loop.hpp#L250)
 
 Window-only handler.
 
@@ -136,7 +136,7 @@ Window-only handler.
 using atlas::render_host::frame_factory = frame_channel<empty_packet>::factory
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/render_host/include/atlas/render_host/render_loop.hpp#L251)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/render_host/include/atlas/render_host/render_loop.hpp#L251)
 
 Window-only factory.
 
@@ -148,7 +148,7 @@ Window-only factory.
 using atlas::render_host::render_loop = frame_channel<empty_packet>::loop
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/render_host/include/atlas/render_host/render_loop.hpp#L252)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/render_host/include/atlas/render_host/render_loop.hpp#L252)
 
 Window-only coordinator.
 

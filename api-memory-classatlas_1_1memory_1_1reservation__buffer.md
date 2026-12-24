@@ -2,7 +2,7 @@
 
 [Library index](library-memory)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/memory/include/atlas/memory/reservation.hpp#L73)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/memory/include/atlas/memory/reservation.hpp#L73)
 
 One outstanding reservation per buffer. Both this object and its exclusively borrowed storage must outlive all reservations and calls.
 
@@ -16,7 +16,7 @@ One outstanding reservation per buffer. Both this object and its exclusively bor
 atlas::memory::reservation_buffer::reservation_buffer(std::span< std::byte > storage) noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/memory/include/atlas/memory/reservation.hpp#L80)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/memory/include/atlas/memory/reservation.hpp#L80)
 
 Bind preallocated storage without accessing its contents.
 
@@ -28,7 +28,7 @@ Bind preallocated storage without accessing its contents.
 std::size_t atlas::memory::reservation_buffer::reserved_bytes() const noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/memory/include/atlas/memory/reservation.hpp#L85)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/memory/include/atlas/memory/reservation.hpp#L85)
 
 Sample the current payload size, excluding alignment padding.
 
@@ -40,7 +40,7 @@ Sample the current payload size, excluding alignment padding.
 result< reservation, reservation_error > atlas::memory::reservation_buffer::try_reserve(std::size_t bytes, std::size_t alignment=alignof(std::max_align_t)) noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/memory/include/atlas/memory/reservation.hpp#L92)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/memory/include/atlas/memory/reservation.hpp#L92)
 
 Validate size and fit before attempting exclusive admission, without heap fallback.
 

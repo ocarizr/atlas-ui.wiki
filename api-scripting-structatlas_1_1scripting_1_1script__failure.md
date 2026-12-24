@@ -2,7 +2,7 @@
 
 [Library index](library-scripting)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/scripting/include/atlas/scripting/session.hpp#L36)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/scripting/include/atlas/scripting/session.hpp#L36)
 
 Allocation-free cause copied before restoring the shared interpreter.
 
@@ -16,7 +16,7 @@ Allocation-free cause copied before restoring the shared interpreter.
 script_error atlas::scripting::script_failure::code = script_error::host
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/scripting/include/atlas/scripting/session.hpp#L38)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/scripting/include/atlas/scripting/session.hpp#L38)
 
 Primary origin.
 
@@ -28,7 +28,7 @@ Primary origin.
 service_error atlas::scripting::script_failure::service = service_error::failed
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/scripting/include/atlas/scripting/session.hpp#L39)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/scripting/include/atlas/scripting/session.hpp#L39)
 
 Meaningful only for a service failure.
 

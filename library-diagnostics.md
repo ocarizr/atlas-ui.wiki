@@ -2,7 +2,7 @@
 
 [All libraries](Home)
 
-[Library source](https://github.com/ocarizr/atlas-ui/tree/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/diagnostics)
+[Library source](https://github.com/ocarizr/atlas-ui/tree/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/diagnostics)
 
 - [atlas::diagnostics::emergency_log](api-diagnostics-classatlas_1_1diagnostics_1_1emergency__log) (class)
 - [atlas::diagnostics::emergency_output](api-diagnostics-classatlas_1_1diagnostics_1_1emergency__output) (class)
@@ -10,6 +10,7 @@
 - [atlas::diagnostics::logger](api-diagnostics-classatlas_1_1diagnostics_1_1logger) (class)
 - [atlas::diagnostics::metrics](api-diagnostics-classatlas_1_1diagnostics_1_1metrics) (class)
 - [atlas::diagnostics::metrics_output](api-diagnostics-classatlas_1_1diagnostics_1_1metrics__output) (class)
+- [atlas::diagnostics::operation_measurement](api-diagnostics-classatlas_1_1diagnostics_1_1operation__measurement) (class)
 - [atlas::diagnostics::operation_scope](api-diagnostics-classatlas_1_1diagnostics_1_1operation__scope) (class)
 - [atlas::diagnostics::profile_scope](api-diagnostics-classatlas_1_1diagnostics_1_1profile__scope) (class)
 - [atlas::diagnostics::profiler](api-diagnostics-classatlas_1_1diagnostics_1_1profiler) (class)
@@ -20,6 +21,7 @@
 - [atlas](api-diagnostics-namespaceatlas) (namespace)
 - [atlas::diagnostics](api-diagnostics-namespaceatlas_1_1diagnostics) (namespace)
 - [profiling.hpp](api-diagnostics-profiling_8hpp) (file)
+- [services.hpp](api-diagnostics-services_8hpp) (file)
 - [settings.hpp](api-diagnostics-settings_8hpp) (file)
 - [atlas::diagnostics::diagnostics_settings](api-diagnostics-structatlas_1_1diagnostics_1_1diagnostics__settings) (struct)
 - [atlas::diagnostics::emergency_statistics](api-diagnostics-structatlas_1_1diagnostics_1_1emergency__statistics) (struct)

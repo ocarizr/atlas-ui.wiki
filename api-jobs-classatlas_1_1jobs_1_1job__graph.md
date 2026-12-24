@@ -2,7 +2,7 @@
 
 [Library index](library-jobs)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/jobs/include/atlas/jobs/job_graph.hpp#L135)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/jobs/include/atlas/jobs/job_graph.hpp#L135)
 
 Build on one coordinator. submit_graph(graph) validates and snapshots the graph; later edits or destruction of this builder do not change accepted executions.
 
@@ -16,7 +16,7 @@ Build on one coordinator. submit_graph(graph) validates and snapshots the graph;
 atlas::jobs::job_graph::job_graph()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/jobs/include/atlas/jobs/job_graph.hpp#L139)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/jobs/include/atlas/jobs/job_graph.hpp#L139)
 
 Create an empty coordinator-owned graph builder or move an existing builder.
 
@@ -28,7 +28,7 @@ Create an empty coordinator-owned graph builder or move an existing builder.
 atlas::jobs::job_graph::~job_graph()
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/jobs/include/atlas/jobs/job_graph.hpp#L141)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/jobs/include/atlas/jobs/job_graph.hpp#L141)
 
 Release job graph resources and complete its scoped cleanup.
 
@@ -40,7 +40,7 @@ Release job graph resources and complete its scoped cleanup.
 atlas::jobs::job_graph::job_graph(job_graph &&) noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/jobs/include/atlas/jobs/job_graph.hpp#L143)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/jobs/include/atlas/jobs/job_graph.hpp#L143)
 
 Create an empty coordinator-owned graph builder or move an existing builder.
 
@@ -52,7 +52,7 @@ Create an empty coordinator-owned graph builder or move an existing builder.
 job_graph & atlas::jobs::job_graph::operator=(job_graph &&) noexcept
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/jobs/include/atlas/jobs/job_graph.hpp#L145)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/jobs/include/atlas/jobs/job_graph.hpp#L145)
 
 Transfer the owned state and leave the moved-from object safely destructible.
 
@@ -64,7 +64,7 @@ Transfer the owned state and leave the moved-from object safely destructible.
 atlas::jobs::job_graph::job_graph(const job_graph &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/jobs/include/atlas/jobs/job_graph.hpp#L147)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/jobs/include/atlas/jobs/job_graph.hpp#L147)
 
 Create an empty coordinator-owned graph builder or move an existing builder.
 
@@ -76,7 +76,7 @@ Create an empty coordinator-owned graph builder or move an existing builder.
 job_graph & atlas::jobs::job_graph::operator=(const job_graph &)=delete
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/jobs/include/atlas/jobs/job_graph.hpp#L149)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/jobs/include/atlas/jobs/job_graph.hpp#L149)
 
 Disable copy construction/assignment to preserve unique lifecycle ownership.
 
@@ -88,7 +88,7 @@ Disable copy construction/assignment to preserve unique lifecycle ownership.
 job_id atlas::jobs::job_graph::add(std::string name, job_callback callback)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/jobs/include/atlas/jobs/job_graph.hpp#L158)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/jobs/include/atlas/jobs/job_graph.hpp#L158)
 
 Add a named callback to the coordinator-owned graph builder and return its builder-local identity.
 
@@ -104,7 +104,7 @@ Add a named callback to the coordinator-owned graph builder and return its build
 void atlas::jobs::job_graph::precedes(const job_id &prerequisite, const job_id &dependent)
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/jobs/include/atlas/jobs/job_graph.hpp#L160)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/jobs/include/atlas/jobs/job_graph.hpp#L160)
 
 Repeated edges are harmless. Foreign/default IDs are rejected immediately.
 

@@ -2,7 +2,7 @@
 
 [Library index](library-scripting)
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/scripting/include/atlas/scripting/callables.hpp#L49)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/scripting/include/atlas/scripting/callables.hpp#L49)
 
 Defaults may fill omitted trailing arguments; conversion is never implicit.
 
@@ -16,7 +16,7 @@ Defaults may fill omitted trailing arguments; conversion is never implicit.
 std::string atlas::scripting::callable_parameter::name
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/scripting/include/atlas/scripting/callables.hpp#L51)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/scripting/include/atlas/scripting/callables.hpp#L51)
 
 Stable parameter name within a descriptor.
 
@@ -28,7 +28,7 @@ Stable parameter name within a descriptor.
 mvvm::value_type atlas::scripting::callable_parameter::type = mvvm::value_type::boolean
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/scripting/include/atlas/scripting/callables.hpp#L52)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/scripting/include/atlas/scripting/callables.hpp#L52)
 
 Exact scalar protocol.
 
@@ -40,7 +40,7 @@ Exact scalar protocol.
 std::optional<mvvm::value> atlas::scripting::callable_parameter::default_value {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/scripting/include/atlas/scripting/callables.hpp#L53)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/scripting/include/atlas/scripting/callables.hpp#L53)
 
 Omission requires an explicit default.
 
@@ -52,7 +52,7 @@ Omission requires an explicit default.
 std::vector<callable_choice> atlas::scripting::callable_parameter::choices {}
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/scripting/include/atlas/scripting/callables.hpp#L54)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/scripting/include/atlas/scripting/callables.hpp#L54)
 
 Integer-only optional inspector choices.
 
@@ -66,7 +66,7 @@ Integer-only optional inspector choices.
 bool atlas::scripting::callable_parameter::operator==(const callable_parameter &) const =default
 ```
 
-[Source](https://github.com/ocarizr/atlas-ui/blob/cb8e6fda1033e1c2351def70ad1b75d88faf27ff/libs/scripting/include/atlas/scripting/callables.hpp#L55)
+[Source](https://github.com/ocarizr/atlas-ui/blob/0ab1cde4c1a93bdbde05feca5c64d8f8eed12196/libs/scripting/include/atlas/scripting/callables.hpp#L55)
 
 Reload schema comparison.
 
